@@ -619,26 +619,6 @@
       "permission_scope": "PUBLIC_READ; connector reports ADMIN permission",
       "next_action": "Sync only after reviewed source-backed catalog/report changes, then read back deployment.",
       "scan_date": "2026-11-29"
-    },
-    {
-      "id": "F-LIBRARY-CLOSURE-PACK-2026-11-29",
-      "repository": "ChatGPT Library",
-      "ref": "Library version 1",
-      "file_path": "Millot_HaHiggayon_Closure_Pack_2026-11-17.xlsx",
-      "git_blob_sha": null,
-      "source_uri": "Library file ID libfile_274350545db4819183e8abbc5b517533",
-      "summary": "Workbook read from Library. It self-identifies as SCAFFOLD / TRACEABILITY REGISTER, not final mapping or LOCK. Its README reports 175 indexed term IDs in 14 contiguous gate ranges; 2,450 tracking pairs with only explicit gate assignment marked; 350 of 4,900 bidirectional rows linked to gate assignment and 4,550 UNRESOLVED; all 231 META pairs UNRES; 231-to-230 mapping intentionally empty. The workbook also states that the referenced Warsaw 1928 CSV content was not verified against the 175 term records and that several referenced workbooks were not currently available. These are claims recorded in the workbook, not independent verification of the source edition.",
-      "epistemic_status": "DIRECT_EVIDENCE_OF_WORKBOOK_CONTENT_NOT_SOURCE_TEXT_VERIFICATION",
-      "overlap_candidates": [
-        "WANGA-LAB INDEX.md",
-        "term/001.md through term/175.md",
-        "Warsaw 1928 CSV (content not read)"
-      ],
-      "contradictions": [],
-      "permission_scope": "PRIVATE_LIBRARY_READ; no public redistribution",
-      "next_action": "Retrieve/read the canonical CSV and compare exact term text and edition before upgrading any term or gate mapping.",
-      "scan_date": "2026-11-29",
-      "exact_locator": "Workbook tabs 00_README, 01_Repositories, 02_Source_Manifest, 03_Gate_Index, 04_Term_Master"
     }
   ],
   "system_boundaries": {
