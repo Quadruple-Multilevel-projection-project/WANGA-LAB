@@ -1,35 +1,96 @@
 {
   "schema_version": "wanga-ecosystem-repository-inventory/1.0",
-  "snapshot_date": "2026-11-15",
-  "discovery_source": "Connected GitHub repository-list and repository-content APIs",
+  "snapshot_date": "2026-11-29",
+  "discovery_source": "Connected GitHub list_repositories API; first page plus page-offset 67 exhaustion check",
   "affiliation_counts": {
     "owner": 38,
     "collaborator": 13,
     "organization_member": 25
   },
-  "unique_accessible_repository_count": 63,
+  "unique_accessible_repository_count": 67,
   "visibility_counts": {
-    "public": 58,
-    "nonpublic_or_private": 5
+    "public": 61,
+    "nonpublic_or_private": 6
   },
   "private_names_redacted": true,
   "scan_batch": {
-    "batch_id": "2026-11-15-batch-02",
+    "batch_id": "2026-11-29-batch-01",
     "batch_limit": 10,
     "scanned_count": 10,
     "scanned_repositories": [
-      "AmbassadorOv/Nanomathematics",
-      "AmbassadorOv/multi-agent-orchestator",
-      "AmbassadorOv/ROBOTICS_TRIPARTITA_Logos",
-      "Quadruple-Multilevel-projection-project/skills",
-      "tribal-archery/-logicl-neural-order",
-      "tribal-archery/MAM-parsed",
-      "tribal-archery/Qdprojects",
-      "AmbassadorOv/python-genai",
-      "AmbassadorOv/openai_tiktoken",
-      "AmbassadorOv/platform-samples"
+      "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+      "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "Quadruple-Multilevel-projection-project/MNM",
+      "Quadruple-Multilevel-projection-project/Qualia",
+      "Quadruple-Multilevel-projection-project/O-Ms",
+      "Quadruple-Multilevel-projection-project/globalSpeed",
+      "Quadruple-Multilevel-projection-project/glowing-octo-waddle"
     ],
-    "status": "COMPLETED_BOUNDED_BATCH",
+    "documentation_reads": [
+      {
+        "repository": "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+        "path": "README.md",
+        "git_blob_sha": "1530209671f6f76eb1808cf17d9584437e1e867b",
+        "status": "READ"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "path": "README.md",
+        "git_blob_sha": "21f3693e1b2eb5967e8e365bc20faf3d2217bff6",
+        "status": "READ"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "path": "README.md",
+        "git_blob_sha": "0d8d8445027549ac2ce08a40a7cce2379a1ef0c0",
+        "status": "READ"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+        "path": "README.md",
+        "git_blob_sha": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+        "status": "READ"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/MNM",
+        "path": "README.md",
+        "git_blob_sha": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+        "status": "READ"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/Qualia",
+        "path": "README.md",
+        "git_blob_sha": "740c8ff6d88049f5eedf97d21772e12e2ef6fa96",
+        "status": "READ"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/globalSpeed",
+        "path": "README.md",
+        "git_blob_sha": "a6976e6480700db0264d5dd7a20267a04f9209f0",
+        "status": "READ"
+      }
+    ],
+    "documentation_gaps": [
+      {
+        "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+        "path": "README.md",
+        "status": "NOT_READ_IN_THIS_BATCH"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/O-Ms",
+        "path": "README.md",
+        "status": "NOT_FOUND_404"
+      },
+      {
+        "repository": "Quadruple-Multilevel-projection-project/glowing-octo-waddle",
+        "path": "README.md",
+        "status": "NOT_FOUND_404"
+      }
+    ],
+    "status": "COMPLETED_BOUNDED_METADATA_BATCH_PARTIAL_DOC_READ",
     "next_batch": [
       "AmbassadorOv/-artificial-y",
       "AmbassadorOv/AG-triple-X-",
@@ -42,9 +103,9 @@
       "AmbassadorOv/docs",
       "AmbassadorOv/eslint"
     ],
-    "remaining_public_count": 38,
-    "cursor": "priority-order-after-batch-02",
-    "previous_batch_id": "2026-11-14-batch-01"
+    "remaining_public_count": 52,
+    "cursor": "priority-order-after-2026-11-29-batch-01",
+    "previous_batch_id": "2026-11-15-batch-02"
   },
   "repositories": [
     {
@@ -55,9 +116,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-11-12T17:16:30Z",
       "pushed_at": "2026-11-15T05:55:43Z",
@@ -141,9 +202,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-05T08:21:28Z",
       "pushed_at": "2026-10-22T06:50:12Z",
@@ -166,9 +227,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-22T07:25:07Z",
       "pushed_at": "2026-11-13T13:02:58Z",
@@ -196,9 +257,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-05T08:21:58Z",
       "pushed_at": "2026-10-22T06:50:46Z",
@@ -221,9 +282,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-05T08:21:08Z",
       "pushed_at": "2026-10-22T06:48:08Z",
@@ -251,9 +312,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-05T08:21:11Z",
       "pushed_at": "2026-10-22T06:48:15Z",
@@ -276,9 +337,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-11-11T23:48:07Z",
       "pushed_at": "2026-11-11T23:48:03Z",
@@ -306,9 +367,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2025-04-03T19:48:38Z",
       "pushed_at": "2026-10-22T06:44:59Z",
@@ -331,9 +392,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-05T08:21:23Z",
       "pushed_at": "2026-10-22T06:49:41Z",
@@ -356,9 +417,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-05T08:21:45Z",
       "pushed_at": "2026-10-22T06:51:01Z",
@@ -380,9 +441,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2025-06-19T11:40:33Z",
       "pushed_at": "2026-10-22T06:53:06Z",
@@ -406,9 +467,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-29T20:10:32Z",
       "pushed_at": "2026-10-29T20:10:26Z",
@@ -432,9 +493,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-18T07:21:22Z",
       "pushed_at": "2026-10-22T06:48:01Z",
@@ -458,9 +519,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-08T13:22:32Z",
       "pushed_at": "2026-10-22T06:51:09Z",
@@ -484,9 +545,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-08T13:22:35Z",
       "pushed_at": "2026-10-22T06:52:20Z",
@@ -510,9 +571,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-02T01:05:37Z",
       "pushed_at": "2026-10-22T06:52:28Z",
@@ -536,9 +597,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2025-01-06T00:57:14Z",
       "pushed_at": "2026-10-22T06:51:49Z",
@@ -562,9 +623,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2026-10-29T19:19:21Z",
       "pushed_at": "2026-10-29T19:16:58Z",
@@ -588,9 +649,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2025-08-16T00:06:18Z",
       "pushed_at": "2026-10-22T06:44:30Z",
@@ -614,9 +675,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "updated_at": "2025-10-08T03:10:48Z",
       "pushed_at": "2026-10-22T06:53:13Z",
@@ -631,6 +692,703 @@
       "summary": "README describes general GitHub Platform samples covering API, GraphQL, hooks and scripts. No WANGA-specific logic, model or forensics relationship was established.",
       "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE_UNRELATED",
       "next_action": "No integration action; preserve as unrelated."
+    },
+    {
+      "full_name": "AmbassadorOv/World-Party-Federation-Branches-managers",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/googleapis",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/desktop",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "development",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/extensions",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "next",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/AmbassadorOv",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/TTTT-0.0.0.0.1",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/TTTTproject-un.govt",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/docs",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/mermaid",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "develop",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/vscode-azure-blockchain-ethereum",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/eslint",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/-artificial-y",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/Qualia",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/generative-ai-docs",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/mujoco",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/cookbook",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/vscode-docs",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/mediapipe",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/branches-",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/fluffy-parakeet",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/stunning-octo-garbanzo-d6cfaf53",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/https-AmbassadorOv.io",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/vqbshtfsprojects.org",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/awesome-chatgpt-prompts",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/unetbootin",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/test-notebook-links",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/chatgpt-scientific-publications-extension",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/AG-triple-X-",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/WANGA-LAB.-01",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "AmbassadorOv/agent-orchestrator",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/-",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "feat-yellow-quantic-simulation",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/think-thank-you-of-cyber-Department",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/branches-",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/stunning-octo-garbanzo",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/-from-Corsican-",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/GOOGLE_API_KEY",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "tribal-archery/vscode-azure-blockchain-ethereum",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "tribal-archery/unetbootin",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "master",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "tribal-archery/mermaid",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "develop",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    {
+      "full_name": "tribal-archery/copilot-cli",
+      "files": [],
+      "summary": "Metadata discovered in current connected-account inventory; repository content scan pending.",
+      "epistemic_status": "METADATA_ONLY",
+      "next_action": "Inspect README/docs in a later bounded batch.",
+      "default_branch": "main",
+      "visibility": "public",
+      "permission_level": "ADMIN",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
     }
   ],
   "unscanned_public_repositories": [
@@ -699,7 +1457,10 @@
       "id": "REGIONAL_ENDPOINT_EXECUTION",
       "status": "NOT_CONFIGURED",
       "detail": "The 2026-11-15 regional batch contains 48 records across eight regions, all status NOT_CONFIGURED with empty model fields and no output hashes or HTTP statuses; no model output is evidenced."
-    }
+    },
+    "ChatGPT private conversation history is not exposed through GitHub; no real conversation export was available.",
+    "WANGA-LAB README not retrieved; O-Ms and glowing-octo-waddle README paths returned 404.",
+    "Current repository-list response does not expose affiliation categories; current visible repository count is the snapshot authority."
   ],
   "policy": {
     "main_direct_writes": false,
@@ -739,6 +1500,11 @@
         "AmbassadorOv/platform-samples"
       ],
       "completed_date": "2026-11-15"
+    },
+    {
+      "batch_id": "2026-11-29-batch-01",
+      "scanned_count": 10,
+      "status": "COMPLETED_BOUNDED_METADATA_BATCH_PARTIAL_DOC_READ"
     }
   ]
 }
