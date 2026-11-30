@@ -1,6 +1,6 @@
 {
   "schema_version": "wanga-ecosystem-repository-inventory/1.0",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-11-30",
   "discovery_source": "Connected GitHub list_repositories API; first page plus page-offset 67 exhaustion check",
   "affiliation_counts": {
     "owner": 38,
@@ -14,84 +14,10 @@
   },
   "private_names_redacted": true,
   "scan_batch": {
-    "batch_id": "2026-11-29-batch-01",
+    "batch_id": "2026-11-30-batch-02",
     "batch_limit": 10,
     "scanned_count": 10,
     "scanned_repositories": [
-      "Quadruple-Multilevel-projection-project/WANGA-LAB",
-      "Quadruple-Multilevel-projection-project/ai-agent-terraform",
-      "Quadruple-Multilevel-projection-project/AI231.meta.io",
-      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
-      "Quadruple-Multilevel-projection-project/-logicl-neural-order",
-      "Quadruple-Multilevel-projection-project/MNM",
-      "Quadruple-Multilevel-projection-project/Qualia",
-      "Quadruple-Multilevel-projection-project/O-Ms",
-      "Quadruple-Multilevel-projection-project/globalSpeed",
-      "Quadruple-Multilevel-projection-project/glowing-octo-waddle"
-    ],
-    "documentation_reads": [
-      {
-        "repository": "Quadruple-Multilevel-projection-project/ai-agent-terraform",
-        "path": "README.md",
-        "git_blob_sha": "1530209671f6f76eb1808cf17d9584437e1e867b",
-        "status": "READ"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
-        "path": "README.md",
-        "git_blob_sha": "21f3693e1b2eb5967e8e365bc20faf3d2217bff6",
-        "status": "READ"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
-        "path": "README.md",
-        "git_blob_sha": "0d8d8445027549ac2ce08a40a7cce2379a1ef0c0",
-        "status": "READ"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
-        "path": "README.md",
-        "git_blob_sha": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
-        "status": "READ"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/MNM",
-        "path": "README.md",
-        "git_blob_sha": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
-        "status": "READ"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/Qualia",
-        "path": "README.md",
-        "git_blob_sha": "740c8ff6d88049f5eedf97d21772e12e2ef6fa96",
-        "status": "READ"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/globalSpeed",
-        "path": "README.md",
-        "git_blob_sha": "a6976e6480700db0264d5dd7a20267a04f9209f0",
-        "status": "READ"
-      }
-    ],
-    "documentation_gaps": [
-      {
-        "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
-        "path": "README.md",
-        "status": "NOT_READ_IN_THIS_BATCH"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/O-Ms",
-        "path": "README.md",
-        "status": "NOT_FOUND_404"
-      },
-      {
-        "repository": "Quadruple-Multilevel-projection-project/glowing-octo-waddle",
-        "path": "README.md",
-        "status": "NOT_FOUND_404"
-      }
-    ],
-    "status": "COMPLETED_BOUNDED_METADATA_BATCH_PARTIAL_DOC_READ",
-    "next_batch": [
       "AmbassadorOv/-artificial-y",
       "AmbassadorOv/AG-triple-X-",
       "AmbassadorOv/AmbassadorOv",
@@ -103,9 +29,90 @@
       "AmbassadorOv/docs",
       "AmbassadorOv/eslint"
     ],
-    "remaining_public_count": 52,
-    "cursor": "priority-order-after-2026-11-29-batch-01",
-    "previous_batch_id": "2026-11-15-batch-02"
+    "documentation_reads": [
+      {
+        "repository": "AmbassadorOv/-artificial-y",
+        "path": "README.md",
+        "status": "NOT_FOUND_404"
+      },
+      {
+        "repository": "AmbassadorOv/AG-triple-X-",
+        "path": "README.md",
+        "git_blob_sha": "8b36e3fec98319bade352adce9b99abe55705188",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/AmbassadorOv",
+        "path": "README.md",
+        "git_blob_sha": "f5397719ee937ab236a696cba869babccd559d0d",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/awesome-chatgpt-prompts",
+        "path": "README.md",
+        "git_blob_sha": "25c6254b882a96645aeacb866e735a14040913dc",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/branches-",
+        "path": "README.md",
+        "git_blob_sha": "26ee6fb7d42d9c86e1dee2a4082f9276a52815a2",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/chatgpt-scientific-publications-extension",
+        "path": "README.md",
+        "git_blob_sha": "2866fa41c2232edaf4bfa82e299e22d54ed267ec",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/cookbook",
+        "path": "README.md",
+        "git_blob_sha": "646c146ea44ee0175fccf62427bcc03dd88ed1b6",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/desktop",
+        "path": "README.md",
+        "git_blob_sha": "c7702d385076e80f365a23d17dc868b9ecb6a5ad",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/docs",
+        "path": "README.md",
+        "git_blob_sha": "69090a601896b5189a5b3ee42105ed42638016be",
+        "status": "READ"
+      },
+      {
+        "repository": "AmbassadorOv/eslint",
+        "path": "README.md",
+        "git_blob_sha": "326c6121e810f4d1edfbc781eff4d5b7f46d1c36",
+        "status": "READ"
+      }
+    ],
+    "documentation_gaps": [
+      {
+        "repository": "AmbassadorOv/-artificial-y",
+        "path": "README.md",
+        "status": "NOT_FOUND_404"
+      }
+    ],
+    "status": "COMPLETED_BOUNDED_METADATA_BATCH_PARTIAL_DOC_READ",
+    "next_batch": [
+      "AmbassadorOv/World-Party-Federation-Branches-managers",
+      "AmbassadorOv/googleapis",
+      "AmbassadorOv/Nanomathematics",
+      "AmbassadorOv/platform-samples",
+      "AmbassadorOv/extensions",
+      "AmbassadorOv/TTTT-0.0.0.0.1",
+      "AmbassadorOv/TTTTproject-un.govt",
+      "AmbassadorOv/mermaid",
+      "AmbassadorOv/vscode-azure-blockchain-ethereum",
+      "AmbassadorOv/openai_tiktoken"
+    ],
+    "remaining_public_count": 42,
+    "cursor": "priority-order-after-2026-11-30-batch-02",
+    "previous_batch_id": "2026-11-29-batch-01"
   },
   "repositories": [
     {
@@ -1485,37 +1492,27 @@
     "AmbassadorOv/World-Party-Federation-Branches-managers",
     "AmbassadorOv/googleapis",
     "AmbassadorOv/Nanomathematics",
-    "AmbassadorOv/desktop",
     "AmbassadorOv/platform-samples",
     "AmbassadorOv/extensions",
-    "AmbassadorOv/AmbassadorOv",
     "AmbassadorOv/TTTT-0.0.0.0.1",
     "AmbassadorOv/TTTTproject-un.govt",
-    "AmbassadorOv/docs",
     "AmbassadorOv/mermaid",
     "AmbassadorOv/vscode-azure-blockchain-ethereum",
-    "AmbassadorOv/eslint",
     "AmbassadorOv/openai_tiktoken",
-    "AmbassadorOv/-artificial-y",
     "AmbassadorOv/Qualia",
     "AmbassadorOv/O-Ms",
     "AmbassadorOv/generative-ai-docs",
     "AmbassadorOv/mujoco",
-    "AmbassadorOv/cookbook",
     "AmbassadorOv/vscode-docs",
     "AmbassadorOv/mediapipe",
     "AmbassadorOv/python-genai",
-    "AmbassadorOv/branches-",
     "AmbassadorOv/fluffy-parakeet",
     "AmbassadorOv/stunning-octo-garbanzo-d6cfaf53",
     "AmbassadorOv/https-AmbassadorOv.io",
     "AmbassadorOv/vqbshtfsprojects.org",
-    "AmbassadorOv/awesome-chatgpt-prompts",
     "AmbassadorOv/multi-agent-orchestator",
     "AmbassadorOv/unetbootin",
     "AmbassadorOv/test-notebook-links",
-    "AmbassadorOv/chatgpt-scientific-publications-extension",
-    "AmbassadorOv/AG-triple-X-",
     "AmbassadorOv/ROBOTICS_TRIPARTITA_Logos",
     "AmbassadorOv/WANGA-LAB.-01",
     "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
@@ -1609,6 +1606,25 @@
       "batch_id": "2026-11-29-batch-01",
       "scanned_count": 10,
       "status": "COMPLETED_BOUNDED_METADATA_BATCH_PARTIAL_DOC_READ"
+    },
+    {
+      "batch_id": "2026-11-30-batch-02",
+      "scanned_repositories": [
+        "AmbassadorOv/-artificial-y",
+        "AmbassadorOv/AG-triple-X-",
+        "AmbassadorOv/AmbassadorOv",
+        "AmbassadorOv/awesome-chatgpt-prompts",
+        "AmbassadorOv/branches-",
+        "AmbassadorOv/chatgpt-scientific-publications-extension",
+        "AmbassadorOv/cookbook",
+        "AmbassadorOv/desktop",
+        "AmbassadorOv/docs",
+        "AmbassadorOv/eslint"
+      ],
+      "completed_date": "2026-11-30",
+      "readme_reads": 9,
+      "readme_gaps": 1,
+      "report_path": "research/reports/ecosystem/2026-11-30-batch-02.md"
     }
   ]
 }
