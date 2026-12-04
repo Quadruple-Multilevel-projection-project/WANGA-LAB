@@ -234,7 +234,7 @@
       "scan_status": "INVENTORIED_NOT_SCANNED"
     },
     {
-      "full_name": "AmbassadorOv/deterministic-source-guard",
+      "full_name": "[REDACTED_PRIVATE_1]",
       "default_branch": "main",
       "visibility": "private",
       "permission_level": "ADMIN",
@@ -250,7 +250,9 @@
       ],
       "permission_scope": "ADMIN",
       "latest_update": "NOT_EXPOSED_IN_AFFILIATION_LIST",
-      "scan_status": "METADATA_SCANNED_README_NOT_YET_SCANNED"
+      "scan_status": "METADATA_SCANNED_README_NOT_YET_SCANNED",
+      "repository_id": null,
+      "owner": null
     },
     {
       "full_name": "AmbassadorOv/docs",
@@ -538,7 +540,7 @@
       "scan_status": "INVENTORIED_NOT_SCANNED"
     },
     {
-      "full_name": "AmbassadorOv/probabilistic-decision-gap",
+      "full_name": "[REDACTED_PRIVATE_2]",
       "default_branch": "master",
       "visibility": "private",
       "permission_level": "ADMIN",
@@ -554,10 +556,12 @@
       ],
       "permission_scope": "ADMIN",
       "latest_update": "NOT_EXPOSED_IN_AFFILIATION_LIST",
-      "scan_status": "INVENTORIED_NOT_SCANNED"
+      "scan_status": "INVENTORIED_NOT_SCANNED",
+      "repository_id": null,
+      "owner": null
     },
     {
-      "full_name": "AmbassadorOv/Project-AI231-Miorna",
+      "full_name": "[REDACTED_PRIVATE_3]",
       "default_branch": "main",
       "visibility": "private",
       "permission_level": "ADMIN",
@@ -573,7 +577,9 @@
       ],
       "permission_scope": "ADMIN",
       "latest_update": "NOT_EXPOSED_IN_AFFILIATION_LIST",
-      "scan_status": "INVENTORIED_NOT_SCANNED"
+      "scan_status": "INVENTORIED_NOT_SCANNED",
+      "repository_id": null,
+      "owner": null
     },
     {
       "full_name": "AmbassadorOv/python-genai",
@@ -633,7 +639,7 @@
       "scan_status": "INVENTORIED_NOT_SCANNED"
     },
     {
-      "full_name": "AmbassadorOv/SEMANTIC_AXIOM.md",
+      "full_name": "[REDACTED_PRIVATE_4]",
       "default_branch": "master",
       "visibility": "private",
       "permission_level": "ADMIN",
@@ -649,7 +655,9 @@
       ],
       "permission_scope": "ADMIN",
       "latest_update": "NOT_EXPOSED_IN_AFFILIATION_LIST",
-      "scan_status": "INVENTORIED_NOT_SCANNED"
+      "scan_status": "INVENTORIED_NOT_SCANNED",
+      "repository_id": null,
+      "owner": null
     },
     {
       "full_name": "AmbassadorOv/stunning-octo-garbanzo-d6cfaf53",
@@ -1178,7 +1186,7 @@
       "scan_status": "INVENTORIED_NOT_SCANNED"
     },
     {
-      "full_name": "tribal-archery/AI231.meta.io",
+      "full_name": "[REDACTED_PRIVATE_5]",
       "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
       "visibility": "private",
       "permission_level": "ADMIN",
@@ -1194,7 +1202,9 @@
       ],
       "permission_scope": "ADMIN",
       "latest_update": "NOT_EXPOSED_IN_AFFILIATION_LIST",
-      "scan_status": "INVENTORIED_NOT_SCANNED"
+      "scan_status": "INVENTORIED_NOT_SCANNED",
+      "repository_id": null,
+      "owner": null
     },
     {
       "full_name": "tribal-archery/copilot-cli",
@@ -1216,7 +1226,7 @@
       "scan_status": "INVENTORIED_NOT_SCANNED"
     },
     {
-      "full_name": "tribal-archery/MAM-parse",
+      "full_name": "[REDACTED_PRIVATE_6]",
       "default_branch": "main",
       "visibility": "private",
       "permission_level": "ADMIN",
@@ -1232,7 +1242,9 @@
       ],
       "permission_scope": "ADMIN",
       "latest_update": "NOT_EXPOSED_IN_AFFILIATION_LIST",
-      "scan_status": "INVENTORIED_NOT_SCANNED"
+      "scan_status": "INVENTORIED_NOT_SCANNED",
+      "repository_id": null,
+      "owner": null
     },
     {
       "full_name": "tribal-archery/MAM-parsed",
