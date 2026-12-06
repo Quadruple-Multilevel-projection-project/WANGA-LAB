@@ -609,6 +609,31 @@
       "contradictions": [],
       "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
       "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-LIMBO-CI-RECONCILIATION-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "ref": "deploy/limbo-cartography-core-v1",
+      "file_path": "limbo-cartography-core/cartography/reality_matrix.json",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/pull/122",
+      "evidence_uris": [
+        "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/40167547736",
+        "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/40167547828",
+        "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/40167547744"
+      ],
+      "observed_current_pr_head": "0877000b96c555963295a7e849f3ca7aedd9fcedb",
+      "observed_failed_ci_head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+      "summary": "Three historical PR workflow runs (Limbo Cartography Core, Repository Integrity and CodeQL) concluded failure on 2026-10-25 at head f70e09e61b9850f446a1f54450e732287b3f248e. Live PR and branch reads on 2026-12-06 report current PR head 0877000b96c555963295a7e849f3ca7aedd9fcedb. No pull_request workflow runs were returned for that current head SHA. Job-list endpoint returned empty arrays for the three historical runs, so failing step details are unavailable.",
+      "epistemic_status": "HISTORICAL_CI_FAILURE_OLD_HEAD_CURRENT_HEAD_CI_UNVERIFIED",
+      "overlap_candidates": [
+        "limbo-cartography-core/engine/iterative_map_builder.py",
+        "limbo-cartography-core/engine/tuning_candidate_builder.py"
+      ],
+      "contradictions": [
+        "PR body says latest head f70e09e61b9850f446a1f54450e732287b3f248e, but live PR and branch endpoints return 0877000b96c555963295a7e849f3ca7aedd9fcedb."
+      ],
+      "permission_scope": "PUBLIC_GITHUB_ACTIONS_METADATA",
+      "next_action": "Refresh PR description to current branch state, trigger or otherwise obtain fresh CI on 0877000b96c555963295a7e849f3ca7aedd9fcedb, then inspect job logs and replay the pending tuning candidate."
     }
   ],
   "system_boundaries": {
