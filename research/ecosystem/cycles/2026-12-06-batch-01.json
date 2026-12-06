@@ -55,7 +55,32 @@
       ],
       "jobs": "all returned jobs completed/success"
     },
-    "limbo_pr122": "No workflow runs returned for the supplied PR head SHA under pull_request event query; do not infer CI pass."
+    "limbo_pr122": {
+      "current_pr_head": "0877000b96c555963295a7e849f3ca7aedd9fcedb",
+      "historical_failed_runs": [
+        {
+          "id": 40167547736,
+          "workflow": "WANGA-LAB Limbo Cartography Core",
+          "head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+          "conclusion": "failure"
+        },
+        {
+          "id": 40167547828,
+          "workflow": "Repository Integrity",
+          "head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+          "conclusion": "failure"
+        },
+        {
+          "id": 40167547744,
+          "workflow": "CodeQL Advanced",
+          "head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+          "conclusion": "failure"
+        }
+      ],
+      "current_head_ci": "NO_RUN_RETURNED_FOR_CURRENT_HEAD",
+      "job_logs": "UNAVAILABLE_EMPTY_JOB_LIST",
+      "interpretation": "Historical failures do not establish current-head failure; current-head CI remains unverified."
+    }
   },
   "MODEL_HASH": "NOT_BUILT_THIS_CYCLE",
   "READINESS_GATE": {
@@ -73,9 +98,11 @@
     "Ten README blob SHAs fetched; inventory lists 67 unique full_names from current affiliation queries."
   ],
   "BLOCKED": [
-    "No conversation export; no full repository scan; Limbo CI/replay unresolved; Wix publication not authorized by a reviewed catalog change; first model not rebuilt."
+    "No conversation export; no full repository scan; Limbo CI/replay unresolved; Wix publication not authorized by a reviewed catalog change; first model not rebuilt.",
+    "PR #122: historical CI failures found on older head f70e09e61b9850f446a1f54450e; current branch head is 0877000b96c555963295a7e849f3ca7aedd9fcedb and has no returned fresh PR run. Job detail endpoints returned no jobs."
   ],
   "NEXT": [
+    "Reconcile stale PR #122 description and obtain fresh CI on its current branch head before replay.",
     "Scan next ten repositories.",
     "Reconcile PR #122 head/ref and run state, then execute bounded replay only after CI is available.",
     "Run the typed-fractal builder in a code execution environment and archive output/hash.",
