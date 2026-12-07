@@ -51,7 +51,8 @@ def main():
     log.parent.mkdir(parents=True, exist_ok=True)
     log.write_text("".join(canonical(e) + "\n" for e in events), encoding="utf-8")
     digest = hashlib.sha256(log.read_bytes()).hexdigest()
-    ok = replay(events)
+    stored_events = [json.loads(line) for line in log.read_text(encoding="utf-8").splitlines() if line.strip()]
+    ok = replay(stored_events)
     print(f"INPUT={args.input}")
     print("TRACE=core -> relation -> boundary")
     print("RELATIONS=0 (source-verified)")
