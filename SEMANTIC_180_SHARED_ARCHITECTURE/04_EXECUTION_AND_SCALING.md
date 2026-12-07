@@ -7,15 +7,20 @@ Only report measurements produced by a reproducible run in the target environmen
 ## Current verified activity
 | Activity | Result | Evidence boundary |
 |---|---|---|
-| Create isolated Git branch from main | SUCCESS | GitHub integration returned branch name `model2/semantic-180-architecture-v0.1` |
+| Architecture branch exists and is isolated from main | VERIFIED | Compare result: branch is 11 commits ahead and 0 behind main; no merge performed |
+| Seven required draft documents present | VERIFIED | All seven exact paths were fetched successfully from the target branch |
+| GitHub integration read access | TESTED | README and all seven architecture files fetched successfully |
+| GitHub integration write access | TESTED | Four draft files updated successfully on the isolated branch; returned commit and blob SHAs |
 | Browser capture in this branch | NOT RUN | No browser process launched |
 | Extraction in this branch | NOT RUN | No extractor execution |
-| Evidence persistence and hash | NOT RUN | No raw source artifact persisted |
+| Evidence persistence and hash | NOT RUN | No raw source artifact persisted as a POC evidence object |
 | End-to-end replay | NOT RUN | No run to replay |
 | Browser concurrency | NOT MEASURED | No concurrency benchmark |
 | Failure/recovery | NOT MEASURED | No fault-injection test |
 | Evidence quality | NOT MEASURED | No independent content audit |
 | Cost per task | UNKNOWN | No billing data or priced run |
+
+The branch comparison used main commit `1e749a12cb9c36bd378771be18c2c005e6751ec0` as the merge base and reported 11 commits ahead, 0 behind. This establishes branch separation; it does not establish a working browser constellation.
 
 A previous conversational report mentioned two successful page fetches (529.085 ms and 404.570 ms). Those figures are not independently reproducible from this branch and are excluded from the benchmark baseline.
 
