@@ -2,7 +2,7 @@
 **Version:** v0.1 | **Status:** DRAFT
 
 ## Purpose
-Define a neutral handoff format for participating models and agents. This contract carries work products and provenance; it does not redefine another model's semantic domain, authority, or constitutional rules.
+Define a neutral handoff format for participating models and functional components. This contract carries work products and provenance; it does not redefine another model's semantic domain, authority, or constitutional rules.
 
 ## Message envelope
 ```json
@@ -12,8 +12,8 @@ Define a neutral handoff format for participating models and agents. This contra
   "message_id": "msg_unique",
   "correlation_id": "workflow_unique",
   "epoch_id": "epoch_unique",
-  "sender": {"model_id": "model_or_agent", "role": "declared_role"},
-  "recipient": {"model_id": "recipient_or_queue", "role": "declared_role"},
+  "sender": {"model_id": "model_id_or_component_id", "role": "declared_role"},
+  "recipient": {"model_id": "recipient_model_or_component", "role": "declared_role"},
   "artifact": {
     "artifact_id": "artifact_unique",
     "artifact_type": "SOURCE|EVIDENCE|CLAIM|RELATION|REPORT|CHANGE_PROPOSAL",
