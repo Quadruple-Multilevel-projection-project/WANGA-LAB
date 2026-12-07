@@ -23,7 +23,7 @@ Store four distinct record classes: SOURCE (identity and origin), EVIDENCE (capt
 ## Supporting record shapes
 - SOURCE: source_id, source_url, canonical_url, collected_at, source_version, source_hash, raw_content_location, access_policy, capture_receipt.
 - EVIDENCE: evidence_id, source_id, source_locator, verbatim_text_or_media_ref, extraction_method, content_hash.
-- CLAIM: claim_id, claim_text, epistemic_status, verification_status, evidence_refs[], author_agent, created_at.
+- CLAIM: claim_id, claim_text, epistemic_status, verification_status, evidence_refs[], author_component, created_at.
 - RELATION: relation_id, subject_id, predicate, object_id, evidence_refs[], epistemic_status, verification_status.
 
 ## Validation rules
