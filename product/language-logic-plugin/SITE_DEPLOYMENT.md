@@ -6,27 +6,28 @@
 - Wix dashboard: https://manage.wix.com/dashboard/1a02cc2d-23ed-4b3c-bfa2-51395be174bd
 - Hosting: Wix static/headless site; deployed file set contains `index.html`, `assets/styles.css`, `assets/app.js`, and `README.md`.
 - Site purpose: product explanation and Innovation Authority presentation, with an explicitly manual/illustrative sentence annotation walkthrough.
+- Update 0.2: adds a source-example panel based on the uploaded `Master_Preface_Consolidated.xlsx`, showing the five Gate 13 linguistic entries and the file's mapping to Gates א׳, ב׳, ו׳, ח׳. The page labels this as content from a consolidated work file, not verification against the full original book edition.
 
 ## Source archive
 
-The deployment source archive is supplied separately as `language-logic-site.zip`. SHA-256:
+The current deployment source archive is supplied separately as `language-logic-site-v0.2.zip`. SHA-256:
 
-`801abe636e3a30f607291dad3c996c8fccb6fd5b64bf8558bf1d133d119f0c49`
+`228f5e46b45dd55bede5161817f33821f2eafb72a0968248cf8d29487fa5e3d0`
 
 Individual source hashes:
 
 | File | SHA-256 |
 |---|---|
-| `index.html` | `722b0e5a33ee9152cbe625cd3122eba51a5768a8c646f6e51ff8ed9acba36ef0` |
-| `assets/styles.css` | `4bc43133a67e7a36b9523e45263408bc88d042d68648688dcca59e150b7b6fc9` |
+| `index.html` | `2480c5de190c655533b50082faedc8d7733551e7693c3f2672e5d2b48ab838ac` |
+| `assets/styles.css` | `78af3f6a563bfec3e26b38512940273fcf938a4a74698cb580c0f5d2dedcf6d9` |
 | `assets/app.js` | `b44b8109c29b440a2ef1496538449d541b5d33f74b15aafea81e55b875f6c8cc` |
 
 ## Verification performed
 
 - JavaScript syntax check: `node --check assets/app.js` — passed.
 - HTML parser check — passed.
-- Wix upload response — published successfully.
-- Wix preview panel — opened successfully.
+- Wix upload response — published successfully; site files now reflect update 0.2.
+- Wix preview panel — refreshed successfully after update.
 - Browser-level interactive test against the live URL — not performed in this run.
 
 ## Important boundary
