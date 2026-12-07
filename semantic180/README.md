@@ -1,4 +1,6 @@
-# Semantic 180 Diagram Hub
+# דקדוק לוגיקה — Logic Grammar
+
+ממשק דיאגרמות ומרחב העבודה של Semantic 180.
 
 Start here: [Diagram Catalog](DIAGRAM_CATALOG_V1.md)
 
