@@ -2,8 +2,9 @@
 
 **Public demonstration:** https://headless-uzqpabmhmpr-artsemcontract-140e.wix-site-host.com  
 **Plugin:** https://chatgpt.com/plugins/plugins_6b170cc2818c8191951af9fe20180ced  
-**Package version:** 0.1.0  
-**Current state:** website published; private skills-only plugin created; natural-language adapter not implemented.
+**Architecture map:** https://cloudmindmaps.app/m/MtqMb-QuaKwyNmrB  
+**Package version:** 0.2.0  
+**Current state:** website published; private skills-only plugin updated; natural-language adapter not implemented.
 
 ## Product definition
 
@@ -30,7 +31,7 @@ The supplied `Logic_175x14_Pipeline_HE.md` identifies itself as a work document,
 
 ## Integration policy
 
-GitHub is the code and evidence repository. Wix hosts the public product brief. The private plugin package supplies a portable source-first workflow. Living Brain, CloudMindMaps, Mind Maps Generator, Portable Mind Maps, Semantic 180 Language Anchor and other connectors are candidate integrations; this release does not claim those services are connected to the plugin. A connection requires a verified endpoint/app reference, permission and an end-to-end test.
+GitHub is the code and evidence repository. Wix hosts the public product brief. The private plugin package supplies two portable skills: source-grounded sentence analysis and orchestration of tools available in the current host. Living Brain, CloudMindMaps, Mind Maps Generator, Portable Mind Maps, Semantic 180 Language Anchor and other connectors are not all persistent dependencies of this plugin. A persistent connection requires a verified endpoint/app reference, permission and an end-to-end test. 1 Billion Brain Cells is a brain-training game, not a semantic reasoning engine.
 
 ## Development gates
 
