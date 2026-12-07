@@ -2,12 +2,12 @@
 **Version:** v0.1 | **Status:** DRAFT
 
 ## Purpose
-Prove one complete, bounded research cycle from task intake to reviewed evidence package. This is one five-role constellation, not a claim of a deployed multi-browser fleet.
+Specify one complete, bounded research cycle from task intake to reviewed evidence package. This is one five-role constellation of functional components and participating models, not a claim of a deployed multi-browser fleet or a collection of autonomous agents.
 
 ## Five roles and contracts
 
 ### 1. Constellation Manager — Google ADK (PROPOSED)
-**Input:** signed/authorized task envelope, epoch_id, source policy, limits, allowed domains.  
+**Input:** authorized task envelope, epoch_id, source policy, limits, allowed domains.  
 **Output:** task manifest, task assignments, run state, final execution report.  
 **Must:** assign unique task_id; enforce timeout/retry ceilings; preserve epoch; stop on missing prerequisites.  
 **Must not:** alter source text, assert evidence truth, approve canonical writes.
@@ -39,11 +39,11 @@ Prove one complete, bounded research cycle from task intake to reviewed evidence
 ## Shared execution envelope
 ```json
 {
-  "protocol": "SEM180_AGENT_CONTRACT",
+  "protocol": "SEM180_COMPONENT_CONTRACT",
   "schema_version": "0.1",
   "epoch_id": "required",
   "task_id": "required",
-  "agent_id": "required",
+  "component_id": "required",
   "role": "required",
   "input_refs": [],
   "constraints": {},
@@ -58,7 +58,7 @@ Prove one complete, bounded research cycle from task intake to reviewed evidence
 One authorized public URL → one browser capture → one extraction → one structured candidate package → independent schema/provenance validation → staging artifact → human review report. Repeat the same manifest and URL to test replay/idempotency.
 
 ## Safety and write boundary
-All agents write only to a non-canonical staging area. Canonical write is outside this constellation and requires a separate human approval and a separately authorized deployment process. No agent credential in this POC may have canonical database write privileges.
+All collection and processing components write only to a non-canonical staging area. Canonical write is outside this constellation and requires a separate human approval and a separately authorized deployment process. No component credential in this POC may have canonical database write privileges.
 
 ## Explicit non-goals
 No parallel browser fleet, no thousands-of-browser claim, no autonomous site interaction beyond approved public-page capture, no canonical semantic updates, and no changes to the 14 projects / 175 terms / constitutional definitions.
