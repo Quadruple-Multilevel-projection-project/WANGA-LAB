@@ -1,0 +1,50 @@
+flowchart LR
+  subgraph SRC["מקורות וקורפוס"]
+    BOOK["ספר ההיגיון / מקורות ראשוניים"]
+    TERMS["175 מונחים"]
+    GATES["14 שערים"]
+    CHAPTERS["13 פרקים — שמות ותוכן ממתינים לאימות מקור"]
+    FILES["קבצים, PDF, XLSX, Markdown"]
+  end
+
+  subgraph HUB["Semantic 180 Brain Hub"]
+    INDEX["אינדקס מקורות ודיאגרמות"]
+    REG["רישום דיאגרמות וגרסאות"]
+    REL["קשרי מונח ↔ שער ↔ פרק ↔ מקור"]
+    AUDIT["בקרת מקור, גבולות וסטטוס"]
+  end
+
+  subgraph TOOLS["מערכות וכלי עבודה"]
+    LB["Living Brain — זיכרון וקשרים"]
+    ANCHOR["Language Anchor — עיגון סמנטי"]
+    EVAL["Hebrew Evaluation — הערכה מבוקרת"]
+    MERMAID["Mermaid — דיאגרמות עריכות"]
+    GITHUB["GitHub — מקור גרסאות"]
+    WIX["Wix — ממשק האתר"]
+    AGENT["Agent Tools Finder — גילוי כלים"]
+  end
+
+  BOOK --> INDEX
+  TERMS --> INDEX
+  GATES --> INDEX
+  CHAPTERS --> INDEX
+  FILES --> INDEX
+  INDEX --> REG
+  REG --> REL
+  REL --> AUDIT
+
+  INDEX --> LB
+  REL --> LB
+  AUDIT --> ANCHOR
+  AUDIT --> EVAL
+  REG --> MERMAID
+  MERMAID --> GITHUB
+  GITHUB -. "פרסום/סנכרון לאחר אימות חיבור" .-> WIX
+  AGENT -. "איתור יכולות; לא חיבור אוטומטי" .-> TOOLS
+
+  classDef source fill:#eef2ff,stroke:#475569,color:#111827
+  classDef hub fill:#ecfeff,stroke:#0e7490,color:#111827
+  classDef tool fill:#f8fafc,stroke:#64748b,color:#111827
+  class BOOK,TERMS,GATES,CHAPTERS,FILES source
+  class INDEX,REG,REL,AUDIT hub
+  class LB,ANCHOR,EVAL,MERMAID,GITHUB,WIX,AGENT tool
