@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Semantic Logic AI relation record",
+  "type": "object",
+  "required": [
+    "anchor_node",
+    "relation",
+    "target_node",
+    "boundary_rule",
+    "source_ref",
+    "status"
+  ],
+  "properties": {
+    "anchor_node": {
+      "type": "string",
+      "pattern": "^MEDUSA-[0-9]{3}$"
+    },
+    "relation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_node": {
+      "type": "string",
+      "pattern": "^MEDUSA-[0-9]{3}$"
+    },
+    "boundary_rule": {
+      "type": "string"
+    },
+    "source_ref": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "source-verified",
+        "hypothesis",
+        "demo-synthetic",
+        "unresolved"
+      ]
+    }
+  }
+}
