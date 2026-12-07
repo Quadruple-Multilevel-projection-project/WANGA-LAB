@@ -1,0 +1,11 @@
+flowchart TB
+  HUB["Semantic 180 Architecture Hub"] --> INTRO["Medusot layer introduction"]
+  HUB --> INDEX["175-unit index"]
+  INDEX --> U["MEDUSA-001 … MEDUSA-175"]
+  HUB --> GATES["14 logical gate pages"]
+  GATES --> U
+  U --> PROV["Source provenance"]
+  U --> REL["Typed relations"]
+  PROV --> CHECK["Verification and abstention"]
+  REL --> CHECK
+  CHECK --> CORE["Semantic 180 core"]
