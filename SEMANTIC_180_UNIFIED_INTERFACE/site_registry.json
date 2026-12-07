@@ -1,0 +1,77 @@
+{
+  "schema_version": "0.1",
+  "registry_status": "DRAFT",
+  "target_site_count": 500,
+  "verified_wix_site_count": 6,
+  "unpopulated_target_slots": 494,
+  "verification_date": "2026-12-07",
+  "source": "Connected Wix account site registry and per-site context reads",
+  "records": [
+    {
+      "site_id": "945bc639-edbe-4f3f-bdfb-0249f236e5b5",
+      "name": "Semantic 180 Portal",
+      "url": "https://headless-wyonleurfce-artsemcontract-140e.wix-site-host.com/",
+      "publication_status": "PUBLISHED",
+      "platform": "WIX",
+      "semantic_role": "UNAUDITED",
+      "content_status": "NOT_AUDITED",
+      "interface_status": "DIRECTORY_LINK_ONLY"
+    },
+    {
+      "site_id": "9b0a2000-a220-4598-bbca-ef737c546e0c",
+      "name": "Semantic 180 Architecture",
+      "url": "https://headless-sftzcjfbeqf-artsemcontract-140e.wix-site-host.com/",
+      "publication_status": "PUBLISHED",
+      "platform": "WIX",
+      "semantic_role": "UNAUDITED",
+      "content_status": "NOT_AUDITED",
+      "interface_status": "DIRECTORY_LINK_ONLY"
+    },
+    {
+      "site_id": "e82194f1-7869-466a-b147-ac5b7df130cd",
+      "name": "Semantic 180 — Deep",
+      "url": "https://headless-eupdkpbdxje-artsemcontract-140e.wix-site-host.com/",
+      "publication_status": "PUBLISHED",
+      "platform": "WIX",
+      "semantic_role": "UNAUDITED",
+      "content_status": "NOT_AUDITED",
+      "interface_status": "DIRECTORY_LINK_ONLY"
+    },
+    {
+      "site_id": "23515e72-61ba-4dcb-a57b-be3f42e60488",
+      "name": "Semantic 180 — Cognitive",
+      "url": "https://headless-vnhwnrbkdkx-artsemcontract-140e.wix-site-host.com/",
+      "publication_status": "PUBLISHED",
+      "platform": "WIX",
+      "semantic_role": "UNAUDITED",
+      "content_status": "NOT_AUDITED",
+      "interface_status": "DIRECTORY_LINK_ONLY"
+    },
+    {
+      "site_id": "d38d52d4-8d89-465d-a185-6e8fb1eeb075",
+      "name": "Semantic 180 — Makom",
+      "url": "https://headless-tgutaeonmvt-artsemcontract-140e.wix-site-host.com/",
+      "publication_status": "PUBLISHED",
+      "platform": "WIX",
+      "semantic_role": "UNAUDITED",
+      "content_status": "NOT_AUDITED",
+      "interface_status": "DIRECTORY_LINK_ONLY"
+    },
+    {
+      "site_id": "111480c8-47ff-4f31-a454-e6f8659ae49f",
+      "name": "Drift AI Lab",
+      "url": "https://headless-ywaspxfmdij-artsemcontract-140e.wix-site-host.com/",
+      "publication_status": "PUBLISHED",
+      "platform": "WIX",
+      "semantic_role": "UNAUDITED",
+      "content_status": "NOT_AUDITED",
+      "interface_status": "DIRECTORY_LINK_ONLY"
+    }
+  ],
+  "policy": {
+    "no_fabricated_sites": true,
+    "no_canonical_writes": true,
+    "no_cross_site_sync_claim_without_test": true,
+    "unknowns_remain_unknown": true
+  }
+}
