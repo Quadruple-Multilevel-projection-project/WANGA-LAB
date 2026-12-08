@@ -1,0 +1,42 @@
+flowchart TB
+  subgraph SOURCE["Immutable source layer"]
+    IDX["milaot-hahigayon/INDEX.md"]
+    TERMS["175 TERM records<br/>TERM-001 … TERM-175<br/>INDEXED; wording not revalidated"]
+    IDX --> TERMS
+  end
+
+  subgraph BASE["Preserved 14-gate baseline"]
+    B14["14 provisional gate shells<br/>MEDUSA-01 … MEDUSA-14"]
+    GATES["Gate ranges A–N<br/>source-indexed membership only"]
+    B14 --- GATES
+  end
+
+  subgraph EXP["Expanded registry — 175 identities"]
+    R["MEDUSA_001 … MEDUSA_175"]
+    U["175 × PROPOSED / UNRESOLVED<br/>no semantic purpose or term mapping"]
+    R --> U
+  end
+
+  subgraph RUNTIME["Executable structural probe"]
+    IN["INGRESS_SERVER"]
+    LOOK["TERM_LOOKUP_SERVER"]
+    EVID["EVIDENCE_SERVER"]
+    ROUTE["ROUTER_SERVER"]
+    CENTER["CENTER_SELECTOR_SERVER"]
+    LEDGER["STATE_LEDGER_SERVER"]
+    OUT["EGRESS_SERVER"]
+    IN --> LOOK --> EVID --> ROUTE --> CENTER --> LEDGER --> OUT
+  end
+
+  TERMS -. "source reference only" .-> LOOK
+  B14 -. "no inferred mapping" .- EXP
+  EXP -->|"explicit caller-supplied structural route"| ROUTE
+  LEDGER -->|"PROPOSED_NOT_PROMOTED; rollback available"| SNAP["Versioned candidate state"]
+  SNAP --> ROLLBACK["Rollback snapshot"]
+
+  classDef source fill:#e8f1ff,stroke:#4776a8,color:#16324f
+  classDef unresolved fill:#fff4df,stroke:#b8872b,color:#553b0a
+  classDef runtime fill:#e8f5ec,stroke:#4c8b62,color:#163b24
+  class TERMS,IDX source
+  class R,U,B14,GATES unresolved
+  class IN,LOOK,EVID,ROUTE,CENTER,LEDGER,OUT runtime
