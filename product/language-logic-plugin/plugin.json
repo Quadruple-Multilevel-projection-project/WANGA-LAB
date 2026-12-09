@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "language-logic-engine",
+  "version": "0.2.0",
+  "description": "A source-first Hebrew language-logic workflow with explicit provenance, validation boundaries, and coordination across connected project tools.",
+  "author": { "name": "Eran", "email": "art.sem.contract@gmail.com" },
+  "homepage": "https://headless-uzqpabmhmpr-artsemcontract-140e.wix-site-host.com",
+  "repository": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB",
+  "keywords": ["Hebrew", "logic", "language", "source-grounded", "semantic analysis", "project orchestration"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Language Logic",
+        "shortDescription": "Source-grounded language logic",
+        "longDescription": "A research-stage, source-first workflow for analyzing Hebrew sentences and coordinating related project tools. It separates literal extraction, interpretation, formalization, derivation, mapping, testing, and verification; preserves source provenance; and abstains when a rule or source definition is missing. It is a guided workflow, not an automatic natural-language parser or production logic engine. External integrations remain host-dependent and require verified endpoints, permissions, and tests.",
+        "developerName": "Eran",
+        "category": "Education & Research",
+        "capabilities": [],
+        "defaultPrompt": ["Analyze this Hebrew sentence using only supplied, source-verified logic rules. Preserve uncertainty and source references."]
+      }
+    }
+  }
+}
