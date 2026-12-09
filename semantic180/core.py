@@ -30,13 +30,21 @@ class Relation:
 
 class AxiomRegistry:
     """Immutable runtime axiom boundary. New relations live outside this registry."""
+    __slots__ = ("_axioms", "_fingerprint", "_sealed")
+
     def __init__(self, axioms: Iterable[Axiom]):
         ordered = tuple(sorted(axioms, key=lambda a: a.key))
         if len({a.key for a in ordered}) != len(ordered):
             raise ValueError("duplicate axiom key")
-        self._axioms = ordered
         canonical = json.dumps([(a.key, a.statement) for a in ordered], ensure_ascii=False)
-        self._fingerprint = sha256(canonical.encode()).hexdigest()
+        object.__setattr__(self, "_axioms", ordered)
+        object.__setattr__(self, "_fingerprint", sha256(canonical.encode()).hexdigest())
+        object.__setattr__(self, "_sealed", True)
+
+    def __setattr__(self, name: str, value: object) -> None:
+        if getattr(self, "_sealed", False):
+            raise AttributeError("FEK: axiom registry is immutable")
+        object.__setattr__(self, name, value)
 
     @property
     def axioms(self) -> tuple[Axiom, ...]:
