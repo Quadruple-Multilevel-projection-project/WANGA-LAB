@@ -12,7 +12,8 @@ def integrate(projections, acceptance_rule=None):
         for c in p.get("claims",[]):
             slot=claims.setdefault(c["proposition"],{"supporters":[],"dissenters":[],"sources":[],"support_sources":[],"scopes":[]})
             (slot["supporters"] if c["stance"]=="supports" else slot["dissenters"]).append(p["persona_id"])
-            slot["sources"].extend(c.get("source_refs",[]))\n            if c["stance"]=="supports": slot["support_sources"].extend(c.get("source_refs",[]))
+            slot["sources"].extend(c.get("source_refs",[]))
+            if c["stance"]=="supports": slot["support_sources"].extend(c.get("source_refs",[]))
             slot["scopes"].append(p.get("scope"))
     collective={
         "member_projection_ids":[p["projection_id"] for p in retained],
