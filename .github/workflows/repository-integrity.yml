@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
+    branches: [main, model2/semantic-180-architecture-v0.1]
   workflow_dispatch:
 
 permissions:
@@ -31,6 +31,9 @@ jobs:
 
       - name: Validate Python syntax
         run: python -m compileall -q .
+
+      - name: Semantic 180 dual-eye epistemic tests
+        run: python -m unittest discover -s tests -p 'test_semantic180_dual_eye.py' -v
 
       - name: Semantic 180 Medusa runtime tests
         run: python -m unittest discover -s tests -p 'test_semantic180_medusa_runtime.py' -v
@@ -86,7 +89,7 @@ jobs:
                   failures.append(f"{path}: {exc}")
 
           if failures:
-              print("\n".join(failures))
+              print("\\n".join(failures))
               raise SystemExit(1)
           print("JSON validation passed")
           PY
