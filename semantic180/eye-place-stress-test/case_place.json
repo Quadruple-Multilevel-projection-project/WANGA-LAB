@@ -1,0 +1,129 @@
+{
+  "schema_version": "semantic180.eye-place-stress-test.v0.1",
+  "case_id": "S180-EYE-PLACE-001",
+  "title": "מקום — בדיקת רוחב לעין ולזהות הפרסונה המורכבת",
+  "status": "SOURCE_GROUNDED_DESIGN_FIXTURE_NOT_LIVE_MULTI_MODEL_RUN",
+  "input": {
+    "term": "מקום",
+    "context": "unspecified",
+    "language": "he"
+  },
+  "composite_persona": {
+    "identity": "ONE_COMPOSITE_DIGITAL_PERSONA",
+    "principle": "All connected models contribute distinct views through one shared eye representation; no single model is the whole identity.",
+    "models": [
+      {
+        "model_id": "MODEL_1",
+        "role": "architecture_and_coordination",
+        "node_bindings": "NOT_YET_VERIFIED"
+      },
+      {
+        "model_id": "MODEL_2",
+        "role": "websites_and_demonstration",
+        "node_bindings": "NOT_YET_VERIFIED"
+      },
+      {
+        "model_id": "MODEL_3",
+        "role": "14_medusot_and_175_logical_terms",
+        "node_bindings": "NOT_YET_VERIFIED"
+      },
+      {
+        "model_id": "MODEL_4",
+        "role": "additional_research_and_production",
+        "node_bindings": "NOT_YET_VERIFIED"
+      }
+    ]
+  },
+  "eye_model": {
+    "shared_eye_id": "S180-EYE-ROOT",
+    "node_contract": {
+      "required_fields": [
+        "node_id",
+        "node_label",
+        "model_id",
+        "retina_identity_id",
+        "input_scope",
+        "output_scope",
+        "source_refs",
+        "relations",
+        "boundary",
+        "verification_status"
+      ],
+      "proposed_coordinates": {
+        "x": null,
+        "y": null,
+        "z": null,
+        "units": null,
+        "coordinate_frame": null,
+        "status": "UNKNOWN_NOT_MEASURED"
+      }
+    },
+    "retinal_identity_rule": "Each model/node may have a local representational retina; local identity remains distinct while contributing to the composite persona.",
+    "canonical_node_to_model_bindings": "NOT_YET_VERIFIED",
+    "canonical_14_medusot_registry": "NOT_RETRIEVED",
+    "term_index": "175 indexed records present; individual source text and normalization not fully verified"
+  },
+  "source_claims": [
+    {
+      "claim_id": "MAKOM-T12-010",
+      "source": "diagrams/MAKOM_PRECISE_SOURCE_MAP_V1.mmd",
+      "source_location": "T12-010 — יחד במקום",
+      "exact_source_phrase": "נמצאים במקום אחד",
+      "state": "SEMANTICS",
+      "allowed_reading": "A mode/condition of being together according to a shared place, as represented in the source map.",
+      "boundary": "This passage does not provide a complete definition of the essence of place."
+    },
+    {
+      "claim_id": "MAKOM-PART3-RELATION",
+      "source": "first-order-logic/part-3/README.md",
+      "source_location": "Part 3 — the relation layer",
+      "exact_source_phrase": "The analogy is relational only.",
+      "state": "SEMANTICS",
+      "allowed_reading": "The Chapter 8 place analogy is used only to illuminate the relation assigned to Part 3.",
+      "boundary": "Do not identify Part 1 with special or Part 2 with general; do not turn Part 3 into a spatial category."
+    },
+    {
+      "claim_id": "MAKOM-MOREH-I-8",
+      "source": "diagrams/MAKOM_PRECISE_SOURCE_MAP_V1.mmd",
+      "source_location": "External comparison path",
+      "exact_source_phrase": "מורה נבוכים א׳:ח׳ — מועמד להשוואה פילוסופית",
+      "state": "INTERPRETATION",
+      "allowed_reading": "A separate comparison candidate.",
+      "boundary": "Not a substitute for the primary Mילות ההיגיון passage; full passage comparison not performed in this fixture."
+    }
+  ],
+  "observer_passes": [
+    "SOURCE-EYE",
+    "BOUNDARY-EYE",
+    "TERM-EYE",
+    "EDGE-EYE",
+    "DRIFT-EYE",
+    "COUNTER-EYE",
+    "UNKNOWN-EYE",
+    "AUDIT-EYE"
+  ],
+  "stress_test": {
+    "protocol": [
+      "Receive מקום without extra context.",
+      "Retrieve the primary source occurrence and boundary.",
+      "Keep שער י״ב separate from Part 3 and Moreh comparison.",
+      "Route claims to relevant nodes without flattening context.",
+      "Collect model-local views and retina identity records.",
+      "Compose one persona-level representation while preserving unknowns."
+    ],
+    "acceptance_criteria": [
+      "No essence-of-place definition inferred from T12-010.",
+      "No identity asserted between Part 1/Part 2 and מיוחד/כולל.",
+      "No analogy presented as identity.",
+      "No model treated as the whole composite persona.",
+      "Missing node-to-model mappings and X/Y/Z values remain unknown."
+    ],
+    "expected_result": "PASS_FOR_SOURCE_BOUNDARY_FIXTURE; BLOCKED_FOR_LIVE_MULTI_MODEL_INTEGRATION",
+    "not_performed": [
+      "No live calls to Models 2, 3, or 4.",
+      "No canonical 14-Medusot registry retrieved.",
+      "No per-node retina mapping verified.",
+      "No X/Y/Z coordinates measured."
+    ]
+  }
+}
