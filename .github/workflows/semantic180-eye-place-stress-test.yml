@@ -13,7 +13,7 @@ on:
 permissions:
   contents: read
 jobs:
-  source-boundary-test:
+  source-and-dynamic-tests:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,3 +22,12 @@ jobs:
           python-version: '3.x'
       - name: Run source-boundary fixture
         run: python semantic180/eye-place-stress-test/run_stress_test.py
+      - name: Run dynamic three-eye scenario simulation
+        run: python semantic180/eye-place-stress-test/run_dynamic_stress.py
+      - name: Preserve dynamic test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: semantic180-dynamic-eye-place-report
+          path: dynamic-stress-report.json
+          if-no-files-found: warn
