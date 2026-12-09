@@ -24,10 +24,14 @@ jobs:
         run: python semantic180/eye-place-stress-test/run_stress_test.py
       - name: Run dynamic three-eye scenario simulation
         run: python semantic180/eye-place-stress-test/run_dynamic_stress.py
+      - name: Run binocular semantic projection stress test
+        run: python semantic180/eye-place-stress-test/run_binocular_projection_stress.py
       - name: Preserve dynamic test report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: semantic180-dynamic-eye-place-report
-          path: dynamic-stress-report.json
+          path: |
+            dynamic-stress-report.json
+            binocular-projection-report.json
           if-no-files-found: warn
