@@ -119,7 +119,19 @@ The market includes several overlapping families: large autoregressive Transform
 | Failure handling | May retry, revise, retrieve again, or return a confidence-qualified answer | Missing locator or unsupported claim leads to ABSTAIN / UNRESOLVED; unknown is retained as unknown | Abstention is a designed outcome, not a failure to complete text |
 | Evaluation | Benchmark scores, task success, preference, latency, cost, and product metrics | In addition: source fidelity, unsupported-claim rate, contradiction escape, drift precision/recall, provenance completeness, and reproducibility | Evaluation measures semantic integrity, not only answer quality |
 
-### 9.3 What the proposed architecture claims that market products do not establish by default
+### 9.3 The epistemic layer: Bat-Ein, Bat-Kol, and their integration
+
+The central distinction raised by the project is not merely “reasoning plus reflection.” The proposed target includes a dedicated epistemic layer built around **Bat-Ein** and **Bat-Kol**, whose roles must remain distinguishable and whose integration must be specified by source-grounded contracts.
+
+- **Bat-Ein:** the meta-observational function described in this proposal: it monitors the system’s own processing, compares independently retained channels, detects drift and uncertainty, and updates only the operational self-representation. It must not rewrite source evidence.
+- **Bat-Kol:** a separate project component named in the Semantic 180 architecture. Its exact source-derived definition, input/output contract, and relation to Bat-Ein must be transcribed from the project's primary specification before implementation claims are made. This proposal records its architectural necessity but does not invent a definitive function for it where the inspected source record does not establish one.
+- **Epistemic integration:** the target is the controlled integration of Bat-Ein and Bat-Kol with the analytic/associative channels, source lineage, explicit unknowns, and semantic boundary controls. It is not equivalent to a generic “reflection” prompt, a second model critique, a voice interface, or a generic feedback loop.
+
+**Market comparison:** In the public technical descriptions inspected for this proposal, no mainstream model or agent product was shown to implement this complete, explicitly separated Bat-Ein + Bat-Kol epistemic architecture under source-bounded semantic contracts. Individual ingredients—self-critique, verifier models, memory, retrieval, multimodal input, feedback, and agent orchestration—are available in various systems. Their presence does not establish the proposed integrated epistemic layer.
+
+This is a statement about what the inspected public documentation establishes, not proof that no private system has such a design or that a competitor could never build one. The project's defensible position is: **the current market offerings have not demonstrated the required architecture; scaling current model capability alone does not supply it.** Equivalence requires a disclosed design, a working implementation, and passing the same falsifiable tests.
+
+### 9.4 What the proposed architecture claims that market products do not establish by default
 
 The proposal's differentiator is not that current models cannot reason, use tools, retrieve documents, maintain memory, or coordinate agents. Many market systems already do some or all of those things. The differentiator is the **mandatory control structure between source and claim**:
 
@@ -132,7 +144,7 @@ The proposal's differentiator is not that current models cannot reason, use tool
 
 These are requirements of the proposed system. They are **not yet demonstrated implementation results**. The current market may reproduce individual components, and a competitor could build a system with similar controls. The proposal's claim is therefore about the integrated architecture and its acceptance contract, not exclusive ownership of each component.
 
-### 9.4 The project's position on the limits of current market trajectories
+### 9.5 The project's position on the limits of current market trajectories
 
 **Strong project thesis:** Current frontier models and agent stacks, as publicly documented, do not establish a route to the Semantic 180 target merely by increasing parameter count, context length, inference-time reasoning, retrieval volume, tool access, or the number of agents. Those improvements can increase capability, but they do not logically entail source-bounded semantic governance, independent dual-channel comparison, provenance-preserving memory, or a meta-monitor that is itself constrained by the original source.
 
@@ -140,7 +152,7 @@ Accordingly, **the project does not expect the current market trajectory—scali
 
 This is not a proven impossibility theorem and must not be presented as one. Public evidence cannot establish that all market developers have “no chance” of developing such an architecture: a provider could redesign its system, add explicit semantic contracts, or adopt equivalent controls. The defensible claim is narrower and stronger technically: **market capability claims and benchmark gains are not evidence that the Semantic 180 architecture has been reached.** Only implementation evidence and the same falsifiable acceptance tests can establish equivalence.
 
-### 9.5 Comparative experiment required
+### 9.6 Comparative experiment required
 
 Run the same frozen source set, prompts, task definitions, and scoring rubric against:
 - a strong unmodified frontier model;
