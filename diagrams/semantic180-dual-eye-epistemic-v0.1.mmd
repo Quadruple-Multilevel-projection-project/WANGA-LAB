@@ -1,0 +1,14 @@
+flowchart TB
+  IN[Caller-supplied evidence] --> RE[Right eye: RSG-inspired intake]
+  RE --> CH[Preserve channel, source ref, verification, boundary]
+  CH --> LE[Left eye: logic and provenance checks]
+  LE -->|VETO| STOP[Stop; preserve unknown / contradiction]
+  LE -->|Bounded| AB[Abulafia-inspired epistemic recurrence]
+  AB --> REC[Find recurring terms across verified inputs]
+  REC --> CAND[Candidate: interpretation, not fact]
+  CH --> KN[Verified source content: known only within source boundary]
+  CH --> UN[Unverified input: unknown]
+  CAND --> OUT[Separate answer fields: known / interpretation / unknown]
+  KN --> OUT
+  UN --> OUT
+  OUT --> TRACE[Trace digest and audit record]
