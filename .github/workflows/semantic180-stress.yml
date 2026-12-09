@@ -1,0 +1,25 @@
+name: Semantic 180 stress tests
+on:
+  push:
+    paths:
+      - 'semantic180/**'
+      - 'tests/test_semantic180.py'
+      - '.github/workflows/semantic180-stress.yml'
+  pull_request:
+    paths:
+      - 'semantic180/**'
+      - 'tests/test_semantic180.py'
+      - '.github/workflows/semantic180-stress.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-stress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run deterministic Semantic 180 tests
+        run: python -m unittest discover -s tests -v
