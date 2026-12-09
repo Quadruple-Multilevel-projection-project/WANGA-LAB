@@ -56,7 +56,7 @@ SCENARIOS = [
 ]
 
 def classify(before: dict, after: dict) -> dict:
-    if all(after.get(k) is None for k in ("market_position", "capacity", "future_outlook")):
+    if all(k in after and after[k] is None for k in ("market_position", "capacity", "future_outlook")):
         return {"external": "unknown", "operational": "unknown", "strategic": "unknown"}
     out = {}
     if "observer_place" in after:
