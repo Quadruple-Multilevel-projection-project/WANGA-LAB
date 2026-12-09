@@ -26,3 +26,10 @@ Six unit tests cover recurrence labeling, unverified input isolation, single-inp
 
 ## Governance
 This is a new, isolated Model 1 branch. No canonical branch is modified, no deployment is performed and no PR is merged by this change.
+
+
+## Initial local test execution
+
+The six test cases were executed locally against the prototype implementation copied from the branch source. Result: **6 passed, 0 failed** (`Ran 6 tests in 0.001s`, `OK`). The tests cover recurrence labeling, unverified-input isolation, no recurrence from a single input, invalid channel rejection, duplicate ID rejection, and contradiction veto.
+
+This is a local prototype test result, not a GitHub Actions result. The PR is open as Draft; no merge or deployment has occurred.
