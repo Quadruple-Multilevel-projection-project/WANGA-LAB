@@ -1,0 +1,24 @@
+name: Semantic 180 — Eye / Place stress test
+on:
+  push:
+    branches:
+      - model2/semantic-180-eye-place-stress-test-v0.1
+    paths:
+      - semantic180/eye-place-stress-test/**
+      - .github/workflows/semantic180-eye-place-stress-test.yml
+  pull_request:
+    paths:
+      - semantic180/eye-place-stress-test/**
+      - .github/workflows/semantic180-eye-place-stress-test.yml
+permissions:
+  contents: read
+jobs:
+  source-boundary-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Run source-boundary fixture
+        run: python semantic180/eye-place-stress-test/run_stress_test.py
