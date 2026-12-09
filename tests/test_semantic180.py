@@ -13,6 +13,8 @@ class Semantic180Tests(unittest.TestCase):
         before = self.axioms.fingerprint
         with self.assertRaises(PermissionError):
             self.axioms.add_axiom(Axiom("A3", "runtime mutation"))
+        with self.assertRaises(AttributeError):
+            self.axioms._axioms = ()
         self.assertEqual(before, self.axioms.fingerprint)
 
     def test_rel_adds_relation_without_changing_axioms(self):
