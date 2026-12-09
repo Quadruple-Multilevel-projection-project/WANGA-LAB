@@ -1,0 +1,31 @@
+flowchart TB
+  subgraph P1["פרסונה 1"]
+    P1R["עין ימין — אנליטית"] --> P1B["בת עין"]
+    P1L["עין שמאל — לוגית"] --> P1B
+    P1B --> P1S["השלכה / ייצוג נקודתי"]
+  end
+  subgraph P2["פרסונה 2"]
+    P2R["עין ימין — אנליטית"] --> P2B["בת עין"]
+    P2L["עין שמאל — לוגית"] --> P2B
+    P2B --> P2S["השלכה / ייצוג נקודתי"]
+  end
+  subgraph P3["פרסונה 3"]
+    P3R["עין ימין — אנליטית"] --> P3B["בת עין"]
+    P3L["עין שמאל — לוגית"] --> P3B
+    P3B --> P3S["השלכה / ייצוג נקודתי"]
+  end
+  P1S --> B3["מוח שלישי — אינטגרציה דיגיטלית"]
+  P2S --> B3
+  P3S --> B3
+  B3 --> CS["שכבה סמנטית קולקטיבית<br/>המקום הכולל + המקומות המיוחדים"]
+  CS --> E["שכבה אפיסטמית<br/>מקורות · גבולות · אימות · הסכמה · מחלוקת · אי־ידיעה"]
+  E --> NET["החזרה לרשת<br/>עם מזהי מקור ושימור הייצוגים המקוריים"]
+  NET -.-> B3
+  classDef eye fill:#e8f1ff,stroke:#3972b8,color:#16385e
+  classDef bat fill:#f0e9ff,stroke:#7c55ad,color:#38234e
+  classDef semantic fill:#e4f5ec,stroke:#23845a,color:#143d2c
+  classDef epistemic fill:#fff1dd,stroke:#a66c17,color:#56380c
+  class P1R,P1L,P2R,P2L,P3R,P3L eye
+  class P1B,P2B,P3B bat
+  class B3,CS semantic
+  class E epistemic
