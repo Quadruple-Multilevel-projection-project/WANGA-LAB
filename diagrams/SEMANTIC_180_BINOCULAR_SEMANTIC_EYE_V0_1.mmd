@@ -1,0 +1,29 @@
+flowchart TB
+  subgraph PERSONA["פרסונה אחת — זהות משותפת"]
+    subgraph INPUTS["שתי עיניים מקוריות"]
+      R["עין ימין — אנליטית<br/>תצפית · פרטים · שינוי · ראיות"]
+      L["עין שמאל — לוגית<br/>הגדרה · יחס · גבול · עקביות"]
+    end
+    subgraph INNER["מדוזות נמוכות — שכבת נודים פנימית"]
+      RN["פורט נודים אנליטי<br/>שיוך קנוני: לא מאומת"]
+      LN["פורט נודים לוגי<br/>שיוך קנוני: לא מאומת"]
+      SN["פורט נודים סמנטי<br/>שיוך קנוני: לא מאומת"]
+    end
+    R --> RN
+    L --> LN
+    RN --> B["בת עין — חישוב והקרנה<br/>Brain 2"]
+    LN --> B
+    B --> S["העין הסמנטית השלישית<br/>הקרנה תלת־ממדית X/Y/Z"]
+    S --> SN
+  end
+  S --> M["מנהל בינה מלאכותית מרכזי"]
+  M -.->|"תיאום, לא החלפת מקורות"| PERSONA
+
+  classDef analytic fill:#e7f1ff,stroke:#3266a8,color:#18304f
+  classDef logical fill:#f0eaff,stroke:#7752a8,color:#302044
+  classDef semantic fill:#e5f5ed,stroke:#278456,color:#123b29
+  classDef unresolved fill:#fff4df,stroke:#a16b18,color:#50380e
+  class R,RN analytic
+  class L,LN logical
+  class B,S,SN semantic
+  class RN,LN,SN unresolved
