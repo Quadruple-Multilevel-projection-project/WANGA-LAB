@@ -14,15 +14,22 @@ Workflow change commit:
 
 The change was read back from the branch and confirmed to contain the new test step.
 
-## Run status at time of this addendum
+## Verified execution result
 
 Repository Integrity run:
 [48392982498](https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/48392982498)
 
-At the time of inspection, the run was **IN_PROGRESS** and the Semantic 180 Medusa runtime test step was **PENDING**. No pass/fail result is claimed here. Recheck the run link for the final result.
+<badge>PASS</badge> The run completed successfully. The dedicated Semantic 180 Medusa runtime step completed successfully and its job log records:
+
+- `Ran 6 tests in 0.005s`
+- `OK`
+
+The six passing tests cover registry counts/status boundaries, source-bounded two-medusa routing and deterministic replay, caller-supplied center selection, reversible unpromoted state, rejection of invalid routes/mappings, and rejection of unknown terms/missing source files.
+
+The complete Repository Integrity job also completed with conclusion `success`.
 
 ## Scope boundary remains unchanged
 
-This CI addition runs the six structural Medusa runtime tests only. It does not add or test an Abulafia epistemic runtime, sensory processing, semantic recurrence/combination, or grounded answer generation. Those capabilities remain NOT PRESENT / NOT TESTED in the inspected branch.
+This CI run verifies the **structural Medusa probe only**. It does not add or test an Abulafia epistemic runtime, sensory processing, semantic recurrence/combination, or grounded answer generation. Those capabilities remain NOT PRESENT / NOT TESTED in the inspected branch.
 
-The full Semantic 180 semantic stress test therefore remains NOT RUN. The CI coverage gap for the existing structural Medusa test file has been addressed; its execution result is pending.
+The structural runtime passed its six tests. The full Semantic 180 semantic stress test remains NOT RUN because the branch runtime does not perform semantic interpretation.
