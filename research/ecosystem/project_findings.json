@@ -1,6 +1,6 @@
 {
   "schema_version": "wanga-ecosystem-project-findings/1.0",
-  "snapshot_date": "2026-11-15",
+  "snapshot_date": "2026-12-06",
   "epistemic_rule": "A source proves only what is written in that source; structural links and candidate compositions are not semantic entailments.",
   "findings": [
     {
@@ -465,6 +465,175 @@
       "permission_scope": "PUBLIC_READ; repository permission ADMIN",
       "next_action": "No integration action.",
       "scan_date": "2026-11-15"
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-WANGA-LAB-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "c4f362741c5deaada386dc47220fd60bfe23ad87",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/README.md",
+      "summary": "Canonical evidence-integrity, drift-forensics, provenance, verification and logic-mining repository.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-ai-agent-terraform-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "1530209671f6f76eb1808cf17d9584437e1e867b",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/ai-agent-terraform/blob/main/README.md",
+      "summary": "Terraform infrastructure for AI chat APIs across environments/regions; README warns main may be outdated.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-AI231-meta-io-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "21f3693e1b2eb5967e8e365bc20faf3d2217bff6",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/AI231.meta.io/blob/main/README.md",
+      "summary": "README contains one GitHub Pages link only; implementation scope unresolved.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-ARK-KERNEL-OVERSIGHT-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "0d8d8445027549ac2ce08a40a7cce2379a1ef0c0",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT/blob/main/README.md",
+      "summary": "README contains repository title only; no architecture claim extracted.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-logicl-neural-order-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "ref": "master",
+      "file_path": "README.md",
+      "git_blob_sha": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/-logicl-neural-order/blob/master/README.md",
+      "summary": "README title Nanomathematics.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [
+        "Quadruple-Multilevel-projection-project/MNM"
+      ],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Compare repository trees and selected source files; identical README blob is not repository equivalence."
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-MNM-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/MNM",
+      "ref": "master",
+      "file_path": "README.md",
+      "git_blob_sha": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/MNM/blob/master/README.md",
+      "summary": "README title Nanomathematics; identical README blob SHA to -logicl-neural-order.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [
+        "Quadruple-Multilevel-projection-project/-logicl-neural-order"
+      ],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Compare repository trees and selected source files; identical README blob is not repository equivalence."
+    },
+    {
+      "id": "F-README-Quadruple-Multilevel-projection-project-Qualia-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/Qualia",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "740c8ff6d88049f5eedf97d21772e12e2ef6fa96",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/Qualia/blob/main/README.md",
+      "summary": "Research proposal on logic-shaped synthetic cognition; proposed 22 symbol units and 231-gate architecture, not verified capability.",
+      "epistemic_status": "RESEARCH_PROPOSAL",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-AmbassadorOv-agent-orchestrator-2026-12-06",
+      "repository": "AmbassadorOv/agent-orchestrator",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "3630865a27acb6f93b188972c69563910f4fb55d",
+      "source_uri": "https://github.com/AmbassadorOv/agent-orchestrator/blob/main/README.md",
+      "summary": "README describes coding-agent fleet orchestration with branches, reviews and CI; ownership relationship not established.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-AmbassadorOv-ARTIFICAL-LOGICAL-ORDERS-2026-12-06",
+      "repository": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "f41d34bb0019e03f269a723f424f38856bfa6c44",
+      "source_uri": "https://github.com/AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS/blob/main/README.md",
+      "summary": "README describes classifier, retrieval and reasoning agents; LanceDB and optional Google retrieval.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-README-AmbassadorOv-deterministic-source-guard-2026-12-06",
+      "repository": "AmbassadorOv/deterministic-source-guard",
+      "ref": "main",
+      "file_path": "README.md",
+      "git_blob_sha": "fdc405343bd00ad61f74c636b50314569999dfb9",
+      "source_uri": "https://github.com/AmbassadorOv/deterministic-source-guard/blob/main/README.md",
+      "summary": "Private repository README title only; implementation not inspected.",
+      "epistemic_status": "DIRECT_TEXTUAL_EVIDENCE",
+      "overlap_candidates": [],
+      "contradictions": [],
+      "permission_scope": "Fetched through connected GitHub repository access; repository visibility and push permission recorded in inventory snapshot.",
+      "next_action": "Inspect implementation manifests only if relevant to WANGA integration."
+    },
+    {
+      "id": "F-LIMBO-CI-RECONCILIATION-2026-12-06",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "ref": "deploy/limbo-cartography-core-v1",
+      "file_path": "limbo-cartography-core/cartography/reality_matrix.json",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/pull/122",
+      "evidence_uris": [
+        "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/40167547736",
+        "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/40167547828",
+        "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/actions/runs/40167547744"
+      ],
+      "observed_current_pr_head": "0877000b96c555963295a7e849f3ca7aedd9fcedb",
+      "observed_failed_ci_head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+      "summary": "Three historical PR workflow runs (Limbo Cartography Core, Repository Integrity and CodeQL) concluded failure on 2026-10-25 at head f70e09e61b9850f446a1f54450e732287b3f248e. Live PR and branch reads on 2026-12-06 report current PR head 0877000b96c555963295a7e849f3ca7aedd9fcedb. No pull_request workflow runs were returned for that current head SHA. Job-list endpoint returned empty arrays for the three historical runs, so failing step details are unavailable.",
+      "epistemic_status": "HISTORICAL_CI_FAILURE_OLD_HEAD_CURRENT_HEAD_CI_UNVERIFIED",
+      "overlap_candidates": [
+        "limbo-cartography-core/engine/iterative_map_builder.py",
+        "limbo-cartography-core/engine/tuning_candidate_builder.py"
+      ],
+      "contradictions": [
+        "PR body says latest head f70e09e61b9850f446a1f54450e732287b3f248e, but live PR and branch endpoints return 0877000b96c555963295a7e849f3ca7aedd9fcedb."
+      ],
+      "permission_scope": "PUBLIC_GITHUB_ACTIONS_METADATA",
+      "next_action": "Refresh PR description to current branch state, trigger or otherwise obtain fresh CI on 0877000b96c555963295a7e849f3ca7aedd9fcedb, then inspect job logs and replay the pending tuning candidate."
     }
   ],
   "system_boundaries": {
@@ -479,5 +648,55 @@
     "raw_private_content_published": false,
     "private_repository_names_published": false,
     "other_repositories_modified": false
-  }
+  },
+  "batches": [
+    {
+      "batch_id": "2026-12-06-01",
+      "date": "2026-12-06",
+      "scanned_count": 10,
+      "scanned_repositories": [
+        "Quadruple-Multilevel-projection-project/WANGA-LAB",
+        "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+        "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+        "Quadruple-Multilevel-projection-project/MNM",
+        "Quadruple-Multilevel-projection-project/Qualia",
+        "AmbassadorOv/agent-orchestrator",
+        "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "AmbassadorOv/deterministic-source-guard"
+      ],
+      "readme_blob_shas": {
+        "Quadruple-Multilevel-projection-project/WANGA-LAB": "c4f362741c5deaada386dc47220fd60bfe23ad87",
+        "Quadruple-Multilevel-projection-project/ai-agent-terraform": "1530209671f6f76eb1808cf17d9584437e1e867b",
+        "Quadruple-Multilevel-projection-project/AI231.meta.io": "21f3693e1b2eb5967e8e365bc20faf3d2217bff6",
+        "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT": "0d8d8445027549ac2ce08a40a7cce2379a1ef0c0",
+        "Quadruple-Multilevel-projection-project/-logicl-neural-order": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+        "Quadruple-Multilevel-projection-project/MNM": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+        "Quadruple-Multilevel-projection-project/Qualia": "740c8ff6d88049f5eedf97d21772e12e2ef6fa96",
+        "AmbassadorOv/agent-orchestrator": "3630865a27acb6f93b188972c69563910f4fb55d",
+        "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS": "f41d34bb0019e03f269a723f424f38856bfa6c44",
+        "AmbassadorOv/deterministic-source-guard": "fdc405343bd00ad61f74c636b50314569999dfb9"
+      },
+      "status": "COMPLETED_BOUNDED_README_BATCH",
+      "next_action": "Continue with next ten unscanned visible repositories; do not assume prior cursor remains complete after inventory growth."
+    }
+  ],
+  "cross_repo_observations": [
+    {
+      "id": "OBS-README-DUPLICATE-2026-12-06",
+      "repositories": [
+        "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+        "Quadruple-Multilevel-projection-project/MNM"
+      ],
+      "evidence": "Both fetched README.md files returned blob SHA e0fa7f84c36601e9895a7306f5b18dbaf7d09107.",
+      "status": "IDENTICAL_README_CONTENT_NOT_REPOSITORY_EQUIVALENCE",
+      "next_action": "Compare tree SHAs and selected implementation paths."
+    }
+  ],
+  "access_gaps": [
+    "2026-12-06: no ChatGPT export/transcript artifact was exposed in this run.",
+    "2026-12-06: only the ten named README files were scanned; remaining visible repositories require later batches.",
+    "2026-12-06: update timestamps were not returned in affiliation-list responses; omitted rather than inferred."
+  ]
 }
