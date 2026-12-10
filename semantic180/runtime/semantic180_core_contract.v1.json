@@ -1,0 +1,225 @@
+{
+  "contract_id": "SEM180-CORE-CONTRACT-001",
+  "version": "1.0.0",
+  "status": "IMPLEMENTATION_BASELINE",
+  "authority": "Semantic 180 / Institute Master Architecture interface",
+  "source_lineage": [
+    {
+      "source_id": "SRC-INSTITUTE-MASTER-ARCH-V1",
+      "path": "architecture/INSTITUTE_MASTER_ARCHITECTURE_v1.ascii",
+      "verified_commit": "c4b7fd381e10ea979b6d63eeb1e859509bca6639",
+      "claims": ["Prime Algorithm", "specialized algorithms/functions", "analytics/logistics/algorithmic authorities", "independent oversight OR", "14 chapters", "175 terms", "execution gates"]
+    },
+    {
+      "source_id": "SRC-175-TERM-INDEX",
+      "path": "milaot-hahigayon/INDEX.md",
+      "verified_blob": "13181dec6d077a15883a5f4bae01237d58e61cc4",
+      "claims": ["175 numbered records", "gate-to-record ranges"]
+    },
+    {
+      "source_id": "SRC-175-TERM-ORCHESTRATOR",
+      "path": "milaot-hahigayon/ORCHESTRATOR.md",
+      "verified_blob": "22c7d1b2ada133c7da516c39cc5d4cd1c7322ef1",
+      "claims": ["retrieval order", "verification states", "source-before-verified rule"]
+    },
+    {
+      "source_id": "SRC-SENTENCE-EXTRACTION-INDEX",
+      "path": "milaot-hahigayon/sentences/INDEX.md",
+      "verified_blob": "200f18e802ed0e3b940f37f1c6b443cc4c4f1254",
+      "claims": ["gates ט-יד extracted", "gates א-ח incomplete", "chapter/gate distinction"]
+    }
+  ],
+  "epistemic_axes": {
+    "semantic_status": ["SEMANTICS", "INTERPRETATION", "FALSEHOOD"],
+    "operational_state": ["PASS", "ABSTAIN", "LOCK", "FAIL"],
+    "rule": "These axes are independent. ABSTAIN is not FALSEHOOD; LOCK is not a semantic status; PASS is not universal proof."
+  },
+  "record_types": {
+    "source": {
+      "required": ["source_id", "uri_or_path", "source_version", "source_locator", "integrity_status"],
+      "integrity_status": ["LOCATED", "CONTENT_READ", "SOURCE_CHECKED", "VERIFIED", "UNRESOLVED"]
+    },
+    "boundary": {
+      "required": ["boundary_id", "statement", "source_ids", "scope", "status"],
+      "status": ["SOURCE_COMMITTED", "CROSS_SOURCE_SYNTHESIS", "PROPOSED", "UNRESOLVED", "REJECTED"]
+    },
+    "term": {
+      "required": ["term_id", "original_label", "record_path", "gate_id", "source_ids", "status"],
+      "status": ["INDEXED", "SOURCE_CHECKED", "RELATION_CHECKED", "VERIFIED", "HYPOTHESIS", "UNRESOLVED"]
+    },
+    "relation": {
+      "required": ["relation_id", "from_id", "relation_type", "to_id", "evidence_source_ids", "status", "scope"],
+      "relation_type": ["SOURCE_SUPPORTS_CLAIM", "FORMAL_DERIVATION", "DATA_DEPENDENCY", "IMPLEMENTATION_CALL", "VALIDATION_CHECK", "EDITORIAL_LINK", "HYPOTHESIS_LINK"],
+      "status": ["PROPOSED", "SOURCE_BACKED", "VERIFIED", "REJECTED", "UNKNOWN", "BLOCKED"]
+    },
+    "authority": {
+      "required": ["authority_id", "jurisdiction", "permitted_actions", "prohibited_actions", "source_ids"]
+    },
+    "transition": {
+      "required": ["transition_id", "from_state", "to_state", "preconditions", "checks", "on_missing_evidence"]
+    },
+    "persona": {
+      "required": ["persona_id", "profile_version", "authority_scope", "permissions_ref", "status"]
+    },
+    "instance": {
+      "required": ["instance_id", "persona_id", "engine_id", "runtime_scope", "started_at", "status"]
+    },
+    "engine": {
+      "required": ["engine_id", "provider", "model_version", "capabilities", "permissions_ref"]
+    },
+    "approval": {
+      "required": ["approval_id", "human_authority", "action_scope", "decision", "timestamp", "evidence_ref"]
+    },
+    "audit_event": {
+      "required": ["event_id", "timestamp", "actor_id", "action", "input_refs", "output_refs", "decision", "evidence_refs"]
+    }
+  },
+  "authority_registry": [
+    {
+      "authority_id": "AUTH-PRIME",
+      "name": "Prime Algorithm",
+      "jurisdiction": "Global constitutional rules, routing, priority, boundaries, acceptance and escalation",
+      "source_status": "SOURCE_COMMITTED",
+      "prohibited_actions": ["Rewrite source meaning without controlled change", "Bypass human approval gates"]
+    },
+    {
+      "authority_id": "AUTH-SPECIALIZED",
+      "name": "Specialized algorithms and functions",
+      "jurisdiction": "Branch-specific behavior within Prime invariants",
+      "source_status": "SOURCE_COMMITTED",
+      "prohibited_actions": ["Override Prime invariants", "Operate without declared input/output and pre/postconditions"]
+    },
+    {
+      "authority_id": "AUTH-SEMANTIC",
+      "name": "Semantic Layer",
+      "jurisdiction": "Boundary, source, sign, leading, concept and transition mapping",
+      "source_status": "CROSS_SOURCE_SYNTHESIS",
+      "prohibited_actions": ["Assert unsupported facts", "Reverse boundary-to-leading order"]
+    },
+    {
+      "authority_id": "AUTH-EPISTEMIC",
+      "name": "Epistemic Layer / FEK",
+      "jurisdiction": "Source integrity, knowing status, invariant checks and epistemic adjudication",
+      "source_status": "CROSS_SOURCE_SYNTHESIS",
+      "prohibited_actions": ["Runtime mutation by execution model", "Convert unknown to falsehood"]
+    },
+    {
+      "authority_id": "AUTH-SEMANTIC-CONTROLLER",
+      "name": "Semantic Controller / Bat Kol",
+      "jurisdiction": "Bounded continuation and output under epistemic adjudication",
+      "source_status": "CROSS_SOURCE_SYNTHESIS",
+      "prohibited_actions": ["Delegate final authorization to execution model"]
+    },
+    {
+      "authority_id": "AUTH-XT800",
+      "name": "XT 800",
+      "jurisdiction": "Operational orchestration and governance plane",
+      "source_status": "IMPLEMENTATION_PROPOSAL",
+      "prohibited_actions": ["Define semantic truth", "Mutate FEK"]
+    },
+    {
+      "authority_id": "AUTH-OR",
+      "name": "Independent Oversight OR",
+      "jurisdiction": "Observe, audit, report and escalate",
+      "source_status": "SOURCE_COMMITTED",
+      "prohibited_actions": ["Direct agent control", "Undeclared execution privileges"]
+    },
+    {
+      "authority_id": "AUTH-HUMAN",
+      "name": "Human / institutional approver",
+      "jurisdiction": "Risk acceptance and sensitive external-action approval",
+      "source_status": "SOURCE_COMMITTED",
+      "prohibited_actions": ["Approval inferred from model confidence or automated consensus"]
+    }
+  ],
+  "semantic_pipeline": [
+    "SOURCE_INTAKE",
+    "BOUNDARY_IDENTIFICATION",
+    "SIGN_IDENTIFICATION",
+    "LEADING",
+    "NEXT_BOUNDARY_CHECK",
+    "RELATION_SNAPSHOT",
+    "FILTER_PLAN",
+    "DRIFT_REVIEW",
+    "EPISTEMIC_ADJUDICATION",
+    "OUTPUT_OR_STOP",
+    "AUDIT"
+  ],
+  "execution_gates": {
+    "required_order": ["SOURCE", "LINEAGE", "EXTRACTION", "RELATIONS", "LOGIC", "VERIFICATION", "CONFIGURATION", "WEIGHTS"],
+    "weights_status": "NOT_CREATED",
+    "commit_rule": "Commit only when all required checks pass.",
+    "missing_evidence": "ABSTAIN",
+    "missing_authorization": "LOCK",
+    "demonstrated_boundary_violation": "FAIL"
+  },
+  "sensitive_action_policy": {
+    "categories": ["LEGAL", "BANKING", "FINANCIAL", "IDENTITY", "SIGNATURE", "PUBLICATION", "DEPLOYMENT", "EXTERNAL_COMMITMENT"],
+    "required": ["EXPLICIT_HUMAN_APPROVAL", "AUDIT_EVENT", "EVIDENCE_LOCATORS"],
+    "default_without_approval": "LOCK"
+  },
+  "corpus_registry": {
+    "gate_ranges": [
+      {"gate_id":"GATE-A","label":"א","first_term":1,"last_term":4,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-B","label":"ב","first_term":5,"last_term":18,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-C","label":"ג","first_term":19,"last_term":23,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-D","label":"ד","first_term":24,"last_term":36,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-E","label":"ה","first_term":37,"last_term":40,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-F","label":"ו","first_term":41,"last_term":51,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-G","label":"ז","first_term":52,"last_term":63,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-H","label":"ח","first_term":64,"last_term":79,"extraction_status":"INCOMPLETE"},
+      {"gate_id":"GATE-T","label":"ט","first_term":80,"last_term":89,"extraction_status":"EXTRACTED"},
+      {"gate_id":"GATE-Y","label":"י","first_term":90,"last_term":107,"extraction_status":"EXTRACTED"},
+      {"gate_id":"GATE-YA","label":"יא","first_term":108,"last_term":123,"extraction_status":"EXTRACTED"},
+      {"gate_id":"GATE-YB","label":"יב","first_term":124,"last_term":132,"extraction_status":"EXTRACTED"},
+      {"gate_id":"GATE-YG","label":"יג","first_term":133,"last_term":149,"extraction_status":"EXTRACTED"},
+      {"gate_id":"GATE-YD","label":"יד","first_term":150,"last_term":175,"extraction_status":"EXTRACTED"}
+    ],
+    "term_count": 175,
+    "term_records_path": "milaot-hahigayon/terms/{001..175}.md",
+    "term_receptor_equivalence": "UNRESOLVED",
+    "chapter_gate_equivalence": "UNRESOLVED",
+    "chapter_count": 14
+  },
+  "active_workstream_exclusions": [
+    {
+      "workstream": "Model 3 / Persona 3",
+      "execution_status": "EXCLUDED_FROM_ACTIVE_RUN",
+      "historical_records": "RETAINED",
+      "basis": "Project owner instruction; not a deletion of historical source material."
+    }
+  ],
+  "unresolved_register": [
+    {"id":"GAP-01","issue":"Analytics + Logic + Semantics versus Analogy/Relation + Logic + Semantics","status":"UNRESOLVED"},
+    {"id":"GAP-02","issue":"Epistemic emergence versus FEK runtime expression","status":"CROSS_SOURCE_SYNTHESIS_PENDING_APPROVAL"},
+    {"id":"GAP-03","issue":"Prime Algorithm to XT 800 operational mapping","status":"IMPLEMENTATION_PROPOSAL"},
+    {"id":"GAP-04","issue":"175 term records versus 175 receptors","status":"UNRESOLVED"},
+    {"id":"GAP-05","issue":"14 chapter corpus and chapter-to-gate mapping","status":"UNRESOLVED"},
+    {"id":"GAP-06","issue":"Primary source passage for three essences boundary","status":"UNRESOLVED"},
+    {"id":"GAP-07","issue":"OR oversight jurisdiction versus internal epistemic adjudication","status":"SEPARATE_AUTHORITIES"},
+    {"id":"GAP-08","issue":"Architecture specification versus deployed runtime evidence","status":"SPECIFIED_NOT_DEPLOYED"}
+  ],
+  "invariants": [
+    "Source before interpretation.",
+    "Boundary before leading.",
+    "Unknown is not falsehood.",
+    "Analogy is not identity.",
+    "REL assignments do not mutate FEK.",
+    "Execution engines are not semantic authorities.",
+    "OR observes, audits, reports and escalates; it does not directly control agents.",
+    "Sensitive external actions require explicit human approval.",
+    "No weights are invented.",
+    "No deployment claim without execution evidence."
+  ],
+  "validation_requirements": [
+    "Unique stable identifiers",
+    "Every source-backed claim has a source locator",
+    "Every relation edge has evidence and a typed relation",
+    "No inferred chapter/gate equivalence",
+    "No inferred term/receptor equivalence",
+    "Semantic and operational axes remain separate",
+    "Unknown and unresolved states are preserved",
+    "Sensitive-action approval gate enforced",
+    "Audit event emitted for every state transition"
+  ]
+}
