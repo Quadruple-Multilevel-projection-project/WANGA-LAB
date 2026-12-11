@@ -2,109 +2,161 @@
 
 **Repository:** WANGA-LAB / Neural Wikipedia  
 **Status:** Initial source-linked scaffold; NOT a complete reconstruction of the Johnson Neural Graph.  
-**Purpose:** Put the currently catalogued Johnson-point, reduction and execution concepts in one inspectable graph while preserving unresolved mappings.
+**Purpose:** A source-linked working map of the existing Johnson-point catalog and the separately catalogued reduction and execution proposals. It preserves unresolved mappings.
 
 ## Boundary and evidence rules
 
 - A node records a project concept; it does not prove an ontological or physical entity.
-- A solid arrow is used only for an operation/order explicitly described in the currently catalogued source extraction.
-- A dashed arrow marks a proposed or unresolved mapping. It is not an established relation.
-- Navigation links in `logic_wiki/data/articles.json` are not automatically semantic entailments.
-- The Atzilut / three-world reflection structure and the Rashash method are recorded as user-supplied research targets. Their exact source passages, node inventory and mapping rules have not yet been extracted into this graph.
-- This file is a research map, not a claim that the graph has been mathematically reconstructed.
+- A solid arrow is permitted only where an exact source statement, repository path and line locator are recorded below.
+- A dashed arrow marks a catalog association or proposed sequence. It is not an established semantic entailment.
+- Catalog relations are navigational/structural references unless their semantic meaning is independently established.
+- Representation, Reduction and Execution remain separate maps. No cross-layer edge or unified ontology is asserted.
+- Atzilut / the three worlds / the Rashash method remain isolated research targets. No internal relations are drawn until primary source passages are extracted.
+- The name “Johnson Neural Graph” is the project target label. Its complete canonical mathematical specification remains pending.
 
-## Graph
+## 1. Representation — Johnson point catalog
 
 ```mermaid
 flowchart TB
-  JNG["JOHNSON NEURAL GRAPH<br/>target structure — reconstruction pending"]
+  JP["johnson-abstract-point"]
+  CLOUD["abstract-point-cloud"]
+  PLACE["total-and-particular-place"]
+  MAP360["360-degree-representation"]
+  SUPER["semantic-superposition"]
+  REL["semantic-relation-assignment"]
+  PROC["johnson-mapping-processor"]
+  PROV["point-provenance-and-epistemic-state"]
+  CATALOG["johnson-point-catalog"]
 
-  subgraph REP["A. Representation / Johnson points"]
-    JP["Johnson abstract point<br/>typed semantic unit"]
-    CLOUD["Abstract point cloud<br/>typed relations"]
-    PLACE["Total and particular place<br/>proposed distinction"]
-    MAP360["360° representation map<br/>index semantics unspecified"]
-    SUPER["Semantic superposition<br/>unresolved alternatives"]
-    REL["REL assignment<br/>directed typed relation + evidence"]
-    JP -. "catalogued proposal" .-> CLOUD
-    JP -. "scope / place mapping pending" .-> PLACE
-    JP -. "index mapping pending" .-> MAP360
-    CLOUD -. "alternatives relation pending" .-> SUPER
-    JP -. "typed relation contract" .-> REL
-  end
-
-  subgraph RED["B. Reduction / invariant research"]
-    OMEGA["Potential space Ω<br/>F, O, R, M, I"]
-    PI["Abstract point vector Pᵢ<br/>dimensions and metric undefined"]
-    C["Reference center C<br/>selection and scope unresolved"]
-    PROJ["Projection / structural collapse<br/>operator not formalized"]
-    INV["Invariant extraction I(Ω)<br/>predicate not executable yet"]
-    RES["Structural resonance R=f(C,I)<br/>function / scale undefined"]
-    FIX["Fixed-point convergence<br/>S(C)=C; termination unproved"]
-    LAYERS["Five reduction layers<br/>semantic · topological · operator<br/>geometric · axiomatic"]
-    OMEGA -. "translation into common representation proposed" .-> PI
-    PI -. "reference relation requires definition" .-> C
-    OMEGA -. "source-described reduction sequence" .-> PROJ
-    C -. "projection target described" .-> PROJ
-    PROJ -. "invariant stage described" .-> INV
-    INV -. "input to proposed measure" .-> RES
-    RES -. "stability / convergence proposal" .-> FIX
-    LAYERS -. "criteria and ordering unresolved" .-> PROJ
-  end
-
-  subgraph EXEC["C. Cognitive execution proposal"]
-    CEG["Cognitive Execution Graph (CEG)<br/>directed multigraph proposal"]
-    P["Prospectron<br/>candidate expansion"]
-    R["Respectron<br/>constraint filtering"]
-    X["Cancellation<br/>candidate selection"]
-    CRYSTAL["Projection network / Crystal Space<br/>architecture proposal"]
-    CEG --> P
-    P --> R
-    R --> X
-    X -. "optional mapping proposal" .-> CRYSTAL
-  end
-
-  subgraph OPEN["D. User-identified research targets — source extraction pending"]
-    ATZ["World of thought / Atzilut"]
-    THREE["Three revealed worlds<br/>described as reflections of the same"]
-    RASHASH["Rashash method<br/>full fold / mapping not extracted"]
-    ATZ -. "reflection relation to be sourced" .-> THREE
-    RASHASH -. "folding into graph to be formalized" .-> JNG
-  end
-
-  JNG -. "representation layer" .- REP
-  JNG -. "reduction layer" .- RED
-  JNG -. "execution layer" .- EXEC
-  JNG -. "open source targets" .- OPEN
-
-  classDef proposal fill:#fff3cd,stroke:#9a6700,color:#222;
-  classDef pending fill:#fce8e6,stroke:#b3261e,color:#222;
-  classDef contract fill:#e8f0fe,stroke:#1a73e8,color:#222;
-  class JP,CLOUD,PLACE,MAP360,SUPER,OMEGA,PI,C,PROJ,INV,RES,FIX,LAYERS,CEG,P,R,X,CRYSTAL proposal;
-  class ATZ,THREE,RASHASH pending;
-  class REL contract;
+  JP -. "catalog association only" .-> CLOUD
+  JP -. "catalog association only" .-> PLACE
+  JP -. "catalog association only" .-> MAP360
+  CLOUD -. "catalog association only" .-> SUPER
+  JP -. "catalog association only" .-> REL
+  JP -. "catalog association only" .-> PROC
+  JP -. "catalog association only" .-> PROV
+  CATALOG -. "registry of point records" .-> JP
 ```
 
-## What this graph currently says
+### Representation node records
 
-1. The catalog defines a proposed typed Johnson point and related representation concepts.
-2. The source extraction describes a separate reduction proposal: Ω, Pᵢ, C, projection, invariant extraction, resonance and fixed-point search.
-3. The execution proposal contains CEG and the Prospectron → Respectron → Cancellation sequence.
-4. The extraction explicitly warns against collapsing these systems into one ontology without a mapping contract.
-5. The Atzilut / three-world reflection structure and Rashash method are now registered as required research targets, but their source-grounded internal structure and exact relations remain open.
+| id | epistemic_status | source_ref |
+|---|---|---|
+| `johnson-abstract-point` | HYPOTHESIS | `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md` §Initial catalog entries, L19–23 |
+| `abstract-point-cloud` | HYPOTHESIS | Same file, L19–24 |
+| `total-and-particular-place` | HYPOTHESIS | Same file, L19–25 |
+| `360-degree-representation` | HYPOTHESIS | Same file, L19–26 |
+| `semantic-superposition` | HYPOTHESIS | Same file, L19–27 |
+| `semantic-relation-assignment` | SOURCE_STATEMENT | Same file, L19–28; architecture contract is marked review-required |
+| `johnson-mapping-processor` | HYPOTHESIS | Same file, L19–29 |
+| `point-provenance-and-epistemic-state` | SOURCE_STATEMENT | Same file, L19–30; architecture contract is marked review-required |
+| `johnson-point-catalog` | SOURCE_STATEMENT | Same file, L19–31; catalog is marked initial/in progress |
 
-## Required next evidence
+**Edge meaning:** Each dashed edge above records a catalog-level association only. It does not assert identity, containment, causality or semantic entailment. The catalog itself explicitly warns that graph proximity does not establish semantic similarity.
 
-- Primary source passages defining the world of thought / Atzilut and the three reflected worlds.
-- The actual Rashash source material and the exact method or notation to be folded into the graph.
-- The canonical project definition of the Johnson Neural Graph, including node types, edge types, graph operations and any invariants.
-- Source spans for each proposed cross-layer mapping.
-- Counterexamples and tests for projection, invariant preservation and fixed-point termination.
+## 2. Reduction — separate source-extraction map
 
-## Existing source records
+```mermaid
+flowchart TB
+  OMEGA["potential-space-omega"]
+  CENTER["fixed-point-center"]
+  VECTOR["abstract-point-vector"]
+  PROJ["projection-collapse"]
+  INV["invariant-extraction"]
+  RES["resonance-score"]
+  FIX["fixed-point-convergence"]
+  LAYERS["five-layer-reduction"]
 
-- `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md`
-- `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md`
-- `logic_wiki/data/articles.json`
+  OMEGA -. "proposed reduction sequence; formal operator pending" .-> PROJ
+  CENTER -. "reference role described; exact relation pending" .-> PROJ
+  VECTOR -. "common representation proposed; mapping pending" .-> CENTER
+  PROJ -. "invariant stage described; predicate pending" .-> INV
+  INV -. "input relation proposed; measure undefined" .-> RES
+  RES -. "stability / convergence proposal" .-> FIX
+  LAYERS -. "criteria and ordering require definition" .-> PROJ
+```
 
-**No missing relation has been filled by analogy.** The dashed edges are research questions or proposed mappings, not semantic facts.
+### Reduction node records
+
+| id | epistemic_status | source_ref |
+|---|---|---|
+| `potential-space-omega` | SOURCE_STATEMENT | `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md` §1, L19–21 |
+| `fixed-point-center` | HYPOTHESIS | Same file, §2, L22–24 |
+| `abstract-point-vector` | HYPOTHESIS | Same file, §3, L25–27 |
+| `projection-collapse` | HYPOTHESIS | Same file, §4, L28–30 |
+| `invariant-extraction` | HYPOTHESIS | Same file, §5, L31–33 |
+| `resonance-score` | HYPOTHESIS | Same file, §6, L34–36 |
+| `fixed-point-convergence` | HYPOTHESIS | Same file, §7, L37–39 |
+| `five-layer-reduction` | HYPOTHESIS | Same file, §8, L40–42 |
+
+The V2 document is itself a source-extraction record. These locators establish what that extraction states; they do not independently verify every statement against the primary source files. Formal definitions, operators, metrics, invariants and termination conditions remain open.
+
+## 3. Execution — separate source-extraction map
+
+```mermaid
+flowchart TB
+  CEG["cognitive-execution-graph"]
+  P["prospectron-expansion"]
+  R["respectron-filtering"]
+  X["cancellation-collapse"]
+  CRYSTAL["projection-network-crystal-space"]
+  PIPE["multi-layer-cognitive-pipeline"]
+
+  P -->|"Exact sequence stated in V2, L82"| R
+  R -->|"Exact sequence stated in V2, L82"| X
+  CEG -. "same execution-layer description; edge type unspecified" .-> P
+  X -. "optional mapping described; implementation unverified" .-> CRYSTAL
+  PIPE -. "related pipeline proposal; mapping unspecified" .-> CEG
+```
+
+### Execution node records
+
+| id | epistemic_status | source_ref |
+|---|---|---|
+| `cognitive-execution-graph` | HYPOTHESIS | `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md` §14, L58–60 |
+| `prospectron-expansion` | HYPOTHESIS | Same file, §15, L61–63 |
+| `respectron-filtering` | HYPOTHESIS | Same file, §16, L64–66 |
+| `cancellation-collapse` | HYPOTHESIS | Same file, §17, L67–69 |
+| `projection-network-crystal-space` | HYPOTHESIS | Same file, §18, L70–72 |
+| `multi-layer-cognitive-pipeline` | HYPOTHESIS | Same file, §19, L73–75 |
+
+**Solid-edge evidence:** V2, `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md`, L82, states: “Execution layer: CEG nodes and operators (Prospectron → Respectron → Cancellation), followed optionally by photonic mapping and feedback.” The two solid arrows encode only the explicitly written Prospectron → Respectron → Cancellation order. They do not establish a validated runtime or hardware implementation.
+
+The dashed edges indicate associations described in the extraction whose exact typed relation is not specified. They must not be promoted to solid edges without a more precise source locator and relation definition.
+
+## 4. Research targets — no internal relations asserted
+
+| id | research_target | epistemic_status | source_ref |
+|---|---|---|---|
+| `world-of-thought-atzilut` | World of thought / Atzilut | UNKNOWN | PENDING_EXTRACTION |
+| `three-revealed-worlds` | Three revealed worlds | UNKNOWN | PENDING_EXTRACTION |
+| `rashash-method` | Rashash method | UNKNOWN | PENDING_EXTRACTION |
+
+These are registered as research targets only. No edge is drawn between them or to the three maps above. The project description that the revealed worlds are reflections of the same structure is preserved as a research direction, not asserted here as a source-verified graph relation.
+
+## What changed in this revision
+
+- Replaced free-form labels with existing stable article IDs wherever those IDs are present in the catalogs.
+- Added `id`, `epistemic_status` and `source_ref` for every central node.
+- Split Representation, Reduction and Execution into separate Mermaid diagrams.
+- Removed unsubstantiated cross-layer edges.
+- Kept Atzilut, the three worlds and the Rashash method as isolated research targets.
+- Kept the global status unchanged: this remains a scaffold, not a complete reconstruction.
+- Marked the Prospectron → Respectron → Cancellation arrows as solid only because the exact sequence is stated at V2 L82. All other proposed or underspecified relations remain dashed.
+
+## Still pending
+
+1. Primary-source extraction for Atzilut, the three worlds and the Rashash method.
+2. Canonical definition of the Johnson Neural Graph: node types, edge types, graph operations and invariants.
+3. Exact typed meanings for the dashed catalog associations.
+4. Primary-source verification of V2's reduction and execution extractions.
+5. Formal specifications and counterexample tests for projection, invariant extraction, resonance and fixed-point termination.
+6. A validated mapping, if one exists, between Representation, Reduction and Execution. No such mapping is asserted in this file.
+
+## Sources extracted for this revision
+
+- `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md` — Representation IDs and catalog statuses, L19–31.
+- `research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md` — Reduction entries, L19–42; Execution entries, L58–75; explicit execution sequence, L82.
+- `logic_wiki/data/articles.json` — existing article registry; used previously to cross-check the stable article IDs.
+
+**No missing relation has been filled by analogy.** Dashed edges remain associations or research proposals, not semantic facts.
