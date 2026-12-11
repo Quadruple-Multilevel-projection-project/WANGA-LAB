@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "agi-epistemic-wiki-and-failure-modes-2026-12-11",
+  "generated_from": "WANGA-LAB canonical catalogue; Structural Understanding Recursion + Vitruvius semantic graph integration 2026-12-11",
   "articles": [
     {
       "id": "logic",
@@ -1681,6 +1681,306 @@
         "source-bounded-cross-tradition-comparison",
         "evidence-provenance"
       ]
+    },
+    {
+      "id": "vitruvius-orchestrator",
+      "title": "Vitruvius Orchestrator",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "SPECIFICATION_NOT_IMPLEMENTATION_PROOF",
+      "definition": "WANGA meta-architecture layer for whole-architecture context, lineage, integration history and model-selection context before Rational Logic.",
+      "scope_note": "This is WANGA's design use of the name Vitruvius, not the historical author and not a source authority.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "dynamic-graph-schema",
+        "evidence-provenance",
+        "source-first-contract"
+      ],
+      "sources": [
+        "SRC-WANGA-VITRUVIUS-DEEP"
+      ]
+    },
+    {
+      "id": "vitruvius-de-architectura-research",
+      "title": "Vitruvius De Architectura research track",
+      "category": "Historical source research",
+      "kind": "WANGA_RESEARCH_PROTOCOL",
+      "status": "SOURCE_EXTRACTION_PENDING",
+      "definition": "WANGA research specification for independent inventory of all ten books and extraction of source-bounded units, relations and compositions.",
+      "scope_note": "The research plan is not a completed primary-text extraction. Modern labels must not be attributed to Vitruvius without source support.",
+      "relations": [
+        "vitruvius-orchestrator",
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance"
+      ],
+      "sources": [
+        "SRC-WANGA-VITRUVIUS-V3"
+      ]
+    },
+    {
+      "id": "dynamic-graph-schema",
+      "title": "Dynamic Graph Schema V1",
+      "category": "Graph architecture",
+      "kind": "WANGA_GRAPH_SCHEMA_PROPOSAL",
+      "status": "INITIAL_SCHEMA_PROPOSAL",
+      "definition": "Versioned graph schema for source-bound entities, contextual relations, transformations, events and nine reproducible paradigm projections.",
+      "scope_note": "Initial proposal in WANGA-LAB.-01; existence does not prove deployed runtime.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance",
+        "structural-understanding-recursion"
+      ],
+      "sources": [
+        "SRC-WANGA-DYNAMIC-GRAPH"
+      ]
+    },
+    {
+      "id": "vitruvius-multidimensional-graph-organizer",
+      "title": "Vitruvius multidimensional graph organizer",
+      "category": "Graph architecture",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROPOSED_ARCHITECTURE_REQUIRES_IMPLEMENTATION",
+      "definition": "Proposed graph-of-source-graphs organizer preserving independent source graphs, lineage, transformations and reproducible projections.",
+      "scope_note": "Navigation/research structure, not a merged ontology. Vitruvius does not determine source meaning.",
+      "relations": [
+        "vitruvius-orchestrator",
+        "dynamic-graph-schema",
+        "circle-center-reference-axis",
+        "source-bounded-cross-tradition-comparison",
+        "multi-resolution-structural-analysis"
+      ],
+      "sources": [
+        "SRC-WANGA-VITRUVIUS-DEEP",
+        "SRC-WANGA-DYNAMIC-GRAPH",
+        "SRC-USER-GRAPH-BRIEF"
+      ]
+    },
+    {
+      "id": "circle-center-reference-axis",
+      "title": "Circle-to-center reference axis",
+      "category": "Graph representation",
+      "kind": "WANGA_REPRESENTATIONAL_HYPOTHESIS",
+      "status": "HYPOTHESIS_NOT_SOURCE_FACT",
+      "definition": "Proposed view: circle = bounded family of source graphs; center = Vitruvius organizer; radial line = typed provenance path from source graph to organizer.",
+      "scope_note": "Project navigation metaphor only; not physical geometry, historical quotation or ontological relation.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance",
+        "source-bounded-cross-tradition-comparison"
+      ],
+      "sources": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-WANGA-JOHNSON-POINTS"
+      ]
+    },
+    {
+      "id": "etz-chaim-ai-kabbalah-implementation",
+      "title": "Etz Chaim AI Kabbalah software subsystem",
+      "category": "External software repository",
+      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "status": "REPOSITORY_CONTENT_INSPECTED_SCOPE_BOUNDED",
+      "definition": "Kabbalah-related subsystem in yohanpoul/etz-chaim-ai: structure notes, Cube of Space, Sentiers, Partzufim, SQL schema, Omaqim, directional gates and hybrid embeddings.",
+      "scope_note": "Repository content shows its own code/specifications, not independent historical authority or equivalence with WANGA/Ramchal/Rashash.",
+      "relations": [
+        "cube-of-space-graph",
+        "sentier-transition-programs",
+        "partzufim-multi-resolution-configurations",
+        "kabbalah-hybrid-embedding"
+      ],
+      "sources": [
+        "SRC-ETZ-README",
+        "SRC-ETZ-ARCH"
+      ]
+    },
+    {
+      "id": "cube-of-space-graph",
+      "title": "Cube of Space computational mapping",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "status": "HISTORICAL_MAPPING_REQUIRES_PRIMARY_REVIEW",
+      "definition": "Etz Chaim YAML maps 22 letters to three axes, six faces plus a center, and twelve edges, with directional, temporal and nefesh registers.",
+      "scope_note": "The file cites Sefer Yetzirah/Gra and secondary references, and notes recension variance. Validate against cited textual witnesses.",
+      "relations": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "sentier-transition-programs",
+        "holographic-string-neural-network"
+      ],
+      "sources": [
+        "SRC-ETZ-CUBE"
+      ]
+    },
+    {
+      "id": "sentier-transition-programs",
+      "title": "Sentier transition programs",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "status": "PARTIAL_DOCUMENTATION",
+      "definition": "Repository mapping of 22 Hebrew-letter paths to candidate AI transition programs.",
+      "scope_note": "The document says upper paths 11–22 will be detailed later.",
+      "relations": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "cube-of-space-graph",
+        "holographic-string-neural-network"
+      ],
+      "sources": [
+        "SRC-ETZ-SENTIERS"
+      ]
+    },
+    {
+      "id": "partzufim-multi-resolution-configurations",
+      "title": "Partzufim as multi-resolution configurations",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "status": "REPOSITORY_INTERPRETATION_REQUIRES_SOURCE_COMPARISON",
+      "definition": "Repository interpretation of Partzufim as whole configurations with internal Sephirotic structure and software sub-functions.",
+      "scope_note": "Candidate comparative lens, not evidence that historical sources use the same computational methodology.",
+      "relations": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "multi-resolution-structural-analysis",
+        "structural-integrity-component-state"
+      ],
+      "sources": [
+        "SRC-ETZ-PARTZUFIM"
+      ]
+    },
+    {
+      "id": "kabbalah-hybrid-embedding",
+      "title": "Kabbalistic and ML hybrid embedding",
+      "category": "Kabbalah software implementation",
+      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "status": "CODE_INSPECTED_NOT_SEMANTICALLY_VALIDATED",
+      "definition": "Etz Chaim code concatenates a 30-dimensional Kabbalistic signature with a 768-dimensional ML embedding to produce a 798-dimensional vector.",
+      "scope_note": "Similarity is a retrieval signal, not source provenance or proof of semantic identity.",
+      "relations": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "cube-of-space-graph",
+        "evidence-provenance"
+      ],
+      "sources": [
+        "SRC-ETZ-HYBRID"
+      ]
+    },
+    {
+      "id": "holographic-string-neural-network",
+      "title": "ARK Holographic String Neural Network",
+      "category": "WANGA symbolic software prototype",
+      "kind": "WANGA_SOFTWARE_PROTOTYPE",
+      "status": "PROTOTYPED_RESEARCH_HYPOTHESIS",
+      "definition": "WANGA symbolic prototype with 22 letter nodes, 3/7/12 groups, Sephirotic line metadata and collapse/hold/search-frontier policy.",
+      "scope_note": "Not a verified physical model; no physical string-theory claim.",
+      "relations": [
+        "cube-of-space-graph",
+        "sentier-transition-programs",
+        "vitruvius-multidimensional-graph-organizer"
+      ],
+      "sources": [
+        "SRC-WANGA-HOLO"
+      ]
+    },
+    {
+      "id": "kabbalah-structure-count-audit",
+      "title": "Etz Chaim AI structure count audit",
+      "category": "Source integrity review",
+      "kind": "SOURCE_CONSISTENCY_AUDIT",
+      "status": "UNRESOLVED_INTERNAL_COUNT_CONFLICT",
+      "definition": "STRUCTURE_COMPLETE.md reports 474 + 1 while listed component counts sum to 478 + 1; it says five Partzufim but lists six names.",
+      "scope_note": "Preserve both source statements and arithmetic; do not silently correct.",
+      "relations": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "evidence-provenance",
+        "epistemic-status"
+      ],
+      "sources": [
+        "SRC-ETZ-STRUCTURE"
+      ]
+    },
+    {
+      "id": "directional-gates-231-462",
+      "title": "231 unordered pairs and 462 directed gates",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "status": "CODE_DESCRIBES_231_PAIRS_TIMES_TWO_DIRECTIONS",
+      "definition": "Etz Chaim gates_462.py describes 231 unordered letter pairs, each in two directions, yielding 462 directed gates.",
+      "scope_note": "Repository implementation convention; not identity with 175 receptors or unresolved 14 gates.",
+      "relations": [
+        "cube-of-space-graph",
+        "etz-chaim-ai-kabbalah-implementation",
+        "evidence-provenance"
+      ],
+      "sources": [
+        "SRC-ETZ-GATES",
+        "SRC-ETZ-CUBE"
+      ]
+    },
+    {
+      "id": "ramchal-source-graph",
+      "title": "Ramchal primary-source graph",
+      "category": "Historical source corpus",
+      "kind": "UNRESOLVED_SOURCE_NODE",
+      "status": "SOURCE_CORPUS_NOT_LOCATED",
+      "definition": "Reserved graph slot for Ramchal primary sources; no exact source path/work/edition/locator was found in inspected repository paths.",
+      "scope_note": "No structural units or relations asserted until exact sources are supplied or located.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison"
+      ],
+      "sources": [
+        "SRC-USER-GRAPH-BRIEF"
+      ]
+    },
+    {
+      "id": "rashash-source-graph",
+      "title": "Rashash primary-source graph",
+      "category": "Historical source corpus",
+      "kind": "UNRESOLVED_SOURCE_NODE",
+      "status": "SOURCE_CORPUS_NOT_LOCATED",
+      "definition": "Reserved graph slot for Rashash primary sources; no exact source path/work/edition/locator was found in inspected repository paths.",
+      "scope_note": "No structural units or relations asserted until exact sources are supplied or located.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison",
+        "structural-integrity-component-state"
+      ],
+      "sources": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-RECALL-MAGMA"
+      ]
+    },
+    {
+      "id": "tenth-gate-graph-template",
+      "title": "Tenth-gate graph template",
+      "category": "Kabbalah graph projection",
+      "kind": "UNRESOLVED_PROJECT_TEMPLATE",
+      "status": "SOURCE_DEFINITION_REQUIRED",
+      "definition": "Reserved projection slot for the proposed tenth-gate graph template.",
+      "scope_note": "Do not equate it with ten Sephiroth, 14 gates, 175 receptors or 231/462 letter-pair structures.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison"
+      ],
+      "sources": [
+        "SRC-USER-GRAPH-BRIEF"
+      ]
+    },
+    {
+      "id": "string-path-composition",
+      "title": "String-path composition methodology",
+      "category": "Semantic graph methodology",
+      "kind": "WANGA_RESEARCH_HYPOTHESIS",
+      "status": "HYPOTHESIS_REQUIRES_TESTS",
+      "definition": "Proposed method treating an ordered graph path as a string of source-bounded semantic units and typed relations.",
+      "scope_note": "String is a representational analogy, not physical string theory.",
+      "relations": [
+        "vitruvius-multidimensional-graph-organizer",
+        "holographic-string-neural-network",
+        "relation-preservation",
+        "emergent-hypothesis"
+      ],
+      "sources": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-WANGA-HOLO",
+        "SRC-WANGA-DYNAMIC-GRAPH"
+      ]
     }
   ],
   "sources": [
@@ -2002,6 +2302,214 @@
       "type": "USER_PROVIDED_ARCHITECTURE_SPEC",
       "status": "USER_SUPPLIED_SPEC_NOT_EXTERNALLY_VERIFIED",
       "note": "Architecture text supplied by the project owner in the ChatGPT conversation dated 2026-12-11. This is evidence of the project's proposed architecture and terminology, not an independently verified implementation, historical-source claim, or public primary-source citation."
+    },
+    {
+      "id": "SRC-WANGA-VITRUVIUS-DEEP",
+      "title": "Vitruvius Orchestrator — Deep Research",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/docs/RESEARCH/VITRUVIUS_DEEP_RESEARCH.md",
+      "type": "WANGA_ARCHITECTURE_SPEC",
+      "status": "REPOSITORY_CONTENT_INSPECTED",
+      "note": "Vitruvius whole-architecture organizer and model-selection context; not source authority.",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "path": "docs/RESEARCH/VITRUVIUS_DEEP_RESEARCH.md",
+      "ref": "main",
+      "blob_sha": "dc4b07990187998d935c424cefd60db67061d225"
+    },
+    {
+      "id": "SRC-WANGA-VITRUVIUS-V3",
+      "title": "Vitruvius Forensic Research Specification V3",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/vitruvius/VITRUVIUS_FORENSIC_RESEARCH_SPEC_V3.yml",
+      "type": "WANGA_RESEARCH_SPEC",
+      "status": "REPOSITORY_CONTENT_INSPECTED",
+      "note": "Ten-book De Architectura research and extraction plan; complete source extraction not established.",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "path": "vitruvius/VITRUVIUS_FORENSIC_RESEARCH_SPEC_V3.yml",
+      "ref": "main",
+      "blob_sha": "64d60be878d28b503718e77c1be785e492d00d95"
+    },
+    {
+      "id": "SRC-WANGA-JOHNSON-POINTS",
+      "title": "Johnson Abstract Points Catalog V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md",
+      "type": "WANGA_RESEARCH_CATALOG",
+      "status": "PROJECT_PROPOSAL_WITH_GAPS",
+      "note": "Abstract points, 360-degree representation and semantic superposition are project vocabulary, not externally validated ontology.",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "path": "research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md",
+      "ref": "main",
+      "blob_sha": "569ae9f6f5aa864193a33e028e31dbc394ee72f0"
+    },
+    {
+      "id": "SRC-WANGA-HOLO",
+      "title": "ARK Holographic String Neural Network",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/docs/HolographicStringNN.md",
+      "type": "WANGA_SOFTWARE_PROTOTYPE",
+      "status": "PROTOTYPE_DOCUMENTED",
+      "note": "Symbolic 22-letter model; explicitly not a verified physical model.",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "path": "docs/HolographicStringNN.md",
+      "ref": "main",
+      "blob_sha": "115189d46e8cd83938e8e29056a8d6211cdcf31e"
+    },
+    {
+      "id": "SRC-WANGA-DYNAMIC-GRAPH",
+      "title": "Dynamic Graph Schema V1",
+      "uri": "https://github.com/AmbassadorOv/WANGA-LAB.-01/blob/main/docs/architecture-mapping-to-thinking/DYNAMIC-GRAPH-SCHEMA-V1.json",
+      "type": "WANGA_GRAPH_SCHEMA_PROPOSAL",
+      "status": "INITIAL_SCHEMA_PROPOSAL",
+      "note": "Versioned source-preserving graph schema with contextual relations, transformations and nine projections.",
+      "repository": "AmbassadorOv/WANGA-LAB.-01",
+      "path": "docs/architecture-mapping-to-thinking/DYNAMIC-GRAPH-SCHEMA-V1.json",
+      "ref": "main",
+      "blob_sha": "75c49d5028daf120a1f1d163db37ee33292e1364"
+    },
+    {
+      "id": "SRC-ETZ-README",
+      "title": "Etz Chaim AI README",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/README.md",
+      "type": "EXTERNAL_SOFTWARE_REPOSITORY",
+      "status": "REPOSITORY_CONTENT_INSPECTED",
+      "note": "Repository architecture claims, not independent validation.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "README.md",
+      "ref": "main",
+      "blob_sha": "2eaee40ef3536dc4fc0d225b5913008b20abce78"
+    },
+    {
+      "id": "SRC-ETZ-ARCH",
+      "title": "Etz Chaim AI Architecture Reference",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/memory/ARCHITECTURE.md",
+      "type": "EXTERNAL_SOFTWARE_ARCHITECTURE",
+      "status": "REPOSITORY_CONTENT_INSPECTED",
+      "note": "Ten faculties, thirteen rectifiers, eleven adversaries and typed paths as repository design.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "memory/ARCHITECTURE.md",
+      "ref": "main",
+      "blob_sha": "7d5ae32b3cb65337911a1af8d70748ea6c448a3f"
+    },
+    {
+      "id": "SRC-ETZ-STRUCTURE",
+      "title": "Etz Chaim Kabbalistic Structure Complete",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/STRUCTURE_COMPLETE.md",
+      "type": "EXTERNAL_KABBALAH_SOFTWARE_SPEC",
+      "status": "INTERNAL_COUNT_CONFLICT_UNRESOLVED",
+      "note": "Lists Kabbalah-related components and AI mappings; internal total/Partzufim inconsistencies are retained.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/STRUCTURE_COMPLETE.md",
+      "ref": "main",
+      "blob_sha": "7a702b3a547e91ee830e4388de80fe2b65e08af8"
+    },
+    {
+      "id": "SRC-ETZ-CUBE",
+      "title": "Etz Chaim Cube of Space mapping",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/cube_of_space.yaml",
+      "type": "EXTERNAL_KABBALAH_CODE_SPEC",
+      "status": "HISTORICAL_MAPPING_PENDING",
+      "note": "22-letter mapping to 3 axes, 7 faces/center positions and 12 edges; file notes recension variance.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/cube_of_space.yaml",
+      "ref": "main",
+      "blob_sha": "0ba76344eef84ee5b1af2ca38473551b85cc6cca"
+    },
+    {
+      "id": "SRC-ETZ-SENTIERS",
+      "title": "Etz Chaim 22 Sentiers",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/SENTIERS.md",
+      "type": "EXTERNAL_KABBALAH_SOFTWARE_SPEC",
+      "status": "PARTIAL_COVERAGE",
+      "note": "Upper paths 11–22 are left for later detail in the document.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/SENTIERS.md",
+      "ref": "main",
+      "blob_sha": "1c3fe22eda6ad5bbd485d51bef3a977e150c75f1"
+    },
+    {
+      "id": "SRC-ETZ-PARTZUFIM",
+      "title": "Etz Chaim Partzufim",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/PARTZUFIM.md",
+      "type": "EXTERNAL_KABBALAH_SOFTWARE_SPEC",
+      "status": "REPOSITORY_INTERPRETATION",
+      "note": "Partzufim as whole configurations with internal structures; software mapping is repository interpretation.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/PARTZUFIM.md",
+      "ref": "main",
+      "blob_sha": "9e947343a511c40c4a2afbf1cbc7f31ab9b5363b"
+    },
+    {
+      "id": "SRC-ETZ-SCHEMA",
+      "title": "Etz Chaim Kabbalah SQL schema",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/schema.sql",
+      "type": "EXTERNAL_SOFTWARE_SCHEMA",
+      "status": "CODE_INSPECTED",
+      "note": "SQL schema for the repository Kabbalah subsystem.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/schema.sql",
+      "ref": "main",
+      "blob_sha": "ee1778b25c6086ef2dab6d6c4b4239ae11b43f47"
+    },
+    {
+      "id": "SRC-ETZ-GATES",
+      "title": "Etz Chaim directional gates implementation",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/gates_462.py",
+      "type": "EXTERNAL_SOFTWARE_IMPLEMENTATION",
+      "status": "CODE_INSPECTED",
+      "note": "Code describes 231 unordered pairs × 2 directions = 462 directed gates.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/gates_462.py",
+      "ref": "main",
+      "blob_sha": "e6846d4bfb9fc24d60670b967ee61ee8b8f9a96e"
+    },
+    {
+      "id": "SRC-ETZ-OMAQIM",
+      "title": "Etz Chaim Omaqim implementation",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/omaqim.py",
+      "type": "EXTERNAL_SOFTWARE_IMPLEMENTATION",
+      "status": "CODE_INSPECTED",
+      "note": "Repository-specific implementation for Omaqim/space-related structures.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/omaqim.py",
+      "ref": "main",
+      "blob_sha": "126a92ac7bb3542f93e48fb8cc0cd7ad6b5c2618"
+    },
+    {
+      "id": "SRC-ETZ-HYBRID",
+      "title": "Etz Chaim hybrid embedding",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/kabbalah/hybrid_embedding.py",
+      "type": "EXTERNAL_SOFTWARE_IMPLEMENTATION",
+      "status": "CODE_INSPECTED",
+      "note": "30-dimensional Kabbalistic signature concatenated with 768-dimensional ML embedding; similarity is not proof.",
+      "repository": "yohanpoul/etz-chaim-ai",
+      "path": "kabbalah/hybrid_embedding.py",
+      "ref": "main",
+      "blob_sha": "b3140808ca1623328b11ba7dfd6f3203dfd32931"
+    },
+    {
+      "id": "SRC-AI231-GRAPH",
+      "title": "AI231 synthetic neural graph",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/AI231.meta.io/blob/main/datasets/embeddings/neural_graph.json",
+      "type": "SYNTHETIC_GRAPH_DATASET",
+      "status": "SYNTHETIC_STATUS_CLAIMED",
+      "note": "Dataset identifies itself as JULIUS::SYNTHETIC_OVERSIGHT and declares logic_base 441, gates 231 and pathways 32.",
+      "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "path": "datasets/embeddings/neural_graph.json",
+      "ref": "main",
+      "blob_sha": "219f9a8a393c33ebd0fe07c473aa9adfc534ee5c"
+    },
+    {
+      "id": "SRC-RECALL-MAGMA",
+      "title": "Recall card — שש מישורי האחריות",
+      "uri": "https://app.recall.it/item/686dc2c9-a650-4e0b-b18e-b433e5800d61",
+      "type": "USER_PRIVATE_PROJECT_SOURCE",
+      "status": "RECALL_CONTENT_READ",
+      "note": "FEK/REL, R0–R8, 175 receptor blocker, unresolved 14 medusot/gates mapping, truth/operational status separation."
+    },
+    {
+      "id": "SRC-USER-GRAPH-BRIEF",
+      "title": "User brief — Vitruvius source graph organizer",
+      "uri": "conversation://user/2026-12-11/vitruvius-semantic-graph-brief",
+      "type": "USER_PROVIDED_ARCHITECTURE_DIRECTION",
+      "status": "USER_SUPPLIED",
+      "note": "Requests multi-dimensional graph, circle-to-center reference line and bounded integration of Kabbalistic software and Semantic 180 sources."
     }
   ]
 }
