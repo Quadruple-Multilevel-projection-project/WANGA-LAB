@@ -642,12 +642,278 @@
         "source-bounded-cross-tradition-comparison",
         "evidence-provenance"
       ]
+    },
+    {
+      "id": "vitruvius-orchestrator",
+      "title": "Vitruvius Orchestrator",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "SPECIFICATION_NOT_IMPLEMENTATION_PROOF",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-DEEP"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "dynamic-graph-schema",
+        "evidence-provenance",
+        "source-first-contract"
+      ]
+    },
+    {
+      "id": "vitruvius-de-architectura-research",
+      "title": "Vitruvius De Architectura research track",
+      "category": "Historical source research",
+      "kind": "WANGA_RESEARCH_PROTOCOL",
+      "status": "SOURCE_EXTRACTION_PENDING",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-V3"
+      ],
+      "relation_ids": [
+        "vitruvius-orchestrator",
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "dynamic-graph-schema",
+      "title": "Dynamic Graph Schema V1",
+      "category": "Graph architecture",
+      "kind": "WANGA_GRAPH_SCHEMA_PROPOSAL",
+      "status": "INITIAL_SCHEMA_PROPOSAL",
+      "source_ids": [
+        "SRC-WANGA-DYNAMIC-GRAPH"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance",
+        "structural-understanding-recursion"
+      ]
+    },
+    {
+      "id": "vitruvius-multidimensional-graph-organizer",
+      "title": "Vitruvius multidimensional graph organizer",
+      "category": "Graph architecture",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROPOSED_ARCHITECTURE_REQUIRES_IMPLEMENTATION",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-DEEP",
+        "SRC-WANGA-DYNAMIC-GRAPH",
+        "SRC-USER-GRAPH-BRIEF"
+      ],
+      "relation_ids": [
+        "vitruvius-orchestrator",
+        "dynamic-graph-schema",
+        "circle-center-reference-axis",
+        "source-bounded-cross-tradition-comparison",
+        "multi-resolution-structural-analysis"
+      ]
+    },
+    {
+      "id": "circle-center-reference-axis",
+      "title": "Circle-to-center reference axis",
+      "category": "Graph representation",
+      "kind": "WANGA_REPRESENTATIONAL_HYPOTHESIS",
+      "status": "HYPOTHESIS_NOT_SOURCE_FACT",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-WANGA-JOHNSON-POINTS"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "etz-chaim-ai-kabbalah-implementation",
+      "title": "Etz Chaim AI Kabbalah software subsystem",
+      "category": "External software repository",
+      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "status": "REPOSITORY_CONTENT_INSPECTED_SCOPE_BOUNDED",
+      "source_ids": [
+        "SRC-ETZ-README",
+        "SRC-ETZ-ARCH"
+      ],
+      "relation_ids": [
+        "cube-of-space-graph",
+        "sentier-transition-programs",
+        "partzufim-multi-resolution-configurations",
+        "kabbalah-hybrid-embedding"
+      ]
+    },
+    {
+      "id": "cube-of-space-graph",
+      "title": "Cube of Space computational mapping",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "status": "HISTORICAL_MAPPING_REQUIRES_PRIMARY_REVIEW",
+      "source_ids": [
+        "SRC-ETZ-CUBE"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "sentier-transition-programs",
+        "holographic-string-neural-network"
+      ]
+    },
+    {
+      "id": "sentier-transition-programs",
+      "title": "Sentier transition programs",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "status": "PARTIAL_DOCUMENTATION",
+      "source_ids": [
+        "SRC-ETZ-SENTIERS"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "cube-of-space-graph",
+        "holographic-string-neural-network"
+      ]
+    },
+    {
+      "id": "partzufim-multi-resolution-configurations",
+      "title": "Partzufim as multi-resolution configurations",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "status": "REPOSITORY_INTERPRETATION_REQUIRES_SOURCE_COMPARISON",
+      "source_ids": [
+        "SRC-ETZ-PARTZUFIM"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "multi-resolution-structural-analysis",
+        "structural-integrity-component-state"
+      ]
+    },
+    {
+      "id": "kabbalah-hybrid-embedding",
+      "title": "Kabbalistic and ML hybrid embedding",
+      "category": "Kabbalah software implementation",
+      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "status": "CODE_INSPECTED_NOT_SEMANTICALLY_VALIDATED",
+      "source_ids": [
+        "SRC-ETZ-HYBRID"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "cube-of-space-graph",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "holographic-string-neural-network",
+      "title": "ARK Holographic String Neural Network",
+      "category": "WANGA symbolic software prototype",
+      "kind": "WANGA_SOFTWARE_PROTOTYPE",
+      "status": "PROTOTYPED_RESEARCH_HYPOTHESIS",
+      "source_ids": [
+        "SRC-WANGA-HOLO"
+      ],
+      "relation_ids": [
+        "cube-of-space-graph",
+        "sentier-transition-programs",
+        "vitruvius-multidimensional-graph-organizer"
+      ]
+    },
+    {
+      "id": "kabbalah-structure-count-audit",
+      "title": "Etz Chaim AI structure count audit",
+      "category": "Source integrity review",
+      "kind": "SOURCE_CONSISTENCY_AUDIT",
+      "status": "UNRESOLVED_INTERNAL_COUNT_CONFLICT",
+      "source_ids": [
+        "SRC-ETZ-STRUCTURE"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "evidence-provenance",
+        "epistemic-status"
+      ]
+    },
+    {
+      "id": "directional-gates-231-462",
+      "title": "231 unordered pairs and 462 directed gates",
+      "category": "Kabbalah software representation",
+      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "status": "CODE_DESCRIBES_231_PAIRS_TIMES_TWO_DIRECTIONS",
+      "source_ids": [
+        "SRC-ETZ-GATES",
+        "SRC-ETZ-CUBE"
+      ],
+      "relation_ids": [
+        "cube-of-space-graph",
+        "etz-chaim-ai-kabbalah-implementation",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "ramchal-source-graph",
+      "title": "Ramchal primary-source graph",
+      "category": "Historical source corpus",
+      "kind": "UNRESOLVED_SOURCE_NODE",
+      "status": "SOURCE_CORPUS_NOT_LOCATED",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "rashash-source-graph",
+      "title": "Rashash primary-source graph",
+      "category": "Historical source corpus",
+      "kind": "UNRESOLVED_SOURCE_NODE",
+      "status": "SOURCE_CORPUS_NOT_LOCATED",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-RECALL-MAGMA"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison",
+        "structural-integrity-component-state"
+      ]
+    },
+    {
+      "id": "tenth-gate-graph-template",
+      "title": "Tenth-gate graph template",
+      "category": "Kabbalah graph projection",
+      "kind": "UNRESOLVED_PROJECT_TEMPLATE",
+      "status": "SOURCE_DEFINITION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "string-path-composition",
+      "title": "String-path composition methodology",
+      "category": "Semantic graph methodology",
+      "kind": "WANGA_RESEARCH_HYPOTHESIS",
+      "status": "HYPOTHESIS_REQUIRES_TESTS",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-WANGA-HOLO",
+        "SRC-WANGA-DYNAMIC-GRAPH"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "holographic-string-neural-network",
+        "relation-preservation",
+        "emergent-hypothesis"
+      ]
     }
   ],
   "relation_policy": "Every edge generated from an article relations field is EDITORIAL_RELATION_CANDIDATE unless an explicit formal rule with cited premises and tests establishes a stronger relation. New structural-understanding records remain editorial/research candidates; cross-tradition correspondences and emergent hypotheses are not entailment edges.",
   "validation": {
-    "article_count": 91,
-    "source_count": 40,
+    "article_count": 108,
+    "source_count": 58,
     "missing_relations": [],
     "dangling_source_refs": [],
     "source_ids_unique": true,
