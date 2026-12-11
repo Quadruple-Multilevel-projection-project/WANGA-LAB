@@ -28,14 +28,15 @@ flowchart TB
   PROV["point-provenance-and-epistemic-state"]
   CATALOG["johnson-point-catalog"]
 
-  JP -. "catalog association only" .-> CLOUD
-  JP -. "catalog association only" .-> PLACE
-  JP -. "catalog association only" .-> MAP360
-  CLOUD -. "catalog association only" .-> SUPER
-  JP -. "catalog association only" .-> REL
-  JP -. "catalog association only" .-> PROC
-  JP -. "catalog association only" .-> PROV
-  CATALOG -. "registry of point records" .-> JP
+  JP -. "catalog association only; no direction asserted" .- CLOUD
+  JP -. "catalog association only; no direction asserted" .- PLACE
+  PLACE -. "catalog association only; no direction asserted" .- MAP360
+  CLOUD -. "catalog association only; no direction asserted" .- SUPER
+  CLOUD -. "catalog association only; no direction asserted" .- REL
+  JP -. "catalog association only; no direction asserted" .- REL
+  JP -. "catalog association only; no direction asserted" .- PROC
+  JP -. "catalog association only; no direction asserted" .- PROV
+  CATALOG -. "catalog association only; no direction asserted" .- JP
 ```
 
 ### Representation node records
@@ -67,13 +68,18 @@ flowchart TB
   FIX["fixed-point-convergence"]
   LAYERS["five-layer-reduction"]
 
-  OMEGA -. "proposed reduction sequence; formal operator pending" .-> PROJ
-  CENTER -. "reference role described; exact relation pending" .-> PROJ
-  VECTOR -. "common representation proposed; mapping pending" .-> CENTER
-  PROJ -. "invariant stage described; predicate pending" .-> INV
-  INV -. "input relation proposed; measure undefined" .-> RES
-  RES -. "stability / convergence proposal" .-> FIX
-  LAYERS -. "criteria and ordering require definition" .-> PROJ
+  OMEGA -. "catalog association only; no direction asserted" .- CENTER
+  CENTER -. "catalog association only; no direction asserted" .- PROJ
+  VECTOR -. "catalog association only; no direction asserted" .- CENTER
+  VECTOR -. "catalog association only; no direction asserted" .- PROJ
+  PROJ -. "catalog association only; no direction asserted" .- INV
+  INV -. "catalog association only; no direction asserted" .- RES
+  INV -. "catalog association only; no direction asserted" .- FIX
+  RES -. "catalog association only; no direction asserted" .- FIX
+  CENTER -. "catalog association only; no direction asserted" .- FIX
+  LAYERS -. "catalog association only; no direction asserted" .- PROJ
+  LAYERS -. "catalog association only; no direction asserted" .- INV
+  LAYERS -. "catalog association only; no direction asserted" .- FIX
 ```
 
 ### Reduction node records
@@ -104,9 +110,13 @@ flowchart TB
 
   P -->|"Exact sequence stated in V2, L82"| R
   R -->|"Exact sequence stated in V2, L82"| X
-  CEG -. "same execution-layer description; edge type unspecified" .-> P
-  X -. "optional mapping described; implementation unverified" .-> CRYSTAL
-  PIPE -. "related pipeline proposal; mapping unspecified" .-> CEG
+  CEG -. "catalog association only; no direction asserted" .- P
+  CEG -. "catalog association only; no direction asserted" .- R
+  CEG -. "catalog association only; no direction asserted" .- X
+  P -. "catalog association only; no direction asserted" .- X
+  CEG -. "catalog association only; no direction asserted" .- CRYSTAL
+  PIPE -. "catalog association only; no direction asserted" .- CEG
+  PIPE -. "catalog association only; no direction asserted" .- R
 ```
 
 ### Execution node records
