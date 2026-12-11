@@ -614,7 +614,7 @@
       "id": "bat-ayin-configuration",
       "title": "Bat Ayin semantic perception and integration configuration",
       "category": "WANGA architecture",
-      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
       "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
       "source_ids": [
         "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
@@ -631,7 +631,7 @@
       "id": "five-layer-semantic-stack",
       "title": "Five-layer semantic stack",
       "category": "WANGA architecture",
-      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
       "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
       "source_ids": [
         "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
@@ -663,7 +663,7 @@
       "id": "vitruvius-de-architectura-research",
       "title": "Vitruvius De Architectura research track",
       "category": "Historical source research",
-      "kind": "WANGA_RESEARCH_PROTOCOL",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "SOURCE_EXTRACTION_PENDING",
       "source_ids": [
         "SRC-WANGA-VITRUVIUS-V3"
@@ -678,7 +678,7 @@
       "id": "dynamic-graph-schema",
       "title": "Dynamic Graph Schema V1",
       "category": "Graph architecture",
-      "kind": "WANGA_GRAPH_SCHEMA_PROPOSAL",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
       "status": "INITIAL_SCHEMA_PROPOSAL",
       "source_ids": [
         "SRC-WANGA-DYNAMIC-GRAPH"
@@ -712,7 +712,7 @@
       "id": "circle-center-reference-axis",
       "title": "Circle-to-center reference axis",
       "category": "Graph representation",
-      "kind": "WANGA_REPRESENTATIONAL_HYPOTHESIS",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "HYPOTHESIS_NOT_SOURCE_FACT",
       "source_ids": [
         "SRC-USER-GRAPH-BRIEF",
@@ -728,7 +728,7 @@
       "id": "etz-chaim-ai-kabbalah-implementation",
       "title": "Etz Chaim AI Kabbalah software subsystem",
       "category": "External software repository",
-      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "REPOSITORY_CONTENT_INSPECTED_SCOPE_BOUNDED",
       "source_ids": [
         "SRC-ETZ-README",
@@ -745,7 +745,7 @@
       "id": "cube-of-space-graph",
       "title": "Cube of Space computational mapping",
       "category": "Kabbalah software representation",
-      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "HISTORICAL_MAPPING_REQUIRES_PRIMARY_REVIEW",
       "source_ids": [
         "SRC-ETZ-CUBE"
@@ -760,7 +760,7 @@
       "id": "sentier-transition-programs",
       "title": "Sentier transition programs",
       "category": "Kabbalah software representation",
-      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "PARTIAL_DOCUMENTATION",
       "source_ids": [
         "SRC-ETZ-SENTIERS"
@@ -775,7 +775,7 @@
       "id": "partzufim-multi-resolution-configurations",
       "title": "Partzufim as multi-resolution configurations",
       "category": "Kabbalah software representation",
-      "kind": "EXTERNAL_REPOSITORY_MODEL",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "REPOSITORY_INTERPRETATION_REQUIRES_SOURCE_COMPARISON",
       "source_ids": [
         "SRC-ETZ-PARTZUFIM"
@@ -790,7 +790,7 @@
       "id": "kabbalah-hybrid-embedding",
       "title": "Kabbalistic and ML hybrid embedding",
       "category": "Kabbalah software implementation",
-      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "CODE_INSPECTED_NOT_SEMANTICALLY_VALIDATED",
       "source_ids": [
         "SRC-ETZ-HYBRID"
@@ -805,7 +805,7 @@
       "id": "holographic-string-neural-network",
       "title": "ARK Holographic String Neural Network",
       "category": "WANGA symbolic software prototype",
-      "kind": "WANGA_SOFTWARE_PROTOTYPE",
+      "kind": "WANGA_RESEARCH_PROTOTYPE",
       "status": "PROTOTYPED_RESEARCH_HYPOTHESIS",
       "source_ids": [
         "SRC-WANGA-HOLO"
@@ -820,7 +820,7 @@
       "id": "kabbalah-structure-count-audit",
       "title": "Etz Chaim AI structure count audit",
       "category": "Source integrity review",
-      "kind": "SOURCE_CONSISTENCY_AUDIT",
+      "kind": "WANGA_PROCESS_PROPOSAL",
       "status": "UNRESOLVED_INTERNAL_COUNT_CONFLICT",
       "source_ids": [
         "SRC-ETZ-STRUCTURE"
@@ -835,7 +835,7 @@
       "id": "directional-gates-231-462",
       "title": "231 unordered pairs and 462 directed gates",
       "category": "Kabbalah software representation",
-      "kind": "EXTERNAL_REPOSITORY_IMPLEMENTATION",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "CODE_DESCRIBES_231_PAIRS_TIMES_TWO_DIRECTIONS",
       "source_ids": [
         "SRC-ETZ-GATES",
@@ -851,7 +851,7 @@
       "id": "ramchal-source-graph",
       "title": "Ramchal primary-source graph",
       "category": "Historical source corpus",
-      "kind": "UNRESOLVED_SOURCE_NODE",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "SOURCE_CORPUS_NOT_LOCATED",
       "source_ids": [
         "SRC-USER-GRAPH-BRIEF"
@@ -865,7 +865,7 @@
       "id": "rashash-source-graph",
       "title": "Rashash primary-source graph",
       "category": "Historical source corpus",
-      "kind": "UNRESOLVED_SOURCE_NODE",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "SOURCE_CORPUS_NOT_LOCATED",
       "source_ids": [
         "SRC-USER-GRAPH-BRIEF",
@@ -881,7 +881,7 @@
       "id": "tenth-gate-graph-template",
       "title": "Tenth-gate graph template",
       "category": "Kabbalah graph projection",
-      "kind": "UNRESOLVED_PROJECT_TEMPLATE",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "SOURCE_DEFINITION_REQUIRED",
       "source_ids": [
         "SRC-USER-GRAPH-BRIEF"
@@ -895,7 +895,7 @@
       "id": "string-path-composition",
       "title": "String-path composition methodology",
       "category": "Semantic graph methodology",
-      "kind": "WANGA_RESEARCH_HYPOTHESIS",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
       "status": "HYPOTHESIS_REQUIRES_TESTS",
       "source_ids": [
         "SRC-USER-GRAPH-BRIEF",
@@ -913,10 +913,11 @@
   "relation_policy": "Every edge generated from an article relations field is EDITORIAL_RELATION_CANDIDATE unless an explicit formal rule with cited premises and tests establishes a stronger relation. New structural-understanding records remain editorial/research candidates; cross-tradition correspondences and emergent hypotheses are not entailment edges.",
   "validation": {
     "article_count": 108,
-    "source_count": 58,
+    "source_count": 59,
     "missing_relations": [],
     "dangling_source_refs": [],
     "source_ids_unique": true,
-    "article_ids_unique": true
+    "article_ids_unique": true,
+    "normalized_article_kinds": true
   }
 }
