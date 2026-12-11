@@ -1,17 +1,18 @@
 # Semantic 180 — Connected Source Register
-Version: 1.0
+Version: 1.1
 Status: Published source map; integration is read-only unless explicitly stated.
 Last updated: 2026-12-11
 
 ## Canonical repository
 - Repository: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB
 - AGI site content package: [SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md](SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md)
-- Logic Wiki catalogue (81 articles, 39 source records at the reviewed revision): [articles.json](../logic_wiki/data/articles.json)
+- Logic Wiki catalogue (91 articles, 40 source records in this research integration branch): [articles.json](../logic_wiki/data/articles.json)
 - Agent role registry (16 declared roles; registration is not proof of execution): [agent_registry.json](../logic_wiki/data/agent_registry.json)
 - Readiness gate: [readiness_gate.json](../logic_wiki/data/readiness_gate.json)
 - Research metrics: [research_metrics.json](../logic_wiki/data/research_metrics.json)
 - Wix sync manifest: [wix_sync_manifest.json](../logic_wiki/data/wix_sync_manifest.json)
 - Fractal taxonomy: [fractal_taxonomy.json](../logic_wiki/data/fractal_taxonomy.json)
+- Structural Understanding Recursion specification: [research document](../research/STRUCTURAL_UNDERSTANDING_RECURSION_V1.md) · [diagram](../diagrams/STRUCTURAL_UNDERSTANDING_RECURSION_V1.mmd)
 - Architecture registry: [ARCHITECTURE_REGISTRY.json](../ARCHITECTURE_REGISTRY.json)
 - Global architecture map: [GLOBAL_ARCHITECTURE_REGISTRY.md](../GLOBAL_ARCHITECTURE_REGISTRY.md)
 - Research architecture map: [RESEARCH_ARCHITECTURE_MAP.md](../RESEARCH_ARCHITECTURE_MAP.md)
@@ -32,9 +33,9 @@ The project workspace and Recall knowledge base contain additional working docum
 5. No write-back from the public Wix site to GitHub, Recall, or Secondbrain is enabled.
 6. Any future write-back requires authenticated server-side credentials, role-based permissions, audit logging, and explicit authorization.
 
-## Current public data snapshot
-- Logic Wiki articles: 81
-- Source records: 39
+## Current repository data snapshot (proposed branch revision)
+- Logic Wiki articles: 90
+- Source records: 40
 - Registered agent roles: 16
 - Composition rules with explicit contracts: 2
 - Registered counterexample cases: 0
@@ -43,4 +44,4 @@ The project workspace and Recall knowledge base contain additional working docum
 - Independent review cycles: 0
 - First-model gate: CONFIGURED_NOT_EMPIRICALLY_VALIDATED
 
-These figures describe the repository snapshot inspected on 2026-12-11. They are not performance scores and do not establish AGI.
+These figures describe the proposed research integration branch on 2026-12-11; they are not Wix live-publication counts, performance scores or evidence of AGI. The existing Wix page counts remain unchanged until publication and read-back.
