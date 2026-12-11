@@ -1155,6 +1155,20 @@
         "johnson-mapping-processor",
         "point-provenance-and-epistemic-state"
       ]
+    },
+    {
+      "id": "research-priority-tree",
+      "title": "Research Priority Tree for Johnson Abstract Points",
+      "category": "Research Methods / Comparative Architectures",
+      "kind": "RESEARCH_PLAN",
+      "status": "PRIORITIZED_AUDIT_PLAN_NOT_YET_A_FULL_CODE_AUDIT",
+      "definition": "A staged plan for auditing external AI and knowledge-graph projects by implementation evidence, source traceability, typed semantic relations, repair and evaluation mechanisms. Prioritizes Etz Chaim AI and Yochai Open KG, followed by Kabbalah System Theory primary papers, Sefaria AppliedAI, Tzimtzum Engine and smaller comparison projects. Separates project claims, observed implementation, reproduced failures and unknowns; does not infer AGI or superiority.",
+      "source_document": "research/JOHNSON_RESEARCH_PRIORITY_TREE_V1.md",
+      "relations": [
+        "external-repository-inventory",
+        "johnson-abstract-point",
+        "johnson-mapping-processor"
+      ]
     }
   ],
   "sources": [
