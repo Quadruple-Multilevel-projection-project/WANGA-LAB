@@ -11,6 +11,10 @@ An original, source-linked research encyclopedia for logical primitives, relatio
 - Edit data/articles.json, not generated HTML/Markdown.
 - Conversation contributions must come from accessible excerpts or user-provided exports under research/inbox/conversations.
 
+## Structural pattern discovery (2026-12-11)
+- [Structural Understanding Recursion V1](../research/STRUCTURAL_UNDERSTANDING_RECURSION_V1.md) — multi-resolution structure analysis, compression/loss accounting, relation preservation, cross-source composition and counterexample review. Proposal only; primary-source verification and executable tests remain required.
+- [Process diagram](../diagrams/STRUCTURAL_UNDERSTANDING_RECURSION_V1.mmd).
+
 ## Current source-audit supplements
 - [Etz Chaim AI Rectifier Source Audit — Correction V1](../research/ETZ_CHAIM_RECTIFIER_SOURCE_AUDIT_V1.md)
 - [Supplemental rectifier catalog overlay](data/rectifier_audit_overlay.json) — additive records for Rectifier #4, #13 and the three-trace mapping. **Not yet merged into canonical articles.json.**
