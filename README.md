@@ -250,6 +250,8 @@ It maps a task requirement into required computation capabilities, compares thre
 
 ## Logic Fractal Research and Logic Wiki
 
+**Structural Understanding Recursion V1 (2026-12-11):** [Research specification](research/STRUCTURAL_UNDERSTANDING_RECURSION_V1.md) and [process diagram](diagrams/STRUCTURAL_UNDERSTANDING_RECURSION_V1.mmd) — proposed multi-resolution decomposition, compression with relation-preservation checks, source-bounded composition, emergent-hypothesis review and counterexample controls. Research proposal only; no new runtime or Wix publication is claimed.
+
 - [Logic Fractal Model Program V1](research/LOGIC_FRACTAL_PROGRAM_V1.md) — source-first research plan and provisional FIRST_MODEL_ALPHA readiness gate.
 - [Logic Wiki data and catalog](logic_wiki/README.md) — versioned, source-linked encyclopedia; each concept keeps its own status and scope.
 - [Logic-fractal composer](logic_fractal/composer.py) — deterministic candidate composition with provenance and invariant checks.

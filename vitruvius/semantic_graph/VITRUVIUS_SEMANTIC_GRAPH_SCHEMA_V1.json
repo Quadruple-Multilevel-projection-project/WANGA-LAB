@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vitruvius Semantic Graph Schema V1",
+  "schema_version": "1.0.0",
+  "status": "CANDIDATE_SCHEMA_COMPATIBLE_WITH_DYNAMIC_GRAPH_SCHEMA_V1",
+  "type": "object",
+  "required": [
+    "graph_id",
+    "version",
+    "status",
+    "organizer",
+    "boundary",
+    "center",
+    "nodes",
+    "relations",
+    "projections",
+    "conflicts"
+  ],
+  "properties": {
+    "graph_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "CANDIDATE_MAP_NOT_ENTAILMENT_GRAPH",
+        "UNDER_REVIEW",
+        "ACCEPTED",
+        "DEPRECATED"
+      ]
+    },
+    "organizer": {
+      "type": "object",
+      "required": [
+        "id",
+        "role",
+        "authority_boundary"
+      ]
+    },
+    "boundary": {
+      "type": "object",
+      "required": [
+        "id",
+        "meaning",
+        "source_graphs"
+      ]
+    },
+    "center": {
+      "type": "object",
+      "required": [
+        "id",
+        "meaning",
+        "non_authority_rule"
+      ]
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "entity_type",
+          "label",
+          "status",
+          "source_refs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "entity_type": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "SOURCE_OBSERVED",
+              "DERIVED",
+              "HYPOTHESIS",
+              "UNRESOLVED",
+              "REJECTED"
+            ]
+          },
+          "operational_status": {
+            "type": "string"
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "graph_dimensions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "from",
+          "to",
+          "relation_type",
+          "context",
+          "evidence_status",
+          "source_refs",
+          "version"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "relation_type": {
+            "enum": [
+              "contains",
+              "is_a",
+              "part_of",
+              "distinguishes",
+              "has_property",
+              "defines",
+              "describes",
+              "depends_on",
+              "implements",
+              "uses",
+              "transforms",
+              "produces",
+              "validates",
+              "derived_from",
+              "analogous_to",
+              "contradicts",
+              "co_occurs_with",
+              "version_of",
+              "projects_as"
+            ]
+          },
+          "context": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "enum": [
+              "SOURCE_OBSERVED",
+              "DERIVED",
+              "HYPOTHESIS",
+              "UNRESOLVED",
+              "REJECTED"
+            ]
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "version": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "projections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "paradigm",
+          "graph_version",
+          "ruleset_version",
+          "semantics"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "paradigm": {
+            "enum": [
+              "TAXONOMIC",
+              "NETWORK",
+              "DEPENDENCY",
+              "TEMPORAL",
+              "CAUSAL",
+              "COMPOSITIONAL",
+              "ANALOGICAL",
+              "TOPOLOGICAL",
+              "META_STRUCTURAL"
+            ]
+          },
+          "graph_version": {
+            "type": "string"
+          },
+          "ruleset_version": {
+            "type": "string"
+          },
+          "semantics": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "observations",
+          "source_refs",
+          "resolution"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "UNRESOLVED",
+              "RESOLVED",
+              "REJECTED"
+            ]
+          },
+          "observations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "resolution": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

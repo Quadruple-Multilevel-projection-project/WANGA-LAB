@@ -1,0 +1,15 @@
+flowchart TD
+  A[Source-bounded structures] --> B[Typed decomposition]
+  B --> C[Multi-resolution representation]
+  C --> D[Compression with loss ledger]
+  D --> E[Relation and invariant checks]
+  E --> F[Composition across source-bounded graphs]
+  F --> G[Candidate emergent hypothesis]
+  G --> H[Counterexamples and alternative readings]
+  H --> I{Source and epistemic review}
+  I -->|Supported within scope| J[Reviewed candidate record]
+  I -->|Unknown or incomplete| K[ABSTAIN / preserve UNKNOWN]
+  I -->|Contradiction or boundary violation| L[LOCK / preserve conflict]
+  J --> B
+  K --> B
+  L --> B

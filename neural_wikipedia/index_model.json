@@ -1,6 +1,37 @@
 {
   "role": "Index",
-  "channels": ["up_down", "width", "depth"],
-  "temporal": ["current", "previous", "next"],
-  "holds": "231 gates as 3D directional parameters + planetary coordinates"
+  "channels": [
+    "up_down",
+    "width",
+    "depth"
+  ],
+  "temporal": [
+    "current",
+    "previous",
+    "next"
+  ],
+  "holds": "231 gates as 3D directional parameters + planetary coordinates",
+  "graph_model": "vitruvius_graph_index.json",
+  "graph_dimensions": [
+    "source_lineage",
+    "resolution_scale",
+    "paradigm_projection",
+    "epistemic_status",
+    "operational_status",
+    "temporal_version"
+  ],
+  "paradigm_projections": [
+    "TAXONOMIC",
+    "NETWORK",
+    "DEPENDENCY",
+    "TEMPORAL",
+    "CAUSAL",
+    "COMPOSITIONAL",
+    "ANALOGICAL",
+    "TOPOLOGICAL",
+    "META_STRUCTURAL"
+  ],
+  "organizer": "VITRUVIUS-CENTER",
+  "boundary": "SOURCE-GRAPH-BOUNDARY",
+  "center_to_source_relation": "typed radial provenance path; navigation only, not ontology"
 }

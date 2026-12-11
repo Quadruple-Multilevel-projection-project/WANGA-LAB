@@ -477,15 +477,447 @@
         "model-readiness",
         "evidence-provenance"
       ]
+    },
+    {
+      "id": "structural-understanding-recursion",
+      "title": "Structural understanding recursion",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_OPERATIONAL_DEFINITION",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "multi-resolution-structural-analysis",
+        "structural-compression",
+        "relation-preservation",
+        "emergent-hypothesis",
+        "logical-fractal",
+        "recursive-composition",
+        "fractal-invariant"
+      ]
+    },
+    {
+      "id": "multi-resolution-structural-analysis",
+      "title": "Multi-resolution structural analysis",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-understanding-recursion",
+        "multi-scale-fractal-map",
+        "typed-logic-fragment",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "structural-compression",
+      "title": "Structural compression",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-understanding-recursion",
+        "relation-preservation",
+        "invariant-extraction",
+        "fractal-invariant"
+      ]
+    },
+    {
+      "id": "relation-preservation",
+      "title": "Relation preservation under transformation",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CONTRACT_CANDIDATE_REQUIRES_BENCHMARK",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-compression",
+        "multi-resolution-structural-analysis",
+        "fractal-invariant",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "structural-integrity-component-state",
+      "title": "Structural integrity versus component state",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_COMPARISON_HYPOTHESIS",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "multi-resolution-structural-analysis",
+        "source-bounded-cross-tradition-comparison",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "emergent-hypothesis",
+      "title": "Emergent hypothesis from cross-structure composition",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-understanding-recursion",
+        "source-bounded-cross-tradition-comparison",
+        "counterexample-case",
+        "unresolved-alternatives",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "source-bounded-cross-tradition-comparison",
+      "title": "Source-bounded cross-tradition comparison",
+      "category": "Source methodology",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROJECT_PROTOCOL_REQUIRES_PRIMARY_SOURCE_REVIEW",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "evidence-provenance",
+        "source-first-contract",
+        "structural-integrity-component-state",
+        "emergent-hypothesis"
+      ]
+    },
+    {
+      "id": "epistemic-assumption-auditor",
+      "title": "Epistemic assumption auditor",
+      "category": "Epistemic governance",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_EXECUTABLE_TESTS",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "source-first-contract",
+        "evidence-provenance",
+        "hard-veto",
+        "epistemic-status",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "bat-ayin-configuration",
+      "title": "Bat Ayin semantic perception and integration configuration",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "epistemic-assumption-auditor",
+        "epistemic-status",
+        "hard-veto",
+        "evidence-provenance",
+        "structural-understanding-recursion"
+      ]
+    },
+    {
+      "id": "five-layer-semantic-stack",
+      "title": "Five-layer semantic stack",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "bat-ayin-configuration",
+        "epistemic-status",
+        "source-bounded-cross-tradition-comparison",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "vitruvius-orchestrator",
+      "title": "Vitruvius Orchestrator",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "SPECIFICATION_NOT_IMPLEMENTATION_PROOF",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-DEEP"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "dynamic-graph-schema",
+        "evidence-provenance",
+        "source-first-contract"
+      ]
+    },
+    {
+      "id": "vitruvius-de-architectura-research",
+      "title": "Vitruvius De Architectura research track",
+      "category": "Historical source research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_EXTRACTION_PENDING",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-V3"
+      ],
+      "relation_ids": [
+        "vitruvius-orchestrator",
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "dynamic-graph-schema",
+      "title": "Dynamic Graph Schema V1",
+      "category": "Graph architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "INITIAL_SCHEMA_PROPOSAL",
+      "source_ids": [
+        "SRC-WANGA-DYNAMIC-GRAPH"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance",
+        "structural-understanding-recursion"
+      ]
+    },
+    {
+      "id": "vitruvius-multidimensional-graph-organizer",
+      "title": "Vitruvius multidimensional graph organizer",
+      "category": "Graph architecture",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROPOSED_ARCHITECTURE_REQUIRES_IMPLEMENTATION",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-DEEP",
+        "SRC-WANGA-DYNAMIC-GRAPH",
+        "SRC-USER-GRAPH-BRIEF"
+      ],
+      "relation_ids": [
+        "vitruvius-orchestrator",
+        "dynamic-graph-schema",
+        "circle-center-reference-axis",
+        "source-bounded-cross-tradition-comparison",
+        "multi-resolution-structural-analysis"
+      ]
+    },
+    {
+      "id": "circle-center-reference-axis",
+      "title": "Circle-to-center reference axis",
+      "category": "Graph representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NOT_SOURCE_FACT",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-WANGA-JOHNSON-POINTS"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "evidence-provenance",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "etz-chaim-ai-kabbalah-implementation",
+      "title": "Etz Chaim AI Kabbalah software subsystem",
+      "category": "External software repository",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "REPOSITORY_CONTENT_INSPECTED_SCOPE_BOUNDED",
+      "source_ids": [
+        "SRC-ETZ-README",
+        "SRC-ETZ-ARCH"
+      ],
+      "relation_ids": [
+        "cube-of-space-graph",
+        "sentier-transition-programs",
+        "partzufim-multi-resolution-configurations",
+        "kabbalah-hybrid-embedding"
+      ]
+    },
+    {
+      "id": "cube-of-space-graph",
+      "title": "Cube of Space computational mapping",
+      "category": "Kabbalah software representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HISTORICAL_MAPPING_REQUIRES_PRIMARY_REVIEW",
+      "source_ids": [
+        "SRC-ETZ-CUBE"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "sentier-transition-programs",
+        "holographic-string-neural-network"
+      ]
+    },
+    {
+      "id": "sentier-transition-programs",
+      "title": "Sentier transition programs",
+      "category": "Kabbalah software representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PARTIAL_DOCUMENTATION",
+      "source_ids": [
+        "SRC-ETZ-SENTIERS"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "cube-of-space-graph",
+        "holographic-string-neural-network"
+      ]
+    },
+    {
+      "id": "partzufim-multi-resolution-configurations",
+      "title": "Partzufim as multi-resolution configurations",
+      "category": "Kabbalah software representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "REPOSITORY_INTERPRETATION_REQUIRES_SOURCE_COMPARISON",
+      "source_ids": [
+        "SRC-ETZ-PARTZUFIM"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "multi-resolution-structural-analysis",
+        "structural-integrity-component-state"
+      ]
+    },
+    {
+      "id": "kabbalah-hybrid-embedding",
+      "title": "Kabbalistic and ML hybrid embedding",
+      "category": "Kabbalah software implementation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CODE_INSPECTED_NOT_SEMANTICALLY_VALIDATED",
+      "source_ids": [
+        "SRC-ETZ-HYBRID"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "cube-of-space-graph",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "holographic-string-neural-network",
+      "title": "ARK Holographic String Neural Network",
+      "category": "WANGA symbolic software prototype",
+      "kind": "WANGA_RESEARCH_PROTOTYPE",
+      "status": "PROTOTYPED_RESEARCH_HYPOTHESIS",
+      "source_ids": [
+        "SRC-WANGA-HOLO"
+      ],
+      "relation_ids": [
+        "cube-of-space-graph",
+        "sentier-transition-programs",
+        "vitruvius-multidimensional-graph-organizer"
+      ]
+    },
+    {
+      "id": "kabbalah-structure-count-audit",
+      "title": "Etz Chaim AI structure count audit",
+      "category": "Source integrity review",
+      "kind": "WANGA_PROCESS_PROPOSAL",
+      "status": "UNRESOLVED_INTERNAL_COUNT_CONFLICT",
+      "source_ids": [
+        "SRC-ETZ-STRUCTURE"
+      ],
+      "relation_ids": [
+        "etz-chaim-ai-kabbalah-implementation",
+        "evidence-provenance",
+        "epistemic-status"
+      ]
+    },
+    {
+      "id": "directional-gates-231-462",
+      "title": "231 unordered pairs and 462 directed gates",
+      "category": "Kabbalah software representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CODE_DESCRIBES_231_PAIRS_TIMES_TWO_DIRECTIONS",
+      "source_ids": [
+        "SRC-ETZ-GATES",
+        "SRC-ETZ-CUBE"
+      ],
+      "relation_ids": [
+        "cube-of-space-graph",
+        "etz-chaim-ai-kabbalah-implementation",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "ramchal-source-graph",
+      "title": "Ramchal primary-source graph",
+      "category": "Historical source corpus",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_CORPUS_NOT_LOCATED",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "rashash-source-graph",
+      "title": "Rashash primary-source graph",
+      "category": "Historical source corpus",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_CORPUS_NOT_LOCATED",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-RECALL-MAGMA"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison",
+        "structural-integrity-component-state"
+      ]
+    },
+    {
+      "id": "tenth-gate-graph-template",
+      "title": "Tenth-gate graph template",
+      "category": "Kabbalah graph projection",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_DEFINITION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "string-path-composition",
+      "title": "String-path composition methodology",
+      "category": "Semantic graph methodology",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_REQUIRES_TESTS",
+      "source_ids": [
+        "SRC-USER-GRAPH-BRIEF",
+        "SRC-WANGA-HOLO",
+        "SRC-WANGA-DYNAMIC-GRAPH"
+      ],
+      "relation_ids": [
+        "vitruvius-multidimensional-graph-organizer",
+        "holographic-string-neural-network",
+        "relation-preservation",
+        "emergent-hypothesis"
+      ]
     }
   ],
-  "relation_policy": "Every edge generated from an article relations field is EDITORIAL_RELATION_CANDIDATE unless an explicit formal rule with cited premises and tests establishes a stronger relation.",
+  "relation_policy": "Every edge generated from an article relations field is EDITORIAL_RELATION_CANDIDATE unless an explicit formal rule with cited premises and tests establishes a stronger relation. New structural-understanding records remain editorial/research candidates; cross-tradition correspondences and emergent hypotheses are not entailment edges.",
   "validation": {
-    "article_count": 27,
-    "source_count": 16,
+    "article_count": 108,
+    "source_count": 59,
     "missing_relations": [],
     "dangling_source_refs": [],
     "source_ids_unique": true,
-    "article_ids_unique": true
+    "article_ids_unique": true,
+    "normalized_article_kinds": true
   }
 }
