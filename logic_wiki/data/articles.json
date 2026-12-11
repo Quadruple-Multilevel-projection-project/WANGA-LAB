@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "agi-epistemic-wiki-and-failure-modes-2026-12-11",
+  "generated_from": "WANGA-LAB canonical catalogue; structural-understanding-recursion research integration branch 2026-12-11",
   "articles": [
     {
       "id": "logic",
@@ -1496,6 +1496,191 @@
         "pre-action-gate",
         "hard-veto"
       ]
+    },
+    {
+      "id": "structural-understanding-recursion",
+      "title": "Structural understanding recursion",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_OPERATIONAL_DEFINITION",
+      "definition": "A proposed research cycle in which a source-bounded structure is decomposed, represented at multiple resolutions, compressed under declared preservation conditions, composed with other structures, challenged by counterexamples, and revised only with traceable evidence.",
+      "scope_note": "This is a project-named research hypothesis, not an established cognitive law or proof that a model understands. Each transition needs explicit operators, inputs/outputs, invariants, loss accounting, counterexamples and reproducible tests.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "multi-resolution-structural-analysis",
+        "structural-compression",
+        "relation-preservation",
+        "emergent-hypothesis",
+        "logical-fractal",
+        "recursive-composition",
+        "fractal-invariant"
+      ]
+    },
+    {
+      "id": "multi-resolution-structural-analysis",
+      "title": "Multi-resolution structural analysis",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "definition": "Analysis of one versioned structural unit at multiple declared levels of granularity while preserving stable identity, parent-child lineage, local state and source provenance.",
+      "scope_note": "Resolution levels are project-defined. A coarse representation is not interchangeable with the full source structure; every omitted, merged or unresolved detail must be recorded.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "structural-understanding-recursion",
+        "multi-scale-fractal-map",
+        "typed-logic-fragment",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "structural-compression",
+      "title": "Structural compression",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "definition": "A declared transformation that reduces representational detail while specifying which relations and constraints must remain invariant and which information may be lost.",
+      "scope_note": "Compression does not establish truth. A relation that disappears may be essential; a relation that survives may still be unsupported. Require a loss ledger, positive cases, negative cases and counterexamples.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "structural-understanding-recursion",
+        "relation-preservation",
+        "invariant-extraction",
+        "fractal-invariant"
+      ]
+    },
+    {
+      "id": "relation-preservation",
+      "title": "Relation preservation under transformation",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CONTRACT_CANDIDATE_REQUIRES_BENCHMARK",
+      "definition": "A testable condition stating which typed relations, source links, scope constraints and contradiction states must survive a specified decomposition, compression or composition operation.",
+      "scope_note": "Do not treat visual similarity or lexical overlap as preservation. Define each invariant as a predicate and test it across transformations.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "structural-compression",
+        "multi-resolution-structural-analysis",
+        "fractal-invariant",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "structural-integrity-component-state",
+      "title": "Structural integrity versus component state",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_COMPARISON_HYPOTHESIS",
+      "definition": "A distinction between the identity or organization of a whole structural unit and the independently recorded states of its internal components.",
+      "scope_note": "The project uses this as a comparative analytical lens for the proposed Ramchal–Rashash study. It is not yet established that either historical source states this distinction in the same technical terms; verify each claim against exact primary-source passages.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "multi-resolution-structural-analysis",
+        "source-bounded-cross-tradition-comparison",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "emergent-hypothesis",
+      "title": "Emergent hypothesis from cross-structure composition",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "definition": "A candidate explanatory claim produced by composing source-bounded structures from more than one source, with explicit parent records, derivation steps, scope, alternatives and potential falsifiers.",
+      "scope_note": "Novelty is not established merely because a claim is absent from one summary or appears after graph composition. Compare each parent source independently and test whether the conclusion follows, is only analogical, or remains speculative.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "structural-understanding-recursion",
+        "source-bounded-cross-tradition-comparison",
+        "counterexample-case",
+        "unresolved-alternatives",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "source-bounded-cross-tradition-comparison",
+      "title": "Source-bounded cross-tradition comparison",
+      "category": "Source methodology",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROJECT_PROTOCOL_REQUIRES_PRIMARY_SOURCE_REVIEW",
+      "definition": "A comparison protocol that extracts each tradition's wording and local context independently before proposing correspondences, differences or higher-level synthesis.",
+      "scope_note": "Shared vocabulary, diagrams or graph shapes do not prove shared meaning or historical influence. Record source, work, edition, exact locator, literal statement, interpretation, analogy, hypothesis and unresolved readings separately.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "source-first-contract",
+        "structural-integrity-component-state",
+        "emergent-hypothesis"
+      ]
+    },
+    {
+      "id": "epistemic-assumption-auditor",
+      "title": "Epistemic assumption auditor",
+      "category": "Epistemic governance",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_EXECUTABLE_TESTS",
+      "definition": "A proposed review component that identifies implicit premises, map-territory confusion, category shifts, unsupported source promotion and cross-tradition concept transfer before a candidate reaches an integration or decision gate.",
+      "scope_note": "A checklist or role description is not runtime enforcement. Specify detection rules, audit traces, failure behavior, bypass tests and human authority boundaries.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "source-first-contract",
+        "evidence-provenance",
+        "hard-veto",
+        "epistemic-status",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "bat-ayin-configuration",
+      "title": "Bat Ayin semantic perception and integration configuration",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
+      "definition": "The user-supplied WANGA v2.0 proposal for a source-intake and impression pipeline, six analytical personas/lenses, hard-veto bridge, status retina, self-representation audit, integration core and decision gate.",
+      "scope_note": "The eye analogy is an architectural metaphor. The supplied specification does not by itself prove that all components are implemented, enforceable or empirically effective. Keep source, interpretation, hypothesis, evidence and unknown states distinct from operational decisions.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "epistemic-assumption-auditor",
+        "epistemic-status",
+        "hard-veto",
+        "evidence-provenance",
+        "structural-understanding-recursion"
+      ]
+    },
+    {
+      "id": "five-layer-semantic-stack",
+      "title": "Five-layer semantic stack",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
+      "definition": "The proposed sequence from abstract points through Maqom, Olamot, Reshimu/impressions and an epistemic decision layer, as described in the user-supplied WANGA v2.0 specification.",
+      "scope_note": "The named layers preserve project-specific conceptual vocabulary. Their historical/theological meanings and their computational mappings must be sourced and validated separately; the sequence is not a claim of equivalence between traditions or a verified runtime.",
+      "sources": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relations": [
+        "bat-ayin-configuration",
+        "epistemic-status",
+        "source-bounded-cross-tradition-comparison",
+        "evidence-provenance"
+      ]
     }
   ],
   "sources": [
@@ -1809,6 +1994,14 @@
       "type": "PROJECT_ARTIFACT",
       "status": "REPOSITORY_FILE_LOCATED_SEMANTIC_VERIFICATION_PENDING",
       "note": "Structured translation artifact; records only source elements observed in the supplied excerpt."
+    },
+    {
+      "id": "SRC-USER-WANGA-BAT-AYIN-2026-12-11",
+      "title": "User-supplied WANGA / Semantic 180 / Bat Ayin Unified Architecture Specification v2.0",
+      "uri": "conversation://user-provided/2026-12-11/wanga-semantic180-bat-ayin-v2",
+      "type": "USER_PROVIDED_ARCHITECTURE_SPEC",
+      "status": "USER_SUPPLIED_SPEC_NOT_EXTERNALLY_VERIFIED",
+      "note": "Architecture text supplied by the project owner in the ChatGPT conversation dated 2026-12-11. This is evidence of the project's proposed architecture and terminology, not an independently verified implementation, historical-source claim, or public primary-source citation."
     }
   ]
 }
