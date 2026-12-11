@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "graph_id": "WANGA-VITRUVIUS-SEMANTIC-GRAPH",
+  "graph_path": "../vitruvius/semantic_graph/VITRUVIUS_SEMANTIC_GRAPH_V1.json",
+  "schema_path": "../vitruvius/semantic_graph/VITRUVIUS_SEMANTIC_GRAPH_SCHEMA_V1.json",
+  "organizer": {
+    "id": "VITRUVIUS-CENTER",
+    "role": "Meta-architecture organizer for source graphs, lineage, projections, integration and model-selection context.",
+    "authority_boundary": "Vitruvius organizes and routes architecture. It does not decide source meaning or replace Semantic 180/Rational Logic."
+  },
+  "boundary": {
+    "id": "SOURCE-GRAPH-BOUNDARY",
+    "meaning": "Outer circle = bounded family of independently maintained source graphs, not a merged ontology.",
+    "source_graphs": [
+      "DE-ARCHITECTURA-GRAPH",
+      "JOHNSON-ABSTRACT-POINT",
+      "ETZ-CHAIM-REPOSITORY",
+      "WANGA-HOLO",
+      "AI231-GRAPH",
+      "RAMCHAL-GRAPH",
+      "RASHASH-GRAPH",
+      "TENTH-GATE"
+    ]
+  },
+  "center": {
+    "id": "VITRUVIUS-CENTER",
+    "meaning": "Organizing center for graph lineage, projections and integration events.",
+    "non_authority_rule": "Center is a navigation/architecture role only; it cannot overwrite source boundaries, promote hypotheses or convert analogy into identity."
+  },
+  "projection_ids": [
+    {
+      "id": "P-1",
+      "paradigm": "TAXONOMIC"
+    },
+    {
+      "id": "P-2",
+      "paradigm": "NETWORK"
+    },
+    {
+      "id": "P-3",
+      "paradigm": "DEPENDENCY"
+    },
+    {
+      "id": "P-4",
+      "paradigm": "TEMPORAL"
+    },
+    {
+      "id": "P-5",
+      "paradigm": "CAUSAL"
+    },
+    {
+      "id": "P-6",
+      "paradigm": "COMPOSITIONAL"
+    },
+    {
+      "id": "P-7",
+      "paradigm": "ANALOGICAL"
+    },
+    {
+      "id": "P-8",
+      "paradigm": "TOPOLOGICAL"
+    },
+    {
+      "id": "P-9",
+      "paradigm": "META_STRUCTURAL"
+    }
+  ],
+  "resolution_scales": [
+    {
+      "scale": 0,
+      "name": "Source units"
+    },
+    {
+      "scale": 1,
+      "name": "Typed logical fragments"
+    },
+    {
+      "scale": 2,
+      "name": "Composed fragments"
+    },
+    {
+      "scale": 3,
+      "name": "Model candidates tested against counterexamples"
+    }
+  ],
+  "article_ids": [
+    "vitruvius-orchestrator",
+    "vitruvius-de-architectura-research",
+    "dynamic-graph-schema",
+    "vitruvius-multidimensional-graph-organizer",
+    "circle-center-reference-axis",
+    "etz-chaim-ai-kabbalah-implementation",
+    "cube-of-space-graph",
+    "sentier-transition-programs",
+    "partzufim-multi-resolution-configurations",
+    "kabbalah-hybrid-embedding",
+    "holographic-string-neural-network",
+    "kabbalah-structure-count-audit",
+    "directional-gates-231-462",
+    "ramchal-source-graph",
+    "rashash-source-graph",
+    "tenth-gate-graph-template",
+    "string-path-composition"
+  ],
+  "publication_surfaces": [
+    {
+      "site": "Semantic 180 Epistemic Map",
+      "site_id": "7dfad125-8aa3-4049-b52e-606a4546492d",
+      "url": "https://headless-snpudymtfqg-artsemcontract-140e.wix-site-host.com/",
+      "status": "PUBLISHED_SITE_GRAPH_NOT_YET_PUBLISHED"
+    },
+    {
+      "site": "Semantic 180 Epistemic Brain",
+      "site_id": "22e2aff1-8b6a-46c8-86f8-d2fee6180d56",
+      "url": "https://headless-tbuxqkrcxte-artsemcontract-140e.wix-site-host.com/",
+      "status": "PUBLISHED_SITE_GRAPH_NOT_YET_PUBLISHED"
+    }
+  ],
+  "status": "CANDIDATE_MAP_NOT_ENTAILMENT_GRAPH"
+}
