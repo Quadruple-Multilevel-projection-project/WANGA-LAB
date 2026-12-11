@@ -127,3 +127,13 @@ Do not add a link because a file name or concept appears similar. The target mus
 - Validation registry
 
 These may be added later without changing the Vitruvius conceptual hierarchy.
+
+## Vitruvius Semantic Graph — source graph family index
+
+- [Graph README](../../vitruvius/semantic_graph/README.md)
+- [Graph dataset](../../vitruvius/semantic_graph/VITRUVIUS_SEMANTIC_GRAPH_V1.json)
+- [Graph schema](../../vitruvius/semantic_graph/VITRUVIUS_SEMANTIC_GRAPH_SCHEMA_V1.json)
+- [Neural Wikipedia graph index](../../neural_wikipedia/vitruvius_graph_index.json)
+- [Research integration](../../research/VITRUVIUS_KABBALAH_GRAPH_INTEGRATION_V1.md)
+
+Source families: De Architectura research; Johnson abstract points; Etz Chaim AI; WANGA HolographicStringNN; AI231 synthetic graph; Ramchal and Rashash unresolved source slots. The circle-to-center axis is a navigation projection only; each radial path must preserve source, locator, relation type, transformation and review state.
