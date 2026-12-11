@@ -34,7 +34,7 @@ The project workspace and Recall knowledge base contain additional working docum
 6. Any future write-back requires authenticated server-side credentials, role-based permissions, audit logging, and explicit authorization.
 
 ## Current repository data snapshot (proposed branch revision)
-- Logic Wiki articles: 90
+- Logic Wiki articles: 91
 - Source records: 40
 - Registered agent roles: 16
 - Composition rules with explicit contracts: 2
