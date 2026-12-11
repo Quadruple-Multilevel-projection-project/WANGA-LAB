@@ -498,3 +498,26 @@ Test execution status: \`NOT_RUN\`. The test file uses a scripted stand-in and i
 - No tests were represented as executed.
 - No repository owner or other model was contacted.
 - The two Etz Chaim rectifier lists remain side-by-side as \`CONFLICTING_SPECS\`; neither was selected or merged.
+
+
+---
+
+## I. Executive architectural summary — review handoff (2026-12-11)
+
+**Highest structural relevance (candidate patterns only; not integration approval):**
+- **Representation — Yochai KG:** strongest schema-level comparison. Its separation of raw text units, extracted semantic units, entities and curated canonical concepts, together with provenance fields and typed relations, offers a useful data-model comparison. No equivalence to Johnson points or relation types is established.
+- **Reduction — Remez:** strongest formal-methods comparison. A narrow typed claim language and independent checker illustrate how proposed operations can be checked against explicit rules and assumptions. It does not prove Johnson's reduction concepts; a Johnson-specific formal language and operators remain undefined.
+- **Execution — Drash:** strongest workflow comparison. Candidate generation, ranking, refinement and kernel verification are distinct stages; only an accepted kernel result is labeled proved. The judge score is not truth, and the explanatory layer remains interpretation.
+- **Cross-layer testing — Etz Chaim:** its adversarial-module pattern is a possible test-harness reference for probing memory, provenance, scope, runaway expansion, over-filtering and forced consensus. It is not evidence of successful defenses or a validated Semantic 180 rectifier design.
+
+**Outside scope / not stable enough to import:** Etz Chaim's theological labels and semantic content; its unresolved 13-Rectifier lists and 11-versus-10 adversary count; Yochai's domain-specific relation vocabulary and corpus; Remez's letter-operation semantics; and Drash's interpretive/exegetical output. These may be inspected as source material, but none is to be transplanted as Johnson ontology or source-defined meaning.
+
+**Open blockers:**
+1. Preserve both Rectifier lists as `CONFLICTING_SPECS`; no adjudication.
+2. Preserve the architecture-versus-package adversary count as `CONFLICTING_SOURCE_COUNTS`; implementation-level explanation remains pending.
+3. Adversarial effectiveness is unverified; no target harness was run.
+4. Remez and Drash tests remain `NOT_RUN`; test execution is not required for this review stage.
+5. Johnson catalog path mismatch remains documented and intentionally uncorrected.
+6. No formal external-to-Johnson mapping, operator contract or integration authorization exists.
+
+**Disposition:** comparative review is ready for Model 1 architectural inspection. Any later proposal may be recorded only as `CANDIDATE`; Johnson Graph remains frozen, and no merge, node/edge change or contact with other models was performed in this step.
