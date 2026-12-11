@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "curated-extension-2026-12-11",
+  "generated_from": "source-extraction-extension-2026-12-11",
   "articles": [
     {
       "id": "logic",
@@ -710,6 +710,347 @@
         "johnson-mapping-processor",
         "point-provenance-and-epistemic-state"
       ]
+    },
+    {
+      "id": "potential-space-omega",
+      "title": "מרחב הפוטנציאל Ω",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_DERIVED_CONCEPT_NEEDS_FORMALIZATION",
+      "definition": "המרחב הראשוני של מודל הצמצום, המיוצג כקבוצת שדות, אופרטורים, יחסים, מדידות ואינדקסים: Ω={F,O,R,M,I}. הוא מייצג אפשרויות לפני מיפוי למרכז ולפני קביעת אינווריאנטים.",
+      "scope_note": "הסימון הוא הצעה פורמלית במסמך הפרויקט. יש להגדיר את טיפוסי האיברים ואת פעולותיהם כדי להפוך אותו למודל מתמטי בר-בדיקה.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "abstract-point-cloud",
+        "fixed-point-center"
+      ]
+    },
+    {
+      "id": "fixed-point-center",
+      "title": "מרכז ייחוס C",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "AXIOM_PROPOSAL_NOT_VALIDATED",
+      "definition": "נקודת ייחוס C שהמודל מציב כמרכז ביחס אליו נמדדים וממופים שאר רכיבי המערכת. במסמך היא מוצעת כאקסיומה שאינה נגזרת מרכיבים אחרים.",
+      "scope_note": "בחירת מרכז אינה נובעת אוטומטית מהנתונים. יש לתעד מי בחר בו, באיזה תחום הוא תקף, והאם קיימים מרכזים חלופיים.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "potential-space-omega",
+        "abstract-point-vector",
+        "projection-collapse",
+        "fixed-point-convergence"
+      ]
+    },
+    {
+      "id": "abstract-point-vector",
+      "title": "וקטור נקודה מופשטת Pᵢ",
+      "category": "Johnson Mapping / Representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "REPRESENTATION_RULE_NEEDS_TYPED_SCHEMA",
+      "definition": "ייצוג אחיד Pᵢ של רכיב מתחום כלשהו לאחר תרגומו לשפה משותפת. במסמך הפרויקט הייצוג אינו רק מילה או אובייקט אלא וקטור במרחב ייצוג.",
+      "scope_note": "יש להגדיר ממדים, טיפוסים, נרמול, מרחק ומשמעות של כל רכיב. המרה לווקטור אינה מבטיחה שמירת משמעות או שקילות בין תחומים.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "fixed-point-center",
+        "projection-collapse"
+      ]
+    },
+    {
+      "id": "projection-collapse",
+      "title": "הקרנה / קריסה מבנית",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "ALGORITHM_SPECIFICATION_REQUIRED",
+      "definition": "פעולה המקרינה ייצוגים Pᵢ אל מרכז C תוך ניסיון לשמר יחסים מבניים חיוניים. הקריסה מוגדרת כצמצום ייצוגי ולא כמחיקת מידע שרירותית.",
+      "scope_note": "כדי להפעיל את המונח באופן מדיד יש להגדיר פונקציית הקרנה, אובדן מותר, יחסים שנשמרים, ותנאים שבהם שתי נקודות יכולות להתמזג.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "abstract-point-vector",
+        "fixed-point-center",
+        "invariant-extraction",
+        "semantic-relation-assignment"
+      ]
+    },
+    {
+      "id": "invariant-extraction",
+      "title": "חילוץ אינווריאנט I(Ω)",
+      "category": "Johnson Mapping / Verification",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "definition": "שלב המנסה לזהות מה נשאר תקף לאחר הפעלת פעולות הצמצום וההקרנה. המסמך מציע לשאול לא רק מהו הנתון, אלא מה נשאר נכון תחת דרגות צמצום שונות.",
+      "scope_note": "אינווריאנט מחייב ניסוח כתנאי שניתן לבדוק, יחד עם מקרי הצלחה, כשל ונגד-דוגמה. מה שנשאר אחרי צמצום אינו בהכרח אמת ללא אימות מקור.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "projection-collapse",
+        "resonance-score",
+        "fixed-point-convergence",
+        "point-provenance-and-epistemic-state"
+      ]
+    },
+    {
+      "id": "resonance-score",
+      "title": "מדד רזוננס מבני R",
+      "category": "Johnson Mapping / Verification",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "METRIC_NOT_DEFINED",
+      "definition": "מדד מוצע להתאמת מבנה המערכת למרכז ולאינווריאנט שחולץ, המסומן במסמך כ-R=f(C,I).",
+      "scope_note": "המסמך מציע ש-R=1 יסמן יציבות ו-R<1 יצביע על רכיבים עודפים, אך אינו מגדיר נרמול או פונקציה. אין להשתמש בערכים אלה כמדידה עד שתוגדר ותיבדק פונקציה.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "fixed-point-center",
+        "invariant-extraction",
+        "fixed-point-convergence"
+      ]
+    },
+    {
+      "id": "fixed-point-convergence",
+      "title": "התכנסות לנקודת קיבוע",
+      "category": "Johnson Mapping / Recursive Reduction",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CONVERGENCE_CRITERION_REQUIRED",
+      "definition": "הפעלת צמצום רקורסיבי על תוצאת הצמצום, S(S(...S(Ω))), עד שמתקבל מצב שאינו משתנה תחת האופרטור, S(C)=C.",
+      "scope_note": "יש להוכיח או לבדוק תנאי עצירה, יציבות, תלות בסדר הפעולות ומקרי אי-התכנסות או מחזוריות. נקודת קיבוע מתמטית אינה מוכיחה כשלעצמה אמת סמנטית.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "fixed-point-center",
+        "projection-collapse",
+        "invariant-extraction",
+        "resonance-score"
+      ]
+    },
+    {
+      "id": "five-layer-reduction",
+      "title": "חמש שכבות צמצום",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "LAYER_TAXONOMY_PROPOSAL",
+      "definition": "חלוקה מוצעת של הצמצום לחמש שכבות: סמנטית (צמצום מושגים תוך שמירת משמעות), טופולוגית (איחוד צמתים בעלי תפקיד מבני זהה), אופרטורית (זיהוי פעולות שקולות), גאומטרית (הקרנה לממד נמוך יותר תוך שימור יחסים), ואקסיומטית (חילוץ עקרונות שאינם משתנים).",
+      "scope_note": "כל שכבה זקוקה לקריטריוני שקילות ולבדיקות משלה; אין להניח שצמצום מוצלח בשכבה אחת תקף אוטומטית בשכבות האחרות.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "projection-collapse",
+        "invariant-extraction",
+        "fixed-point-convergence",
+        "johnson-mapping-processor"
+      ]
+    },
+    {
+      "id": "intelligible-space",
+      "title": "מרחב המושכלים",
+      "category": "Epistemic Observation / Interpretive Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "מרחב הקלט העיוני במודל המחקרי הכולל מחשבות, חשבונות ומספרים מושכלים. הם מוצגים כאובייקטים שעליהם פועלת פעולת ההשכלה, ולא כהשכלה עצמה.",
+      "scope_note": "המסמך מייחס את המבנה לקריאה של אמרי שפר ומורה נבוכים א, סח–סט. נדרשת בדיקה מול הטקסטים הראשוניים כדי לאשר את הניסוח ואת חלוקת המונחים.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "observation-combination-patterns",
+        "act-of-intellection",
+        "intellect-intelligent-intelligible",
+        "four-causes-analysis"
+      ]
+    },
+    {
+      "id": "observation-combination-patterns",
+      "title": "קטגוריות התבוננות ודפוסי צירוף",
+      "category": "Epistemic Observation / Pattern Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PARTIAL_LIST_IN_SOURCE_FULL_ENUMERATION_MISSING",
+      "definition": "שלב ביניים המוצע במסמך בין מרחב המושכלים לבין פעולת ההשכלה, הכולל שבע קטגוריות או מדרגות של צירוף אותיות; הדוגמאות המופיעות הן דמיון מלא, שונות מלאה ושתי אותיות שוות.",
+      "scope_note": "המקור שסופק כולל מצייני מקום (...) עבור חלק מן הקטגוריות. לכן אין להשלים את הרשימה החסרה בהשערה; דרוש מקור מלא או תמלול מדויק.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "intelligible-space",
+        "act-of-intellection",
+        "fixed-point-convergence"
+      ]
+    },
+    {
+      "id": "act-of-intellection",
+      "title": "פעולת ההשכלה: מכוח לפועל",
+      "category": "Epistemic Observation / Process Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROCESS_MODEL_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "מעבר תהליכי מן השכל בכוח אל השכל בפועל, המתואר במסמך כפעולת ההשכלה שבאמצעותה מתארגן היחס בין חומרי העיון לבין ידיעה בפועל.",
+      "scope_note": "זהו שחזור פרשני המוצע בקובץ, לא מימוש אלגוריתמי ולא ציטוט מאומת. יש להפריד בין תיאור היסטורי של המקורות לבין ההקבלה הארכיטקטונית המודרנית.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "intelligible-space",
+        "observation-combination-patterns",
+        "intellect-intelligent-intelligible",
+        "four-causes-analysis"
+      ]
+    },
+    {
+      "id": "intellect-intelligent-intelligible",
+      "title": "זהות השכל, המשכיל והמושכל",
+      "category": "Epistemic Observation / Identity Relation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "הצגה של השכל, המשכיל והמושכל כשלושה היבטים המתאחדים בפעולת ההשכלה שהושלמה, ולצדה ניסוח מקביל של היודע, הידוע והדעה/הנודע.",
+      "scope_note": "יש לשמר את ההבחנה בין ניסוחי המקורות לבין הפרפרזה. המונחים דעה ונודע מופיעים כחלופות במסמך ויש לאמת את הנוסח המדויק.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "act-of-intellection",
+        "intelligible-space",
+        "four-causes-analysis"
+      ]
+    },
+    {
+      "id": "four-causes-analysis",
+      "title": "ניתוח מושכל בארבע הסיבות",
+      "category": "Epistemic Observation / Causal Analysis",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "מסגרת ניתוח מוצעת של מושכל שהושג באמצעות ארבעה היבטים: חומר, צורה, פועל ותכלית. במסמך היא מוצגת כניתוח של המושכל לאחר פעולת ההשכלה.",
+      "scope_note": "הקישור לפרק סט במורה נבוכים הוא טענת פרשנות במסמך שסופק, ויש לאמתו מול הטקסט המקורי. אין לערבב את המודל אוטומטית עם מסגרות אחרות.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "intelligible-space",
+        "act-of-intellection",
+        "intellect-intelligent-intelligible"
+      ]
+    },
+    {
+      "id": "cognitive-execution-graph",
+      "title": "גרף ביצוע קוגניטיבי (CEG)",
+      "category": "Cognitive Architecture / Graph Runtime",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "SCHEMA_SPECIFIED_IMPLEMENTATION_VALIDATION_PENDING",
+      "definition": "גרף מכוון מרובה-קשתות שמייצג פעולות, תלויות, זרימת זיכרון וזרימת בקרה; צומת יכול לשאת מזהה, פעולה, קלטים, פלטים, מצב ו-backend.",
+      "scope_note": "הסכמה מופיעה במפרט הארכיטקטורה. יש להבחין בין סכמת גרף, סימולציה מקומית, הרצה מאומתת ומימוש חומרה.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH",
+        "SRC-UPLOAD-MULTILAYER-ARCH"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "prospectron-expansion",
+        "respectron-filtering",
+        "cancellation-collapse"
+      ]
+    },
+    {
+      "id": "prospectron-expansion",
+      "title": "Prospectron — הרחבת מצבים",
+      "category": "Cognitive Architecture / Field Operators",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "OPERATOR_CONCEPT_SIMULATION_NOT_PHYSICAL_VALIDATION",
+      "definition": "אופרטור Π̂ המייצר ענפים או מצבי מועמד מתוך צמתים קיימים בגרף הביצוע, ומרחיב את מרחב האפשרויות לפני סינון.",
+      "scope_note": "בדוגמאות הקוד בקבצים נעשה שימוש באקראיות. זהו אב-טיפוס סימולטיבי ולא הוכחה להתנהגות של שדה פיזיקלי או מעבד קוונטי.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "cognitive-execution-graph",
+        "respectron-filtering",
+        "cancellation-collapse",
+        "semantic-superposition"
+      ]
+    },
+    {
+      "id": "respectron-filtering",
+      "title": "Respectron — סינון לפי אילוצים",
+      "category": "Cognitive Architecture / Field Operators",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "OPERATOR_CONCEPT_SIMULATION_NOT_PHYSICAL_VALIDATION",
+      "definition": "אופרטור 𝓡̂/Ρ̂ שמסנן מצבים מועמדים לפי אילוצים כגון עקביות אונטולוגית, קוהרנטיות ותנאי ממשל מוגדרים.",
+      "scope_note": "הספים בדוגמאות הם פרמטרים לדוגמה ואינם מדדים מאומתים. יש להגדיר אילוצים, מדדי קוהרנטיות ותוצאות צפויות לפני הערכה.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "prospectron-expansion",
+        "cancellation-collapse",
+        "invariant-extraction",
+        "cognitive-execution-graph"
+      ]
+    },
+    {
+      "id": "cancellation-collapse",
+      "title": "Cancellation — צמצום ובחירת מצב",
+      "category": "Cognitive Architecture / Field Operators",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "STOCHASTIC_SIMULATION_NOT_QUANTUM_COLLAPSE_EVIDENCE",
+      "definition": "אופרטור Ξ̂ שבוחר או מצמצם את קבוצת המצבים שעברה סינון למצב ביצוע יחיד, ומייצב את הייצוג לפי כלל הבחירה שהוגדר.",
+      "scope_note": "בקוד שסופק הבחירה סטוכסטית ומשמשת סימולציה. אין להסיק ממנה קריסה קוונטית פיזיקלית ללא מודל, ניסוי ומדידה מתאימים.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "prospectron-expansion",
+        "respectron-filtering",
+        "cognitive-execution-graph",
+        "projection-collapse"
+      ]
+    },
+    {
+      "id": "projection-network-crystal-space",
+      "title": "רשת ההקרנה ומרחב הגביש",
+      "category": "Quantum Photonic Architecture / Projection",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "CONCEPTUAL_MAPPING_OPTIONAL_HARDWARE_LAYER",
+      "definition": "רשת שלישית במפרט הפרויקט המקבלת ייצוגים מן הרשת הקוונטית ומן הרשת הפוטונית ומקרינה אותם אל Crystal Space/מרחב גביש. היא מוגדרת כשכבת מיפוי בין גרפים ומרחב ייצוג.",
+      "scope_note": "הקובץ מתאר ארכיטקטורה ומיפוי מוצע; אין בו ראיה לכך שהממשק הפיזי נבנה או נבדק. יש להגדיר את מרחב הגביש ואת מיפוי הצמתים לאופנים פיזיים.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "cognitive-execution-graph",
+        "johnson-mapping-processor",
+        "abstract-point-vector"
+      ]
+    },
+    {
+      "id": "multi-layer-cognitive-pipeline",
+      "title": "צינור עיבוד קוגניטיבי רב־שכבתי",
+      "category": "Cognitive Architecture / Pipeline",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "ARCHITECTURE_PROPOSAL",
+      "definition": "רצף שכבות הכולל זיהוי אות, דחיסה סמנטית, מרחב כתובות סימבולי, אונטולוגיה, ניתוב הפניות, גילוי דפוסים סמויים, הכרעה רקורסיבית, מסנן הזיות, אימות וממשל בזמן ריצה.",
+      "scope_note": "הסדר הוא ארכיטקטורת פרויקט. אין לטעון שכל שכבה ממומשת או שכל רכיבי המערכת פועלים אוטומטית בלי בדיקות וראיות הרצה.",
+      "sources": [
+        "SRC-UPLOAD-MULTILAYER-ARCH",
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "cognitive-execution-graph",
+        "point-provenance-and-epistemic-state",
+        "respectron-filtering",
+        "johnson-mapping-processor"
+      ]
     }
   ],
   "sources": [
@@ -864,6 +1205,38 @@
       "type": "PROJECT_ARCHITECTURE_NOTE",
       "status": "PROJECT_ARCHITECTURE_BASELINE_NOT_PROOF_OF_DEPLOYMENT",
       "note": "מפרט הפרויקט הזמין ב-Recall: R0–R8, 175 קולטנים, REL, Bat Ayin, Or Av/Or Sag, Bat Kol, שמירת UNKNOWN ודרישת provenance. אינו מספק רשימה קנונית מלאה של כל 175 הקולטנים."
+    },
+    {
+      "id": "SRC-UPLOAD-OBSERVATION-ENGINE",
+      "title": "הבחנת מנוע התבוננות — נקודת קיבוע וצמצום רקורסיבי",
+      "uri": "project-upload://הבחנת מנוע התבוננות.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "SOURCE_TEXT_AVAILABLE_PROJECT_CONCEPT",
+      "note": "המסמך מגדיר Ω={Fields, Operators, Relations, Metrics, Indices}, מרכז C, וקטורים P_i, הקרנה, אינווריאנט, רזוננס וצמצום עד Fixed Point. מקור פרויקט, לא הוכחה מדעית עצמאית."
+    },
+    {
+      "id": "SRC-UPLOAD-ABULAFIA-ARCH",
+      "title": "הבחנת מנוע התבוננות — מודל ההשכלה",
+      "uri": "project-upload://הבחנת מנוע התבוננות.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "note": "מציע מודל מחקרי מתוך אמרי שפר ומורה נבוכים א, סח–סט: מושכלים, צירופי אותיות, מעבר מכוח לפועל, זהות שכל/משכיל/מושכל וארבע סיבות. הנוסח בקובץ הוא סינתזה פרשנית ולא תחליף לאימות מול המהדורות הראשוניות."
+    },
+    {
+      "id": "SRC-UPLOAD-QUANTUM-ARCH",
+      "title": "Quantum Processor Architecture — CEG and photonic runtime",
+      "uri": "project-upload://Quantum Processor Architecture.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "ARCHITECTURE_SPECIFICATION_NOT_HARDWARE_VALIDATION",
+      "note": "מפרט פרויקט של CEG/CVM, ENCODE/COMPRESS/ADDRESS/ROUTE/INFER/VERIFY/GOVERN, רשת קוונטית/פוטונית, ומיפוי LiNbO3 אופציונלי. קוד סימולציה אקראי אינו הוכחת ביצועי חומרה."
+    },
+    {
+      "id": "SRC-UPLOAD-MULTILAYER-ARCH",
+      "title": "Multi-layer Cognitive Architecture",
+      "uri": "project-upload://Multi-layer Cognitive Architecture.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "ARCHITECTURE_PROPOSAL",
+      "note": "מגדיר שכבות Signal Detection, Semantic Compression, Symbolic Address Space, Ontology, Cross-Reference Routing, Pattern Discovery, Arbitration, Hallucination Firewall, Verification ו-Governance."
     }
   ]
 }
