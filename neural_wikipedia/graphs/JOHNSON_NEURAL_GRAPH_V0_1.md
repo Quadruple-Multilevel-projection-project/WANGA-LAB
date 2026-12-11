@@ -170,3 +170,8 @@ These are registered as research targets only. No edge is drawn between them or 
 - `logic_wiki/data/articles.json` — existing article registry; used previously to cross-check the stable article IDs.
 
 **No missing relation has been filled by analogy.** Dashed edges remain associations or research proposals, not semantic facts.
+
+
+## Activity extraction log
+
+- [Semantic 180 — 12h / 6h extraction window (2026-12-12)](../research/SEMANTIC180_EXTRACTION_WINDOW_2026-12-12_12H_6H.md) — chronological extraction record for the recent D000/Midpoint/D001, Johnson Abstract Points, Rashash, and external-architecture material. This link indexes the extraction record; it does not add or reclassify graph relations.
