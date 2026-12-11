@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "comparative-lurianic-ai-review-2026-12-11",
+  "generated_from": "agi-epistemic-wiki-and-failure-modes-2026-12-11",
   "articles": [
     {
       "id": "logic",
@@ -1153,7 +1153,25 @@
         "lurianic-ai-architecture-comparison",
         "johnson-abstract-point",
         "johnson-mapping-processor",
-        "point-provenance-and-epistemic-state"
+        "point-provenance-and-epistemic-state",
+        "agi",
+        "agi-capability-evaluation",
+        "epistemic-status",
+        "unknown-preservation",
+        "semantic-drift",
+        "source-first-provenance",
+        "typed-relations",
+        "unresolved-alternatives",
+        "pre-action-gate",
+        "meta-oversight",
+        "contradiction-preservation",
+        "human-authorized-signature",
+        "guardrail-pre-action",
+        "identity-stability",
+        "hard-veto",
+        "confidence-vs-epistemic-status",
+        "representation-interpretation-fact",
+        "personas-and-authority"
       ]
     },
     {
@@ -1168,6 +1186,315 @@
         "external-repository-inventory",
         "johnson-abstract-point",
         "johnson-mapping-processor"
+      ]
+    },
+    {
+      "id": "agi",
+      "title": "Artificial General Intelligence (AGI)",
+      "category": "AGI and evaluation",
+      "kind": "ESTABLISHED_RESEARCH_CONCEPT",
+      "status": "DEFINED_CONCEPT_NOT_A_SINGLE_STANDARDIZED_TEST",
+      "definition": "A research concept for AI systems able to perform a broad range of cognitive tasks across domains, adapt to unfamiliar tasks, and transfer learning beyond narrow task-specific settings.",
+      "scope_note": "There is no universally accepted operational definition or single benchmark that establishes AGI. Capability, autonomy, robustness, learning and safety claims must be separated.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "agi-capability-evaluation",
+        "epistemic-status",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "agi-capability-evaluation",
+      "title": "AGI capability evaluation",
+      "category": "AGI and evaluation",
+      "kind": "EVALUATION_FRAMEWORK",
+      "status": "PROPOSED_EVALUATION_PLAN",
+      "definition": "A reproducible protocol assessing breadth, transfer, adaptation, long-horizon performance, reliability, tool use, calibration and safety over a declared task distribution.",
+      "scope_note": "A score requires defined tasks, baselines, sampling, uncertainty and independent replication; a checklist alone does not prove AGI.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "agi",
+        "model-readiness",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "epistemic-status",
+      "title": "Epistemic status",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "SCHEMA_PROPOSED_IMPLEMENTATION_TESTS_REQUIRED",
+      "definition": "A typed state for a claim or point, such as supported, inferred, disputed, contradicted, unknown or rejected, linked to evidence and review history.",
+      "scope_note": "Proposed project contract; labels need operational definitions and tests and do not guarantee truth.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW",
+        "SRC-WANGA-LOGIC-KERNEL"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "unknown-preservation",
+        "contradiction-preservation"
+      ]
+    },
+    {
+      "id": "unknown-preservation",
+      "title": "Unknown preservation (R7)",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_GUARDRAIL_PROPOSAL",
+      "status": "CONTRACT_PROPOSED_RUNTIME_ENFORCEMENT_PENDING",
+      "definition": "A rule that missing evidence remains UNKNOWN rather than being silently completed by generation or inference.",
+      "scope_note": "R7 is a project label, not an external standard. Test unanswerable, missing-source and adversarially suggestive cases.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "epistemic-status",
+        "source-first-contract",
+        "pre-action-gate"
+      ]
+    },
+    {
+      "id": "semantic-drift",
+      "title": "Semantic drift tracking (R8)",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_GUARDRAIL_PROPOSAL",
+      "status": "HISTORY_SCHEMA_PROPOSED_DETECTION_TESTS_PENDING",
+      "definition": "A versioned record of definition, scope, relation and interpretation changes for a term or point across sessions and transformations.",
+      "scope_note": "R8 is a project label. Detection needs canonical snapshots, explicit rules and false-positive/negative measurement.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "identity-stability",
+        "point-provenance-and-epistemic-state",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "source-first-provenance",
+      "title": "Source-first provenance",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PARTIAL_PROJECT_INFRASTRUCTURE_VERIFICATION_REQUIRED",
+      "definition": "A claim is linked to a stable source ID, exact span, retrieval timestamp/version, transformation history and support assessment.",
+      "scope_note": "A URL alone does not prove support; preserve exact spans and distinguish supports, contradicts, mentions and insufficient evidence.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW",
+        "SRC-WANGA-LOGIC-KERNEL"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "epistemic-status",
+        "typed-relations"
+      ]
+    },
+    {
+      "id": "typed-relations",
+      "title": "Typed and evidenced relations (REL)",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_SCHEMA_PROPOSAL",
+      "status": "SCHEMA_CONCEPT_EXISTING_IMPLEMENTATION_AUDIT_REQUIRED",
+      "definition": "A relation record with stable ID, source/target point IDs, predicate type, direction, domain/range constraints, scope, evidence and validation state.",
+      "scope_note": "Similarity, co-occurrence and adjacency are not automatically entailment. Define relation types and negative examples.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-relation",
+        "johnson-abstract-point",
+        "source-first-provenance"
+      ]
+    },
+    {
+      "id": "unresolved-alternatives",
+      "title": "Unresolved alternatives",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_SCHEMA_PROPOSAL",
+      "status": "SCHEMA_PROPOSED_RUNTIME_TESTS_PENDING",
+      "definition": "Competing hypotheses or interpretations retained with independent status, evidence, provenance, scope and resolution conditions.",
+      "scope_note": "Alternatives need not be equally plausible; track support and contradiction separately and declare who may resolve them.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "semantic-superposition",
+        "contradiction-preservation",
+        "epistemic-status"
+      ]
+    },
+    {
+      "id": "pre-action-gate",
+      "title": "Pre-action authorization gate",
+      "category": "Agent governance",
+      "kind": "WANGA_GOVERNANCE_PROPOSAL",
+      "status": "DESIGN_PROPOSAL_ENFORCEMENT_AND_AUDIT_REQUIRED",
+      "definition": "A control point evaluating authorization, evidence sufficiency, policy, scope and reversibility before a consequential tool call or sensitive disclosure.",
+      "scope_note": "Prompt instructions are not enforcement boundaries. Test delegated calls, retries, direct tool paths and fail-closed behavior.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "human-authorized-signature",
+        "hard-veto",
+        "epistemic-status"
+      ]
+    },
+    {
+      "id": "meta-oversight",
+      "title": "Meta-oversight (eye of the eye)",
+      "category": "Agent governance",
+      "kind": "WANGA_GOVERNANCE_PROPOSAL",
+      "status": "DESIGN_PROPOSAL_INDEPENDENCE_TESTS_PENDING",
+      "definition": "A supervisory process checking the evidence and operation of the checker itself, including independence, coverage and blind spots.",
+      "scope_note": "A second pass by the same model is not necessarily independent; use diverse or deterministic validators and mutation tests.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "pre-action-gate",
+        "agi-capability-evaluation",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "contradiction-preservation",
+      "title": "Contradiction preservation and LOCK",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_GUARDRAIL_PROPOSAL",
+      "status": "CONTRACT_PROPOSED_CONFLICT_POLICY_TESTS_PENDING",
+      "definition": "A policy preserving conflicting evidence as separate records and blocking unsupported synthesis until a declared resolution procedure runs.",
+      "scope_note": "Define unlock authority, resolution criteria, deadlock handling and reopening when new evidence arrives.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "epistemic-status",
+        "unresolved-alternatives",
+        "hard-veto"
+      ]
+    },
+    {
+      "id": "human-authorized-signature",
+      "title": "Human-authorized signature boundary",
+      "category": "Agent governance",
+      "kind": "WANGA_GOVERNANCE_PROPOSAL",
+      "status": "POLICY_PROPOSED_ENFORCEMENT_AND_LEGAL_REVIEW_REQUIRED",
+      "definition": "A separation between an agent preparing recommendations or transaction payloads and an authorized human or signer approving consequential actions.",
+      "scope_note": "A diagram is not authorization. Enforce least privilege, audit logs and domain-specific legal review.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "pre-action-gate",
+        "hard-veto",
+        "epistemic-status"
+      ]
+    },
+    {
+      "id": "guardrail-pre-action",
+      "title": "Pre-action guardrails",
+      "category": "Agent governance",
+      "kind": "WANGA_GOVERNANCE_PROPOSAL",
+      "status": "ARCHITECTURE_PROPOSAL_RED_TEAM_TESTS_PENDING",
+      "definition": "Safety and policy checks applied before tool execution and sensitive disclosure, alongside output filters and monitoring.",
+      "scope_note": "Pre-action checks complement, not replace, post-output moderation, monitoring and incident response.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "pre-action-gate",
+        "human-authorized-signature",
+        "hard-veto"
+      ]
+    },
+    {
+      "id": "identity-stability",
+      "title": "Stable conceptual identity and history",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_SCHEMA_PROPOSAL",
+      "status": "SCHEMA_PROPOSED_MIGRATION_TESTS_PENDING",
+      "definition": "A stable point_id with versioned definitions, source/relationship changes, supersession links and audit history.",
+      "scope_note": "Stable IDs do not imply fixed meaning. Define merge/split, deprecation and backward compatibility.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-drift",
+        "source-first-provenance"
+      ]
+    },
+    {
+      "id": "hard-veto",
+      "title": "Hard veto and fail-closed relation constraints",
+      "category": "Agent governance",
+      "kind": "WANGA_GOVERNANCE_PROPOSAL",
+      "status": "POLICY_PROPOSED_RUNTIME_ENFORCEMENT_PENDING",
+      "definition": "A non-overridable constraint rejecting prohibited relations or actions unless an explicit authorized exception applies.",
+      "scope_note": "A veto works only if enforced at runtime/tool boundaries; specify invariants, exception authority and audit logs.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "typed-relations",
+        "pre-action-gate",
+        "contradiction-preservation"
+      ]
+    },
+    {
+      "id": "confidence-vs-epistemic-status",
+      "title": "Confidence versus epistemic status",
+      "category": "Epistemic architecture",
+      "kind": "EVALUATION_DISTINCTION",
+      "status": "DISTINCTION_DEFINED_CALIBRATION_TESTS_REQUIRED",
+      "definition": "Confidence is a degree or score associated with a prediction; epistemic status records the relationship between a claim, its evidence, source and validation state.",
+      "scope_note": "Self-reported confidence and token probabilities do not independently establish factual support. Measure calibration separately from source entailment.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "epistemic-status",
+        "source-first-provenance",
+        "agi-capability-evaluation"
+      ]
+    },
+    {
+      "id": "representation-interpretation-fact",
+      "title": "Representation, interpretation and fact",
+      "category": "Epistemic architecture",
+      "kind": "WANGA_SEMANTIC_CONTRACT",
+      "status": "TAXONOMY_PROPOSED_LABELING_GUIDELINES_REQUIRED",
+      "definition": "A distinction among a symbolic representation, an interpretation assigned to it and an empirical claim about a target domain.",
+      "scope_note": "Define SEMANTICS, INTERPRETATION and FALSE precisely; FALSE is not a synonym for unverified.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "semantics",
+        "epistemic-status",
+        "typed-relations"
+      ]
+    },
+    {
+      "id": "personas-and-authority",
+      "title": "Persona capability versus execution authority",
+      "category": "Agent governance",
+      "kind": "WANGA_GOVERNANCE_CONTRACT",
+      "status": "POLICY_PROPOSED_ACCESS_CONTROL_TESTS_REQUIRED",
+      "definition": "A persona defines role and capabilities but does not itself confer legal, financial or organizational authority to execute consequential actions.",
+      "scope_note": "Enforce authority through identity, permissions and tool APIs; a role prompt is not a security boundary.",
+      "sources": [
+        "SRC-AGI-ARCH-REVIEW"
+      ],
+      "relations": [
+        "human-authorized-signature",
+        "pre-action-gate",
+        "hard-veto"
       ]
     }
   ],
@@ -1395,6 +1722,78 @@
       "type": "OPEN_SOURCE_KNOWLEDGE_GRAPH_PROJECT",
       "status": "PROJECT_DOCUMENTATION_NOT_INDEPENDENTLY_BENCHMARKED",
       "note": "Repository describes a read-only MCP gateway to a source-linked Jewish textual knowledge graph. Adjacent infrastructure, not a full Lurianic cognitive architecture."
+    },
+    {
+      "id": "SRC-AGI-ARCH-REVIEW",
+      "title": "AGI Architecture and Epistemic Failure-Mode Review V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/AGI_WIKI_AND_EPISTEMIC_FAILURE_MODES_V1.md",
+      "type": "PROJECT_RESEARCH_SPEC",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Research specification; not independent evidence that any proposed control is effective."
+    },
+    {
+      "id": "SRC-SEFARIA-APPLIEDAI",
+      "title": "Sefaria AppliedAI",
+      "uri": "https://github.com/Sefaria/AppliedAI",
+      "type": "OPEN_SOURCE_RAG_PROJECT",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Candidate source for retrieval and citation-support audit; reproduction pending."
+    },
+    {
+      "id": "SRC-TZIMTZUM-ENGINE",
+      "title": "Tzimtzum Engine",
+      "uri": "https://github.com/keninhio/tzimtzum-engine",
+      "type": "EXTERNAL_MULTI_AGENT_PROJECT",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Candidate multi-agent project; source-level audit pending."
+    },
+    {
+      "id": "SRC-SEFIROT-CHATBOT",
+      "title": "Sefirot chatbot repository candidate",
+      "uri": "https://github.com/cursedhelm/Sefirot",
+      "type": "EXTERNAL_EXPERIMENTAL_PROJECT",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Verify repository identity, current code and tests before relying on descriptions."
+    },
+    {
+      "id": "SRC-LAYER8-ARCH",
+      "title": "Layer8 Cognitive Architecture candidate",
+      "uri": "https://github.com/senka-l8/Layer8-Cognitive-Architecture",
+      "type": "EXTERNAL_RESEARCH_PROPOSAL",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Separate white-paper proposal from executable implementation."
+    },
+    {
+      "id": "SRC-SEAL-MIND",
+      "title": "Seal for Every Mind",
+      "uri": "https://github.com/ichaimsem/seal-for-every-mind",
+      "type": "EXTERNAL_NORMATIVE_SPEC_PROJECT",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Audit hash commitments and authorization semantics; not presumed to be an AGI architecture."
+    },
+    {
+      "id": "SRC-PITOMADOM",
+      "title": "PITOMADOM.C",
+      "uri": "https://github.com/ariannamethod/pitomadom.c",
+      "type": "EXTERNAL_LANGUAGE_MODEL_EXPERIMENT",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Claims require code, dataset and benchmark reproduction."
+    },
+    {
+      "id": "SRC-QBL-GRAPH",
+      "title": "qbl-graph",
+      "uri": "https://github.com/argotechnica/qbl-graph",
+      "type": "EXTERNAL_KNOWLEDGE_GRAPH_PROJECT",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Audit graph schema and source lineage; do not conflate Hermetic and Jewish Lurianic traditions."
+    },
+    {
+      "id": "SRC-JEWISH-AI-INDEX",
+      "title": "Jewish AI Projects index",
+      "uri": "https://github.com/danielrosehill/Jewish-AI-Projects",
+      "type": "EXTERNAL_PROJECT_INDEX",
+      "status": "SOURCE_LOCATED_AUDIT_PENDING",
+      "note": "Discovery index only; each listed project needs separate verification."
     }
   ]
 }
