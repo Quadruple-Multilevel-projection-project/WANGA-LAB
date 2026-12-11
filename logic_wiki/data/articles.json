@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "seed",
+  "generated_from": "semantic180-extraction-v1",
   "articles": [
     {
       "id": "logic",
@@ -544,6 +544,146 @@
         "source-first-contract",
         "logic-wiki"
       ]
+    },
+    {
+      "id": "semantic180-abstract-point",
+      "title": "Semantic 180 abstract epistemic point",
+      "category": "Semantic 180 architecture",
+      "kind": "PROJECT_REPRESENTATION_CONVENTION",
+      "status": "SCHEMA_CANDIDATE_NOT_SOURCE_ONTOLOGY",
+      "definition": "A typed project record linking an exact source span, semantic unit, scope, representation address, dimensions, relations, provenance and epistemic/operational states.",
+      "scope_note": "This is a Semantic 180 engineering representation. It is not identical to a physical point, Kabbalistic point, geometric point or neural unit. Numeric length, width and time remain UNKNOWN until measured or source-defined.",
+      "sources": [
+        "SRC-SEM180-EPISTEMIC-PPTX",
+        "SRC-MAGMA-X-VERTICAL-SLICE-0.1",
+        "SRC-SEM180-ANTIDRIFT-XLSX"
+      ],
+      "relations": [
+        "semantic180-epistemic-graph",
+        "evidence-provenance",
+        "source-first-contract"
+      ]
+    },
+    {
+      "id": "semantic180-epistemic-graph",
+      "title": "Semantic 180 epistemic graph",
+      "category": "Semantic 180 architecture",
+      "kind": "PROJECT_ARCHITECTURE",
+      "status": "PROPOSED_ARCHITECTURE_PARTIALLY_PROTOTYPED",
+      "definition": "A graph in which each node and relation can carry source, boundary, authority, knowledge status, dependencies and verification conditions.",
+      "scope_note": "A graph edge is not automatically entailment or an ontological relation. The slide deck proposes graph and epistemic layers; the exact computation remains under research.",
+      "sources": [
+        "SRC-SEM180-EPISTEMIC-PPTX",
+        "SRC-SEM180-ANTIDRIFT-XLSX"
+      ],
+      "relations": [
+        "semantic180-abstract-point",
+        "semantic180-retina-r0-r8",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "semantic180-retina-r0-r8",
+      "title": "One Eye R0–R8 pipeline",
+      "category": "Semantic 180 architecture",
+      "kind": "SOFTWARE_ARCHITECTURE",
+      "status": "BOUNDED_RUNTIME_TESTED",
+      "definition": "A nine-stage pipeline for input registration, segmentation, receptor addressing, typed distinctions, scope/boundary, relation assignment, field views, conflict/unknown handling and drift review.",
+      "scope_note": "The Magma X vertical slice defines one eye with internal filters. The slide deck separately depicts two eyes; the version boundary is unresolved.",
+      "sources": [
+        "SRC-MAGMA-X-VERTICAL-SLICE-0.1",
+        "SRC-SEM180-EPISTEMIC-PPTX"
+      ],
+      "relations": [
+        "bat-ayin-lens",
+        "bat-kol-gate",
+        "semantic180-abstract-point"
+      ]
+    },
+    {
+      "id": "bat-ayin-lens",
+      "title": "Bat Ayin lens handoff",
+      "category": "Semantic 180 architecture",
+      "kind": "PROJECT_ARCHITECTURE",
+      "status": "INTERFACE_PRESENT_SEMANTICS_PARTIAL",
+      "definition": "The lens stage focuses the organized field and preserves Or Av and Or Sag as distinct downstream outputs.",
+      "scope_note": "Detailed semantic definitions of Or Av and Or Sag are not complete in the inspected canonical artifacts. Do not merge the channels.",
+      "sources": [
+        "SRC-MAGMA-X-VERTICAL-SLICE-0.1",
+        "SRC-RECALL-MAGMA-ARCH"
+      ],
+      "relations": [
+        "semantic180-retina-r0-r8",
+        "bat-kol-gate"
+      ]
+    },
+    {
+      "id": "bat-kol-gate",
+      "title": "Bat Kol continuation gate",
+      "category": "Semantic 180 architecture",
+      "kind": "SOFTWARE_CONTROL_CONTRACT",
+      "status": "RUNTIME_TESTED_BOUNDED",
+      "definition": "A single continuation decision point that returns PASS, ABSTAIN, LOCK or FAIL before model/tool execution.",
+      "scope_note": "Operational state is distinct from epistemic classification SEMANTICS/INTERPRETATION/FALSE. Passing software tests does not establish truth or general intelligence.",
+      "sources": [
+        "SRC-MAGMA-X-VERTICAL-SLICE-0.1",
+        "SRC-RECALL-MAGMA-THIRD-MIND"
+      ],
+      "relations": [
+        "semantic180-retina-r0-r8",
+        "bat-ayin-lens"
+      ]
+    },
+    {
+      "id": "epistemic-3x3-matrix",
+      "title": "Epistemic 3×3 matrix",
+      "category": "Semantic 180 architecture",
+      "kind": "PROJECT_INTERPRETATION",
+      "status": "PROPOSED_READING_REQUIRES_COMPUTATIONAL_DEFINITION",
+      "definition": "A proposed matrix crossing three layers (basic, essential, relational) with three knowledge statuses (grounded, interpretation, candidate/unverified).",
+      "scope_note": "The presentation explicitly describes this as a proposed reading and says the exact computational definition remains to be researched. A tenth aggregate node is a project extension, not a source identity.",
+      "sources": [
+        "SRC-SEM180-EPISTEMIC-PPTX"
+      ],
+      "relations": [
+        "semantic180-abstract-point",
+        "semantic180-epistemic-graph"
+      ]
+    },
+    {
+      "id": "semantic180-eye-version-boundary",
+      "title": "One-eye versus two-eye architecture boundary",
+      "category": "Architecture decisions",
+      "kind": "SOURCE_CONFLICT_RECORD",
+      "status": "OPEN_ARCHITECTURE_DECISION",
+      "definition": "The slide deck describes two eyes (formal logic and reality anchors) joined at Bat Ayin, while Magma X Vertical Slice 0.1 specifies one eye with internal domain filters R0–R8.",
+      "scope_note": "Do not silently reconcile. Requires a versioned architecture decision grounded in the canonical source and intended runtime design.",
+      "sources": [
+        "SRC-SEM180-EPISTEMIC-PPTX",
+        "SRC-MAGMA-X-VERTICAL-SLICE-0.1"
+      ],
+      "relations": [
+        "semantic180-retina-r0-r8",
+        "bat-ayin-lens"
+      ]
+    },
+    {
+      "id": "semantic180-agi-evaluation-boundary",
+      "title": "Semantic 180 AGI evaluation boundary",
+      "category": "Evaluation and governance",
+      "kind": "PROJECT_EVALUATION_POLICY",
+      "status": "EVALUATION_PLAN_NOT_AGI_ASSESSMENT",
+      "definition": "A project evaluation matrix separating language formation, source fidelity, cross-domain transfer, uncertainty, planning, learning, drift resistance, multimodality and governance.",
+      "scope_note": "The current WANGA readiness gate explicitly forbids implying AGI, universal correctness or independently verified source truth. No current evidence establishes general intelligence or superiority.",
+      "sources": [
+        "SRC-SEM180-EPISTEMIC-PPTX",
+        "SRC-MAGMA-X-VERTICAL-SLICE-0.1"
+      ],
+      "relations": [
+        "model-readiness",
+        "evidence-provenance",
+        "source-first-contract"
+      ]
     }
   ],
   "sources": [
@@ -682,6 +822,78 @@
       "type": "PROJECT_IMPLEMENTATION",
       "status": "IMPLEMENTED_PROTOTYPE_NOT_SEMANTICALLY_VERIFIED",
       "note": "Bounded deterministic candidate ranker and local swarm coordinator; no P2P transport, external LLM or model release."
+    },
+    {
+      "id": "SRC-SEM180-ANTIDRIFT-XLSX",
+      "title": "Semantic Anti-Drift Compilation Master",
+      "uri": "project-artifact://Semantic_AntiDrift_Compilation_Master.xlsx",
+      "type": "PROJECT_COMPILATION",
+      "status": "EXTRACTED_NOT_PRIMARY_SOURCE",
+      "note": "6 worksheets inspected; exact file hash and coverage are recorded in semantic180_source_registry_v1.json."
+    },
+    {
+      "id": "SRC-SEM180-EPISTEMIC-PPTX",
+      "title": "The Epistemic Layer — Bat Ayin presentation",
+      "uri": "project-artifact://השכבה-האפיסטמית-בת-עין.pptx",
+      "type": "PROJECT_ARCHITECTURE_PRESENTATION",
+      "status": "PROJECT_PROPOSAL",
+      "note": "23 slides extracted; 3×3 is explicitly a proposed reading requiring computational definition."
+    },
+    {
+      "id": "SRC-ETZ-CHAIM-HIERARCHY-XLSX",
+      "title": "Etz Chaim Full Hierarchy",
+      "uri": "project-artifact://Etz_Chaim_Full_Hierarchy.xlsx",
+      "type": "SOURCE_HIERARCHY_INDEX",
+      "status": "INDEX_NOT_FULL_TEXT",
+      "note": "307 hierarchy rows and index sheets; not a semantic extraction of every chapter."
+    },
+    {
+      "id": "SRC-ETZ-CHAIM-FOL-PDF",
+      "title": "Etz Chaim and first-order logic extraction PDF",
+      "uri": "project-artifact://עץ החיים לוגיקה מסדר ראשון חלק א+ב.pdf",
+      "type": "AI_ASSISTED_EXTRACTION_CAPTURE",
+      "status": "WORKING_EXTRACTION_NOT_PRIMARY_EDITION",
+      "note": "79 pages; World of Nekudim and Maimonides Guide I:8 working extraction."
+    },
+    {
+      "id": "SRC-NEURAL-LOGIC-PDF-CAPTURE",
+      "title": "Neural Logic Google AI Mode capture",
+      "uri": "project-artifact://לוגיקה נוירונית - Google Search(1).PDF",
+      "type": "GOOGLE_AI_MODE_CAPTURE",
+      "status": "PARTIAL_REVIEW_NOT_PRIMARY_SOURCE",
+      "note": "177 pages; selected Gate XIII, shared-name, geder/roshem and Abulafia sections reviewed."
+    },
+    {
+      "id": "SRC-MAKOM-MN-PDF-CAPTURE",
+      "title": "Makom in Guide for the Perplexed extraction capture",
+      "uri": "project-artifact://בוא ניקח את המילה מקום אצל המורה נבוכים שזה סמנטיקה מסוג אחר ממה שיש במילות ההיגיון אבל אתה חייב את מילות ההיגיון בכדי להסבי.PDF",
+      "type": "AI_ASSISTED_CONVERSATION_CAPTURE",
+      "status": "WORKING_EXTRACTION_NOT_PRIMARY_EDITION",
+      "note": "34 pages; working extraction sequence on place and related terms."
+    },
+    {
+      "id": "SRC-MAGMA-X-VERTICAL-SLICE-0.1",
+      "title": "Magma X Vertical Slice 0.1",
+      "uri": "project-artifact://Magma_X_Vertical_Slice_0.1.zip",
+      "type": "SOFTWARE_PROTOTYPE",
+      "status": "TESTED_BOUNDED_SOFTWARE_NOT_SEMANTICALLY_VERIFIED",
+      "note": "5 runtime tests pass; 175-receptor catalog intentionally empty."
+    },
+    {
+      "id": "SRC-RECALL-MAGMA-ARCH",
+      "title": "Recall card: six responsibility planes",
+      "uri": "https://app.recall.it/item/686dc2c9-a650-4e0b-b18e-b433e5800d61",
+      "type": "RECALL_KNOWLEDGE_CARD",
+      "status": "READ_ONLY_PROJECT_NOTES",
+      "note": "Full card fetched in Recall; not a primary source."
+    },
+    {
+      "id": "SRC-RECALL-MAGMA-THIRD-MIND",
+      "title": "Recall card: Magma X operational mind",
+      "uri": "https://app.recall.it/item/d8c9000d-be66-4127-a7b6-4e47022c2048",
+      "type": "RECALL_KNOWLEDGE_CARD",
+      "status": "READ_ONLY_PROJECT_NOTES",
+      "note": "Full card fetched in Recall; not a primary source."
     }
   ]
 }
