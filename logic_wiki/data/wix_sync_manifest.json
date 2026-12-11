@@ -15,7 +15,7 @@
   "verification_method": "Connected Wix Headless patch published upload bce8ba31-77fe-4b2c-821c-480e5b017bd7. Read-back verified logic-wiki-research-status.html (12,315 bytes), logic-wiki.html (53,739 bytes; 28 entry cards), and logic-wiki-fractal-research.html (12,297 bytes). The other 26 site files were not re-read in this cycle; status is therefore partial, not a full-site audit.",
   "automation_boundary": "Connected Wix upload/read-back was used. GitHub Actions does not have Wix credentials; scheduled research must use the connected Wix integration and record a read-back result.",
   "model_readiness": "FIRST_MODEL_ALPHA_NOT_READY",
-  "note": "GitHub catalog snapshot: 28 articles, 17 source records and 11 source types; 111 editorial relation links. Last readiness report counted 28 provenance-linked logic units, 2 active composition contracts, 0 source-grounded counterexamples, 0 semantic benchmark cases, 0 benchmark suites and 0 independent reviews. First model remains NOT_READY_INTERNAL_CANDIDATE_ONLY. Source registration and catalog links do not prove semantic truth.",
+  "note": "GitHub catalog snapshot: 28 articles, 17 source records and 11 source types; 111 editorial relation links. Last readiness report counted 28 provenance-linked logic units, 2 active composition contracts, 0 source-grounded counterexamples, 0 semantic benchmark cases, 0 benchmark suites and 0 independent reviews. First model remains NOT_READY_INTERNAL_CANDIDATE_ONLY. Source registration and catalog links do not prove semantic truth. Pending publication added 2026-12-11: English comparison of Etz Chaim AI, Kabbalah System Theory, Alan Brill, Yochai Open KG and Johnson Abstract Points. GitHub catalog and page bundle updated; Wix live read-back has not been performed. Do not increment synced page counts until Wix publication and read-back are verified.",
   "extended_topic_page_count": 10,
   "main_page_card_count": 28,
   "extended_page_resources": [
@@ -125,5 +125,25 @@
     ],
     "homepage_entry_cards": 28,
     "all_site_files_reaudited": false
-  }
+  },
+  "catalog_article_count": 61,
+  "pending_publication": [
+    {
+      "id": "wiki-page-lurianic-ai-comparison",
+      "url": "/logic-wiki-lurianic-ai-comparison.html",
+      "title": "Comparative Review: Lurianic-Inspired AI and Johnson Abstract Points",
+      "language": "en",
+      "source_refs": [
+        "research/COMPARATIVE_LURIANIC_AI_ARCHITECTURES_V1.md",
+        "logic_wiki/data/articles.json",
+        "https://pypi.org/project/etzchaim/",
+        "https://doi.org/10.14569/IJARAI.2013.020202",
+        "https://kavvanah.blog/2025/11/01/the-world-is-informational-kabbalah-and-ai/",
+        "https://github.com/lightning-learning-studios/yochai-kg"
+      ],
+      "source_status": "CONTENT_READY_WIX_UPLOAD_NOT_PUBLISHED"
+    }
+  ],
+  "wix_publication_status": "PENDING_CONNECTED_WIX_ACTION",
+  "wix_publication_status_updated": "2026-12-11"
 }
