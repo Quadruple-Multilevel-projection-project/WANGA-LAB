@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "seed",
+  "generated_from": "curated-extension-2026-12-11",
   "articles": [
     {
       "id": "logic",
@@ -544,6 +544,172 @@
         "source-first-contract",
         "logic-wiki"
       ]
+    },
+    {
+      "id": "johnson-abstract-point",
+      "title": "נקודת ג'ונסון מופשטת",
+      "category": "Johnson Mapping / Abstract Point Ontology",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "USER_SUPPLIED_HYPOTHESIS_NOT_EMPIRICALLY_VERIFIED",
+      "definition": "יחידת ייצוג סמנטית מוצעת שמסמנת מופע, הבחנה או אפשרות בתוך מפת מקומות והקשרים. הנקודה נושאת מזהה יציב, הגדרה, תחום, מקור, מעמד אפיסטמי וקשרים מוקלדים; עצם הצבתה במפה אינה מוכיחה קיום פיזיקלי או יחס אונטולוגי.",
+      "scope_note": "המונח 'ג'ונסון' הוא שם פרויקט כפי שנמסר בשיחה. מקור השם והייחוס ל-Johnson Wang לא אומתו עצמאית. זהו מושג מחקרי של הפרויקט ולא מונח מדעי תקני.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "abstract-point-cloud",
+        "johnson-mapping-processor",
+        "semantic-relation-assignment",
+        "evidence-provenance",
+        "semantics"
+      ]
+    },
+    {
+      "id": "abstract-point-cloud",
+      "title": "ענן נקודות מופשטות",
+      "category": "Johnson Mapping / Representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "אוסף נקודות ייצוג המקושרות באמצעות יחסים מפורשים. הענן מאפשר לתאר הקשרים, חלופות, היררכיות ומעברים בין ייצוגים, תוך שמירת מקור ומעמד לכל נקודה ולקשת.",
+      "scope_note": "צפיפות, קרבה או חפיפה חזותית אינן מוכיחות דמיון סמנטי. יש להגדיר מטריקת מרחק, כללי קישור ופרשנות לפני חישוב או הסקה.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-relation-assignment",
+        "semantic-superposition",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "total-and-particular-place",
+      "title": "מקום כולל ומקום פרטי",
+      "category": "Johnson Mapping / Place Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "הבחנה מוצעת בין מסגרת ייצוג כוללת המכילה תחומים או מקומות, לבין מקום פרטי המתאר מופע מסוים בתוך תחום מוגדר. קשר הכלה חייב להיות מסומן כיחס ייצוגי מוגדר ולא מוסק רק מקרבה גרפית.",
+      "scope_note": "ההבחנה נשענת על תיאור המשתמש. היחס המדויק בין מקומות, עולמות ומדרגות מציאות דורש כללי טיפוס והגדרה פורמלית.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-relation-assignment",
+        "360-degree-representation"
+      ]
+    },
+    {
+      "id": "360-degree-representation",
+      "title": "מפת 360 מעלות של אפשרויות ייצוג",
+      "category": "Johnson Mapping / Coordinate Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "definition": "מסגרת מיפוי מוצעת שבה 360 מעלות משמשות אינדקס של נקודות מבט או מצבי ייצוג. לכל זווית יש לקבוע האם היא אינדקס סמנטי, קואורדינטה גאומטרית או משתנה פיזיקלי; אין להחליף בין הפירושים ללא חוזה מפורש.",
+      "scope_note": "המספר 360 אינו מוכיח שלמות של כל האפשרויות במציאות. דרושים כללי כיסוי, רזולוציה, טיפול בגבול 0°/360° ומיפוי לאורכי/רוחבי/זמני אם רלוונטי.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "total-and-particular-place",
+        "abstract-point-cloud",
+        "semantic-superposition"
+      ]
+    },
+    {
+      "id": "semantic-superposition",
+      "title": "סופרפוזיציה סמנטית",
+      "category": "Johnson Mapping / Uncertainty",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "ייצוג של כמה פרשנויות או מצבים אפשריים שעדיין לא הוכרעו, הנשמרים יחד עד לקבלת ראיה או הפעלת כלל הכרעה. כל חלופה צריכה לשאת תנאים, מקור ומעמד אי-ודאות.",
+      "scope_note": "זהו שימוש סמנטי/חישובי במונח סופרפוזיציה. אין להסיק ממנו סופרפוזיציה קוונטית פיזיקלית ללא מודל פיזיקלי, אופרטורים ומדידות מוגדרים.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "abstract-point-cloud",
+        "360-degree-representation",
+        "semantic-relation-assignment"
+      ]
+    },
+    {
+      "id": "semantic-relation-assignment",
+      "title": "הקצאת יחס סמנטי (REL)",
+      "category": "Semantic 180 / Relation Model",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_REVIEW",
+      "definition": "רישום יחס מוקלד ומכוון בין יחידות ייצוג, הכולל נקודת מוצא, סוג יחס, נקודת יעד, מטרה, תחום, מקור או מוסכמה, ראיות ומצב בדיקה. יחס הוא טענת ייצוג במערכת ולא הוכחה אוטומטית לקשר מהותי במציאות.",
+      "scope_note": "מבוסס על חוזה REL במסמך Magma X הזמין ב-Recall. יש להבחין בין קשר הנתמך במקור לבין הצעת קשר שטרם אומתה.",
+      "sources": [
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "evidence-provenance",
+        "semantics"
+      ]
+    },
+    {
+      "id": "johnson-mapping-processor",
+      "title": "מעבד המיפוי של ג'ונסון",
+      "category": "Johnson Mapping / Processor Architecture",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "definition": "שם מוצע למערכת שממפה נקודות מופשטות, הקשרים, חלופות ויחסים בין שכבות ייצוג. תפקידו המוגדר הוא mapping/processing ולא יצירת נקודות ללא חוזה: קליטה, טיפוס, שיוך מקור, בניית יחסים, בדיקת סתירות והפקת מפת תוצאות.",
+      "scope_note": "אין ראיה זמינה לכך שמדובר במעבד חומרה קוונטי או נוירוני ממומש. יש להתייחס אליו כרגע כארכיטקטורת מיפוי תוכנתית/סמנטית. ייחוס השם לאדם מסוים דורש מקור עצמאי.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "360-degree-representation",
+        "semantic-relation-assignment"
+      ]
+    },
+    {
+      "id": "point-provenance-and-epistemic-state",
+      "title": "מקור ומעמד אפיסטמי של נקודה",
+      "category": "Semantic 180 / Epistemic Controls",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_REVIEW",
+      "definition": "כל נקודה נושאת מקור שניתן לאתר, גבול תחולה, סוג יחידה, מעמד אפיסטמי והיסטוריית שינוי. מומלץ להבחין בין SOURCE_SUPPORTED, INTERPRETATION, HYPOTHESIS ו-UNKNOWN; מצב תפעולי כגון PASS או LOCK נשמר בשדה נפרד.",
+      "scope_note": "הפרדה זו תואמת את עקרונות provenance, שימור UNKNOWN והפרדת truth_status מ-operational_state במסמך הארכיטקטורה הזמין. השמות המדויקים של שדות המילון צריכים להיות מיושרים עם סכמת Logic Wiki.",
+      "sources": [
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-relation-assignment",
+        "evidence-provenance",
+        "abstract-point-cloud"
+      ]
+    },
+    {
+      "id": "johnson-point-catalog",
+      "title": "קטלוג נקודות ג'ונסון",
+      "category": "Johnson Mapping / Registry",
+      "kind": "WANGA_PROCESS_PROPOSAL",
+      "status": "INITIAL_CATALOG_IN_PROGRESS",
+      "definition": "רישום קנוני של נקודות ג'ונסון מופשטות, כאשר לכל רשומה מזהה יציב, שם, הגדרה, סוג נקודה, מקום כולל/פרטי, קואורדינטות או אינדקס זוויתי אם הוגדרו, יחסים, מקור, מעמד אפיסטמי וגרסת סכימה.",
+      "scope_note": "הקטלוג הנוכחי מגדיר את המושגים הראשוניים ואת חוזה הנתונים; הוא אינו מתיימר להכיל את כל הנקודות או את הרשימה הקנונית המלאה. יש להוסיף רשומה רק מתוך מקור או לסמן אותה במפורש כהצעת תכנון.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "johnson-mapping-processor",
+        "point-provenance-and-epistemic-state"
+      ]
     }
   ],
   "sources": [
@@ -682,6 +848,22 @@
       "type": "PROJECT_IMPLEMENTATION",
       "status": "IMPLEMENTED_PROTOTYPE_NOT_SEMANTICALLY_VERIFIED",
       "note": "Bounded deterministic candidate ranker and local swarm coordinator; no P2P transport, external LLM or model release."
+    },
+    {
+      "id": "SRC-RSHSH-CONVERSATION-2026-12-11",
+      "title": "רש'ש — שיחות הגדרה של נקודות ג'ונסון מופשטות",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "type": "USER_CONVERSATION_AND_PROJECT_BRIEF",
+      "status": "USER_SUPPLIED_CONCEPT_NOT_INDEPENDENTLY_VERIFIED",
+      "note": "תיאור הפרויקט בשיחה: נקודות מופשטות, מקום כולל/פרטי, מיפוי 360 מעלות, ענני נקודות, סופרפוזיציה ייצוגית ושם Johnson. יש לאמת מול ייצוא השיחות והמסמכים המקוריים."
+    },
+    {
+      "id": "SRC-RECALL-MAGMA-ARCH-2026-12-10",
+      "title": "Magma X — שש מישורי האחריות והארכיטקטורה האפיסטמית",
+      "uri": "https://app.recall.it/item/686dc2c9-a650-4e0b-b18e-b433e5800d61",
+      "type": "PROJECT_ARCHITECTURE_NOTE",
+      "status": "PROJECT_ARCHITECTURE_BASELINE_NOT_PROOF_OF_DEPLOYMENT",
+      "note": "מפרט הפרויקט הזמין ב-Recall: R0–R8, 175 קולטנים, REL, Bat Ayin, Or Av/Or Sag, Bat Kol, שמירת UNKNOWN ודרישת provenance. אינו מספק רשימה קנונית מלאה של כל 175 הקולטנים."
     }
   ]
 }
