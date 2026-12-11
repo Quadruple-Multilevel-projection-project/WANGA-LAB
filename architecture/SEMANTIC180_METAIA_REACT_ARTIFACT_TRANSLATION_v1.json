@@ -1,0 +1,91 @@
+{
+  "schema": "semantic180.artifact-translation/v1",
+  "language": "en",
+  "title": "React Artifact — Structural JSON Translation",
+  "source": {
+    "type": "pasted_html",
+    "title_element": "React Artifact",
+    "html_lang": "en",
+    "viewport": "width=device-width, initial-scale=1",
+    "completeness": "PARTIAL_SOURCE_AS_RECEIVED",
+    "note": "The supplied HTML excerpt is a large compiled React bundle and is truncated in the conversation. This JSON records only structures directly visible in the supplied excerpt; it is not a lossless DOM or React-tree conversion."
+  },
+  "runtime": {
+    "framework": {
+      "name": "React",
+      "version": "18.3.1",
+      "evidence": "visible in compiled module"
+    },
+    "entrypoint": {
+      "root_element_id": "root",
+      "module_script": true
+    },
+    "styling": {
+      "framework": "Tailwind CSS",
+      "version": "3.4.18",
+      "fonts": [
+        "Heebo",
+        "JetBrains Mono"
+      ],
+      "font_source": "Google Fonts CSS import"
+    }
+  },
+  "host_integrations": [
+    {
+      "id": "metaai_safe_area",
+      "purpose": "top safe-area inset and sticky-navigation scroll padding",
+      "source_marker": "data-metaai-safe-area-runtime",
+      "classification": "HOST_RUNTIME_NOT_SEMANTIC180_LOGIC"
+    },
+    {
+      "id": "metaai_records_guard",
+      "purpose": "client-side backoff after record-capacity rejection",
+      "source_marker": "data-metaai-records-guard",
+      "classification": "HOST_RUNTIME_NOT_SEMANTIC180_LOGIC",
+      "observed_limit": 2048,
+      "observed_capacity_status": 409
+    },
+    {
+      "id": "metaai_app_links",
+      "purpose": "in-app navigation and file/PDF viewing behavior",
+      "source_marker": "data-metaai-app-links",
+      "classification": "HOST_RUNTIME_NOT_SEMANTIC180_LOGIC"
+    },
+    {
+      "id": "metaai_device_permissions",
+      "purpose": "request microphone or geolocation permission in supported embedded contexts",
+      "source_marker": "data-metaai-device-permissions",
+      "classification": "HOST_RUNTIME_NOT_SEMANTIC180_LOGIC"
+    }
+  ],
+  "observed_capabilities": [
+    "responsive page layout",
+    "safe-area-aware navigation",
+    "record API capacity backoff",
+    "same-origin app-link handling",
+    "PDF viewing support",
+    "embedded microphone and geolocation permission requests"
+  ],
+  "semantic180_mapping": {
+    "status": "PROPOSED_MAPPING_ONLY",
+    "project_logic_present_in_excerpt": false,
+    "note": "No Semantic 180 FEK, REL, Bat Ayin, Bat Kol, 175-term catalog, epistemic gates, or source-boundary rules are directly visible in the supplied excerpt. Do not infer these from the host runtime.",
+    "layer_assignment": {
+      "host_shell": "platform/runtime",
+      "react_root_and_components": "presentation/application",
+      "records_guard": "platform data reliability",
+      "device_permissions": "platform capability boundary",
+      "semantic180_logic": "NOT_PRESENT_IN_VISIBLE_EXCERPT"
+    }
+  },
+  "verification": {
+    "source_fidelity": "VISIBLE_METADATA_ONLY",
+    "lossless_conversion": false,
+    "missing_inputs": [
+      "complete untruncated HTML",
+      "complete React component tree and application logic",
+      "data/API schemas used by the application"
+    ],
+    "approval_state": "DRAFT_NOT_APPROVED"
+  }
+}
