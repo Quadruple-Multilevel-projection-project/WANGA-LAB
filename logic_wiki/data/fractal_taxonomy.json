@@ -477,12 +477,177 @@
         "model-readiness",
         "evidence-provenance"
       ]
+    },
+    {
+      "id": "structural-understanding-recursion",
+      "title": "Structural understanding recursion",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_OPERATIONAL_DEFINITION",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "multi-resolution-structural-analysis",
+        "structural-compression",
+        "relation-preservation",
+        "emergent-hypothesis",
+        "logical-fractal",
+        "recursive-composition",
+        "fractal-invariant"
+      ]
+    },
+    {
+      "id": "multi-resolution-structural-analysis",
+      "title": "Multi-resolution structural analysis",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-understanding-recursion",
+        "multi-scale-fractal-map",
+        "typed-logic-fragment",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "structural-compression",
+      "title": "Structural compression",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-understanding-recursion",
+        "relation-preservation",
+        "invariant-extraction",
+        "fractal-invariant"
+      ]
+    },
+    {
+      "id": "relation-preservation",
+      "title": "Relation preservation under transformation",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CONTRACT_CANDIDATE_REQUIRES_BENCHMARK",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-compression",
+        "multi-resolution-structural-analysis",
+        "fractal-invariant",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "structural-integrity-component-state",
+      "title": "Structural integrity versus component state",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_COMPARISON_HYPOTHESIS",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "multi-resolution-structural-analysis",
+        "source-bounded-cross-tradition-comparison",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "emergent-hypothesis",
+      "title": "Emergent hypothesis from cross-structure composition",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "structural-understanding-recursion",
+        "source-bounded-cross-tradition-comparison",
+        "counterexample-case",
+        "unresolved-alternatives",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "source-bounded-cross-tradition-comparison",
+      "title": "Source-bounded cross-tradition comparison",
+      "category": "Source methodology",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROJECT_PROTOCOL_REQUIRES_PRIMARY_SOURCE_REVIEW",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "evidence-provenance",
+        "source-first-contract",
+        "structural-integrity-component-state",
+        "emergent-hypothesis"
+      ]
+    },
+    {
+      "id": "epistemic-assumption-auditor",
+      "title": "Epistemic assumption auditor",
+      "category": "Epistemic governance",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_EXECUTABLE_TESTS",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "source-first-contract",
+        "evidence-provenance",
+        "hard-veto",
+        "epistemic-status",
+        "source-bounded-cross-tradition-comparison"
+      ]
+    },
+    {
+      "id": "bat-ayin-configuration",
+      "title": "Bat Ayin semantic perception and integration configuration",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "epistemic-assumption-auditor",
+        "epistemic-status",
+        "hard-veto",
+        "evidence-provenance",
+        "structural-understanding-recursion"
+      ]
+    },
+    {
+      "id": "five-layer-semantic-stack",
+      "title": "Five-layer semantic stack",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "USER_SUPPLIED_SPEC_NOT_IMPLEMENTATION_VERIFIED",
+      "source_ids": [
+        "SRC-USER-WANGA-BAT-AYIN-2026-12-11"
+      ],
+      "relation_ids": [
+        "bat-ayin-configuration",
+        "epistemic-status",
+        "source-bounded-cross-tradition-comparison",
+        "evidence-provenance"
+      ]
     }
   ],
-  "relation_policy": "Every edge generated from an article relations field is EDITORIAL_RELATION_CANDIDATE unless an explicit formal rule with cited premises and tests establishes a stronger relation.",
+  "relation_policy": "Every edge generated from an article relations field is EDITORIAL_RELATION_CANDIDATE unless an explicit formal rule with cited premises and tests establishes a stronger relation. New structural-understanding records remain editorial/research candidates; cross-tradition correspondences and emergent hypotheses are not entailment edges.",
   "validation": {
-    "article_count": 27,
-    "source_count": 16,
+    "article_count": 91,
+    "source_count": 40,
     "missing_relations": [],
     "dangling_source_refs": [],
     "source_ids_unique": true,
