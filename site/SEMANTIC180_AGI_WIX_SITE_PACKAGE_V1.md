@@ -303,3 +303,18 @@ Source-bounded structures → Typed decomposition → Multi-resolution represent
 
 ### Current status
 The capability is a research proposal integrated into the GitHub Logic Wiki candidate branch. It is not a verified runtime feature or a live Wix publication. The Ramchal–Rashash comparison remains subject to primary-source review.
+
+
+---
+
+# PAGE 10 — Vitruvius semantic graph organizer
+
+Vitruvius organizes independent source graphs. The circle represents the bounded source-graph family; the center represents the Vitruvius organizing role; radial lines represent typed, versioned provenance paths from source repository/work to extracted unit, relation, projection and integration event.
+
+Nine projections: TAXONOMIC, NETWORK, DEPENDENCY, TEMPORAL, CAUSAL, COMPOSITIONAL, ANALOGICAL, TOPOLOGICAL and META_STRUCTURAL.
+
+Integrated families: De Architectura research, Johnson abstract points, Etz Chaim AI Kabbalah software, WANGA HolographicStringNN and AI231 synthetic graph. Ramchal, Rashash and the tenth-gate template remain unresolved pending exact sources and locators.
+
+Integrity boundaries: the Etz Chaim structure document has an unresolved 474/478 count discrepancy and five/six Partzufim label discrepancy; 231/462 describes unordered pairs versus directed edges in that implementation; this is not the 175-receptor or 14-gate mapping.
+
+Status: candidate GitHub content only. Not published to Wix; not a verified historical or ontological graph.
