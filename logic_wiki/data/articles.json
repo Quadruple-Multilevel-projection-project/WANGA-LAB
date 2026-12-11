@@ -537,7 +537,7 @@
       "scope_note": "This article records only elements visible in the supplied, truncated HTML excerpt. The Meta AI host helpers are platform/runtime infrastructure, not Semantic 180 epistemic logic. No FEK, REL, Bat Ayin, Bat Kol, 175-term catalog, or epistemic gate implementation is evidenced by this excerpt. Lossless conversion and full application semantics remain blocked until the complete source is supplied.",
       "sources": [
         "SRC-USER-HTML-2026-12-11",
-        "architecture/SEMANTIC180_METAIA_REACT_ARTIFACT_TRANSLATION_v1.json"
+        "SRC-SEMANTIC180-TRANSLATION-ARTIFACT"
       ],
       "relations": [
         "evidence-provenance",
@@ -1794,6 +1794,21 @@
       "type": "EXTERNAL_PROJECT_INDEX",
       "status": "SOURCE_LOCATED_AUDIT_PENDING",
       "note": "Discovery index only; each listed project needs separate verification."
+    },
+    {
+      "id": "SRC-USER-HTML-2026-12-11",
+      "title": "User-provided truncated Semantic 180 HTML/React excerpt",
+      "type": "USER_PROVIDED_TRUNCATED_SOURCE",
+      "status": "SOURCE_INCOMPLETE_NOT_FULLY_REPRODUCIBLE",
+      "note": "A truncated source excerpt supplied in conversation; no public URI is available. Do not infer implementation beyond the visible excerpt."
+    },
+    {
+      "id": "SRC-SEMANTIC180-TRANSLATION-ARTIFACT",
+      "title": "Semantic 180 React Artifact Structural Translation",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/architecture/SEMANTIC180_METAIA_REACT_ARTIFACT_TRANSLATION_v1.json",
+      "type": "PROJECT_ARTIFACT",
+      "status": "REPOSITORY_FILE_LOCATED_SEMANTIC_VERIFICATION_PENDING",
+      "note": "Structured translation artifact; records only source elements observed in the supplied excerpt."
     }
   ]
 }
