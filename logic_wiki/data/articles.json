@@ -1186,6 +1186,10 @@
         "external-repository-inventory",
         "johnson-abstract-point",
         "johnson-mapping-processor"
+      ],
+      "scope_note": "Prioritization work-order only. It explicitly distinguishes project claims, observed implementation, tests, reproduced failures and unknowns; it is not a quality ranking or proof of capability.",
+      "sources": [
+        "SRC-WANGA-JOHNSON-PRIORITY-TREE"
       ]
     },
     {
@@ -2511,6 +2515,18 @@
       "type": "USER_PROVIDED_ARCHITECTURE_DIRECTION",
       "status": "USER_SUPPLIED",
       "note": "Requests multi-dimensional graph, circle-to-center reference line and bounded integration of Kabbalistic software and Semantic 180 sources."
+    },
+    {
+      "id": "SRC-WANGA-JOHNSON-PRIORITY-TREE",
+      "title": "Research Priority Tree — Johnson Abstract Points / Johnson Mapping Processor",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/JOHNSON_RESEARCH_PRIORITY_TREE_V1.md",
+      "type": "WANGA_RESEARCH_PLAN",
+      "status": "PRIORITIZED_AUDIT_PLAN_NOT_YET_A_FULL_CODE_AUDIT",
+      "note": "Work-order for auditing external AI/knowledge graph projects; explicitly not a quality ranking or evidence of AGI.",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "path": "research/JOHNSON_RESEARCH_PRIORITY_TREE_V1.md",
+      "ref": "main",
+      "blob_sha": "f01bb688ce24b7e0aafab845a09947886f34f7b6"
     }
   ]
 }
