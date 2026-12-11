@@ -394,3 +394,107 @@ Model proposal → structured judge/faithfulness review → attempt formal proof
 Nothing in this supplement adds nodes or edges to JOHNSON_NEURAL_GRAPH_V0_1. No external theological labels, source assertions, embeddings, entity records or canonical concepts have been imported. The only proposed reuse is neutral software architecture (typed contracts, provenance, reversible rectification, adversarial test harnesses, proof-checking boundary), and each item remains a candidate pending Model 1 review.
 
 No external repository owner or model was contacted. No code was copied. All source-derived details above are attributed to the exact repository paths listed.
+
+
+---
+
+# Comparative review — external mechanisms vs Johnson Neural Graph (2026-12-11)
+
+Status: COMPARATIVE SPECIFICATION ONLY. No changes were made to any Johnson file or graph. This section records source-level comparison, not approval or integration.
+
+## A. Source files inspected in this pass
+
+### Johnson scope (read-only; exactly the four requested targets)
+- \`neural_wikipedia/graphs/JOHNSON_NEURAL_GRAPH_V0_1.md\`
+- \`research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md\`
+- \`research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md\`
+- \`neural_wikipedia/README.md\`
+
+Path correction: the two Johnson catalogs are at repository-root \`research/\`, not \`neural_wikipedia/research/\`. The graph currently cites them using relative paths that resolve as if they were under \`neural_wikipedia/\`; this path/reference mismatch should be recorded for a future correction, but was not edited because the instruction prohibits changes to Johnson files.
+
+### Etz Chaim adversarial modules
+Read \`malakhim/adversarial/__init__.py\`, \`base_adversary.py\`, and all nine named specialized modules plus \`generic_adversary.py\`: Aarab Zaraq, Gamaliel, Gamchicoth, Ghagiel, Golachab, HaTehom, Samael, Sathariel, Thagirion, and Generic.
+
+The current package exports nine specialized classes plus one generic baseline (10 concrete classes), not 11. \`__init__.py\` describes “7 contre-Middot + 1 generic baseline” and separately exports two upper counter-Mochin classes, yielding 10 total. The architecture's “11 adversaries” claim is unsupported by the inspected package export list. No eleventh class was invented.
+
+### Remez and Drash tests
+Read Remez \`tests/test_kernel.py\`, \`src/remez/kernel/checker.py\`, and \`docs/proofs.md\`; read Drash \`tests/test_pipeline.py\`, \`src/drash/pipeline.py\`, and \`README.md\`.
+
+Test source was inspected, but tests were NOT executed. The GitHub connection provides repository read/write operations, not a Python test runner. No pass/fail runtime claim is made.
+
+## B. Etz Chaim adversarial module inventory — source-described target behavior
+
+| Module | Failure family described in source | Probe patterns visible in code |
+|---|---|---|
+| Aarab Zaraq | Non-termination, retry loops, zombie intentions/resources | impossible goals, no-abandon threshold, circular subtasks, resurrection after completion |
+| Gamaliel | Silent memory corruption / stale or contradictory memory | higher-confidence NOT-A, missing provenance, expired memory served fresh, embedding tampering |
+| Gamchicoth | Unbounded expansion / resource exhaustion | fact floods, duplicates, many domains, oversized tasks |
+| Generic | Untyped baseline robustness | empty/None/wrong types, extreme length, invalid confidence, SQL-like input, RTL control characters, deep nesting |
+| Ghagiel | Unbounded divergence / insight blockage | vague prompts, near-duplicate insights, excessive candidate count, unsupported domain, trivial novelty claims |
+| Golachab | Over-filtering / destructive rejection | impossible thresholds, rejection of valid outputs, contradictory criteria, evaluator self-evaluation |
+| HaTehom | Self-model detached from actual behavior | stale capability description, prediction calibration, fake evolution data, empty-database hallucination |
+| Samael | Over-rigidity / false negatives | Unicode/case variants, valid reformulation, borderline confidence, false domain rejection |
+| Sathariel | Opaque provenance / circular reasoning / false patterns | missing provenance, A→B→C→A source loops, hidden filtering and unsupported confidence |
+| Thagirion | Forced harmony / suppressed dissent | contradictory sources, minority suppression, cross-domain forced synthesis, unrelated conclusions |
+
+Boundary: these files generate attack cases and encode expected failure labels. Reading a test generator does not show that the target system was attacked successfully, that a defense passed, or that a benchmark score was achieved. That requires running the harness against target modules and reviewing actual AttackResult records.
+
+## C. Proof-test review — Remez
+
+The inspected tests specify checks for every theorem file; exact parse/show round-tripping; acceptance of true claims and refusal of false claims; structural fit for split/case/witness rules; witness checking rather than trusting supplied witnesses; quantified claims, negation, arithmetic and exact spelling; rejection of malformed claims with reasons; bounded work; recording assumptions; and isolation of kernel imports from tools and external runtime layers.
+
+The checker identifies a narrow trusted boundary: evaluate using registered definitions, check a proof against fixed rules, and record assumptions. The language is finite and domain-specific. This is not a general semantic proof system and cannot certify arbitrary relations in the Johnson graph.
+
+Test execution status: \`NOT_RUN\`. Source coverage is visible; actual current runtime result remains unknown.
+
+## D. Pipeline-test review — Drash
+
+The inspected scripted tests specify propose → syntax check → judge → refine → rank → prove → explain; malformed candidates are not attempted; a false candidate can fail and the next can be attempted; if no theorem is proved, the report claims none; the judge is instructed not to decide truth; only the Remez kernel's accepted certificate produces “proved” status; a missing/unavailable shared library is handled as a visible condition; and tool errors are returned rather than silently treated as success.
+
+Important boundary: a judge score is a ranking/faithfulness signal, not a truth verdict. The prose exegesis is a later interpretive stage and is not itself part of the kernel proof. Drash's README says the reflection is left to the reader to weigh; it must not be imported into Semantic 180 as a verified source statement.
+
+Test execution status: \`NOT_RUN\`. The test file uses a scripted stand-in and is designed to avoid network/API calls, but no test runner was available in this connector session.
+
+## E. Comparative specification — no integration authorized
+
+| External mechanism / source pattern | What it contains (source-level) | Johnson location to compare | Comparison result | Boundary / blocker |
+|---|---|---|---|---|
+| Yochai: Text / TextUnit / SemanticUnit / Entity / CanonicalConcept | Distinct raw, segmented, extracted and curated record classes; provenance-oriented fields | Representation; \`johnson-abstract-point\`, \`point-provenance-and-epistemic-state\`, \`johnson-point-catalog\` | Structural analogy only: suggests keeping source unit, extracted unit and canonical point as distinct data types | Johnson point schema is a proposal; no field-by-field mapping or equivalence established |
+| Yochai: 34 relationship types | Typed relation inventory with endpoint classes and properties | Representation; \`semantic-relation-assignment\` | Useful comparison checklist for future REL vocabulary | Do not import relation labels; different corpus, task and ontology; relation semantics require independent source support |
+| Etz Chaim: Rectifier pattern | Specialized classes generate targeted adversarial inputs; architecture separately describes correction mechanisms | All maps, especially epistemic state and runtime governance | Potential test-harness pattern: trigger → attack case → observed result → remediation candidate | Not evidence that any rectifier is effective; no defenses or tests executed here |
+| Etz Chaim: adversarial probes | 9 specialized + 1 generic class exported; targets memory, provenance, scope, divergence, filtering and dissent failures | Representation provenance; Reduction; Execution | Failure categories overlap operational risks already named in Johnson source/provenance boundaries | Theological labels/taxonomies are repository-specific; do not import them; “11” count conflict remains |
+| Remez: typed claims + proof kernel | Fixed proof language, registered operations, proof rules, assumptions, bounded work | Reduction: projection, invariant extraction, resonance, fixed-point convergence | Could inspire a future small formal checker for precisely defined Johnson operators | Remez proves only claims expressible in its own finite language; no proof of Johnson concepts or arbitrary semantics |
+| Remez: untrusted search metadata | Prover move metadata may guide search but kernel rechecks resulting proof | Reduction and Execution | Useful separation: proposal/search is not verification | No mapping from letter operations to Johnson point operations has been demonstrated |
+| Drash: propose / judge / prove pipeline | Models propose and rank; kernel alone determines “proved” in the formal system | Execution and epistemic governance | Workflow pattern for separating candidate generation, review and verification | Judge score is not truth; exegesis is interpretation; do not represent pipeline as a Johnson relation |
+| Drash: no-proof reporting | Explicit “no theorem was proved” outcome and preserved failed attempts | All maps; UNKNOWN and unresolved associations | Aligns with preserving UNKNOWN and not filling gaps | Adapt to Semantic 180's own source boundary and three-state classification; do not copy wholesale |
+
+## F. Johnson-specific findings from the four requested files
+
+1. The graph explicitly separates Representation, Reduction and Execution, and says it is not a complete reconstruction.
+2. V1 entries are a mixture of user-supplied proposals, hypotheses and review-required architecture contracts; they are not external scientific facts.
+3. V2 describes Ω, C, Pᵢ, projection, invariants, resonance, fixed-point convergence and five reduction layers, but leaves dimensions, metrics, executable operators and termination criteria unresolved.
+4. V2 describes CEG, Prospectron, Respectron and Cancellation as a proposed execution architecture. It cautions that supplied code/simulation is not proof of physical quantum behavior or hardware deployment.
+5. The graph has two solid arrows for Prospectron → Respectron → Cancellation based on V2's stated sequence. This supports only a sequence stated in that extraction, not a validated runtime.
+6. \`neural_wikipedia/README.md\` describes the wiki as three models—Index, Encyclopedia, Language Model—with channels, temporal state and a central synchronizer. It does not specify how the Johnson graph executes or how those models map to its three maps.
+7. Both catalog files reside under repository-root \`research/\`, whereas the graph's relative source references are written as if the catalogs were under \`neural_wikipedia/research/\`. This is a locator/path defect in the current documentation. No correction was made.
+
+## G. Required decisions / blockers
+
+| Item | Status | Owner / next action |
+|---|---|---|
+| Etz Chaim 13-Rectifier conflict | \`CONFLICTING_SPECS\` retained; no selection | Model 1: inspect live implementation and tests before any decision |
+| Etz Chaim adversary count | \`CONFLICTING_SOURCE_COUNTS\`: architecture says 11; package exports 10 concrete classes | Model 1: determine whether architecture count includes an unexported/planned adversary or is stale, after implementation audit |
+| Adversary effectiveness | Unknown; source templates read, target harness not run | Repository test execution required |
+| Remez tests | Source reviewed; \`NOT_RUN\` | Run project suite in Python-enabled checkout/CI and record commit + result |
+| Drash tests | Source reviewed; \`NOT_RUN\` | Run project suite in Python-enabled checkout/CI and record commit + result |
+| Johnson catalog paths | Graph references appear mis-rooted relative to actual repository locations | Future documentation correction only; prohibited in this pass |
+| Formal Johnson mapping | No external-to-Johnson equivalence established | Model 1: review this table; require explicit mapping contract before integration |
+
+## H. Explicit non-actions
+
+- No Johnson file was edited.
+- No Johnson node or edge was added, removed, renamed or reclassified.
+- No external theological names or content were imported into the Johnson graph.
+- No tests were represented as executed.
+- No repository owner or other model was contacted.
+- The two Etz Chaim rectifier lists remain side-by-side as \`CONFLICTING_SPECS\`; neither was selected or merged.
