@@ -280,3 +280,26 @@ This site describes a proposed architecture and an evaluation plan. Features sho
 Semantic 180 · Research prototype · Version 1.0  
 Architecture descriptions are research proposals, not claims of achieved AGI or independently validated superiority.  
 Canonical specifications and change history: WANGA-LAB repository.
+
+
+---
+
+# PAGE 9 — Structural pattern discovery
+
+## Structural Understanding Recursion
+
+This is a proposed research capability for examining how source-bounded structures can be decomposed, represented at multiple resolutions, compressed under declared preservation conditions, and composed into candidate explanations.
+
+### Research cycle
+
+Source-bounded structures → Typed decomposition → Multi-resolution representation → Compression with loss accounting → Relation/invariant checks → Composition → Candidate hypothesis → Counterexample review
+
+### Mandatory boundaries
+- A whole structure and the states of its components are recorded separately.
+- Compression records what was removed, merged or left unresolved.
+- Similarity is not identity, and an editorial graph edge is not logical entailment.
+- Cross-tradition comparisons require independent source extraction and exact locators.
+- New hypotheses retain parent provenance and do not become supported through recursion alone.
+
+### Current status
+The capability is a research proposal integrated into the GitHub Logic Wiki candidate branch. It is not a verified runtime feature or a live Wix publication. The Ramchal–Rashash comparison remains subject to primary-source review.
