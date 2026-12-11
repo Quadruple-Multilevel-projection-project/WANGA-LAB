@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "configuration_id": "johnson-six-architectures-dual-topology-fractal-runtime",
+  "status": "EXPERIMENTAL_PROPOSAL",
+  "basis": {
+    "partzuf_source": "עץ חיים, שער א, ענף ד (source excerpt supplied in conversation)",
+    "graph_base": "neural_wikipedia/graphs/JOHNSON_NEURAL_GRAPH_V0_1.md",
+    "graph_base_status": "Research scaffold; Representation, Reduction and Execution remain separate maps."
+  },
+  "six_architectures": [
+    {"id":"SEM180","name":"Semantic 180","partzuf":"ATIK","role":"Global semantic identity, source authority policy, governance, cross-graph invariants and approval boundaries.","mapping_status":"PROJECT_DESIGN_MAPPING"},
+    {"id":"TRANSFORMER_LLM","name":"Transformer / LLM","partzuf":"ARICH_ANPIN","role":"Language understanding, candidate generation, generalization and contextual synthesis.","mapping_status":"PROJECT_DESIGN_MAPPING"},
+    {"id":"RAG_GRAPHRAG","name":"RAG / GraphRAG","partzuf":"ABBA","role":"Retrieve anchored source passages and assemble evidence context.","mapping_status":"PROJECT_DESIGN_MAPPING"},
+    {"id":"NEURO_SYMBOLIC","name":"Neuro-Symbolic AI","partzuf":"IMMA","role":"Typed concept analysis, rule application, constraints and contradiction detection.","mapping_status":"PROJECT_DESIGN_MAPPING"},
+    {"id":"MULTI_AGENT","name":"Multi-Agent Systems","partzuf":"ZEIR_ANPIN","role":"Task routing, specialist coordination, execution scheduling and feedback handling.","mapping_status":"PROJECT_DESIGN_MAPPING"},
+    {"id":"KNOWLEDGE_GRAPH_ONTOLOGY","name":"Knowledge Graph / Ontology","partzuf":"NUKVA","role":"Materialize approved nodes and edges; expose queryable structured outputs.","mapping_status":"PROJECT_DESIGN_MAPPING"}
+  ],
+  "dual_topology": {
+    "circular": {"id":"CIRCULAR","role":"Enclosure, nesting, scope, hierarchy, inclusion and contextual boundary.","edge_types":["ENCLOSES","CONTAINS","SURROUNDS","WITHIN_SCOPE"],"required_fields":["anchor_id","scope_id","container_id","level","valid_time"]},
+    "yosher": {"id":"YOSHER","role":"Directional order, path, dependency, transfer and transformation.","edge_types":["PRECEDES","DEPENDS_ON","TRANSFERS_TO","TRANSFORMS_INTO","BRANCHES_TO"],"required_fields":["anchor_id","scope_id","path_id","order_index","direction","operation_id","valid_time"]},
+    "meet": {"id":"DUAL_TOPOLOGY_MEET","requires":["shared_anchor_id","compatible_scope","compatible_valid_time","source_refs"],"output":"EVENT_CANDIDATE","promotion":"Never promote geometry alone to a verified or observed fact."}
+  },
+  "epistemic_observer": {
+    "logic_eye":["concept identity","typed relation","scope","rule validity","contradictions"],
+    "evidence_eye":["source locator","provenance","source version","context","corroboration"],
+    "lenses":["source fidelity","logical validity","scope","time","place","resolution","uncertainty","contradiction"],
+    "statuses":["SOURCE_VERIFIED","EXTRACTION_ONLY","INTERPRETATION","PROPOSED_RELATION","EVENT_CANDIDATE","OBSERVED","UNKNOWN","DISPUTED","BLOCKED"],
+    "hard_veto":["missing source for source-dependent claim","scope mismatch","time incompatibility","unresolved contradiction","identity inferred from analogy alone"]
+  },
+  "recursive_extraction": {
+    "mode":"BOUNDED_RECURSION_WITH_FIXED_POINT_CHECK",
+    "levels":["source","passage","concept","relation","subgraph","cross_graph_projection","global_architecture"],
+    "default_max_depth":7,
+    "stop_conditions":["no_new_verified_nodes_or_edges","invariant_set_unchanged_for_two_rounds","budget_exhausted","unresolved_conflict_requires_source_review"]
+  },
+  "johnson_projection": {
+    "registered_maps":["Representation","Reduction","Execution"],
+    "conditional_targets":["Epistemic_Control","Logic_175","Research_Targets"],
+    "policy":"Project only typed fields and relations justified for each target; preserve source graph identity, provenance and epistemic status. Conditional targets require a registered schema or source-backed graph artifact.",
+    "never_assume":["every node participates in every map","circular and yosher edges have identical meaning","graph proximity means semantic entailment","quantum analogy means physical quantum behavior"]
+  },
+  "runtime_profiles": {
+    "strict_source_grounded":{"max_depth":3,"candidate_generation":"LOW","edge_policy":"SOURCE_BACKED_ONLY","observer":"DUAL_EYE_STRICT","abstain_on_unknown":true},
+    "balanced_research":{"max_depth":5,"candidate_generation":"MEDIUM","edge_policy":"PROPOSAL_AND_VERIFIED_SEPARATE","observer":"DUAL_EYE_STANDARD","abstain_on_unknown":true},
+    "fractal_exploration":{"max_depth":7,"candidate_generation":"HIGH","edge_policy":"PROPOSAL_ONLY","observer":"DUAL_EYE_STRICT_PROMOTION_GATE","abstain_on_unknown":true},
+    "low_latency_runtime":{"max_depth":2,"candidate_generation":"LOW","edge_policy":"EXISTING_VERIFIED_ONLY","observer":"DUAL_EYE_FAST","abstain_on_unknown":true}
+  },
+  "quantum_interface":{"status":"ANALOGY_ONLY","allowed":["compare abstract state spaces","test mathematical analogies","model observation and uncertainty"],"forbidden_without_formal_model_and_empirical_test":["physical quantum superposition claim","wavefunction collapse claim","quantum advantage claim"]}
+}
