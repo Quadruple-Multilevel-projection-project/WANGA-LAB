@@ -1,0 +1,191 @@
+{
+  "document_id": "WANGA-ABU-JN-SEED-002",
+  "version": "0.2.0",
+  "status": "SEED / SOURCE-BOUNDED / NOT IMPLEMENTED",
+  "branch": "research/abulafia-johnson-neural-graph-v0-1",
+  "parent_spec": "research/ABULAFIA_LETTER_COMBINATION_NEURAL_JOHNSON_GRAPH_V0_1.md",
+  "epistemic_rules": {
+    "source_layer": "Only what is explicitly reported in the secondary research document",
+    "extraction_layer": "Technical decomposition of letters, forms, milui, values that can be reconstructed",
+    "interpretation_layer": "Must remain separate; never auto-promoted to SOURCE",
+    "unknown_policy": "Missing rule or unverified locator → UNKNOWN or BLOCKED",
+    "no_mystical_execution": true,
+    "bat_ayin_required": true
+  },
+  "sources": [
+    {
+      "source_id": "SRC-ABU-SECONDARY-001",
+      "title": "מחקר אקדמי בקבלת אבולעפיה",
+      "type": "secondary_research",
+      "pages": 7,
+      "notes": "Secondary study of Sefer Imrei Shefer attributed to Abraham Abulafia. Not a critical edition of the primary text.",
+      "source_level": "SECONDARY"
+    }
+  ],
+  "personas": [
+    {
+      "persona_id": "ABU_SOURCE_READER",
+      "remit": "Locate passages and locators in Imrei Shefer and editions",
+      "allowed": ["exact_extract", "cite", "locate"],
+      "forbidden": ["interpret_beyond_text"]
+    },
+    {
+      "persona_id": "LETTER_STRUCTURE_ANALYST",
+      "remit": "Letter, form, name, milui, order",
+      "allowed": ["create_structural_records"],
+      "forbidden": ["invent_forms_or_milui"]
+    },
+    {
+      "persona_id": "COMBINATION_OPERATOR",
+      "remit": "Combinations and explicit transforms only",
+      "allowed": ["run_documented_rule"],
+      "forbidden": ["invent_missing_rule", "perform_mystical_practice"]
+    },
+    {
+      "persona_id": "JOHNSON_GRAPH_MAPPER",
+      "remit": "Map to Johnson neural schema",
+      "allowed": ["create_typed_nodes_edges"],
+      "forbidden": ["merge_source_interpretation_hypothesis"]
+    },
+    {
+      "persona_id": "EPISTEMIC_AUDITOR",
+      "remit": "Evidence, calculations, boundaries",
+      "allowed": ["compare", "contradiction_check", "ABSTAIN", "LOCK"],
+      "forbidden": ["alter_source", "alter_FEK"]
+    },
+    {
+      "persona_id": "BAT_AYIN_OBSERVER",
+      "remit": "Observe layer transitions and provenance",
+      "allowed": ["audit_trace", "surface_uncertainty"],
+      "forbidden": ["auto_validate_interpretation"]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "LTR-ALEF",
+      "type": "LETTER",
+      "glyph": "א",
+      "alphabet_order": 1,
+      "status": "EXTRACTION",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "LTR-BET",
+      "type": "LETTER",
+      "glyph": "ב",
+      "alphabet_order": 2,
+      "status": "EXTRACTION",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "LTR-GIMEL",
+      "type": "LETTER",
+      "glyph": "ג",
+      "alphabet_order": 3,
+      "status": "EXTRACTION",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "LTR-MEM",
+      "type": "LETTER",
+      "glyph": "מ",
+      "alphabet_order": 13,
+      "status": "EXTRACTION",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "LTR-FINAL-MEM",
+      "type": "LETTER_FORM",
+      "form": "מם סתומה",
+      "base_letter": "LTR-MEM",
+      "status": "EXTRACTION",
+      "notes": "Final form reported; value distinction 40 vs 600 needs primary verification",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "COMBO-ABC",
+      "type": "COMBINATION",
+      "ordered_letters": ["LTR-ALEF", "LTR-BET", "LTR-GIMEL"],
+      "reported_values": [1, 2, 3],
+      "status": "EXTRACTION",
+      "notes": "Seed example from secondary research; full milui and context require primary locator",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "COMBO-MNZPK",
+      "type": "COMBINATION",
+      "label": "מנצפך",
+      "status": "EXTRACTION",
+      "notes": "Final-letter series reported as graphic variation; exact membership and rule require primary source",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "NUM-YOD-SAMEKH",
+      "type": "NUMERIC_VALUE",
+      "target": "יוד-סמך → עין",
+      "reported_calculation": "10 + 60 = 70",
+      "status": "EXTRACTION",
+      "notes": "Reported in secondary; must be verified against primary text and calculation convention",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "NUM-QOF-LAMED",
+      "type": "NUMERIC_VALUE",
+      "target": "ק\"ל",
+      "reported_calculation": "100 + 30 = 130",
+      "status": "EXTRACTION",
+      "notes": "Reported in secondary; verification pending",
+      "source_refs": ["SRC-ABU-SECONDARY-001"]
+    },
+    {
+      "node_id": "INTERP-PLACEHOLDER",
+      "type": "INTERPRETATION",
+      "claim": "Any philosophical or mystical meaning attributed to combinations",
+      "status": "INTERPRETATION",
+      "notes": "Kept strictly separate from SOURCE and EXTRACTION. No auto-promotion."
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E-COMBO-ABC-CONTAINS",
+      "type": "CONTAINS_LETTER",
+      "from": "COMBO-ABC",
+      "to": ["LTR-ALEF", "LTR-BET", "LTR-GIMEL"],
+      "status": "EXTRACTION"
+    },
+    {
+      "edge_id": "E-MEM-HAS-FORM",
+      "type": "HAS_FORM",
+      "from": "LTR-MEM",
+      "to": "LTR-FINAL-MEM",
+      "status": "EXTRACTION"
+    },
+    {
+      "edge_id": "E-ABC-ASSIGNED",
+      "type": "ASSIGNED_TO_PERSONA",
+      "from": "COMBO-ABC",
+      "to": "LETTER_STRUCTURE_ANALYST",
+      "status": "PROPOSED"
+    },
+    {
+      "edge_id": "E-NUM-YOD-AUDITOR",
+      "type": "ASSIGNED_TO_PERSONA",
+      "from": "NUM-YOD-SAMEKH",
+      "to": "EPISTEMIC_AUDITOR",
+      "status": "PROPOSED"
+    }
+  ],
+  "open_gaps": [
+    "Primary text locators for every example from Imrei Shefer",
+    "Full definition of the seven combination series and their explicit rules",
+    "Verification of all numeric calculations against primary convention",
+    "Canonical Johnson neural schema field definitions linked to this seed",
+    "Test cases that prove reconstruction, not only graph representation"
+  ],
+  "next_actions": [
+    "Add PASSAGE nodes with exact secondary quotes + page numbers once available",
+    "Create TRANSFORM nodes only when an explicit rule is documented",
+    "Wire each seed node to Bat Ayin Decision Gate status (default UNKNOWN until audited)",
+    "Produce minimal test harness: given letter sequence → expected structural output only"
+  ]
+}
