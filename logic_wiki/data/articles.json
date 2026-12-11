@@ -1,0 +1,1242 @@
+{
+  "schema_version": "logic-wiki/1.0",
+  "generated_from": "source-extraction-extension-2026-12-11",
+  "articles": [
+    {
+      "id": "logic",
+      "title": "Logic",
+      "category": "Foundations",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "Logic studies valid reasoning and formal systems for representing and assessing arguments. A formal logic typically specifies a language, a deductive system and/or model-theoretic semantics.",
+      "scope_note": "General reference summary; it does not imply every natural-language utterance is already formalized.",
+      "sources": [
+        "SRC-SEP-CLASSICAL"
+      ],
+      "relations": [
+        "first-order-logic",
+        "deduction",
+        "semantics"
+      ]
+    },
+    {
+      "id": "first-order-logic",
+      "title": "First-order logic",
+      "category": "Formal systems",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "A formal language with names, predicates, variables and quantifiers over individuals; consequence is assessed against a defined syntax and semantics.",
+      "scope_note": "Variables over individuals differ from quantification over properties or predicates.",
+      "sources": [
+        "SRC-SEP-CLASSICAL",
+        "SRC-OLP-FOL"
+      ],
+      "relations": [
+        "logic",
+        "second-order-logic",
+        "formal-language"
+      ]
+    },
+    {
+      "id": "second-order-logic",
+      "title": "Second-order logic",
+      "category": "Formal systems",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "An extension of first-order logic that may quantify over properties, relations or sets, depending on the formulation and semantics.",
+      "scope_note": "Higher-level architecture is not, by itself, a formal definition of second-order logic; the chosen semantics matter.",
+      "sources": [
+        "SRC-SEP-HIGHER-ORDER"
+      ],
+      "relations": [
+        "first-order-logic",
+        "meta-logic"
+      ]
+    },
+    {
+      "id": "formal-language",
+      "title": "Formal language",
+      "category": "Foundations",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "A vocabulary and grammar formally determining which strings are well-formed. Meaning and validity require an interpretation or semantic system beyond syntax alone.",
+      "scope_note": "Syntax validity does not by itself establish truth, meaning in a target domain, or empirical support.",
+      "sources": [
+        "SRC-SEP-CLASSICAL",
+        "SRC-OLP-FOL"
+      ],
+      "relations": [
+        "logic",
+        "first-order-logic",
+        "lnl"
+      ]
+    },
+    {
+      "id": "deduction",
+      "title": "Deduction",
+      "category": "Reasoning",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "A rule-governed relation in which a conclusion follows from stated premises within a specified logical system.",
+      "scope_note": "Validity does not independently authenticate the premises or their sources.",
+      "sources": [
+        "SRC-SEP-CLASSICAL"
+      ],
+      "relations": [
+        "logic",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "semantics",
+      "title": "Logical semantics",
+      "category": "Foundations",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "Interpretation of a formal language, often including satisfaction, truth in a model, and logical consequence.",
+      "scope_note": "WANGA relational and fractal semantics remain a research programme, not an established consequence of classical model theory.",
+      "sources": [
+        "SRC-SEP-CLASSICAL",
+        "SRC-OLP-FOL"
+      ],
+      "relations": [
+        "formal-language",
+        "first-order-logic",
+        "second-order-logic"
+      ]
+    },
+    {
+      "id": "meta-logic",
+      "title": "Metalogic",
+      "category": "Foundations",
+      "kind": "ESTABLISHED_REFERENCE",
+      "status": "SOURCE_SUPPORTED_SUMMARY",
+      "definition": "Study of formal logical systems themselves, including soundness, completeness, consistency, decidability and expressive power.",
+      "scope_note": "A system describing itself is not automatically sound or complete; such properties require definitions and proofs.",
+      "sources": [
+        "SRC-OLP-METALOGIC"
+      ],
+      "relations": [
+        "logic",
+        "second-order-logic",
+        "source-first-contract"
+      ]
+    },
+    {
+      "id": "evidence-provenance",
+      "title": "Evidence and provenance",
+      "category": "Forensic logic",
+      "kind": "WANGA_ENGINEERING_CONCEPT",
+      "status": "IMPLEMENTED_CONCEPT_NOT_UNIVERSALLY_VERIFIED",
+      "definition": "A record of where a claim or model component came from, which exact source span supports it, which transformations were applied, and which checks were performed.",
+      "scope_note": "A URL establishes a reference location, not proof that the source supports a particular claim. BUILT, TESTED and VERIFIED are separate states.",
+      "sources": [
+        "SRC-WANGA-README",
+        "SRC-WANGA-LOGIC-KERNEL"
+      ],
+      "relations": [
+        "deduction",
+        "source-first-contract",
+        "logic-wiki"
+      ]
+    },
+    {
+      "id": "source-first-contract",
+      "title": "Source-first-before-weights contract",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_REVIEW",
+      "definition": "The WANGA project rule that source lineage, literal extraction, semantic structure, relation extraction, first-order and second-order review, and closure checks precede configuration and weights.",
+      "scope_note": "A project contract, not a theorem of general logic. Reconcile against the canonical current contract file before execution.",
+      "sources": [
+        "SRC-WANGA-LOGIC-MINE",
+        "SRC-WANGA-LNL-DOC"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "logical-fractal",
+        "lnl",
+        "mln-field"
+      ]
+    },
+    {
+      "id": "logical-fractal",
+      "title": "Logical fractal",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "A proposed recursively composable logical structure in which validated primitives and relations form substructures that can be composed into higher-level structures while preserving constraints, provenance and counterexample results.",
+      "scope_note": "Self-similarity or geometric fractality alone does not establish logical validity. Grammar, composition operators and invariant-preservation conditions remain to be formalized.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "fractal-composition",
+        "logical-primitive",
+        "logical-relation",
+        "source-first-contract",
+        "logical-diamond",
+        "ark-swarm-logic-trader"
+      ]
+    },
+    {
+      "id": "fractal-composition",
+      "title": "Fractal composition rule",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "definition": "A candidate rule that composes logical structures into a new structure while declaring input types, preconditions, output type, preserved invariants, source provenance and failure cases.",
+      "scope_note": "Composition is rejected when required relations or premises are missing; numeric weights cannot manufacture absent edges.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-fractal",
+        "logical-primitive",
+        "logical-relation",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "logical-primitive",
+      "title": "Logical primitive",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SCHEMA_DEFINED_SEMANTICS_PENDING",
+      "definition": "The smallest declared unit in a particular WANGA logic model, with a stable identifier, type, source or explicit assumption, contract and tests.",
+      "scope_note": "There is no established universal primitive count for the proposed WANGA system; counts must come from an audited corpus.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN",
+        "SRC-WANGA-LOGIC-MINE"
+      ],
+      "relations": [
+        "logical-fractal",
+        "fractal-composition",
+        "logical-relation",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "logical-relation",
+      "title": "Logical relation",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SCHEMA_DEFINED_SEMANTICS_PENDING",
+      "definition": "A typed connection among declared components or propositions with explicit direction, arity, scope, source support and applicability conditions.",
+      "scope_note": "A graph edge, co-occurrence or numerical similarity is not automatically a valid logical relation.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN",
+        "SRC-SEP-CLASSICAL"
+      ],
+      "relations": [
+        "logical-primitive",
+        "fractal-composition",
+        "evidence-provenance",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "lnl",
+      "title": "Logic-Native Language (LNL)",
+      "category": "WANGA implementation",
+      "kind": "WANGA_IMPLEMENTED_PROTOTYPE",
+      "status": "BUILT_NOT_SEMANTICALLY_VERIFIED",
+      "definition": "A prototype declarative language with source, fact, rule, goal and constraint statements; its compiler produces a model graph and execution bundle for the WANGA symbolic kernel.",
+      "scope_note": "LNL/0.1 is a small typed syntax; it is not a trained model and does not formalize arbitrary natural language.",
+      "sources": [
+        "SRC-WANGA-LNL-DOC",
+        "SRC-WANGA-LNL-CODE"
+      ],
+      "relations": [
+        "formal-language",
+        "source-first-contract",
+        "logical-fractal",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "mln-field",
+      "title": "MLN continuous field",
+      "category": "WANGA implementation",
+      "kind": "WANGA_RESEARCH_PROTOTYPE",
+      "status": "LOCAL_PROTOTYPE_NOT_YET_INTEGRATED",
+      "definition": "A research prototype for continuous M/L/N measurement fields and a relational operator, with smoothing, spectral/topological diagnostics and conservative sandbox updates.",
+      "scope_note": "The archived/local implementation is a numerical proxy. Scale normalization and the golden-balance expression are not established laws of intelligence.",
+      "sources": [
+        "SRC-WANGA-MLN-ARCHIVE"
+      ],
+      "relations": [
+        "logical-fractal",
+        "evidence-provenance",
+        "model-readiness",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "model-readiness",
+      "title": "First model readiness gate",
+      "category": "Model lifecycle",
+      "kind": "WANGA_PROCESS_PROPOSAL",
+      "status": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED",
+      "definition": "Explicit source-coverage, primitive, composition, counterexample, benchmark, reproducibility and review requirements before releasing the first Logic Fractal Alpha candidate.",
+      "scope_note": "Thresholds are provisional project policy; passing permits candidate review, not a claim of AGI or universal correctness.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-fractal",
+        "fractal-composition",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "logic-wiki",
+      "title": "Logic Wiki",
+      "category": "Research infrastructure",
+      "kind": "WANGA_INFRASTRUCTURE",
+      "status": "INITIAL_CATALOG_IN_PROGRESS",
+      "definition": "A version-controlled research encyclopedia connecting stable concept IDs to sources, claims, primitives, relation maps, composition rules, tests, model versions and uncertainty statuses.",
+      "scope_note": "This is an original project encyclopedia, not an official Wikipedia project.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "logical-primitive",
+        "fractal-composition",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "typed-logic-fragment",
+      "title": "Typed logic fragment",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "COMPOSER_IMPLEMENTED_TESTS_PENDING",
+      "definition": "A bounded logical fragment with a stable ID, scale, typed inputs/outputs, claims, source-span IDs, provenance, tests, counterexamples and a composition contract.",
+      "scope_note": "Type compatibility supports composition but does not establish semantic equivalence. A composite fragment becomes CANDIDATE until source review and benchmark tests pass.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN",
+        "SRC-WANGA-LOGIC-MINE"
+      ],
+      "relations": [
+        "logical-primitive",
+        "fractal-composition",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "logical-particle",
+      "title": "Logical particle",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROPOSED_TYPED_UNIT_SEMANTICS_PENDING",
+      "definition": "A proposed smallest typed unit in the WANGA logical-fractal representation. It may carry a primitive or relation together with type, interface, source lineage, scope and test references.",
+      "scope_note": "The word particle is an engineering metaphor, not a physical claim and not proof that this unit is the universal atom of logic. Unit boundaries require source-grounded semantics and counterexamples.",
+      "sources": [
+        "SRC-WANGA-FRACTAL-COMPOSER",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-primitive",
+        "logical-relation",
+        "logical-fractal",
+        "fractal-invariant",
+        "multi-scale-fractal-map"
+      ]
+    },
+    {
+      "id": "fractal-invariant",
+      "title": "Fractal composition invariant",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CONTRACT_CANDIDATE_REQUIRES_BENCHMARK",
+      "definition": "A condition intended to remain true when validated logical fragments are composed at a higher scale, such as typed interface compatibility, stable parent IDs, source lineage, and preserved constraints.",
+      "scope_note": "An invariant must be stated as an executable predicate with positive and negative tests. Similar shapes, shared terms, or successful serialization are not semantic proof.",
+      "sources": [
+        "SRC-WANGA-FRACTAL-COMPOSER",
+        "SRC-WANGA-READINESS-GATE"
+      ],
+      "relations": [
+        "logical-fractal",
+        "fractal-composition",
+        "typed-logic-fragment",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "recursive-composition",
+      "title": "Recursive logical composition",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PARTIAL_COMPOSER_IMPLEMENTATION_REVIEW_REQUIRED",
+      "definition": "A multi-scale operation that composes previously validated candidate fragments into a higher-level candidate while preserving the full parent graph, contracts, tests, and provenance.",
+      "scope_note": "Each composition remains a candidate until semantic and counterexample tests pass. Recursion cannot silently upgrade a component or an editorial link into logical entailment.",
+      "sources": [
+        "SRC-WANGA-FRACTAL-COMPOSER",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-fractal",
+        "fractal-composition",
+        "fractal-invariant",
+        "multi-scale-fractal-map"
+      ]
+    },
+    {
+      "id": "conversation-evidence-unit",
+      "title": "Conversation evidence unit",
+      "category": "Research infrastructure",
+      "kind": "WANGA_INFRASTRUCTURE",
+      "status": "INTAKE_TOOL_BUILT_REAL_EXPORTS_NOT_REGISTERED",
+      "definition": "A source-scoped record produced from an explicitly provided conversation export, preserving available conversation/message identifiers, parent links, dates, content segments and hashes for private review.",
+      "scope_note": "The intake tool only processes exports supplied to it. It does not grant automatic access to all private ChatGPT history. Raw exports are not published to GitHub or Wix; only reviewed, permissioned and redacted derivatives may be public.",
+      "sources": [
+        "SRC-WANGA-CONVERSATION-INTAKE",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "source-first-contract",
+        "autonomous-research-agent",
+        "longitudinal-research-cycle"
+      ]
+    },
+    {
+      "id": "counterexample-case",
+      "title": "Counterexample case",
+      "category": "Reasoning",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "BENCHMARK_DATASET_NOT_YET_REGISTERED",
+      "definition": "A controlled input and expected limiting or failing outcome designed to challenge a rule, composition, interpretation or model candidate.",
+      "scope_note": "Unit tests for software contracts are not semantic ground-truth benchmarks. A counterexample must state its source, target claim/rule, expected result, reviewer and adjudication status.",
+      "sources": [
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN",
+        "SRC-WANGA-READINESS-GATE"
+      ],
+      "relations": [
+        "deduction",
+        "logical-relation",
+        "fractal-invariant",
+        "model-readiness"
+      ]
+    },
+    {
+      "id": "autonomous-research-agent",
+      "title": "Bounded autonomous research agent",
+      "category": "Research infrastructure",
+      "kind": "WANGA_INFRASTRUCTURE",
+      "status": "ROLE_REGISTRY_AND_DETERMINISTIC_CYCLE_EXIST",
+      "definition": "A bounded work unit with explicit inputs, outputs, evidence requirements and stop conditions, such as source collection, extraction, composition, adversarial review, benchmarking or wiki curation.",
+      "scope_note": "A registered role is not itself an autonomous AI capability. Execution is claimed only when a run produces a report; access gaps, failures and blocked work must be recorded.",
+      "sources": [
+        "SRC-WANGA-AGENT-REGISTRY",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "conversation-evidence-unit",
+        "longitudinal-research-cycle",
+        "logic-wiki",
+        "model-readiness",
+        "ark-swarm-logic-trader"
+      ]
+    },
+    {
+      "id": "multi-scale-fractal-map",
+      "title": "Multi-scale logical-fractal map",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "MAP_SCHEMA_CANDIDATE_NOT_SEMANTIC_ENTAILMENT",
+      "definition": "A versioned map connecting logical units and composed fragments across scales, with stable IDs, typed edges, parent links, provenance, constraints, counterexamples and status metadata.",
+      "scope_note": "Keep an editorial knowledge graph separate from an executable composition graph. A link denotes navigation or a proposed relationship unless a rule contract and evidence establish a stronger relation.",
+      "sources": [
+        "SRC-WANGA-FRACTAL-COMPOSER",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-fractal",
+        "logical-particle",
+        "recursive-composition",
+        "fractal-invariant",
+        "logic-wiki"
+      ]
+    },
+    {
+      "id": "longitudinal-research-cycle",
+      "title": "Longitudinal logic research cycle",
+      "category": "Research infrastructure",
+      "kind": "WANGA_PROCESS_PROPOSAL",
+      "status": "DAILY_AUTOMATION_ENABLED_WITH_ACCESS_BOUNDARIES",
+      "definition": "A repeatable process that checks available sources, registers new evidence, extracts and normalizes logic, composes candidates, runs adversarial and benchmark checks, evaluates readiness, generates a dated report and updates approved public summaries.",
+      "scope_note": "Scheduled runs operate only on accessible inputs and connected tools. They cannot fetch private conversation history unless an export is provided. A no-change, blocked or failed run is a valid result; publication requires source/provenance checks and Wix read-back.",
+      "sources": [
+        "SRC-WANGA-AGENT-REGISTRY",
+        "SRC-WANGA-READINESS-GATE",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "conversation-evidence-unit",
+        "autonomous-research-agent",
+        "logic-wiki",
+        "model-readiness",
+        "fractal-composition"
+      ]
+    },
+    {
+      "id": "logical-diamond",
+      "title": "Logical diamond",
+      "category": "Logic-fractal research",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "USER_SUPPLIED_HYPOTHESIS_NOT_EMPIRICALLY_VERIFIED",
+      "definition": "A project hypothesis that a logic asset can be treated as a reusable multi-facet structure: source extraction, configuration, composition, drift testing, fit boundaries, use contexts and versioned validation.",
+      "scope_note": "Diamond is a design metaphor/hypothesis here, not an established mathematical object or accepted universal law. Future work must define each facet as an operation or invariant, specify relations between facets, and test whether composition preserves meaning and scope.",
+      "sources": [
+        "SRC-WANGA-LOGIC-DIAMOND-HYPOTHESIS",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "logical-fractal",
+        "fractal-composition",
+        "logical-particle",
+        "fractal-invariant",
+        "model-readiness",
+        "evidence-provenance",
+        "ark-swarm-logic-trader"
+      ]
+    },
+    {
+      "id": "ark-swarm-logic-trader",
+      "title": "ARK-Swarm and Logic Trader",
+      "category": "WANGA implementation",
+      "kind": "WANGA_IMPLEMENTED_PROTOTYPE",
+      "status": "BOUNDED_RUNTIME_BUILT_SEMANTICS_NOT_VERIFIED",
+      "definition": "A bounded coordinator that connects the Logic Wiki catalog, candidate fractal composer, typed-fragment checks, source-provenance gate, counter-reading candidate, and existing six-role agent integration suite. The Logic Trader ranks assets by lexical overlap and source/link metadata, assembles an internal candidate logic package, and preserves source IDs and hashes.",
+      "scope_note": "Lexical ranking is not semantic relevance. The runtime is local and deterministic; P2P transport, replicated network CRDTs, biological connectome execution, external model calls, and automatic release are not implemented.",
+      "sources": [
+        "SRC-WANGA-ARK-SWARM-LOGIC-TRADER",
+        "SRC-WANGA-AGENT-REGISTRY",
+        "SRC-WANGA-FRACTAL-COMPOSER",
+        "SRC-WANGA-LOGIC-FRACTAL-PLAN"
+      ],
+      "relations": [
+        "autonomous-research-agent",
+        "logical-fractal",
+        "recursive-composition",
+        "evidence-provenance",
+        "model-readiness",
+        "logical-diamond"
+      ]
+    },
+    {
+      "id": "semantic180-metaai-react-artifact",
+      "title": "Semantic 180 — React Artifact Structural Translation",
+      "category": "Semantic 180 / Platform Integration",
+      "kind": "SOURCE_BOUNDARY_RECORD",
+      "status": "PARTIAL_SOURCE_OBSERVED_NOT_SEMANTICALLY_VERIFIED",
+      "definition": "A structured JSON record of the visible HTML/React host-runtime elements supplied for integration. The excerpt identifies React 18.3.1, a root element, Tailwind CSS 3.4.18, typography, and Meta AI host-runtime helpers for safe-area handling, record-capacity backoff, app-link/PDF handling, and embedded device-permission requests.",
+      "scope_note": "This article records only elements visible in the supplied, truncated HTML excerpt. The Meta AI host helpers are platform/runtime infrastructure, not Semantic 180 epistemic logic. No FEK, REL, Bat Ayin, Bat Kol, 175-term catalog, or epistemic gate implementation is evidenced by this excerpt. Lossless conversion and full application semantics remain blocked until the complete source is supplied.",
+      "sources": [
+        "SRC-USER-HTML-2026-12-11",
+        "architecture/SEMANTIC180_METAIA_REACT_ARTIFACT_TRANSLATION_v1.json"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "source-first-contract",
+        "logic-wiki"
+      ]
+    },
+    {
+      "id": "johnson-abstract-point",
+      "title": "נקודת ג'ונסון מופשטת",
+      "category": "Johnson Mapping / Abstract Point Ontology",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "USER_SUPPLIED_HYPOTHESIS_NOT_EMPIRICALLY_VERIFIED",
+      "definition": "יחידת ייצוג סמנטית מוצעת שמסמנת מופע, הבחנה או אפשרות בתוך מפת מקומות והקשרים. הנקודה נושאת מזהה יציב, הגדרה, תחום, מקור, מעמד אפיסטמי וקשרים מוקלדים; עצם הצבתה במפה אינה מוכיחה קיום פיזיקלי או יחס אונטולוגי.",
+      "scope_note": "המונח 'ג'ונסון' הוא שם פרויקט כפי שנמסר בשיחה. מקור השם והייחוס ל-Johnson Wang לא אומתו עצמאית. זהו מושג מחקרי של הפרויקט ולא מונח מדעי תקני.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "abstract-point-cloud",
+        "johnson-mapping-processor",
+        "semantic-relation-assignment",
+        "evidence-provenance",
+        "semantics"
+      ]
+    },
+    {
+      "id": "abstract-point-cloud",
+      "title": "ענן נקודות מופשטות",
+      "category": "Johnson Mapping / Representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "אוסף נקודות ייצוג המקושרות באמצעות יחסים מפורשים. הענן מאפשר לתאר הקשרים, חלופות, היררכיות ומעברים בין ייצוגים, תוך שמירת מקור ומעמד לכל נקודה ולקשת.",
+      "scope_note": "צפיפות, קרבה או חפיפה חזותית אינן מוכיחות דמיון סמנטי. יש להגדיר מטריקת מרחק, כללי קישור ופרשנות לפני חישוב או הסקה.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-relation-assignment",
+        "semantic-superposition",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "total-and-particular-place",
+      "title": "מקום כולל ומקום פרטי",
+      "category": "Johnson Mapping / Place Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "הבחנה מוצעת בין מסגרת ייצוג כוללת המכילה תחומים או מקומות, לבין מקום פרטי המתאר מופע מסוים בתוך תחום מוגדר. קשר הכלה חייב להיות מסומן כיחס ייצוגי מוגדר ולא מוסק רק מקרבה גרפית.",
+      "scope_note": "ההבחנה נשענת על תיאור המשתמש. היחס המדויק בין מקומות, עולמות ומדרגות מציאות דורש כללי טיפוס והגדרה פורמלית.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-relation-assignment",
+        "360-degree-representation"
+      ]
+    },
+    {
+      "id": "360-degree-representation",
+      "title": "מפת 360 מעלות של אפשרויות ייצוג",
+      "category": "Johnson Mapping / Coordinate Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "definition": "מסגרת מיפוי מוצעת שבה 360 מעלות משמשות אינדקס של נקודות מבט או מצבי ייצוג. לכל זווית יש לקבוע האם היא אינדקס סמנטי, קואורדינטה גאומטרית או משתנה פיזיקלי; אין להחליף בין הפירושים ללא חוזה מפורש.",
+      "scope_note": "המספר 360 אינו מוכיח שלמות של כל האפשרויות במציאות. דרושים כללי כיסוי, רזולוציה, טיפול בגבול 0°/360° ומיפוי לאורכי/רוחבי/זמני אם רלוונטי.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "total-and-particular-place",
+        "abstract-point-cloud",
+        "semantic-superposition"
+      ]
+    },
+    {
+      "id": "semantic-superposition",
+      "title": "סופרפוזיציה סמנטית",
+      "category": "Johnson Mapping / Uncertainty",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "HYPOTHESIS_NEEDS_FORMAL_DEFINITION",
+      "definition": "ייצוג של כמה פרשנויות או מצבים אפשריים שעדיין לא הוכרעו, הנשמרים יחד עד לקבלת ראיה או הפעלת כלל הכרעה. כל חלופה צריכה לשאת תנאים, מקור ומעמד אי-ודאות.",
+      "scope_note": "זהו שימוש סמנטי/חישובי במונח סופרפוזיציה. אין להסיק ממנו סופרפוזיציה קוונטית פיזיקלית ללא מודל פיזיקלי, אופרטורים ומדידות מוגדרים.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "abstract-point-cloud",
+        "360-degree-representation",
+        "semantic-relation-assignment"
+      ]
+    },
+    {
+      "id": "semantic-relation-assignment",
+      "title": "הקצאת יחס סמנטי (REL)",
+      "category": "Semantic 180 / Relation Model",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_REVIEW",
+      "definition": "רישום יחס מוקלד ומכוון בין יחידות ייצוג, הכולל נקודת מוצא, סוג יחס, נקודת יעד, מטרה, תחום, מקור או מוסכמה, ראיות ומצב בדיקה. יחס הוא טענת ייצוג במערכת ולא הוכחה אוטומטית לקשר מהותי במציאות.",
+      "scope_note": "מבוסס על חוזה REL במסמך Magma X הזמין ב-Recall. יש להבחין בין קשר הנתמך במקור לבין הצעת קשר שטרם אומתה.",
+      "sources": [
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "evidence-provenance",
+        "semantics"
+      ]
+    },
+    {
+      "id": "johnson-mapping-processor",
+      "title": "מעבד המיפוי של ג'ונסון",
+      "category": "Johnson Mapping / Processor Architecture",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SPECIFICATION_REQUIRED",
+      "definition": "שם מוצע למערכת שממפה נקודות מופשטות, הקשרים, חלופות ויחסים בין שכבות ייצוג. תפקידו המוגדר הוא mapping/processing ולא יצירת נקודות ללא חוזה: קליטה, טיפוס, שיוך מקור, בניית יחסים, בדיקת סתירות והפקת מפת תוצאות.",
+      "scope_note": "אין ראיה זמינה לכך שמדובר במעבד חומרה קוונטי או נוירוני ממומש. יש להתייחס אליו כרגע כארכיטקטורת מיפוי תוכנתית/סמנטית. ייחוס השם לאדם מסוים דורש מקור עצמאי.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "360-degree-representation",
+        "semantic-relation-assignment"
+      ]
+    },
+    {
+      "id": "point-provenance-and-epistemic-state",
+      "title": "מקור ומעמד אפיסטמי של נקודה",
+      "category": "Semantic 180 / Epistemic Controls",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT",
+      "status": "PROJECT_CONTRACT_REQUIRES_REVIEW",
+      "definition": "כל נקודה נושאת מקור שניתן לאתר, גבול תחולה, סוג יחידה, מעמד אפיסטמי והיסטוריית שינוי. מומלץ להבחין בין SOURCE_SUPPORTED, INTERPRETATION, HYPOTHESIS ו-UNKNOWN; מצב תפעולי כגון PASS או LOCK נשמר בשדה נפרד.",
+      "scope_note": "הפרדה זו תואמת את עקרונות provenance, שימור UNKNOWN והפרדת truth_status מ-operational_state במסמך הארכיטקטורה הזמין. השמות המדויקים של שדות המילון צריכים להיות מיושרים עם סכמת Logic Wiki.",
+      "sources": [
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "semantic-relation-assignment",
+        "evidence-provenance",
+        "abstract-point-cloud"
+      ]
+    },
+    {
+      "id": "johnson-point-catalog",
+      "title": "קטלוג נקודות ג'ונסון",
+      "category": "Johnson Mapping / Registry",
+      "kind": "WANGA_PROCESS_PROPOSAL",
+      "status": "INITIAL_CATALOG_IN_PROGRESS",
+      "definition": "רישום קנוני של נקודות ג'ונסון מופשטות, כאשר לכל רשומה מזהה יציב, שם, הגדרה, סוג נקודה, מקום כולל/פרטי, קואורדינטות או אינדקס זוויתי אם הוגדרו, יחסים, מקור, מעמד אפיסטמי וגרסת סכימה.",
+      "scope_note": "הקטלוג הנוכחי מגדיר את המושגים הראשוניים ואת חוזה הנתונים; הוא אינו מתיימר להכיל את כל הנקודות או את הרשימה הקנונית המלאה. יש להוסיף רשומה רק מתוך מקור או לסמן אותה במפורש כהצעת תכנון.",
+      "sources": [
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "johnson-mapping-processor",
+        "point-provenance-and-epistemic-state"
+      ]
+    },
+    {
+      "id": "potential-space-omega",
+      "title": "מרחב הפוטנציאל Ω",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "SOURCE_DERIVED_CONCEPT_NEEDS_FORMALIZATION",
+      "definition": "המרחב הראשוני של מודל הצמצום, המיוצג כקבוצת שדות, אופרטורים, יחסים, מדידות ואינדקסים: Ω={F,O,R,M,I}. הוא מייצג אפשרויות לפני מיפוי למרכז ולפני קביעת אינווריאנטים.",
+      "scope_note": "הסימון הוא הצעה פורמלית במסמך הפרויקט. יש להגדיר את טיפוסי האיברים ואת פעולותיהם כדי להפוך אותו למודל מתמטי בר-בדיקה.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "abstract-point-cloud",
+        "fixed-point-center"
+      ]
+    },
+    {
+      "id": "fixed-point-center",
+      "title": "מרכז ייחוס C",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "AXIOM_PROPOSAL_NOT_VALIDATED",
+      "definition": "נקודת ייחוס C שהמודל מציב כמרכז ביחס אליו נמדדים וממופים שאר רכיבי המערכת. במסמך היא מוצעת כאקסיומה שאינה נגזרת מרכיבים אחרים.",
+      "scope_note": "בחירת מרכז אינה נובעת אוטומטית מהנתונים. יש לתעד מי בחר בו, באיזה תחום הוא תקף, והאם קיימים מרכזים חלופיים.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "potential-space-omega",
+        "abstract-point-vector",
+        "projection-collapse",
+        "fixed-point-convergence"
+      ]
+    },
+    {
+      "id": "abstract-point-vector",
+      "title": "וקטור נקודה מופשטת Pᵢ",
+      "category": "Johnson Mapping / Representation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "REPRESENTATION_RULE_NEEDS_TYPED_SCHEMA",
+      "definition": "ייצוג אחיד Pᵢ של רכיב מתחום כלשהו לאחר תרגומו לשפה משותפת. במסמך הפרויקט הייצוג אינו רק מילה או אובייקט אלא וקטור במרחב ייצוג.",
+      "scope_note": "יש להגדיר ממדים, טיפוסים, נרמול, מרחק ומשמעות של כל רכיב. המרה לווקטור אינה מבטיחה שמירת משמעות או שקילות בין תחומים.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "abstract-point-cloud",
+        "fixed-point-center",
+        "projection-collapse"
+      ]
+    },
+    {
+      "id": "projection-collapse",
+      "title": "הקרנה / קריסה מבנית",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "ALGORITHM_SPECIFICATION_REQUIRED",
+      "definition": "פעולה המקרינה ייצוגים Pᵢ אל מרכז C תוך ניסיון לשמר יחסים מבניים חיוניים. הקריסה מוגדרת כצמצום ייצוגי ולא כמחיקת מידע שרירותית.",
+      "scope_note": "כדי להפעיל את המונח באופן מדיד יש להגדיר פונקציית הקרנה, אובדן מותר, יחסים שנשמרים, ותנאים שבהם שתי נקודות יכולות להתמזג.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "abstract-point-vector",
+        "fixed-point-center",
+        "invariant-extraction",
+        "semantic-relation-assignment"
+      ]
+    },
+    {
+      "id": "invariant-extraction",
+      "title": "חילוץ אינווריאנט I(Ω)",
+      "category": "Johnson Mapping / Verification",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "TESTABLE_DEFINITION_REQUIRED",
+      "definition": "שלב המנסה לזהות מה נשאר תקף לאחר הפעלת פעולות הצמצום וההקרנה. המסמך מציע לשאול לא רק מהו הנתון, אלא מה נשאר נכון תחת דרגות צמצום שונות.",
+      "scope_note": "אינווריאנט מחייב ניסוח כתנאי שניתן לבדוק, יחד עם מקרי הצלחה, כשל ונגד-דוגמה. מה שנשאר אחרי צמצום אינו בהכרח אמת ללא אימות מקור.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "projection-collapse",
+        "resonance-score",
+        "fixed-point-convergence",
+        "point-provenance-and-epistemic-state"
+      ]
+    },
+    {
+      "id": "resonance-score",
+      "title": "מדד רזוננס מבני R",
+      "category": "Johnson Mapping / Verification",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "METRIC_NOT_DEFINED",
+      "definition": "מדד מוצע להתאמת מבנה המערכת למרכז ולאינווריאנט שחולץ, המסומן במסמך כ-R=f(C,I).",
+      "scope_note": "המסמך מציע ש-R=1 יסמן יציבות ו-R<1 יצביע על רכיבים עודפים, אך אינו מגדיר נרמול או פונקציה. אין להשתמש בערכים אלה כמדידה עד שתוגדר ותיבדק פונקציה.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "fixed-point-center",
+        "invariant-extraction",
+        "fixed-point-convergence"
+      ]
+    },
+    {
+      "id": "fixed-point-convergence",
+      "title": "התכנסות לנקודת קיבוע",
+      "category": "Johnson Mapping / Recursive Reduction",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "CONVERGENCE_CRITERION_REQUIRED",
+      "definition": "הפעלת צמצום רקורסיבי על תוצאת הצמצום, S(S(...S(Ω))), עד שמתקבל מצב שאינו משתנה תחת האופרטור, S(C)=C.",
+      "scope_note": "יש להוכיח או לבדוק תנאי עצירה, יציבות, תלות בסדר הפעולות ומקרי אי-התכנסות או מחזוריות. נקודת קיבוע מתמטית אינה מוכיחה כשלעצמה אמת סמנטית.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "fixed-point-center",
+        "projection-collapse",
+        "invariant-extraction",
+        "resonance-score"
+      ]
+    },
+    {
+      "id": "five-layer-reduction",
+      "title": "חמש שכבות צמצום",
+      "category": "Johnson Mapping / Reduction Operator",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "LAYER_TAXONOMY_PROPOSAL",
+      "definition": "חלוקה מוצעת של הצמצום לחמש שכבות: סמנטית (צמצום מושגים תוך שמירת משמעות), טופולוגית (איחוד צמתים בעלי תפקיד מבני זהה), אופרטורית (זיהוי פעולות שקולות), גאומטרית (הקרנה לממד נמוך יותר תוך שימור יחסים), ואקסיומטית (חילוץ עקרונות שאינם משתנים).",
+      "scope_note": "כל שכבה זקוקה לקריטריוני שקילות ולבדיקות משלה; אין להניח שצמצום מוצלח בשכבה אחת תקף אוטומטית בשכבות האחרות.",
+      "sources": [
+        "SRC-UPLOAD-OBSERVATION-ENGINE"
+      ],
+      "relations": [
+        "projection-collapse",
+        "invariant-extraction",
+        "fixed-point-convergence",
+        "johnson-mapping-processor"
+      ]
+    },
+    {
+      "id": "intelligible-space",
+      "title": "מרחב המושכלים",
+      "category": "Epistemic Observation / Interpretive Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "מרחב הקלט העיוני במודל המחקרי הכולל מחשבות, חשבונות ומספרים מושכלים. הם מוצגים כאובייקטים שעליהם פועלת פעולת ההשכלה, ולא כהשכלה עצמה.",
+      "scope_note": "המסמך מייחס את המבנה לקריאה של אמרי שפר ומורה נבוכים א, סח–סט. נדרשת בדיקה מול הטקסטים הראשוניים כדי לאשר את הניסוח ואת חלוקת המונחים.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "observation-combination-patterns",
+        "act-of-intellection",
+        "intellect-intelligent-intelligible",
+        "four-causes-analysis"
+      ]
+    },
+    {
+      "id": "observation-combination-patterns",
+      "title": "קטגוריות התבוננות ודפוסי צירוף",
+      "category": "Epistemic Observation / Pattern Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PARTIAL_LIST_IN_SOURCE_FULL_ENUMERATION_MISSING",
+      "definition": "שלב ביניים המוצע במסמך בין מרחב המושכלים לבין פעולת ההשכלה, הכולל שבע קטגוריות או מדרגות של צירוף אותיות; הדוגמאות המופיעות הן דמיון מלא, שונות מלאה ושתי אותיות שוות.",
+      "scope_note": "המקור שסופק כולל מצייני מקום (...) עבור חלק מן הקטגוריות. לכן אין להשלים את הרשימה החסרה בהשערה; דרוש מקור מלא או תמלול מדויק.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "intelligible-space",
+        "act-of-intellection",
+        "fixed-point-convergence"
+      ]
+    },
+    {
+      "id": "act-of-intellection",
+      "title": "פעולת ההשכלה: מכוח לפועל",
+      "category": "Epistemic Observation / Process Model",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "PROCESS_MODEL_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "מעבר תהליכי מן השכל בכוח אל השכל בפועל, המתואר במסמך כפעולת ההשכלה שבאמצעותה מתארגן היחס בין חומרי העיון לבין ידיעה בפועל.",
+      "scope_note": "זהו שחזור פרשני המוצע בקובץ, לא מימוש אלגוריתמי ולא ציטוט מאומת. יש להפריד בין תיאור היסטורי של המקורות לבין ההקבלה הארכיטקטונית המודרנית.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "intelligible-space",
+        "observation-combination-patterns",
+        "intellect-intelligent-intelligible",
+        "four-causes-analysis"
+      ]
+    },
+    {
+      "id": "intellect-intelligent-intelligible",
+      "title": "זהות השכל, המשכיל והמושכל",
+      "category": "Epistemic Observation / Identity Relation",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "הצגה של השכל, המשכיל והמושכל כשלושה היבטים המתאחדים בפעולת ההשכלה שהושלמה, ולצדה ניסוח מקביל של היודע, הידוע והדעה/הנודע.",
+      "scope_note": "יש לשמר את ההבחנה בין ניסוחי המקורות לבין הפרפרזה. המונחים דעה ונודע מופיעים כחלופות במסמך ויש לאמת את הנוסח המדויק.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "act-of-intellection",
+        "intelligible-space",
+        "four-causes-analysis"
+      ]
+    },
+    {
+      "id": "four-causes-analysis",
+      "title": "ניתוח מושכל בארבע הסיבות",
+      "category": "Epistemic Observation / Causal Analysis",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "definition": "מסגרת ניתוח מוצעת של מושכל שהושג באמצעות ארבעה היבטים: חומר, צורה, פועל ותכלית. במסמך היא מוצגת כניתוח של המושכל לאחר פעולת ההשכלה.",
+      "scope_note": "הקישור לפרק סט במורה נבוכים הוא טענת פרשנות במסמך שסופק, ויש לאמתו מול הטקסט המקורי. אין לערבב את המודל אוטומטית עם מסגרות אחרות.",
+      "sources": [
+        "SRC-UPLOAD-ABULAFIA-ARCH"
+      ],
+      "relations": [
+        "intelligible-space",
+        "act-of-intellection",
+        "intellect-intelligent-intelligible"
+      ]
+    },
+    {
+      "id": "cognitive-execution-graph",
+      "title": "גרף ביצוע קוגניטיבי (CEG)",
+      "category": "Cognitive Architecture / Graph Runtime",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "SCHEMA_SPECIFIED_IMPLEMENTATION_VALIDATION_PENDING",
+      "definition": "גרף מכוון מרובה-קשתות שמייצג פעולות, תלויות, זרימת זיכרון וזרימת בקרה; צומת יכול לשאת מזהה, פעולה, קלטים, פלטים, מצב ו-backend.",
+      "scope_note": "הסכמה מופיעה במפרט הארכיטקטורה. יש להבחין בין סכמת גרף, סימולציה מקומית, הרצה מאומתת ומימוש חומרה.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH",
+        "SRC-UPLOAD-MULTILAYER-ARCH"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "prospectron-expansion",
+        "respectron-filtering",
+        "cancellation-collapse"
+      ]
+    },
+    {
+      "id": "prospectron-expansion",
+      "title": "Prospectron — הרחבת מצבים",
+      "category": "Cognitive Architecture / Field Operators",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "OPERATOR_CONCEPT_SIMULATION_NOT_PHYSICAL_VALIDATION",
+      "definition": "אופרטור Π̂ המייצר ענפים או מצבי מועמד מתוך צמתים קיימים בגרף הביצוע, ומרחיב את מרחב האפשרויות לפני סינון.",
+      "scope_note": "בדוגמאות הקוד בקבצים נעשה שימוש באקראיות. זהו אב-טיפוס סימולטיבי ולא הוכחה להתנהגות של שדה פיזיקלי או מעבד קוונטי.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "cognitive-execution-graph",
+        "respectron-filtering",
+        "cancellation-collapse",
+        "semantic-superposition"
+      ]
+    },
+    {
+      "id": "respectron-filtering",
+      "title": "Respectron — סינון לפי אילוצים",
+      "category": "Cognitive Architecture / Field Operators",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "OPERATOR_CONCEPT_SIMULATION_NOT_PHYSICAL_VALIDATION",
+      "definition": "אופרטור 𝓡̂/Ρ̂ שמסנן מצבים מועמדים לפי אילוצים כגון עקביות אונטולוגית, קוהרנטיות ותנאי ממשל מוגדרים.",
+      "scope_note": "הספים בדוגמאות הם פרמטרים לדוגמה ואינם מדדים מאומתים. יש להגדיר אילוצים, מדדי קוהרנטיות ותוצאות צפויות לפני הערכה.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "prospectron-expansion",
+        "cancellation-collapse",
+        "invariant-extraction",
+        "cognitive-execution-graph"
+      ]
+    },
+    {
+      "id": "cancellation-collapse",
+      "title": "Cancellation — צמצום ובחירת מצב",
+      "category": "Cognitive Architecture / Field Operators",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "STOCHASTIC_SIMULATION_NOT_QUANTUM_COLLAPSE_EVIDENCE",
+      "definition": "אופרטור Ξ̂ שבוחר או מצמצם את קבוצת המצבים שעברה סינון למצב ביצוע יחיד, ומייצב את הייצוג לפי כלל הבחירה שהוגדר.",
+      "scope_note": "בקוד שסופק הבחירה סטוכסטית ומשמשת סימולציה. אין להסיק ממנה קריסה קוונטית פיזיקלית ללא מודל, ניסוי ומדידה מתאימים.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "prospectron-expansion",
+        "respectron-filtering",
+        "cognitive-execution-graph",
+        "projection-collapse"
+      ]
+    },
+    {
+      "id": "projection-network-crystal-space",
+      "title": "רשת ההקרנה ומרחב הגביש",
+      "category": "Quantum Photonic Architecture / Projection",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "CONCEPTUAL_MAPPING_OPTIONAL_HARDWARE_LAYER",
+      "definition": "רשת שלישית במפרט הפרויקט המקבלת ייצוגים מן הרשת הקוונטית ומן הרשת הפוטונית ומקרינה אותם אל Crystal Space/מרחב גביש. היא מוגדרת כשכבת מיפוי בין גרפים ומרחב ייצוג.",
+      "scope_note": "הקובץ מתאר ארכיטקטורה ומיפוי מוצע; אין בו ראיה לכך שהממשק הפיזי נבנה או נבדק. יש להגדיר את מרחב הגביש ואת מיפוי הצמתים לאופנים פיזיים.",
+      "sources": [
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "cognitive-execution-graph",
+        "johnson-mapping-processor",
+        "abstract-point-vector"
+      ]
+    },
+    {
+      "id": "multi-layer-cognitive-pipeline",
+      "title": "צינור עיבוד קוגניטיבי רב־שכבתי",
+      "category": "Cognitive Architecture / Pipeline",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "ARCHITECTURE_PROPOSAL",
+      "definition": "רצף שכבות הכולל זיהוי אות, דחיסה סמנטית, מרחב כתובות סימבולי, אונטולוגיה, ניתוב הפניות, גילוי דפוסים סמויים, הכרעה רקורסיבית, מסנן הזיות, אימות וממשל בזמן ריצה.",
+      "scope_note": "הסדר הוא ארכיטקטורת פרויקט. אין לטעון שכל שכבה ממומשת או שכל רכיבי המערכת פועלים אוטומטית בלי בדיקות וראיות הרצה.",
+      "sources": [
+        "SRC-UPLOAD-MULTILAYER-ARCH",
+        "SRC-UPLOAD-QUANTUM-ARCH"
+      ],
+      "relations": [
+        "cognitive-execution-graph",
+        "point-provenance-and-epistemic-state",
+        "respectron-filtering",
+        "johnson-mapping-processor"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-SEP-CLASSICAL",
+      "title": "Classical Logic",
+      "uri": "https://plato.stanford.edu/entries/logic-classical/",
+      "type": "REFERENCE_ARTICLE",
+      "status": "SOURCE_REFERENCE_LOCATED",
+      "note": "Stanford Encyclopedia of Philosophy; general description of formal language, deductive system and semantics."
+    },
+    {
+      "id": "SRC-SEP-HIGHER-ORDER",
+      "title": "Second-order and Higher-order Logic",
+      "uri": "https://plato.stanford.edu/entries/logic-higher-order/",
+      "type": "REFERENCE_ARTICLE",
+      "status": "SOURCE_REFERENCE_LOCATED",
+      "note": "Stanford Encyclopedia of Philosophy; quantification over properties and higher-order semantics."
+    },
+    {
+      "id": "SRC-OLP-FOL",
+      "title": "forall x: Calgary",
+      "uri": "https://forallx.openlogicproject.org/html/",
+      "type": "OPEN_TEXTBOOK",
+      "status": "SOURCE_REFERENCE_LOCATED",
+      "note": "Open Logic Project textbook on formal and first-order logic."
+    },
+    {
+      "id": "SRC-OLP-METALOGIC",
+      "title": "Sets, Logic, Computation",
+      "uri": "https://slc.openlogicproject.org/",
+      "type": "OPEN_TEXTBOOK",
+      "status": "SOURCE_REFERENCE_LOCATED",
+      "note": "Open Logic Project text on metalogic and formal logic properties."
+    },
+    {
+      "id": "SRC-WANGA-README",
+      "title": "WANGA-LAB README",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/README.md",
+      "type": "PROJECT_REPOSITORY",
+      "status": "PROJECT_SOURCE",
+      "note": "Project architecture and status, not independent verification."
+    },
+    {
+      "id": "SRC-WANGA-LOGIC-KERNEL",
+      "title": "WANGA Logic Kernel V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/logic_engine_v1/logic_kernel.py",
+      "type": "PROJECT_CODE",
+      "status": "IMPLEMENTATION_SOURCE",
+      "note": "Source implementation; code existence does not establish general semantic correctness."
+    },
+    {
+      "id": "SRC-WANGA-LOGIC-MINE",
+      "title": "Logic Mine Research Tracks",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/LOGIC_MINE_RESEARCH_TRACKS.md",
+      "type": "PROJECT_RESEARCH",
+      "status": "PROJECT_SOURCE",
+      "note": "Research tracks on logic mining and reusable capabilities."
+    },
+    {
+      "id": "SRC-WANGA-LNL-DOC",
+      "title": "Logic-Native Language and Model Builder V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/docs/LOGIC_NATIVE_LANGUAGE_MODEL_BUILDER_V1.md",
+      "type": "PROJECT_RESEARCH",
+      "status": "PROJECT_SOURCE",
+      "note": "Prototype design and limits."
+    },
+    {
+      "id": "SRC-WANGA-LNL-CODE",
+      "title": "LNL compiler",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/logic_model_builder_v1/logic_native_language.py",
+      "type": "PROJECT_CODE",
+      "status": "IMPLEMENTATION_SOURCE",
+      "note": "Implementation source, not independent semantic validation."
+    },
+    {
+      "id": "SRC-WANGA-MLN-ARCHIVE",
+      "title": "MLN field archival/local prototype",
+      "uri": "local://mln_field_core_v1",
+      "type": "LOCAL_ARCHIVE",
+      "status": "LOCAL_ONLY_NOT_YET_IN_GITHUB",
+      "note": "The local prototype package is not yet confirmed as committed to the current main branch."
+    },
+    {
+      "id": "SRC-WANGA-LOGIC-FRACTAL-PLAN",
+      "title": "Logic Fractal Model Program V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/feature/logic-fractal-wiki-research-v1/research/LOGIC_FRACTAL_PROGRAM_V1.md",
+      "type": "PROJECT_PROPOSAL",
+      "status": "DRAFT_ON_RESEARCH_BRANCH",
+      "note": "Provisional proposal; readiness thresholds are not empirically validated."
+    },
+    {
+      "id": "SRC-WANGA-CONVERSATION-INTAKE",
+      "title": "Private Conversation Export Intake",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/scripts/ingest_conversation_export.py",
+      "type": "IMPLEMENTATION_SOURCE",
+      "status": "IMPLEMENTATION_SOURCE",
+      "note": "Local export processor records message IDs, links, dates and hashes; raw transcript output must remain private review material."
+    },
+    {
+      "id": "SRC-WANGA-FRACTAL-COMPOSER",
+      "title": "Typed Fractal Fragment Composer",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/logic_fractal/fragment_composer.py",
+      "type": "IMPLEMENTATION_SOURCE",
+      "status": "IMPLEMENTATION_SOURCE",
+      "note": "Composes typed fragments as source-backed candidates; validates interfaces and preserves parent/source lineage."
+    },
+    {
+      "id": "SRC-WANGA-READINESS-GATE",
+      "title": "First Model Alpha Readiness Gate",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/logic_wiki/data/readiness_gate.json",
+      "type": "PROJECT_CONTRACT",
+      "status": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED",
+      "note": "Configured release criteria are project thresholds and are not empirically validated universal cutoffs."
+    },
+    {
+      "id": "SRC-WANGA-AGENT-REGISTRY",
+      "title": "Logic Research Agent Registry",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/logic_wiki/data/agent_registry.json",
+      "type": "PROJECT_CONTRACT",
+      "status": "PROJECT_SOURCE",
+      "note": "Defines bounded agent roles, inputs, outputs and evidence boundaries."
+    },
+    {
+      "id": "SRC-WANGA-LOGIC-DIAMOND-HYPOTHESIS",
+      "title": "User-supplied logical diamond research hypothesis",
+      "uri": "project-note://wanga/logic-diamond/hypothesis",
+      "type": "USER_PROVIDED_RESEARCH_HYPOTHESIS",
+      "status": "HYPOTHESIS_NOT_SOURCE_VERIFIED",
+      "note": "Research direction supplied by the project owner; no private transcript is included, and the interpretation remains a hypothesis awaiting formalization and tests."
+    },
+    {
+      "id": "SRC-WANGA-ARK-SWARM-LOGIC-TRADER",
+      "title": "ARK-Swarm + Logic Trader Integration V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/ARK_SWARM_LOGIC_TRADER_INTEGRATION_V1.md",
+      "type": "PROJECT_IMPLEMENTATION",
+      "status": "IMPLEMENTED_PROTOTYPE_NOT_SEMANTICALLY_VERIFIED",
+      "note": "Bounded deterministic candidate ranker and local swarm coordinator; no P2P transport, external LLM or model release."
+    },
+    {
+      "id": "SRC-RSHSH-CONVERSATION-2026-12-11",
+      "title": "רש'ש — שיחות הגדרה של נקודות ג'ונסון מופשטות",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "type": "USER_CONVERSATION_AND_PROJECT_BRIEF",
+      "status": "USER_SUPPLIED_CONCEPT_NOT_INDEPENDENTLY_VERIFIED",
+      "note": "תיאור הפרויקט בשיחה: נקודות מופשטות, מקום כולל/פרטי, מיפוי 360 מעלות, ענני נקודות, סופרפוזיציה ייצוגית ושם Johnson. יש לאמת מול ייצוא השיחות והמסמכים המקוריים."
+    },
+    {
+      "id": "SRC-RECALL-MAGMA-ARCH-2026-12-10",
+      "title": "Magma X — שש מישורי האחריות והארכיטקטורה האפיסטמית",
+      "uri": "https://app.recall.it/item/686dc2c9-a650-4e0b-b18e-b433e5800d61",
+      "type": "PROJECT_ARCHITECTURE_NOTE",
+      "status": "PROJECT_ARCHITECTURE_BASELINE_NOT_PROOF_OF_DEPLOYMENT",
+      "note": "מפרט הפרויקט הזמין ב-Recall: R0–R8, 175 קולטנים, REL, Bat Ayin, Or Av/Or Sag, Bat Kol, שמירת UNKNOWN ודרישת provenance. אינו מספק רשימה קנונית מלאה של כל 175 הקולטנים."
+    },
+    {
+      "id": "SRC-UPLOAD-OBSERVATION-ENGINE",
+      "title": "הבחנת מנוע התבוננות — נקודת קיבוע וצמצום רקורסיבי",
+      "uri": "project-upload://הבחנת מנוע התבוננות.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "SOURCE_TEXT_AVAILABLE_PROJECT_CONCEPT",
+      "note": "המסמך מגדיר Ω={Fields, Operators, Relations, Metrics, Indices}, מרכז C, וקטורים P_i, הקרנה, אינווריאנט, רזוננס וצמצום עד Fixed Point. מקור פרויקט, לא הוכחה מדעית עצמאית."
+    },
+    {
+      "id": "SRC-UPLOAD-ABULAFIA-ARCH",
+      "title": "הבחנת מנוע התבוננות — מודל ההשכלה",
+      "uri": "project-upload://הבחנת מנוע התבוננות.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "INTERPRETIVE_RECONSTRUCTION_REQUIRES_PRIMARY_TEXT_REVIEW",
+      "note": "מציע מודל מחקרי מתוך אמרי שפר ומורה נבוכים א, סח–סט: מושכלים, צירופי אותיות, מעבר מכוח לפועל, זהות שכל/משכיל/מושכל וארבע סיבות. הנוסח בקובץ הוא סינתזה פרשנית ולא תחליף לאימות מול המהדורות הראשוניות."
+    },
+    {
+      "id": "SRC-UPLOAD-QUANTUM-ARCH",
+      "title": "Quantum Processor Architecture — CEG and photonic runtime",
+      "uri": "project-upload://Quantum Processor Architecture.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "ARCHITECTURE_SPECIFICATION_NOT_HARDWARE_VALIDATION",
+      "note": "מפרט פרויקט של CEG/CVM, ENCODE/COMPRESS/ADDRESS/ROUTE/INFER/VERIFY/GOVERN, רשת קוונטית/פוטונית, ומיפוי LiNbO3 אופציונלי. קוד סימולציה אקראי אינו הוכחת ביצועי חומרה."
+    },
+    {
+      "id": "SRC-UPLOAD-MULTILAYER-ARCH",
+      "title": "Multi-layer Cognitive Architecture",
+      "uri": "project-upload://Multi-layer Cognitive Architecture.txt",
+      "type": "USER_UPLOADED_PROJECT_DOCUMENT",
+      "status": "ARCHITECTURE_PROPOSAL",
+      "note": "מגדיר שכבות Signal Detection, Semantic Compression, Symbolic Address Space, Ontology, Cross-Reference Routing, Pattern Discovery, Arbitration, Hallucination Firewall, Verification ו-Governance."
+    }
+  ]
+}
