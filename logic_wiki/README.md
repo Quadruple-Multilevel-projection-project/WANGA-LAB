@@ -27,3 +27,12 @@ An original, source-linked research encyclopedia for logical primitives, relatio
 The weekly workflow validates records and opens/updates a PR with generated wiki pages and a readiness report. It never auto-merges.
 
 The first-model gate is intentionally not met by the seed glossary alone.
+
+
+## Vitruvius × Kabbalah graph integration (2026-12-11)
+- [Research specification](../research/VITRUVIUS_KABBALAH_GRAPH_INTEGRATION_V1.md)
+- [Graph dataset](../vitruvius/semantic_graph/VITRUVIUS_SEMANTIC_GRAPH_V1.json)
+- [Graph schema](../vitruvius/semantic_graph/VITRUVIUS_SEMANTIC_GRAPH_SCHEMA_V1.json)
+- [Graph process diagram](../diagrams/VITRUVIUS_KABBALAH_GRAPH_INTEGRATION_V1.mmd)
+
+Candidate map only. External repository code is not primary-source authority. Ramchal, Rashash and the tenth-gate template remain unresolved pending exact sources.
