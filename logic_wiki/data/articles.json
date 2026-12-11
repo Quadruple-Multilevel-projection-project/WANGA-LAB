@@ -1,6 +1,6 @@
 {
   "schema_version": "logic-wiki/1.0",
-  "generated_from": "source-extraction-extension-2026-12-11",
+  "generated_from": "comparative-lurianic-ai-review-2026-12-11",
   "articles": [
     {
       "id": "logic",
@@ -1051,6 +1051,90 @@
         "respectron-filtering",
         "johnson-mapping-processor"
       ]
+    },
+    {
+      "id": "etz-chaim-ai",
+      "title": "Etz Chaim AI: Lurianic-Inspired Cognitive Architecture for LLM Agents",
+      "category": "Comparative Architectures / Lurianic AI",
+      "kind": "EXTERNAL_OPEN_SOURCE_AI_PROJECT",
+      "status": "PACKAGE_RELEASE_VERIFIED_DETAILED_CAPABILITY_CLAIMS_REQUIRE_SOURCE_AUDIT",
+      "definition": "An open-source software project presented as a cognitive operating system or orchestration layer for LLM agents drawing on Lurianic Kabbalah and cognitive-architecture traditions. PyPI identifies the etzchaim package, Apache-2.0 license, Python support and a 0.3.0 release dated 2026-05-11.",
+      "scope_note": "The supplied brief reports ten sefirot, four partzufim, thirteen tikunim, 1,696 doctrinal statements, rectifiers, adversarial malakhim and a self-improvement daemon. Exact counts and module semantics remain project-reported pending verification against a pinned commit, source data, tests and reproducible demos. A package release does not prove AGI or faithful reconstruction of Lurianic dynamics.",
+      "sources": [
+        "SRC-ETZ-CHAIM-AI-PYPI",
+        "SRC-ETZ-CHAIM-AI-REPOSITORY"
+      ],
+      "relations": [
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "point-provenance-and-epistemic-state",
+        "cognitive-execution-graph",
+        "semantic-superposition"
+      ]
+    },
+    {
+      "id": "kabbalah-system-theory",
+      "title": "Kabbalah System Theory for Ontological and Knowledge Engineering",
+      "category": "Comparative Architectures / Knowledge Representation",
+      "kind": "PUBLISHED_RESEARCH_REFERENCE",
+      "status": "PEER_REVIEWED_ARTICLE_IDENTIFIED_SCOPE_LIMITED",
+      "definition": "Gabriel Burstein and Constantin Virgil Negoita's 2013 article proposes Kabbalah System Theory as a framework for ontology-based knowledge representation and knowledge-model construction in knowledge-based systems.",
+      "scope_note": "An ontology and knowledge-engineering approach, not evidence of a contemporary LLM runtime, AGI or a full dynamic simulation of Lurianic cosmology.",
+      "sources": [
+        "SRC-BURSTEIN-NEGOITA-KST-2013"
+      ],
+      "relations": [
+        "logical-relation",
+        "logical-primitive",
+        "evidence-provenance",
+        "johnson-abstract-point"
+      ]
+    },
+    {
+      "id": "informational-kabbalah-ai",
+      "title": "The World is Informational: Kabbalah and AI",
+      "category": "Comparative Architectures / Conceptual Research",
+      "kind": "CONCEPTUAL_RESEARCH_REFERENCE",
+      "status": "AUTHOR_DRAFT_AND_PUBLIC_TALK_NOT_TECHNICAL_VALIDATION",
+      "definition": "Alan Brill's essay and related presentation survey thinkers who interpret AI and the information age through Sefer Yetzirah and, in some cases, Lurianic Kabbalah.",
+      "scope_note": "Conceptual and interpretive research, not an implemented AI architecture or empirical evidence of superior machine intelligence.",
+      "sources": [
+        "SRC-ALAN-BRILL-KABBALAH-AI"
+      ],
+      "relations": [
+        "kabbalah-system-theory",
+        "etz-chaim-ai",
+        "johnson-abstract-point"
+      ]
+    },
+    {
+      "id": "lurianic-ai-architecture-comparison",
+      "title": "Comparative Review: Lurianic-Inspired AI, Knowledge Graphs and Johnson Abstract Points",
+      "category": "Comparative Architectures / Research Review",
+      "kind": "WANGA_COMPARATIVE_RESEARCH_SYNTHESIS",
+      "status": "SOURCE_GROUNDED_COMPARISON_HYPOTHESES_REQUIRE_BENCHMARKING",
+      "definition": "A source-grounded comparison of Etz Chaim AI, Kabbalah System Theory, Alan Brill's conceptual survey, Yochai Open KG and the WANGA Johnson Abstract Points proposal for typed semantic units with provenance, epistemic status and relational mapping.",
+      "scope_note": "Does not establish AGI or Johnson superiority. Proposed differentiators—explicit epistemic status, provenance, typed relations, unresolved alternatives and a 360-degree map—are hypotheses requiring matched tasks, public benchmarks, ablations, error analysis, reproducible code and independent review. The claim that no complete Lurianic AI exists is limited to sources reviewed, not proof of global nonexistence.",
+      "sources": [
+        "SRC-ETZ-CHAIM-AI-PYPI",
+        "SRC-ETZ-CHAIM-AI-REPOSITORY",
+        "SRC-ALAN-BRILL-KABBALAH-AI",
+        "SRC-BURSTEIN-NEGOITA-KST-2013",
+        "SRC-YOCHAI-KG",
+        "SRC-RSHSH-CONVERSATION-2026-12-11",
+        "SRC-RECALL-MAGMA-ARCH-2026-12-10"
+      ],
+      "relations": [
+        "etz-chaim-ai",
+        "kabbalah-system-theory",
+        "informational-kabbalah-ai",
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "point-provenance-and-epistemic-state",
+        "semantic-superposition",
+        "logical-relation",
+        "evidence-provenance"
+      ]
     }
   ],
   "sources": [
@@ -1237,6 +1321,46 @@
       "type": "USER_UPLOADED_PROJECT_DOCUMENT",
       "status": "ARCHITECTURE_PROPOSAL",
       "note": "מגדיר שכבות Signal Detection, Semantic Compression, Symbolic Address Space, Ontology, Cross-Reference Routing, Pattern Discovery, Arbitration, Hallucination Firewall, Verification ו-Governance."
+    },
+    {
+      "id": "SRC-ETZ-CHAIM-AI-PYPI",
+      "title": "Etz Chaim AI — PyPI package metadata",
+      "uri": "https://pypi.org/project/etzchaim/",
+      "type": "EXTERNAL_SOFTWARE_REGISTRY",
+      "status": "PACKAGE_METADATA_VERIFIED_RELEASE_DETAILS_NOT_FULL_CAPABILITY_AUDIT",
+      "note": "PyPI lists the package, Apache-2.0 license, Python support and 0.3.0 release uploaded 2026-05-11. This does not independently validate every architecture claim."
+    },
+    {
+      "id": "SRC-ETZ-CHAIM-AI-REPOSITORY",
+      "title": "Etz Chaim AI — source repository",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai",
+      "type": "EXTERNAL_OPEN_SOURCE_REPOSITORY",
+      "status": "SOURCE_LEVEL_AUDIT_PENDING",
+      "note": "Repository cited by package metadata. Exact doctrine counts and module semantics require a pinned-commit audit, source data, tests and reproducible examples."
+    },
+    {
+      "id": "SRC-ALAN-BRILL-KABBALAH-AI",
+      "title": "Alan Brill, The World is Informational: Kabbalah and AI",
+      "uri": "https://kavvanah.blog/2025/11/01/the-world-is-informational-kabbalah-and-ai/",
+      "type": "AUTHOR_RESEARCH_ESSAY_DRAFT",
+      "status": "CONCEPTUAL_REVIEW_NOT_IMPLEMENTATION_EVIDENCE",
+      "note": "Essay draft surveying authors who use Sefer Yetzirah and sometimes Lurianic emanation as conceptual frames for AI and information."
+    },
+    {
+      "id": "SRC-BURSTEIN-NEGOITA-KST-2013",
+      "title": "Burstein and Negoita, Kabbalah System Theory",
+      "uri": "https://doi.org/10.14569/IJARAI.2013.020202",
+      "type": "PEER_REVIEWED_RESEARCH_ARTICLE",
+      "status": "PUBLISHED_RESEARCH_ON_ONTOLOGY_AND_KNOWLEDGE_ENGINEERING",
+      "note": "2013 IJARAI article proposes KST for ontology-based knowledge representation and knowledge-model building; it does not demonstrate modern AGI."
+    },
+    {
+      "id": "SRC-YOCHAI-KG",
+      "title": "Yochai Open KG repository",
+      "uri": "https://github.com/lightning-learning-studios/yochai-kg",
+      "type": "OPEN_SOURCE_KNOWLEDGE_GRAPH_PROJECT",
+      "status": "PROJECT_DOCUMENTATION_NOT_INDEPENDENTLY_BENCHMARKED",
+      "note": "Repository describes a read-only MCP gateway to a source-linked Jewish textual knowledge graph. Adjacent infrastructure, not a full Lurianic cognitive architecture."
     }
   ]
 }
