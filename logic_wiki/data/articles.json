@@ -2285,7 +2285,8 @@
       "title": "User-provided truncated Semantic 180 HTML/React excerpt",
       "type": "USER_PROVIDED_TRUNCATED_SOURCE",
       "status": "SOURCE_INCOMPLETE_NOT_FULLY_REPRODUCIBLE",
-      "note": "A truncated source excerpt supplied in conversation; no public URI is available. Do not infer implementation beyond the visible excerpt."
+      "note": "A truncated source excerpt supplied in conversation; no public URI is available. Do not infer implementation beyond the visible excerpt. No public URL exists; this URI records its user-provided conversation origin only.",
+      "uri": "conversation://user/2026-12-11/semantic180-html-react-truncated-excerpt"
     },
     {
       "id": "SRC-SEMANTIC180-TRANSLATION-ARTIFACT",
