@@ -1135,6 +1135,26 @@
         "logical-relation",
         "evidence-provenance"
       ]
+    },
+    {
+      "id": "external-repository-inventory",
+      "title": "External Repository Inventory and Failure-Mode Framework",
+      "category": "Comparative Architectures / Research Infrastructure",
+      "kind": "SOURCE_AUDIT_INVENTORY",
+      "status": "FIRST_PASS_README_AND_SELECTED_ARCHITECTURE_DOCS_REVIEWED_CODE_AUDIT_PENDING",
+      "definition": "A first-pass inventory of ten GitHub repositories relevant to Kabbalah-inspired AI, semantic knowledge graphs, Hebrew language modeling, RAG, multi-agent orchestration and normative AI specifications. Records project-reported capabilities, explicitly acknowledged limitations, audit gaps, reusable patterns and a staged plan for deeper code and benchmark review.",
+      "scope_note": "Not an exhaustive global survey. Claims are labeled by evidence level; absence from reviewed files does not prove a feature is absent from the repository. No AGI or superiority conclusion is established.",
+      "sources": [
+        "SRC-ETZ-CHAIM-AI-REPOSITORY",
+        "SRC-YOCHAI-KG",
+        "SRC-BURSTEIN-NEGOITA-KST-2013"
+      ],
+      "relations": [
+        "lurianic-ai-architecture-comparison",
+        "johnson-abstract-point",
+        "johnson-mapping-processor",
+        "point-provenance-and-epistemic-state"
+      ]
     }
   ],
   "sources": [
