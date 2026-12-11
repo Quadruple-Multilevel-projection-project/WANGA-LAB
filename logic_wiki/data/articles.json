@@ -544,6 +544,116 @@
         "source-first-contract",
         "logic-wiki"
       ]
+    },
+    {
+      "id": "makom-place",
+      "title": "מקום — מקום מיוחד, מקום כולל ומדרגת מציאות",
+      "category": "Semantic 180 / Ontology",
+      "kind": "SOURCE_BOUNDARY_RECORD",
+      "status": "SOURCE_SUPPORTED_CORE_WITH_PROJECT_MAPPING",
+      "definition": "במילות מורה נבוכים א, ח, 'מקום' מונח תחילה למקום המיוחד ולמקום הכולל, ובהרחבת הלשון גם למעלת האדם וערכו. בהקשרי הפסוקים הנידונים בפרק, הכינוי עשוי לציין מדרגת מציאות או מדרגת עיון והשקפת שכל, ולא בהכרח מיקום גופני.",
+      "scope_note": "המאמר מבחין בין לשון המקור לבין המיפוי הפרויקטלי: שימוש במושג כדי לבנות מודל מקום חישובי הוא השלכה ארכיטקטונית, לא טענה שאבן תיבון ניסח גרף ממוחשב. אין להסיק זהות בין מקום פיזי, מדרגת מציאות ומרחב חישובי.",
+      "sources": [
+        "SRC-MOREH-NEVUKHIM-1-8",
+        "SRC-MILOT-HIGAYON-10"
+      ],
+      "relations": [
+        "place-360-projection",
+        "ontology-epistemic-map",
+        "johnson-language",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "place-360-projection",
+      "title": "360 projections of one total-and-particular place",
+      "category": "Semantic 180 / Place architecture",
+      "kind": "WANGA_RESEARCH_PROPOSAL",
+      "status": "ARCHITECTURE_SPECIFIED_NOT_IMPLEMENTED_OR_VERIFIED",
+      "definition": "A project architecture in which 360 Wix pages are treated as 360 distinct projections or observation points of one abstract space of possible places. Each page is intended to describe a particular local place while also contributing relations to a total place-map.",
+      "scope_note": "The 360 count is a project design convention, not a mathematical proof of complete coverage. 'Superposition' and 'particle' are project analogies for an abstract representation, not claims of physical quantum superposition or a working quantum computer. The complementary-side/Majorana formulation is reserved for a separate specification and is not inferred here.",
+      "sources": [
+        "SRC-USER-PLACE-360-DESIGN-2026-12-11"
+      ],
+      "relations": [
+        "makom-place",
+        "ontology-epistemic-map",
+        "epistemic-eye-left",
+        "majorana-map-interface"
+      ]
+    },
+    {
+      "id": "ontology-epistemic-map",
+      "title": "Ontological–epistemic–semantic place map",
+      "category": "Semantic 180 / Knowledge graph",
+      "kind": "WANGA_ARCHITECTURE_PROPOSAL",
+      "status": "SCHEMA_PROPOSAL_REQUIRES_FORMAL_SCHEMA_AND_TESTS",
+      "definition": "A proposed typed knowledge graph that separates (1) what is represented as existing and its relations, (2) how a system observes, distinguishes and justifies knowledge about it, and (3) the semantic representation used to name and communicate those structures. Each node and edge should retain a stable ID, source lineage, scope, type, status and validation record.",
+      "scope_note": "A visual or topological connection is not automatically a logical entailment. Editorial/navigation edges, analogical correspondences, and formally validated relations must be typed separately. The map is a design proposal until a canonical schema, corpus mapping and tests are committed.",
+      "sources": [
+        "SRC-USER-PLACE-360-DESIGN-2026-12-11",
+        "SRC-WANGA-README"
+      ],
+      "relations": [
+        "place-360-projection",
+        "evidence-provenance",
+        "logical-relation",
+        "epistemic-eye-left"
+      ]
+    },
+    {
+      "id": "johnson-language",
+      "title": "Johnson Language — concept-definition representation layer",
+      "category": "Semantic 180 / Language",
+      "kind": "PROJECT_LANGUAGE_SPECIFICATION",
+      "status": "PARTIAL_DEFINITION_SCHEMA_GRAMMAR_PENDING",
+      "definition": "Johnson Language is the project-designated representational language for expressing concepts, relations and reports in a structured form. The currently grounded concept-definition layer follows the distinctions in Maimonides' Milot ha-Higayon, Gate 10: genus, species, differentia, proprium, and accident; it also distinguishes a definition (genus plus differentia) from a description/characterization (genus plus a property or accident).",
+      "scope_note": "This record does not define the complete Johnson grammar, token set, phonetic rules, character-selection families, naming algorithms, parser, or speech protocol. Those remain separate private-language families or future specifications and are outside the present scope, as directed by the project owner. The Gate 10 taxonomy is a source basis for concept structuring, not evidence that the full Johnson language has been implemented.",
+      "sources": [
+        "SRC-MILOT-HIGAYON-10",
+        "SRC-USER-PLACE-360-DESIGN-2026-12-11"
+      ],
+      "relations": [
+        "formal-language",
+        "makom-place",
+        "ontology-epistemic-map",
+        "epistemic-eye-left"
+      ]
+    },
+    {
+      "id": "epistemic-eye-left",
+      "title": "Left Eye — Johnson-language epistemic interface",
+      "category": "Semantic 180 / Neural interface",
+      "kind": "INTERFACE_ARCHITECTURE_PROPOSAL",
+      "status": "ROLE_SPECIFIED_RUNTIME_NOT_CONNECTED",
+      "definition": "The left eye is the proposed epistemic interface responsible for reading source material, extracting typed concepts and relations, reporting the epistemic status and provenance of each result, writing structured Johnson-language representations, and preparing spoken output through a separately verified speech interface.",
+      "scope_note": "The interface must preserve source text, extracted structure, interpretation and unsupported material as distinct layers. It must not claim automatic natural-language parsing, Johnson-language fluency, speech generation, or a live neural-network connection until an executable parser/serializer, test corpus, runtime adapter and end-to-end tests exist.",
+      "sources": [
+        "SRC-USER-PLACE-360-DESIGN-2026-12-11",
+        "SRC-WANGA-README"
+      ],
+      "relations": [
+        "johnson-language",
+        "ontology-epistemic-map",
+        "evidence-provenance",
+        "place-360-projection"
+      ]
+    },
+    {
+      "id": "majorana-map-interface",
+      "title": "Majorana map interface boundary",
+      "category": "Semantic 180 / Research boundary",
+      "kind": "USER_RESERVED_RESEARCH_INTERFACE",
+      "status": "DEFERRED_SPECIFICATION",
+      "definition": "A reserved interface for the separate map that is to formulate the complementary sides of the abstract place representation and the exact semantic projection between them.",
+      "scope_note": "No physical Majorana implementation, quantum processor, particle model, or computational advantage is asserted by this catalog entry. The mapping rules and formal representation are deferred to the dedicated Majorana map specification.",
+      "sources": [
+        "SRC-USER-PLACE-360-DESIGN-2026-12-11"
+      ],
+      "relations": [
+        "place-360-projection",
+        "ontology-epistemic-map"
+      ]
     }
   ],
   "sources": [
@@ -682,6 +792,30 @@
       "type": "PROJECT_IMPLEMENTATION",
       "status": "IMPLEMENTED_PROTOTYPE_NOT_SEMANTICALLY_VERIFIED",
       "note": "Bounded deterministic candidate ranker and local swarm coordinator; no P2P transport, external LLM or model release."
+    },
+    {
+      "id": "SRC-MOREH-NEVUKHIM-1-8",
+      "title": "מורה נבוכים, חלק א, פרק ח — מקום",
+      "uri": "https://he.wikisource.org/wiki/מורה_נבוכים_(אבן_תיבון)/חלק_א/פרק_ח",
+      "type": "PRIMARY_TEXT",
+      "status": "USER_SUPPLIED_SOURCE_REFERENCE",
+      "note": "Source text supplied in the conversation; wording and interpretation should be checked against the chosen edition."
+    },
+    {
+      "id": "SRC-MILOT-HIGAYON-10",
+      "title": "מילות ההיגיון, שער י",
+      "uri": "https://he.wikisource.org/wiki/מילות_הגיון/שער_י",
+      "type": "PRIMARY_TEXT",
+      "status": "USER_SUPPLIED_SOURCE_TEXT",
+      "note": "Gate 10 text supplied in the conversation; supports the five predicables, genus/species/differentia/proprium/accident, and definition versus description distinctions."
+    },
+    {
+      "id": "SRC-USER-PLACE-360-DESIGN-2026-12-11",
+      "title": "User-defined Semantic 180 360-place and left-eye architecture",
+      "uri": "project-note://semantic180/place-360-left-eye/2026-12-11",
+      "type": "USER_PROVIDED_ARCHITECTURE_SPECIFICATION",
+      "status": "PROJECT_DESIGN_INPUT_NOT_INDEPENDENTLY_VERIFIED",
+      "note": "Captures the user's design direction for 360 place projections, ontological-epistemic-semantic mapping, Johnson-language interface, and reserved Majorana map boundary."
     }
   ]
 }
