@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "status": "FOUNDATION_DRAFT",
+  "design_principle": "source-linked typed knowledge; relations are not entailment by default",
+  "epistemic_statuses": [
+    "SOURCE_ASSERTION",
+    "EXTRACTED",
+    "INTERPRETATION",
+    "HYPOTHESIS",
+    "SPECIFICATION",
+    "IMPLEMENTED",
+    "TESTED",
+    "VERIFIED",
+    "CONTRADICTED",
+    "UNAVAILABLE"
+  ],
+  "node_types": [
+    "concept",
+    "definition",
+    "source_claim",
+    "formal_symbol",
+    "operator",
+    "type",
+    "rule",
+    "algorithm",
+    "module",
+    "interface",
+    "dataset",
+    "test",
+    "decision",
+    "question",
+    "architecture_pattern",
+    "agent",
+    "process"
+  ],
+  "relation_types": [
+    "defines",
+    "is_a",
+    "instance_of",
+    "part_of",
+    "depends_on",
+    "implements",
+    "uses",
+    "transforms",
+    "supports",
+    "contradicts",
+    "derived_from",
+    "tested_by",
+    "verified_by",
+    "supersedes",
+    "related_to",
+    "routes_to",
+    "constrained_by"
+  ],
+  "source_record": {
+    "required": [
+      "source_id",
+      "title",
+      "source_type",
+      "uri_or_path",
+      "source_status"
+    ],
+    "optional": [
+      "version_or_commit",
+      "content_hash",
+      "locator",
+      "accessed_at",
+      "publisher",
+      "notes"
+    ]
+  },
+  "node_record": {
+    "required": [
+      "node_id",
+      "title",
+      "node_type",
+      "epistemic_status",
+      "source_ids"
+    ],
+    "optional": [
+      "definition",
+      "content",
+      "confidence",
+      "created_at",
+      "updated_at",
+      "supersedes",
+      "review_status",
+      "author_process",
+      "open_questions"
+    ]
+  },
+  "edge_record": {
+    "required": [
+      "edge_id",
+      "from_node",
+      "relation_type",
+      "to_node",
+      "epistemic_status",
+      "validity_status"
+    ],
+    "conditional_required": {
+      "supports": [
+        "evidence_source_ids",
+        "evidence_locator"
+      ],
+      "contradicts": [
+        "evidence_source_ids",
+        "evidence_locator"
+      ],
+      "derived_from": [
+        "evidence_source_ids",
+        "evidence_locator"
+      ]
+    },
+    "optional": [
+      "review_note",
+      "confidence",
+      "created_at",
+      "author_process"
+    ]
+  },
+  "formal_rule_record": {
+    "required": [
+      "rule_id",
+      "name",
+      "language_version",
+      "premises",
+      "conclusion",
+      "status"
+    ],
+    "optional": [
+      "constraints",
+      "test_ids",
+      "provenance",
+      "notes"
+    ]
+  },
+  "test_record": {
+    "required": [
+      "test_id",
+      "target_id",
+      "test_type",
+      "status"
+    ],
+    "optional": [
+      "input_fixture",
+      "expected_result",
+      "actual_result",
+      "run_environment",
+      "run_at",
+      "evidence_uri"
+    ]
+  },
+  "invariants": [
+    "registry IDs are unique",
+    "all edge endpoints resolve to nodes",
+    "all source IDs resolve or are explicitly marked unresolved",
+    "relation types are allow-listed",
+    "nodes and edges carry status",
+    "semantic association does not imply entailment",
+    "VERIFIED requires reproducible evidence",
+    "primary-source attribution requires edition and locator",
+    "runtime integration requires an execution test",
+    "legacy artifacts are versioned and superseded, never silently canonical"
+  ],
+  "vitruvius_usage": {
+    "role": "technical architecture-description lens",
+    "not_roles": [
+      "truth oracle",
+      "logic engine",
+      "proof of modern AI claims"
+    ],
+    "candidate_design_questions": [
+      "What are the parts?",
+      "How are they arranged?",
+      "What depends on what?",
+      "Are interfaces and responsibilities proportionate?",
+      "How do the parts compose into a coherent whole?",
+      "What evidence shows fitness for purpose?"
+    ],
+    "attribution_rule": "These are modern engineering questions inspired by architectural thinking; cite primary Vitruvius text only after verifying edition, book, chapter, and passage."
+  },
+  "build_state": "schema proposal; repository test suite not yet run"
+}
