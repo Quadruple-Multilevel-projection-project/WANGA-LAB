@@ -1,0 +1,156 @@
+{
+  "schema_version": "logic-wiki-rectifier-overlay/1.0",
+  "generated_from": "etz-chaim-ai-memory-architecture-2026-12-11",
+  "status": "SUPPLEMENTAL_CATALOG_PENDING_MERGE_INTO_ARTICLES_JSON",
+  "note": "These records are additive article proposals. They are not yet merged into logic_wiki/data/articles.json because that canonical file must be updated atomically with its full current content.",
+  "articles": [
+    {
+      "id": "etz-rectifier",
+      "title": "Etz Chaim AI Rectifier",
+      "category": "External architecture / monitoring",
+      "kind": "EXTERNAL_PROJECT_COMPONENT",
+      "status": "SOURCE_SPECIFIED_IMPLEMENTATION_NOT_YET_VERIFIED",
+      "definition": "A background monitoring component described by Etz Chaim AI as having a trigger condition, diagnosis function and proposed rectification. Its role is to detect and report drift, not to independently authorize changes in WANGA.",
+      "scope_note": "Definition is based on the reviewed memory/ARCHITECTURE.md. Runtime implementation, tests and enforcement require a pinned-code audit.",
+      "sources": [
+        "SRC-ETZ-CHAIM-ARCHITECTURE"
+      ],
+      "relations": [
+        "dissensus-suppression",
+        "citation-decay",
+        "monitoring-trace",
+        "challenge-trace",
+        "rectifier-proposal-trace"
+      ]
+    },
+    {
+      "id": "dissensus-suppression",
+      "title": "dissensus-suppression (Etz Chaim AI Rectifier #4)",
+      "category": "External architecture / failure monitoring",
+      "kind": "EXTERNAL_PROJECT_COMPONENT",
+      "status": "SOURCE_SPECIFIED_IMPLEMENTATION_NOT_YET_VERIFIED",
+      "definition": "Rectifier #4 in Etz Chaim AI's architecture list; its stated purpose is to detect contradictions being hidden.",
+      "scope_note": "Do not rename it or infer its exact metric from the architecture summary. Inspect code, tests and traces before asserting runtime behavior. In WANGA it maps to a monitoring trigger, a separate diagnosis/challenge record, and a proposal record; it has no veto authority.",
+      "sources": [
+        "SRC-ETZ-CHAIM-ARCHITECTURE"
+      ],
+      "relations": [
+        "etz-rectifier",
+        "contradiction-preservation",
+        "monitoring-trace",
+        "challenge-trace",
+        "rectifier-proposal-trace",
+        "hard-veto"
+      ]
+    },
+    {
+      "id": "citation-decay",
+      "title": "citation-decay (Etz Chaim AI Rectifier #13)",
+      "category": "External architecture / provenance monitoring",
+      "kind": "EXTERNAL_PROJECT_COMPONENT",
+      "status": "SOURCE_SPECIFIED_IMPLEMENTATION_NOT_YET_VERIFIED",
+      "definition": "Rectifier #13 in Etz Chaim AI's architecture list; its stated purpose is to detect an E-label distribution shifting toward E5/E6.",
+      "scope_note": "E5 and E6 denote hypothetical/proposed and speculative labels in the source; their presence is not automatically a defect. The trigger's denominator, time window, thresholds and implementation must be audited. In WANGA this is a monitoring/diagnosis/proposal flow, not a status-changing authority.",
+      "sources": [
+        "SRC-ETZ-CHAIM-ARCHITECTURE"
+      ],
+      "relations": [
+        "etz-rectifier",
+        "evidence-provenance",
+        "monitoring-trace",
+        "challenge-trace",
+        "rectifier-proposal-trace"
+      ]
+    },
+    {
+      "id": "monitoring-trace",
+      "title": "Monitoring Trace",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT_PROPOSAL",
+      "status": "PROPOSED",
+      "definition": "An append-only record that a monitoring trigger occurred, including the predicate or metric, observed value, threshold, timestamp, source reference and run identifier.",
+      "scope_note": "A trigger event is not itself a diagnosis, contradiction, epistemic-status change or authorization.",
+      "sources": [
+        "SRC-ETZ-CHAIM-ARCHITECTURE",
+        "SRC-WANGA-RECTIFIER-AUDIT"
+      ],
+      "relations": [
+        "etz-rectifier",
+        "challenge-trace",
+        "rectifier-proposal-trace"
+      ]
+    },
+    {
+      "id": "challenge-trace",
+      "title": "Rectifier Diagnosis / Challenge Trace",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT_PROPOSAL",
+      "status": "PROPOSED",
+      "definition": "A structured diagnosis record that identifies affected records, supporting and contradicting trace references, severity, uncertainty and review state after a monitoring trigger.",
+      "scope_note": "It can request independent Hard Veto evaluation but cannot issue LOCK, change epistemic status or decide the Decision Gate. Adversarial probes remain a distinct mechanism.",
+      "sources": [
+        "SRC-ETZ-CHAIM-ARCHITECTURE",
+        "SRC-WANGA-RECTIFIER-AUDIT"
+      ],
+      "relations": [
+        "monitoring-trace",
+        "rectifier-proposal-trace",
+        "hard-veto",
+        "adversarial-probe"
+      ]
+    },
+    {
+      "id": "rectifier-proposal-trace",
+      "title": "Rectifier Proposal Trace",
+      "category": "WANGA architecture",
+      "kind": "WANGA_ARCHITECTURE_CONTRACT_PROPOSAL",
+      "status": "PROPOSED",
+      "definition": "A separate record for a proposed remedy, with target records, expected invariants, regression tests, rollback plan and mandatory human review.",
+      "scope_note": "A proposal cannot rewrite source records, promote epistemic status, modify FEK, clear LOCK or change the Decision Gate.",
+      "sources": [
+        "SRC-WANGA-RECTIFIER-AUDIT"
+      ],
+      "relations": [
+        "etz-rectifier",
+        "monitoring-trace",
+        "challenge-trace",
+        "hard-veto"
+      ]
+    },
+    {
+      "id": "adversarial-probe",
+      "title": "Adversarial Probe (Etz Chaim AI malakh)",
+      "category": "External architecture / evaluation",
+      "kind": "EXTERNAL_PROJECT_COMPONENT",
+      "status": "SOURCE_SPECIFIED_IMPLEMENTATION_NOT_YET_VERIFIED",
+      "definition": "A separately listed adversarial test actor designed to simulate a named failure mode; the reviewed source lists 11 such probes independently from the 13 rectifiers.",
+      "scope_note": "A probe produces challenge/evaluation evidence; it is not a rectifier and does not possess decision authority.",
+      "sources": [
+        "SRC-ETZ-CHAIM-ARCHITECTURE"
+      ],
+      "relations": [
+        "challenge-trace",
+        "etz-rectifier",
+        "hard-veto"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-ETZ-CHAIM-ARCHITECTURE",
+      "title": "Etz Chaim AI — Architecture Reference",
+      "uri": "https://github.com/yohanpoul/etz-chaim-ai/blob/main/memory/ARCHITECTURE.md",
+      "type": "EXTERNAL_PRIMARY_PROJECT_DOCUMENTATION",
+      "status": "SOURCE_READ_2026-12-11",
+      "note": "Source lists all 13 rectifiers, their three-part contract, 11 separate adversarial probes, E1-E6 definitions and spec-mutation governance. Does not by itself verify code implementation."
+    },
+    {
+      "id": "SRC-WANGA-RECTIFIER-AUDIT",
+      "title": "WANGA Etz Chaim Rectifier Source Audit V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/ETZ_CHAIM_RECTIFIER_SOURCE_AUDIT_V1.md",
+      "type": "PROJECT_SOURCE_AUDIT",
+      "status": "PROJECT_PROPOSAL_AND_SOURCE_SUMMARY",
+      "note": "Separates external source facts from WANGA's proposed three-trace integration."
+    }
+  ]
+}
