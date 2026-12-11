@@ -50,7 +50,9 @@
     "supersedes",
     "related_to",
     "routes_to",
-    "constrained_by"
+    "constrained_by",
+    "constrains",
+    "tests"
   ],
   "source_record": {
     "required": [
