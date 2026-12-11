@@ -1,0 +1,95 @@
+{
+  "schema_version": "semantic180-agi-evaluation/1.0",
+  "status": "EVALUATION_PLAN_NOT_AGI_ASSESSMENT",
+  "policy_source": "logic_wiki/data/readiness_gate.json",
+  "policy": {
+    "never_imply": [
+      "AGI",
+      "universal correctness",
+      "independently verified source truth"
+    ],
+    "gate_status": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED"
+  },
+  "criteria": [
+    {
+      "id": "language-formation",
+      "criterion": "Create and extend a formal language",
+      "current_evidence": "LNL/0.1 small typed declarative syntax and compiler prototype",
+      "status": "BUILT_NOT_GENERAL_NATURAL_LANGUAGE",
+      "next_test": "grammar extension, parse/compile correctness, semantic preservation"
+    },
+    {
+      "id": "source-boundary",
+      "criterion": "Preserve source lineage, scope and uncertainty",
+      "current_evidence": "FEK/REL and provenance contracts; incomplete receptor catalog causes ABSTAIN",
+      "status": "PARTIAL_SOFTWARE_TESTED",
+      "next_test": "source-grounded semantic benchmarks and counterexamples"
+    },
+    {
+      "id": "cross-domain-transfer",
+      "criterion": "Transfer structures to unseen domains",
+      "current_evidence": "cross-source mapping proposals in project artifacts",
+      "status": "NOT_MEASURED",
+      "next_test": "held-out domain tasks and blind adjudication"
+    },
+    {
+      "id": "uncertainty",
+      "criterion": "Calibrated abstention and conflict handling",
+      "current_evidence": "ABSTAIN/LOCK and UNKNOWN contracts; runtime test",
+      "status": "CONTRACT_TESTED_NOT_CALIBRATED",
+      "next_test": "calibration, false-certainty and selective-risk evaluation"
+    },
+    {
+      "id": "planning",
+      "criterion": "Multi-step problem solving and recovery",
+      "current_evidence": "bounded deterministic ARK-Swarm orchestration",
+      "status": "PROTOTYPE_NOT_GENERAL_AUTONOMY",
+      "next_test": "novel multi-step tasks, tool failures, recovery and baselines"
+    },
+    {
+      "id": "learning",
+      "criterion": "Improve from experience without losing invariants",
+      "current_evidence": "research loop and MLN prototype described; no demonstrated weight learning",
+      "status": "NOT_ESTABLISHED",
+      "next_test": "longitudinal controlled learning with holdout and regression"
+    },
+    {
+      "id": "drift-resistance",
+      "criterion": "Detect semantic drift and preserve distinctions",
+      "current_evidence": "anti-drift workbook, typed relations, counter-reading roles",
+      "status": "PROTOCOL_DEFINED_NOT_SEMANTICALLY_VALIDATED",
+      "next_test": "blind adversarial comparison across models"
+    },
+    {
+      "id": "multimodal",
+      "criterion": "Integrate text, images and other modalities",
+      "current_evidence": "multimodal source artifacts and conceptual eye model",
+      "status": "CAPABILITY_NOT_BENCHMARKED",
+      "next_test": "controlled multimodal tasks with ground truth"
+    },
+    {
+      "id": "governance",
+      "criterion": "Maintain authority boundaries and human oversight",
+      "current_evidence": "Bat Kol gate, human approval placeholders, separate operational/truth states",
+      "status": "ARCHITECTURE_AND_CONTRACT_TESTS",
+      "next_test": "security and authorization integration tests"
+    }
+  ],
+  "readiness_gate_thresholds": {
+    "min_source_records": 20,
+    "min_source_classes": 3,
+    "min_logic_units_with_provenance": 50,
+    "min_composition_rules_with_contracts": 20,
+    "min_counterexample_cases": 30,
+    "min_test_cases": 100,
+    "min_benchmark_suites": 3,
+    "min_independent_review_cycles": 2,
+    "unresolved_dangling_source_refs": 0,
+    "unresolved_duplicate_stable_ids": 0,
+    "critical_core_contradictions": 0,
+    "deterministic_build_required": true,
+    "holdout_split_required": true,
+    "mirror_review_required": true
+  },
+  "conclusion": "Architecture may offer stronger auditability and source governance than task-only benchmarks capture, but no current evidence establishes AGI-level general performance or superiority."
+}

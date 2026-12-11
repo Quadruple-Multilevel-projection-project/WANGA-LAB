@@ -1,0 +1,92 @@
+{
+  "schema_version": "semantic180-epistemic-point/1.0",
+  "status": "PROJECT_SCHEMA_CANDIDATE_NOT_SOURCE_ONTOLOGY",
+  "description": "Typed project representation of an abstract epistemic point; not an assertion that physical, Kabbalistic, geometric and semantic points are identical.",
+  "point": {
+    "point_id": "S180-P-000001",
+    "source_ref": {
+      "source_id": "SRC-...",
+      "locator": "page/line/paragraph/sentence",
+      "raw_text": "exact source span",
+      "source_hash": "sha256"
+    },
+    "semantic_unit": {
+      "term": null,
+      "unit_type": "term|proposition|definition|relation",
+      "source_definition": null,
+      "scope": null
+    },
+    "epistemic_state": "SEMANTICS|INTERPRETATION|FALSE",
+    "operational_state": "PASS|ABSTAIN|LOCK|FAIL",
+    "position": {
+      "degree_id": "000",
+      "local_place": null,
+      "global_place": null,
+      "level": null
+    },
+    "dimensions": {
+      "length": {
+        "value": null,
+        "unit": null,
+        "status": "UNKNOWN"
+      },
+      "width": {
+        "value": null,
+        "unit": null,
+        "status": "UNKNOWN"
+      },
+      "time": {
+        "value": null,
+        "unit": null,
+        "status": "UNKNOWN"
+      }
+    },
+    "relations": [],
+    "provenance": [],
+    "review_state": "CANDIDATE"
+  },
+  "epistemic_matrix": {
+    "status": "PROPOSED_READING_FROM_SLIDE_DECK",
+    "layers": [
+      "basic",
+      "essential",
+      "relational"
+    ],
+    "knowledge_statuses": [
+      "grounded",
+      "interpretation",
+      "candidate_unverified"
+    ],
+    "cells": "cartesian_product_of_layers_and_knowledge_statuses",
+    "aggregate_node": {
+      "id": "S180-P-AGGREGATE",
+      "status": "PROJECT_EXTENSION",
+      "relation_to_nine_cells": "aggregates_and_points_to_all_nine",
+      "source_identity": "NOT_CLAIMED"
+    }
+  },
+  "anchor_points": [
+    {
+      "degree_id": "000",
+      "status": "PROJECT_ANCHOR_DEFINED_IN_CONVERSATION",
+      "coordinates": "UNKNOWN"
+    },
+    {
+      "degree_id": "001",
+      "status": "PROJECT_ANCHOR_DEFINED_IN_CONVERSATION",
+      "coordinates": "UNKNOWN"
+    },
+    {
+      "degree_id": "MIDPOINT",
+      "status": "PROJECT_ANCHOR_DEFINED_IN_CONVERSATION",
+      "coordinates": "UNKNOWN"
+    }
+  ],
+  "constraints": [
+    "Never infer numeric length, width or time values.",
+    "Unknown is not false and missing evidence is not evidence of negation.",
+    "Graph adjacency is not entailment.",
+    "Every relation requires type, direction, purpose, scope and provenance.",
+    "Do not collapse source families into one identity."
+  ]
+}
