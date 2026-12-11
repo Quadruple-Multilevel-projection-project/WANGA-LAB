@@ -526,6 +526,24 @@
         "model-readiness",
         "logical-diamond"
       ]
+    },
+    {
+      "id": "semantic180-metaai-react-artifact",
+      "title": "Semantic 180 — React Artifact Structural Translation",
+      "category": "Semantic 180 / Platform Integration",
+      "kind": "SOURCE_BOUNDARY_RECORD",
+      "status": "PARTIAL_SOURCE_OBSERVED_NOT_SEMANTICALLY_VERIFIED",
+      "definition": "A structured JSON record of the visible HTML/React host-runtime elements supplied for integration. The excerpt identifies React 18.3.1, a root element, Tailwind CSS 3.4.18, typography, and Meta AI host-runtime helpers for safe-area handling, record-capacity backoff, app-link/PDF handling, and embedded device-permission requests.",
+      "scope_note": "This article records only elements visible in the supplied, truncated HTML excerpt. The Meta AI host helpers are platform/runtime infrastructure, not Semantic 180 epistemic logic. No FEK, REL, Bat Ayin, Bat Kol, 175-term catalog, or epistemic gate implementation is evidenced by this excerpt. Lossless conversion and full application semantics remain blocked until the complete source is supplied.",
+      "sources": [
+        "SRC-USER-HTML-2026-12-11",
+        "architecture/SEMANTIC180_METAIA_REACT_ARTIFACT_TRANSLATION_v1.json"
+      ],
+      "relations": [
+        "evidence-provenance",
+        "source-first-contract",
+        "logic-wiki"
+      ]
     }
   ],
   "sources": [
