@@ -521,3 +521,67 @@ Test execution status: \`NOT_RUN\`. The test file uses a scripted stand-in and i
 6. No formal external-to-Johnson mapping, operator contract or integration authorization exists.
 
 **Disposition:** comparative review is ready for Model 1 architectural inspection. Any later proposal may be recorded only as `CANDIDATE`; Johnson Graph remains frozen, and no merge, node/edge change or contact with other models was performed in this step.
+
+
+---
+
+## J. Methodological lenses — Rashash layer and provisional Johnson core (2026-12-11)
+
+**Status: USER-SUPPLIED METHODOLOGICAL UPDATE. These are reading and review lenses only; they do not authorize semantic adoption, graph integration, or final textual adjudication.** The seven introductions and their full source wording have not been re-extracted or independently re-verified in this register update. Their titles and status below are recorded from the user's handoff.
+
+### 1. Seven introductions — provisional status
+
+The seven introductions extracted from the Etz Chaim wording and the Sha'ar HaHakdamot wording are designated:
+
+- `PROVISIONAL_CORE_KEY`
+- Role: temporary central core of the Johnson graph.
+- Stability: medium; wording remains open to correction.
+- Stabilization target: the Rashash method.
+
+They are not stable Johnson nodes and must not be merged into the graph at this stage.
+
+### 2. Textual authority rules — scoped lenses
+
+**Within the writings of the Ari:** when there is uncertainty between textual versions, Sha'ar HaHakdamot is the controlling version (`BINDING`) for adjudication within Ari material only.
+
+**For Rashash material:** the Rashash is treated as an author/editor in his own right. Sha'ar HaHakdamot's authority is not automatically transferred to him. The possibility that the Etz Chaim version arranged by the Rashash is the controlling version for the Rashash's own method is recorded only as `PROVISIONAL_HYPOTHESIS`.
+
+Any difference between Ari and Rashash material must be recorded as `DIVERGENCE` and left unresolved at this stage.
+
+| Layer | Controlling text / candidate | Status |
+|---|---|---|
+| Ari's method | Sha'ar HaHakdamot | `BINDING` within Ari material only |
+| Rashash's method | Etz Chaim version arranged by the Rashash | `PROVISIONAL_HYPOTHESIS` |
+
+These are scoped project adjudication rules supplied by the user, not independently established textual findings in this register.
+
+### 3. Seven provisional graph headings
+
+The user states that these seven graphs were built from source wording only. The following headings are recorded without importing their unprovided full contents:
+
+1. Introduction 1 — Adam Partzuf and division into five Partzufim (Arich, Abba, Imma, Zeir Anpin, Nukva).
+2. Introduction 2 — the aspect of Malkhut in each Partzuf (Atarah / Shifulei Me'ayim).
+3. Introduction 3 — resolution of the question concerning the boundary of inquiry (in relation to Adam Kadmon).
+4. Introduction 4 — all ten sefirot as one Havayah.
+5. Introduction 5 — the fillings AB / SAG / MAH / BAN.
+6. Introduction 6 — the system of distinctions the reader must make; designated the strongest reading lens.
+7. Introduction 7 — most of the Zohar speaks in Yosher rather than Iggulim.
+
+The full graph contents are not reproduced here and are not inferred from these headings.
+
+### 4. Installation and use constraints
+
+- Treat all seven introductions only as `PROVISIONAL_CORE_KEY`.
+- Do not merge them into the Johnson graph as stable nodes.
+- Apply the Sha'ar HaHakdamot precedence rule only when adjudicating versions within Ari material.
+- For Rashash material, record every relevant difference as `DIVERGENCE`; do not resolve it by transferring Ari's textual authority.
+- Use Introduction 6 as the primary methodological reading lens, while preserving the source boundary and marking any inference as interpretation.
+
+### 5. Current disposition and blockers
+
+- Johnson Graph remains frozen.
+- No merge, node/edge modification, or final Rashash adjudication is authorized.
+- The seven introductions remain provisional pending source-level review through the Rashash method.
+- The full source passages, exact textual variants, and sentence-level extraction supporting each heading must be available before claims about their wording or relations can be independently verified.
+
+**Non-action:** this update records methodological instructions only. It does not change the Johnson graph, settle textual variants, or convert the provisional hypothesis about the Rashash-arranged Etz Chaim into a binding rule.
