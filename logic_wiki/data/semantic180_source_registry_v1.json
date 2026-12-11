@@ -1,0 +1,129 @@
+{
+  "schema_version": "semantic180-source-registry/1.0",
+  "generated_at": "2026-12-11",
+  "note": "Project-session artifacts and user-supplied Wix URLs; not all are primary sources. Hashes identify the exact local artifacts inspected in this session.",
+  "artifacts": [
+    {
+      "source_id": "SRC-SEM180-ANTIDRIFT-XLSX",
+      "file_name": "Semantic_AntiDrift_Compilation_Master.xlsx",
+      "sha256": "9ac8854d7870444951fd7213c5d082fd36261e6c9bf07eefdd9be3858eb87298",
+      "type": "PROJECT_COMPILATION",
+      "coverage": "6 sheets inspected",
+      "status": "EXTRACTED_NOT_PRIMARY_SOURCE"
+    },
+    {
+      "source_id": "SRC-SEM180-WIX-GITHUB-PRIORITY-XLSX",
+      "file_name": "Semantic_180_Wix_GitHub_Priority.xlsx",
+      "sha256": "4e93c07c60d88d03d699dcebd3ce3e747a773ce3a0c4bd945fb36ceb78c22d68",
+      "type": "PROJECT_INDEX",
+      "coverage": "site/repository priority sheets inspected",
+      "status": "INDEX_ONLY"
+    },
+    {
+      "source_id": "SRC-ETZ-CHAIM-HIERARCHY-XLSX",
+      "file_name": "Etz_Chaim_Full_Hierarchy.xlsx",
+      "sha256": "bfe0134d04f77877b145cc6f0ae70bdccb5f3d44d7381a0a143cdd16ba599526",
+      "type": "SOURCE_HIERARCHY_INDEX",
+      "coverage": "307 hierarchy rows and index sheets inspected",
+      "status": "INDEX_NOT_FULL_TEXT"
+    },
+    {
+      "source_id": "SRC-ETZ-CHAIM-FOL-PDF",
+      "file_name": "עץ החיים לוגיקה מסדר ראשון חלק א+ב.pdf",
+      "sha256": "a16f34c3c546f53f82729a8ac98e42ea5174089eaef50c7b9e471c412a12bb79",
+      "type": "AI_ASSISTED_EXTRACTION_CAPTURE",
+      "coverage": "79 pages text-extracted; structure sampled",
+      "status": "WORKING_EXTRACTION_NOT_PRIMARY_EDITION"
+    },
+    {
+      "source_id": "SRC-NEURAL-LOGIC-PDF-CAPTURE",
+      "file_name": "לוגיקה נוירונית - Google Search(1).PDF",
+      "sha256": "1846f1d370eb35fe5203b01417127e49db6b094129b51e986b75eb77bf119ef3",
+      "type": "GOOGLE_AI_MODE_CAPTURE",
+      "coverage": "177 pages text-extracted; selected sections reviewed",
+      "status": "PARTIAL_REVIEW_NOT_PRIMARY_SOURCE"
+    },
+    {
+      "source_id": "SRC-MAKOM-MN-PDF-CAPTURE",
+      "file_name": "בוא ניקח את המילה מקום אצל המורה נבוכים שזה סמנטיקה מסוג אחר ממה שיש במילות ההיגיון אבל אתה חייב את מילות ההיגיון בכדי להסבי.PDF",
+      "sha256": "9d13952116e6f8173020ac910edbdd53191ab0f03c4ab504292fde7bb01de159",
+      "type": "AI_ASSISTED_CONVERSATION_CAPTURE",
+      "coverage": "34 pages text-extracted; key sequence reviewed",
+      "status": "WORKING_EXTRACTION_NOT_PRIMARY_EDITION"
+    },
+    {
+      "source_id": "SRC-SEM180-EPISTEMIC-PPTX",
+      "file_name": "השכבה-האפיסטמית-בת-עין.pptx",
+      "sha256": "6f2245379d2112dd589497e593dc5bb2e9152f4912263aa05bed16b35cf84517",
+      "type": "PROJECT_ARCHITECTURE_PRESENTATION",
+      "coverage": "23 slides text extracted",
+      "status": "PROJECT_PROPOSAL"
+    },
+    {
+      "source_id": "SRC-MAGMA-X-VERTICAL-SLICE-0.1",
+      "file_name": "Magma_X_Vertical_Slice_0.1.zip",
+      "sha256": "cdd1c41fbce64c94659e2e89a06cb6f68c8fc22a54f7d889e80ce332ced476a5",
+      "type": "SOFTWARE_PROTOTYPE",
+      "coverage": "README, ADR, runtime tests, receptor catalog inspected; 5 tests rerun",
+      "status": "TESTED_BOUNDED_SOFTWARE_NOT_SEMANTICALLY_VERIFIED"
+    },
+    {
+      "source_id": "SRC-RECALL-MAGMA-ARCH",
+      "file_name": "Recall card: 2. שש מישורי האחריות",
+      "card_id": "686dc2c9-a650-4e0b-b18e-b433e5800d61",
+      "type": "RECALL_KNOWLEDGE_CARD",
+      "coverage": "full card fetched; 28 chunks",
+      "status": "READ_ONLY_PROJECT_NOTES"
+    },
+    {
+      "source_id": "SRC-RECALL-MAGMA-THIRD-MIND",
+      "file_name": "Recall card: Magma X: המוח השלישי",
+      "card_id": "d8c9000d-be66-4127-a7b6-4e47022c2048",
+      "type": "RECALL_KNOWLEDGE_CARD",
+      "coverage": "full card fetched; 2 chunks",
+      "status": "READ_ONLY_PROJECT_NOTES"
+    }
+  ],
+  "wix_sites": [
+    {
+      "url": "https://headless-snpudymtfqg-artsemcontract-140e.wix-site-host.com/",
+      "name": "Semantic 180 Epistemic Map",
+      "status": "USER_SUPPLIED_URL_SITE_NAME_FROM_WIX_ACCOUNT_LIST"
+    },
+    {
+      "url": "https://headless-tbuxqkrcxte-artsemcontract-140e.wix-site-host.com/",
+      "name": null,
+      "status": "USER_SUPPLIED_URL_ROLE_NOT_VERIFIED"
+    },
+    {
+      "url": "https://headless-ajtyvfwjlpy-artsemcontract-140e.wix-site-host.com/",
+      "name": null,
+      "status": "USER_SUPPLIED_URL_ROLE_NOT_VERIFIED"
+    },
+    {
+      "url": "https://headless-lstmiiqzxvl-artsemcontract-140e.wix-site-host.com/",
+      "name": "Semantic 180 — General",
+      "status": "USER_SUPPLIED_URL_SITE_NAME_FROM_WIX_ACCOUNT_LIST"
+    },
+    {
+      "url": "https://headless-dxbskxwqmwy-artsemcontract-140e.wix-site-host.com/",
+      "name": null,
+      "status": "USER_SUPPLIED_URL_ROLE_NOT_VERIFIED"
+    },
+    {
+      "url": "https://headless-garuwvtbsql-artsemcontract-140e.wix-site-host.com/",
+      "name": "Semantic 180 Epistemic Graph",
+      "status": "USER_SUPPLIED_URL_SITE_NAME_FROM_WIX_ACCOUNT_LIST"
+    },
+    {
+      "url": "https://headless-vzkkwciqzzi-artsemcontract-140e.wix-site-host.com/",
+      "name": "Semantic 180 — Epistemic",
+      "status": "USER_SUPPLIED_URL_SITE_NAME_FROM_WIX_ACCOUNT_LIST"
+    },
+    {
+      "url": "https://headless-sxtprtmdkpq-artsemcontract-140e.wix-site-host.com/",
+      "name": "Johnson Mapping — Chapter",
+      "status": "UPDATED_WITH_EXTRACTION_HUB"
+    }
+  ]
+}
