@@ -101,7 +101,7 @@ def main():
         })
     # The 14 chapter IDs are reserved, but titles and boundaries are explicitly blank.
     import re, csv, io
-    chapter_ids = re.findall(r"CH-\\d{2}", chapter_registry)
+    chapter_ids = re.findall(r"CH-\d{2}", chapter_registry)
     for chapter_id in sorted(set(chapter_ids)):
         graph.append({
             "node_id": "wiki:medusot:" + chapter_id,
@@ -158,6 +158,7 @@ def main():
         "point_field_status": point_seed.get("status", "UNKNOWN"),
         "field_id": point_seed.get("field_id"),
         "articles": graph,
+        "source_graph": source_graph,
         "generation_rules": [
             "This export is a derived index, not a canonical source.",
             "Etz Chaim entries are source-index pages only; no source definitions are inferred.",
