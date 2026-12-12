@@ -49,7 +49,7 @@ class NeuralProcessingNetworkTests(unittest.TestCase):
         source_ids = {f"block:{b['block_id']}" for b in self.config["blocks"]}
         source_ids.update(f"gate:{b['gate_id']}" for b in self.config["blocks"])
         source_ids.update(
-            "logic:" + term_id
+            "logic:" + term_id.removeprefix("LOGIC-")
             for block in self.config["blocks"]
             for term_id in block.get("trigger_term_ids", [])
         )
