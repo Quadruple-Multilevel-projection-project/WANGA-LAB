@@ -35,6 +35,21 @@ class UnifiedSystemTests(unittest.TestCase):
         self.assertEqual(report["johnson_expressions_present"], 0)
         self.assertEqual(payload["extraction_status"], "INDEX_ONLY_DEFINITIONS_NOT_EXTRACTED")
 
+    def test_175_logic_mapping_preserves_source_count_conflicts(self):
+        from importlib.util import spec_from_file_location, module_from_spec
+        spec = spec_from_file_location("load_logic_175_registry", PACKAGE / "scripts/load_logic_175_registry.py")
+        module = module_from_spec(spec)
+        spec.loader.exec_module(module)
+        payload, records, report = module.load_registry(ROOT)
+        self.assertEqual(len(records), 175)
+        self.assertEqual(len({r["global_id"] for r in records}), 175)
+        self.assertTrue(all(r["term"] for r in records))
+        self.assertEqual(report["gate_record_counts"]["G07"], 12)
+        self.assertEqual(report["gate_record_counts"]["G14"], 26)
+        self.assertEqual(report["total_port_reference_candidates"], 418)
+        self.assertTrue(any(x["id"] == "G07_LOCAL_COUNT_MISMATCH" for x in report["source_integrity_findings"]))
+        self.assertTrue(all(r["registry_crosswalk_status"] == "UNCONFIRMED_ALIGNMENT_TO_175_UNIT_TEMPLATE" for r in records))
+
     def test_wiki_build_is_derived_and_not_published(self):
         with tempfile.TemporaryDirectory() as tmp:
             # Build from a temporary copy of only the required config/catalog/seed/registry inputs.
@@ -58,15 +73,20 @@ class UnifiedSystemTests(unittest.TestCase):
             self.assertEqual(result["etz_source_index_count"], 306)
             self.assertEqual(result["github_live_scan_count"], 15)
             self.assertEqual(result["github_tree_scanned_count"], 14)
-            self.assertEqual(result["source_graph_node_count"], 586)
-            self.assertEqual(result["source_graph_edge_count"], 580)
-            self.assertEqual(result["source_graph_candidate_edge_count"], 13)
-            self.assertEqual(result["source_graph"]["verified_structural_edge_count"], 567)
+            self.assertEqual(result["source_graph_node_count"], 776)
+            self.assertEqual(result["source_graph_edge_count"], 1362)
+            self.assertEqual(result["source_graph_candidate_edge_count"], 620)
+            self.assertEqual(result["source_graph"]["verified_structural_edge_count"], 742)
             self.assertEqual(result["meduzot_concept_candidate_count"], 48)
             self.assertEqual(result["meduzot_chapter_placeholder_count"], 14)
             self.assertEqual(result["medusa_unit_placeholder_count"], 175)
-            self.assertEqual(len(result["source_graph"]["edges"]), 580)
-            self.assertEqual(result["article_count"], 576)
+            self.assertEqual(result["logic_175_term_count"], 175)
+            self.assertEqual(result["logic_gate_count"], 14)
+            self.assertEqual(result["logic_port_reference_candidate_count"], 418)
+            self.assertEqual(result["logic_med_registry_crosswalk_candidate_count"], 175)
+            self.assertEqual(result["logic_chapter_gate_crosswalk_candidate_count"], 14)
+            self.assertEqual(len(result["source_graph"]["edges"]), 1362)
+            self.assertEqual(result["article_count"], 765)
             self.assertGreaterEqual(result["wix_surface_count"], 1)
 
 if __name__ == "__main__":
