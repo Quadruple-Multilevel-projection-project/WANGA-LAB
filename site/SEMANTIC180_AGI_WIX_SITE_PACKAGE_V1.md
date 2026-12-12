@@ -305,3 +305,30 @@ The detailed research specification and six linked pages are maintained in the [
 ## Evaluation gate
 
 Before describing these controls as implemented or validated, publish the schema, executable regression tests, benchmark corpus, baseline comparison, measured results, failure cases, and reproducible run artifacts. Until then, label the controls **specified / proposed**, not **implemented / validated**.
+
+
+---
+
+# DEVELOPMENT ADDENDUM — Engineering Development Plan
+
+## Canonical development document
+
+The current standalone engineering plan is maintained in WANGA-LAB:
+
+`semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md`
+
+Canonical repository URL: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/feature/johnson-axiom-neural-wiki-v1/semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md
+
+## Required Wix integration
+
+The Wix Innovation Authority briefing should link to this development plan from its home page and from the neurocognitive-authority page. The evidence page should list it as a planning artifact and display the status boundary below. The Epistemic Map and Epistemic Brain sites should link to the same canonical document rather than host divergent copies.
+
+## Public status statement
+
+This document is a versioned development plan. It specifies proposed work packages, dependencies, deliverables, acceptance criteria, infrastructure needs and evaluation steps. It does not claim that all components are implemented or that Semantic 180 has already passed empirical or independent validation.
+
+Use four distinct labels on all sites: SPECIFIED, IMPLEMENTED, TESTED, INDEPENDENTLY VALIDATED. A PR merge or website publication proves only that a repository/site change was integrated or published; it does not prove runtime implementation or scientific validation.
+
+## Funding rationale
+
+The architecture cannot build itself. Funding and infrastructure are requested to enable engineering implementation, integration, experiments, measurement and independent review. The absence of completed validation is a defined development task, not a claim that validation has already been achieved and not a reason to postpone the work required to produce evidence.
