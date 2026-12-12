@@ -201,7 +201,15 @@
     "github": {
       "registry_ref": "neural_johnson_repository_graph/config/source_registry.json",
       "seed_repository_count": 8,
-      "validation": "LIVE_TREE_AND_COMMIT_CHECK_REQUIRED"
+      "validation": "LIVE_TREE_AND_COMMIT_CHECK_REQUIRED",
+      "live_scan_ref": "johnson_neural_system/config/github_source_scan_2026-12-12.json",
+      "live_scan_repository_count": 15,
+      "tree_scanned_count": 14,
+      "source_graph_ref": "johnson_neural_system/graph/source_network_seed.json",
+      "identity_conflicts": [
+        "AmbassadorOv/SEMANTIC_AXIOM.md",
+        "Quadruple-Multilevel-projection-project/-logicl-neural-order"
+      ]
     },
     "wix": {
       "registry_ref": "neural_johnson_repository_graph/config/source_registry.json",
@@ -225,7 +233,24 @@
         "role": "runtime_and_persona_reference",
         "status": "RECALL_EXCERPT_REVIEWED"
       }
-    ]
+    ],
+    "etz_chaim": {
+      "index_ref": "johnson_neural_system/source_indexes/etz_chaim_index_v0.1.json.gz",
+      "record_count": 306,
+      "source_sha256": "7f76f9497069f523648ed714b731e7f79006150b53a49b03cbe16a8136a2e6c5",
+      "status": "INDEX_IMPORTED_PRIMARY_TEXT_NOT_EXTRACTED"
+    },
+    "meduzot": {
+      "source_repository": "tribal-archery/-logicl-neural-order",
+      "source_commit": "6e286c1639b158a7b7b135f0408a0b4d823f2a2e",
+      "chapter_registry_ref": "johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md",
+      "unit_template_ref": "johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv",
+      "concept_index_ref": "johnson_neural_system/source_indexes/meduzot_concept_index_48.snapshot.json",
+      "chapter_ids_reserved": 14,
+      "unit_ids_reserved": 175,
+      "initial_concept_candidates": 48,
+      "status": "STRUCTURE_IMPORTED_SOURCE_VALIDATION_PENDING"
+    }
   },
   "repository_families": [
     {
@@ -265,11 +290,14 @@
     }
   ],
   "extraction_gates": {
-    "receptors_175": "BLOCKED_PRIMARY_SOURCE_EXTRACTION",
-    "medusot_14": "BLOCKED_CANONICAL_IDENTITY_AND_SOURCE_CHECK",
+    "receptors_175": "175_IDS_IMPORTED_TERM_NAMES_AND_SOURCE_LOCATORS_PENDING",
+    "medusot_14": "14_IDS_IMPORTED_TITLES_BOUNDARIES_AND_ASSIGNMENTS_PENDING",
     "receptor_medusot_relations": "BLOCKED_NO_AUTOMATIC_4900_EDGE_GENERATION",
+    "initial_48_meduzot_nodes": "USER_SUMMARY_DERIVED_PRIMARY_SOURCE_VALIDATION_REQUIRED",
+    "etz_chaim_306": "INDEX_IMPORTED_PRIMARY_TEXT_AND_DEFINITIONS_PENDING",
     "johnson_grammar": "BLOCKED_CANONICAL_GRAMMAR_REQUIRED",
-    "wix_400_site_network": "PARTIAL_INVENTORY_LIVE_VALIDATION_REQUIRED"
+    "wix_400_site_network": "PARTIAL_INVENTORY_LIVE_VALIDATION_REQUIRED",
+    "semantic_axiom_source": "BLOCKED_NAME_CONTENT_MISMATCH_QUARANTINED"
   },
   "priority_inventory_ref": "johnson_neural_system/config/priority_inventory.json",
   "source_inventory_counts": {
@@ -277,5 +305,12 @@
     "wix_sites_listed": 39,
     "wix_target_catalog_count": 400,
     "validation": "PRIORITY_LIST_NOT_FULL_LIVE_VERIFICATION"
+  },
+  "source_graph_status": {
+    "nodes": 15,
+    "edges": 37,
+    "source_contains_edges": 24,
+    "integration_candidate_edges": 13,
+    "verified_runtime_integrations": 0
   }
 }
