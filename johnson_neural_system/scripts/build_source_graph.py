@@ -104,7 +104,7 @@ def main():
     out=base/"output";out.mkdir(parents=True,exist_ok=True)
     target=out/"source_network.json"
     target.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(json.dumps({k:output[k] for k in ["status","node_count","edge_count","verified_structural_edge_count","candidate_integration_edge_count","counts","output"]}|{"output":str(target)},ensure_ascii=False,indent=2))
+    print(json.dumps({k:output[k] for k in ["status","node_count","edge_count","verified_structural_edge_count","candidate_integration_edge_count","counts"]}|{"output":str(target)},ensure_ascii=False,indent=2))
 
 if __name__=="__main__":
     main()
