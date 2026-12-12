@@ -49,6 +49,12 @@ The recurring pattern is treated as a demonstrated research finding from the exa
 **Project objective:** recover the architecture conveyed by the source rather than reproduce the distortions introduced by a flattened visual map. The result is a source-grounded neural encyclopedia in which a node cannot silently migrate to an earlier stage, a boundary cannot disappear without a recorded decision, and a later interpretation cannot masquerade as the source text.
 
 
+## דף הבית של הוויקיפדיה
+
+**הכניסה הראשית לוויקיפדיה:** [Johnson Neural Wikipedia — דף ראשי](NEURAL_WIKIPEDIA_INDEX.md)
+
+הדף הראשי הוא שער הניווט של כל המערכת: הוא מציג את מטרת הוויקיפדיה, את ממצאי דפוס הסטייה בתרשימים, את שיטת השחזור, את תחומי הידע ואת הקישורים לכל דפי הנושא, המקורות, האקסיומות, הסכמות ומאגרי הנתונים. כל דף נושא צריך לקשר בחזרה לדף הראשי ולדפים הקשורים אליו.
+
 ## Relationship to the existing Logic Wiki
 
 This is a dedicated Johnson research layer, not a replacement for `logic_wiki/`. The existing Logic Wiki catalogs general logical concepts, relations, and fractal-composition research. The Johnson Axiom Wiki focuses on:
