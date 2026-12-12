@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a source-led Johnson Neural Wikipedia export from reviewed catalog seeds."""
 from __future__ import annotations
-import argparse, gzip, json
+import argparse, gzip, json, importlib.util
 from pathlib import Path
 
 def main():
@@ -20,6 +20,10 @@ def main():
     concept_index = json.loads((base / "source_indexes" / "meduzot_concept_index_48.snapshot.json").read_text(encoding="utf-8"))
     chapter_registry = (base / "source_indexes" / "meduzot_14_chapter_registry.snapshot.md").read_text(encoding="utf-8")
     unit_registry = (base / "source_indexes" / "med_175_unit_registry_template.snapshot.csv").read_text(encoding="utf-8")
+    logic_spec = importlib.util.spec_from_file_location("load_logic_175_registry", base / "scripts/load_logic_175_registry.py")
+    logic_loader = importlib.util.module_from_spec(logic_spec)
+    logic_spec.loader.exec_module(logic_loader)
+    logic_payload, logic_records, logic_report = logic_loader.load_registry(root)
     index_path = base / "source_indexes" / "etz_chaim_index_v0.1.json.gz"
     etz_index = json.loads(gzip.decompress(index_path.read_bytes()).decode("utf-8"))
     point_seed_path = root / manifest["existing_point_field_ref"]
@@ -134,6 +138,42 @@ def main():
             "operational_state": "ABSTAIN",
             "limits": ["Term name, chapter, principal medusa, source ID and locator are blank in source template."]
         })
+    # Project the 175 individually ported logic terms and their 14 source gates.
+    for gate_id, gate_count in logic_report["gate_record_counts"].items():
+        gate_record = next(r for r in logic_records if r["gate_id"] == gate_id)
+        gate_label = gate_record["gate_label"]
+        gate_status = "SOURCE_GATE_EXTRACTED_REVIEW_PENDING"
+        if gate_id in {"G07", "G14"}:
+            gate_status = "SOURCE_GATE_COUNT_MISMATCH_REVIEW_REQUIRED"
+        graph.append({
+            "node_id":"wiki:gate:"+gate_id,"node_type":"LOGIC_GATE_ARTICLE","title":gate_id+" — "+gate_label,
+            "status":gate_status,"source_refs":["johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz"],
+            "source_record_count":gate_count,"point_frame_refs":["SOURCE","LOGICAL"],
+            "point_address_status":"PENDING_APPROVED_SEMANTIC_COORDINATE_MAPPING",
+            "graph_refs":["gate:"+gate_id],"relations":["logic-term-membership"],
+            "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+            "limits":["Gate-local ID numbering must be reconciled against the named source workbooks."]
+        })
+    for record in logic_records:
+        graph.append({
+            "node_id":"wiki:logic:"+record["global_id"],"node_type":"LOGIC_TERM_ARTICLE",
+            "title":record["global_id"]+" — "+record["term"],
+            "status":"SOURCE_MAPPING_EXTRACTED_PRIMARY_TEXT_VALIDATION_PENDING",
+            "source_refs":["johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz"],
+            "source_record_id":record["global_id"],"gate_id":record["gate_id"],
+            "gate_local_id_candidate":record["gate_local_id_candidate"],
+            "registry_unit_id_candidate":record["registry_unit_id_candidate"],
+            "registry_crosswalk_status":record["registry_crosswalk_status"],
+            "input_port":record["input_port"],"output_port":record["output_port"],
+            "boundary":record["boundary"],"input_refs_candidate":record["input_refs_candidate"],
+            "output_refs_candidate":record["output_refs_candidate"],"source_locator":record["source_locator"],
+            "point_frame_refs":["SOURCE","LOGICAL"],
+            "point_address_status":"PENDING_APPROVED_SEMANTIC_COORDINATE_MAPPING",
+            "graph_refs":["logic:"+record["global_id"],"gate:"+record["gate_id"]],
+            "relations":["candidate-input-port-references","candidate-output-port-references"],
+            "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+            "limits":["This row is extracted from the project mapping PDF, not independently verified against the named original books.","Input/output reference edges are candidates until port-by-port review.","MED-### crosswalk remains unapproved."]
+        })
     output = {
         "schema_version": "johnson-neural-wikipedia-export/0.1.0",
         "publication_status": "NOT_PUBLISHED",
@@ -148,6 +188,12 @@ def main():
         "meduzot_concept_candidate_count": len(concept_index.get("nodes", [])),
         "meduzot_chapter_placeholder_count": len(set(chapter_ids)),
         "medusa_unit_placeholder_count": len(unit_rows),
+        "logic_175_term_count": len(logic_records),
+        "logic_gate_count": len(logic_report["gate_record_counts"]),
+        "logic_port_reference_candidate_count": logic_report["total_port_reference_candidates"],
+        "logic_med_registry_crosswalk_candidate_count": len(logic_records),
+        "logic_chapter_gate_crosswalk_candidate_count": len(logic_report["gate_record_counts"]),
+        "logic_source_integrity_findings": logic_report["source_integrity_findings"],
         "github_tree_scanned_count": sum(1 for s in source_scan["repositories"] if s.get("tree")),
         "source_registry_status": source_registry.get("status", "UNKNOWN"),
         "source_repository_count": len(source_registry.get("repositories", [])),
@@ -167,6 +213,8 @@ def main():
             "No candidate relation is promoted to SEMANTICS by generation.",
             "The 48 Meduzot terms are provisional source-review candidates, not verified definitions.",
             "The 14 chapter and 175 unit records are placeholders; blank source assignments remain blank.",
+            "175 logic terms are mapped from a project PDF; the named original workbooks were not available for direct verification.",
+            "Gate-local count inconsistencies and MED/LOGIC crosswalks remain unresolved/candidate.",
             "Source graph candidate edges remain INTERPRETATION/ABSTAIN.",
             "Source status and article status are preserved as declared.",
             "No Wix publication, FEK/REL mutation or repository write is performed."
@@ -182,6 +230,9 @@ def main():
                       "meduzot_concept_candidate_count": output["meduzot_concept_candidate_count"],
                       "meduzot_chapter_placeholder_count": output["meduzot_chapter_placeholder_count"],
                       "medusa_unit_placeholder_count": output["medusa_unit_placeholder_count"],
+                      "logic_175_term_count": output["logic_175_term_count"],
+                      "logic_gate_count": output["logic_gate_count"],
+                      "logic_port_reference_candidate_count": output["logic_port_reference_candidate_count"],
                       "repository_count": output["source_repository_count"],
                       "priority_repository_count": output["priority_github_repository_count"],
                       "priority_wix_site_count": output["priority_wix_site_count"],
