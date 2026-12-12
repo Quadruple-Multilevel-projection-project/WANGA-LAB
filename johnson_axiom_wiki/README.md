@@ -226,3 +226,9 @@ The six linked pages separate cumulative representational loss, graph/audit grow
 - [NCD-006](NCD-006_PREVENTION_RECONSTRUCTION_ROLLBACK.md)
 
 They are project research specifications, not evidence that a neural network has been implemented or that historical degradation has been measured. The official architecture overview remains [Semantic 180 AGI-Oriented Architecture](../site/SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md).
+
+## Semantic 180 engineering development plan
+
+The standalone engineering plan is maintained at [SEMANTIC180_DEVELOPMENT_PLAN_V1.md](../semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md). It connects the architecture, GES/LES, the Johnson Neural Wiki, NCD research pages, implementation work packages, acceptance criteria, infrastructure requirements, milestones and the Innovation Authority development rationale.
+
+**Status boundary:** the plan is a development specification. It does not claim that all runtime components are implemented or independently validated. PR merges integrate repository artifacts; they do not establish runtime completion.
