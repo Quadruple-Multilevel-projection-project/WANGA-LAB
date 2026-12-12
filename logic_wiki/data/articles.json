@@ -617,7 +617,8 @@
         "total-and-particular-place",
         "abstract-point-cloud",
         "semantic-superposition",
-        "eye-derived-circularity-and-cognitive-orientation"
+        "eye-derived-circularity-and-cognitive-orientation",
+        "principle-of-representational-completeness"
       ]
     },
     {
@@ -1524,7 +1525,28 @@
         "johnson-abstract-point",
         "multi-layer-cognitive-pipeline",
         "cognitive-execution-graph",
-        "point-provenance-and-epistemic-state"
+        "point-provenance-and-epistemic-state",
+        "principle-of-representational-completeness"
+      ]
+    },
+    {
+      "id": "principle-of-representational-completeness",
+      "title": "עקרון שלמות הייצוג הרב־כיווני",
+      "category": "קוגניציה / סמנטיקה / ארכיטקטורת מקום",
+      "kind": "WANGA_ARCHITECTURE_INTERPRETATION",
+      "status": "PROJECT_INTERPRETATION_LINKED_TO_USER_SUPPLIED_SOURCE",
+      "definition": "עיקרון ארכיטקטוני שלפיו ייצוג של מערכת אינו נחשב כולל רק מפני שהוצגה צורתה החיצונית; עליו לאפשר התייחסות למכלול הכיוונים, היחסים, ההיקפים והאפשרויות הרלוונטיים. במיפוי הנוכחי, יכולת הפניית הראייה לצדדים משמשת דוגמה מקורית למעבר ממבט חד-כיווני ליכולת ייצוג רב-כיוונית, והעיגול משמש תצורה כוללת המארגנת את ההיקף.",
+      "scope_note": "זהו עיקרון פרשני-ארכיטקטוני של Semantic 180 הנבנה מתוך קריאת הקטע בשער ההקדמות. אין לייחס למקור את המונח המודרני 'שלמות ייצוג', ואין להסיק ממנו לבדו שלמות מתמטית, נוירולוגית או פיזיקלית. יש להבחין בין שלמות הצורה המייצגת לבין שלמות התוכן המיוצג.",
+      "sources": [
+        "SRC-USER-SHAAR-HAHAKDAMOT-EYE-CIRCULARITY-2026-12-12"
+      ],
+      "relations": [
+        "eye-derived-circularity-and-cognitive-orientation",
+        "360-degree-representation",
+        "total-and-particular-place",
+        "semantic-superposition",
+        "johnson-abstract-point",
+        "multi-layer-cognitive-pipeline"
       ]
     }
   ],
