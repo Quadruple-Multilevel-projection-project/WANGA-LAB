@@ -44,6 +44,29 @@ class NeuralProcessingNetworkTests(unittest.TestCase):
         self.assertIn("system:SYSTEM_VERIFIED_OUTPUT", {n["id"] for n in graph["nodes"]})
         self.assertTrue(all(e["source"] and e["target"] for e in graph["edges"]))
 
+
+    def test_topology_links_to_canonical_source_graph_nodes(self):
+        source_ids = {f"block:{b['block_id']}" for b in self.config["blocks"]}
+        source_ids.update(f"gate:{b['gate_id']}" for b in self.config["blocks"])
+        source_ids.update(
+            "logic:" + term_id
+            for block in self.config["blocks"]
+            for term_id in block.get("trigger_term_ids", [])
+        )
+        source_graph = {"nodes": [{"node_id": node_id} for node_id in source_ids]}
+        graph = self.network.build_topology(self.config, source_graph)
+        refs = [n for n in graph["nodes"] if n["kind"] == "SOURCE_GRAPH_NODE_REF"]
+        self.assertEqual(graph["status"], "SOURCE_GRAPH_LINKED_CONFIG_DERIVED_TOPOLOGY")
+        self.assertTrue(refs)
+        self.assertTrue(all(n.get("source_graph_node_id") in source_ids for n in refs))
+
+    def test_missing_source_graph_term_fails_closed(self):
+        source_ids = {f"block:{b['block_id']}" for b in self.config["blocks"]}
+        source_ids.update(f"gate:{b['gate_id']}" for b in self.config["blocks"])
+        source_graph = {"nodes": [{"node_id": node_id} for node_id in source_ids]}
+        with self.assertRaisesRegex(ValueError, "SOURCE_GRAPH_NODE_MISSING"):
+            self.network.build_topology(self.config, source_graph)
+
     def test_pass_routes_only_to_declared_next_block_and_merges_outputs(self):
         engine = FakeCellEngine({
             "W-BLK-01": {
