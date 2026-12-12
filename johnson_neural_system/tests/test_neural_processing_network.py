@@ -41,6 +41,7 @@ class NeuralProcessingNetworkTests(unittest.TestCase):
         self.assertEqual(len(routes), 25)
         self.assertEqual(graph["block_count"], 14)
         self.assertEqual(graph["weight_semantics"], "RULE_PRIORITY_NOT_TRAINED_SYNAPTIC_WEIGHT")
+        self.assertIn("system:SYSTEM_VERIFIED_OUTPUT", {n["id"] for n in graph["nodes"]})
         self.assertTrue(all(e["source"] and e["target"] for e in graph["edges"]))
 
     def test_pass_routes_only_to_declared_next_block_and_merges_outputs(self):
@@ -77,8 +78,24 @@ class NeuralProcessingNetworkTests(unittest.TestCase):
             self.config, engine,
         )
         self.assertEqual(result["verdict"], "LOCK")
-        self.assertEqual(result["visited_blocks"] if "visited_blocks" in result else ["W-BLK-01"], ["W-BLK-01"])
+        self.assertEqual([run["block_id"] for run in result["cell_runs"]], ["W-BLK-01"])
         self.assertEqual(len(result["cell_runs"]), 1)
+
+
+    def test_declared_verified_output_gate_is_terminal(self):
+        engine = FakeCellEngine({
+            "W-BLK-14": {
+                "verdict": "PASS", "reason": "TEST_TERMINAL",
+                "operational_state": "PASS", "truth_status": "UNKNOWN",
+                "output_terms": [], "next_route": ["SYSTEM_VERIFIED_OUTPUT"],
+            }
+        })
+        result = self.network.run_network(
+            ["W-BLK-14"], {"source_refs": ["test:source"], "terms": []},
+            self.config, engine,
+        )
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertTrue(any(event["event"] == "SYSTEM_OUTPUT_GATE_REACHED" for event in result["trace"]))
 
     def test_unknown_entry_block_fails_closed(self):
         engine = FakeCellEngine({})
