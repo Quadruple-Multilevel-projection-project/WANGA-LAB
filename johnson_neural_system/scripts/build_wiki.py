@@ -16,7 +16,7 @@ def main():
     source_registry = json.loads(source_registry_path.read_text(encoding="utf-8"))
     priority_inventory = json.loads((base / "config" / "priority_inventory.json").read_text(encoding="utf-8"))
     source_scan = json.loads((base / "config" / "github_source_scan_2026-12-12.json").read_text(encoding="utf-8"))
-    source_graph = json.loads((base / "graph" / "source_network_seed.json").read_text(encoding="utf-8"))
+    source_graph = json.loads((base / "output" / "source_network.json").read_text(encoding="utf-8"))
     concept_index = json.loads((base / "source_indexes" / "meduzot_concept_index_48.snapshot.json").read_text(encoding="utf-8"))
     chapter_registry = (base / "source_indexes" / "meduzot_14_chapter_registry.snapshot.md").read_text(encoding="utf-8")
     unit_registry = (base / "source_indexes" / "med_175_unit_registry_template.snapshot.csv").read_text(encoding="utf-8")
