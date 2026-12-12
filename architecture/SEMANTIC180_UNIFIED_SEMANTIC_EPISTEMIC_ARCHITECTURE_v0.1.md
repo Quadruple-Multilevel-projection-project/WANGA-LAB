@@ -290,3 +290,92 @@ The Logic Engine source contract remains:
 - Institute master architecture: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/architecture/INSTITUTE_MASTER_ARCHITECTURE_v1.ascii
 
 **Status:** This is a source-grounded reconstruction draft. It is not an approved FEK, not a claim of deployed capability, and not a substitute for retrieving the primary axiomatic corpus.
+
+
+## 14. Cognitive accumulation, weight integrity and pre-execution gate
+
+**Status:** IMPLEMENTATION_PROPOSAL · requires source-owner review and executable validation. This section does not amend FEK axioms or authorize runtime self-modification.
+
+### 14.1 Representation is not knowledge
+
+A graph's nodes, edges, layers, labels and visual complexity are representational structure. Their count or density is not, by itself, evidence of knowledge, cognition or progress. A representation is a carrier and inspection surface; its semantic value depends on the validity, provenance, scope and functional contribution of its components.
+
+The project must distinguish:
+- **Representation state:** which nodes, edges, layers and alternatives exist.
+- **Weight/priority state:** any explicitly assigned values that govern influence, salience, routing, confidence, learning or update behavior.
+- **Weight-change history:** who or what changed a value, when, under which rule, on what evidence, and with what measured downstream effects.
+- **Epistemic status:** whether the underlying claim or relation is SOURCE_STATEMENT, INTERPRETATION, HYPOTHESIS, SUPPORTED, CONTRADICTED, FALSE or UNKNOWN, as applicable.
+
+A weight is not a truth value. A high weight does not make a claim true, and a low weight does not make a source distinction dispensable. Similarity, retrieval relevance, model confidence, priority and causal strength are different quantities and must not share one undifferentiated weight field.
+
+### 14.2 Weight Integrity
+
+Every weight-bearing component must declare:
+1. the exact object and relation being weighted;
+2. the meaning and unit/scale of the value;
+3. the assignment rule and authorized actor;
+4. source and evidence references, or an explicit designation as an engineering parameter;
+5. scope, context and validity conditions;
+6. baseline value and complete revision history;
+7. dependencies and known effects on other components;
+8. uncertainty, calibration and validation status;
+9. rollback/recovery procedure.
+
+No numeric weight may be inferred from a source concept, graph position, frequency, similarity or visual prominence. The existing Institute Logic Engine rule that weights are NOT CREATED for the 175-term corpus remains in force. Any future weighting scheme requires a separately approved schema and must not silently assign values to those 175 terms.
+
+### 14.3 Cognitive versus degradative accumulation
+
+For project evaluation, distinguish two outcome classes. These are operational categories to be tested, not claims that a language model has human cognition.
+
+**Cognitive-accumulative outcome:** an update adds a source-supported distinction or valid relation; preserves prior valid distinctions and boundaries; improves task performance or explanatory discrimination on held-out tests; retains traceability; and does not make independent audit less reliable.
+
+**Degradative-accumulative outcome:** an update increases representation size or apparent coherence while removing or weakening source distinctions, collapsing boundaries or alternatives, introducing unsupported dependencies, duplicating evidence as if independent, increasing untraceable propagation, or reducing the ability of an independent auditor to detect errors.
+
+A single update may contain both outcomes in different parts of the system. Therefore, do not assign one global label without reporting the affected components and evidence.
+
+### 14.4 Pre-Execution Weight and Merge Gate
+
+Before enabling graph expansion, weight updates, merging, automated reconfiguration or downstream execution, the controller must check:
+- source and provenance availability;
+- semantic identity and relation typing;
+- preservation of boundaries, alternatives and unknowns;
+- whether the proposed weights have an approved meaning and assignment rule;
+- predicted and measured effects on dependent components;
+- comparison with the last known-good snapshot;
+- independent audit availability;
+- rollback readiness.
+
+Possible outcomes:
+- **PASS:** all required checks for the declared scope passed; this is not proof of truth or cognition.
+- **ABSTAIN:** evidence, metric definition or expected impact is insufficient.
+- **LOCK:** required source, approval, audit, boundary or rollback control is absent.
+- **FAIL:** a defined invariant or test was violated.
+
+No weight update or merge may be treated as approved merely because the model proposes it or because the resulting graph appears more coherent. FEK remains immutable during a run; changes to FEK require a separately versioned, reviewed and approved architecture change.
+
+### 14.5 Mandatory preservation and self-audit
+
+Every merge or weight update must preserve:
+- immutable pre-change snapshot;
+- explicit before/after diff;
+- distinctions preserved, changed, merged, weakened, removed or unresolved;
+- provenance for every changed claim and relation;
+- weight deltas with their semantics and rationale;
+- dependency and impact report;
+- test results, including failed and inconclusive cases;
+- independent audit result and rollback reference.
+
+The validator must not audit itself solely through the representation it has just modified. It must compare against source records, a prior immutable snapshot and independent/held-out tests. If those references are unavailable, the correct state is ABSTAIN or LOCK, not PASS.
+
+### 14.6 Acceptance criteria
+
+An implementation conforms to this proposal only when reproducible tests demonstrate that:
+1. representation growth is reported separately from validated semantic growth;
+2. weight values are typed, scoped, sourced or explicitly marked as engineering parameters;
+3. no prohibited weights are assigned to the 175-term corpus;
+4. all updates are versioned and reversible;
+5. boundary and alternative preservation can be measured before and after each merge;
+6. audit performance is measured independently of the generator;
+7. degradation indicators can block further expansion before irreversible propagation;
+8. cognitive-accumulative claims are supported by repeatable task improvements, not by longer answers, larger graphs or model self-report.
+
