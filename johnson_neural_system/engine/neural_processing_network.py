@@ -49,6 +49,7 @@ def build_topology(config: dict[str, Any]) -> dict[str, Any]:
 
     add_node("system:input", "NETWORK_INPUT", contract="source_refs + terms + context")
     add_node("system:output", "NETWORK_OUTPUT", contract="verdict + trace + output_terms")
+    add_node("system:SYSTEM_VERIFIED_OUTPUT", "DECLARED_VERIFIED_OUTPUT_GATE", status="CONFIGURED_GATE_RUNTIME_NOT_IMPLEMENTED")
 
     term_ids: set[str] = set()
     for block in blocks:
@@ -87,7 +88,7 @@ def build_topology(config: dict[str, Any]) -> dict[str, Any]:
         source = "cell:" + block["block_id"]
         routes = block.get("next_route", [])
         for target_block in routes:
-            target = "cell:" + target_block
+            target = "system:SYSTEM_VERIFIED_OUTPUT" if target_block == "SYSTEM_VERIFIED_OUTPUT" else "cell:" + target_block
             if target not in node_ids:
                 raise ValueError(f"ROUTE_TARGET_MISSING:{block['block_id']}->{target_block}")
             add_edge(source, target, "ROUTES_TO", "CONFIGURED")
@@ -174,6 +175,9 @@ def run_network(
                 terms[item["term_id"]] = item
             working["terms"] = list(terms.values())
             for target in result.get("next_route", []):
+                if target == "SYSTEM_VERIFIED_OUTPUT":
+                    trace.append({"event": "SYSTEM_OUTPUT_GATE_REACHED", "from": block_id})
+                    continue
                 if target not in known:
                     trace.append({"event": "INVALID_CONFIGURED_ROUTE",
                                   "from": block_id, "to": target})
