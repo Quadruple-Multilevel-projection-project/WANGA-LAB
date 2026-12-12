@@ -75,10 +75,18 @@ It does not manufacture definitions for the Johnson grammar, the 175 receptors, 
 
 ```bash
 python3 -m unittest discover -s johnson_neural_system/tests -v
+python3 johnson_neural_system/scripts/validate_source_indexes.py --root .
+python3 johnson_neural_system/scripts/build_source_graph.py --root .
 python3 johnson_neural_system/scripts/build_wiki.py --root .
 ```
 
 Generated output is written under `johnson_neural_system/output/` and is a derived artifact, not a canonical source.
+
+## Source extraction milestone — 2026-12-12
+
+A live scan of the 15 prioritized GitHub entries is recorded in `config/github_source_scan_2026-12-12.json`. Fourteen repository trees were scanned and pinned to commits. The main neural-order repository's 14 chapter IDs, 175 unit IDs and 48-term initial concept index were imported as source snapshots. The Etz Chaim 306-row index was imported with its source SHA-256 and original empty definition/Johnson fields preserved.
+
+The deterministic source graph builder composes repository/file evidence, 306 source-index records, 48 candidate terms, 14 chapter placeholders and 175 unit placeholders. The Wiki builder projects those into source-index pages without treating them as verified semantic definitions. See [Source Extraction Report](docs/SOURCE_EXTRACTION_REPORT_2026-12-12.md).
 
 ## Immediate blockers
 
