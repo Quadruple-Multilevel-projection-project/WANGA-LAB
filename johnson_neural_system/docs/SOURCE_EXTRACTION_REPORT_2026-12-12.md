@@ -102,7 +102,7 @@ The Wiki generator projects:
 - 14 Weight Block pages;
 - 1 Medusa Cell engine page.
 
-CI-validated total: **782 Wiki pages**. CI passed **9 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
+CI-validated total: **782 Wiki pages**. CI passed **14 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
 
 These are source-index, registry and configuration pages, not 782 verified semantic definitions. All unimplemented runtime paths remain ABSTAIN.
 
@@ -112,7 +112,7 @@ These are source-index, registry and configuration pages, not 782 verified seman
 - Repository-to-component relations are candidates, marked INTERPRETATION / ABSTAIN.
 - No geometric coordinates are assigned to source records without an approved mapping.
 - No 14×175 semantic relation matrix is generated; the graph records block membership separately from candidate port/crosswalk relations.
-- No Johnson syntax, expression, or full processor semantics are invented. Only the W-BLK-01 proposition-assembly slice is executable.
+- No Johnson syntax, expression, or full processor semantics are invented. Only the W-BLK-01 through W-BLK-03 structural slices are executable.
 - The source graph is not a trained neural network and does not imply end-to-end runtime integration.
 
 ## Next extraction work
