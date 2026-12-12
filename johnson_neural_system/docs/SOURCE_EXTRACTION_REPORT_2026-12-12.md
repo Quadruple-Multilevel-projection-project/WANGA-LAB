@@ -87,7 +87,7 @@ The deterministic graph builder composes:
 - 13 proposed repository-to-component integration edges;
 - 175 block-to-term membership edges and 25 next-route edges.
 
-CI-validated deterministic graph size from run 48908648501:
+CI-validated deterministic graph size from run 48909126750:
 - **819 nodes**
 - **1,604 edges**
 - **984 source-structural edges**
