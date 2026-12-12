@@ -126,3 +126,14 @@ At every cycle, check whether a new chip generation, memory system, interconnect
 
 ### Per-page timestamp rule
 Every article must expose `page_metadata.last_updated_at_local`, `last_updated_at_utc`, `cycle_id`, `snapshot_id`, `catalog_version`, `terms_extracted_to_date`, and `term_snapshot`. The snapshot is the cumulative catalog state at that revision, not a claim of universal completeness.
+
+
+## Dynamic AI/AGI architecture, learning and hardware cycles
+
+The mandatory engineering protocol is documented in [DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md](DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md). It expands the living catalog beyond model names to include learning/training/optimization methods, reinforcement learning, inference-time reasoning, retrieval and memory, agents/orchestration, evaluation/reliability, and chip-aware hardware/software co-design.
+
+**Every page revision must display the extraction date and time in Asia/Jerusalem and UTC, cycle ID, snapshot ID, catalog/schema version, the dynamically calculated cumulative extracted-term count, and a link to the complete immutable term list for that snapshot.** It must also show the cycle's added/changed/deprecated terms and source/evidence status. All pages generated in one cycle must use the exact same snapshot and timestamp. Never hardcode the count or imply that the list is exhaustive.
+
+The three-pass daily cycle is: (A) source discovery and extraction; (B) independent source/definition/edge verification; (C) deterministic build, regression tests, cycle report, and publication gate. Failed validation must preserve the last known-good publication. The daily cadence is a proposed target until a workflow and successful run logs verify it.
+
+The Cycle 002 baseline remains 47 article records, 33 architecture/hardware taxonomy entries, and 24 relation edges as recorded in its immutable snapshot. These are historical snapshot counts, not current live counts or proof of exhaustive coverage.
