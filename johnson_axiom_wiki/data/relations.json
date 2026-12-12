@@ -1,0 +1,93 @@
+{
+  "schema_version": "johnson-axiom-relations/1.0",
+  "status": "CANDIDATE_EDGES_NOT_SEMANTICALLY_VALIDATED",
+  "relation_types": [
+    {
+      "type": "PREREQUISITE_FOR",
+      "definition": "A research stage is required before another stage under the stated project method."
+    },
+    {
+      "type": "TRACES_BACK_TO",
+      "definition": "An unresolved claim or bottleneck directs investigation to an earlier version/source layer."
+    },
+    {
+      "type": "DOCUMENTED_IN",
+      "definition": "A claim or finding is explicitly located in a specific source/version."
+    },
+    {
+      "type": "EDITORIAL_LAYER_OF",
+      "definition": "An introduction or note belongs to a specified edition or textual arrangement."
+    },
+    {
+      "type": "COMPARES_WITH",
+      "definition": "Two sources or editions are compared without implying equivalence or descent."
+    },
+    {
+      "type": "INFORMS_NEXT_CYCLE",
+      "definition": "A reviewed finding or bottleneck is an input to a proposed next-cycle configuration."
+    }
+  ],
+  "edges": [
+    {
+      "from": "source-immersion",
+      "type": "PREREQUISITE_FOR",
+      "to": "system-mastery",
+      "status": "PROJECT_METHOD_CANDIDATE"
+    },
+    {
+      "from": "system-mastery",
+      "type": "PREREQUISITE_FOR",
+      "to": "axiom-reconstruction",
+      "status": "PROJECT_METHOD_CANDIDATE"
+    },
+    {
+      "from": "axiom-reconstruction",
+      "type": "PREREQUISITE_FOR",
+      "to": "comparative-configuration",
+      "status": "PROJECT_METHOD_CANDIDATE"
+    },
+    {
+      "from": "bottleneck-record",
+      "type": "TRACES_BACK_TO",
+      "to": "backward-evidence-reconstruction",
+      "status": "PROJECT_METHOD_CANDIDATE"
+    },
+    {
+      "from": "backward-evidence-reconstruction",
+      "type": "DOCUMENTED_IN",
+      "to": "decisive-version",
+      "status": "SCHEMA_CANDIDATE"
+    },
+    {
+      "from": "decisive-version",
+      "type": "DOCUMENTED_IN",
+      "to": "decisive-understanding",
+      "status": "SCHEMA_CANDIDATE"
+    },
+    {
+      "from": "editorial-layer",
+      "type": "EDITORIAL_LAYER_OF",
+      "to": "edition-witness",
+      "status": "SCHEMA_CANDIDATE"
+    },
+    {
+      "from": "four-orderings",
+      "type": "COMPARES_WITH",
+      "to": "study-order",
+      "status": "SCHEMA_CANDIDATE"
+    },
+    {
+      "from": "bottleneck-record",
+      "type": "INFORMS_NEXT_CYCLE",
+      "to": "cycle-configuration",
+      "status": "PROJECT_METHOD_CANDIDATE"
+    },
+    {
+      "from": "decisive-understanding",
+      "type": "INFORMS_NEXT_CYCLE",
+      "to": "cycle-configuration",
+      "status": "PROJECT_METHOD_CANDIDATE"
+    }
+  ],
+  "note": "Edges are editorial/methodological candidates. They do not assert logical entailment, historical influence, or verified causation."
+}
