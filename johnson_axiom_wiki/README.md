@@ -55,6 +55,10 @@ The recurring pattern is treated as a demonstrated research finding from the exa
 
 הדף הראשי הוא שער הניווט של כל המערכת: הוא מציג את מטרת הוויקיפדיה, את ממצאי דפוס הסטייה בתרשימים, את שיטת השחזור, את תחומי הידע ואת הקישורים לכל דפי הנושא, המקורות, האקסיומות, הסכמות ומאגרי הנתונים. כל דף נושא צריך לקשר בחזרה לדף הראשי ולדפים הקשורים אליו.
 
+## Core axiom architecture and evidence protocol
+
+The two axiom classes and their order of operation are defined in [JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md](JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md): **work axioms** govern the method before source learning; **learned axioms** are reconstructed only after studying the source. The page also defines the project's evidence-review protocol while preserving the distinction between existing scientific evidence status and the project's own evaluation status.
+
 ## Relationship to the existing Logic Wiki
 
 This is a dedicated Johnson research layer, not a replacement for `logic_wiki/`. The existing Logic Wiki catalogs general logical concepts, relations, and fractal-composition research. The Johnson Axiom Wiki focuses on:
