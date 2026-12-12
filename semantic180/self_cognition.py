@@ -123,6 +123,8 @@ def run_self_cognition(context: dict[str, Any], gate: dict[str, Any],
         missing = [key for key in request["required_outputs"] if key not in response]
         if missing:
             raise ValueError(f"reflection response missing required fields: {missing}")
+        if response["completion_status"] not in ("PARTIAL", "DEPTH_REACHED", "COMPLETE_FOR_CURRENT_SCOPE"):
+            raise ValueError("reflection response has an unsupported completion_status")
         final = response
         history.append({"cycle": cycle, "completion_status": response["completion_status"], "gaps": response["gaps"]})
         if response["completion_status"] in ("DEPTH_REACHED", "COMPLETE_FOR_CURRENT_SCOPE"):
@@ -134,7 +136,7 @@ def run_self_cognition(context: dict[str, Any], gate: dict[str, Any],
             "unknowns": context.get("unknowns", []),
         }
     checkpoint = {
-        "checkpoint_id": _stable_id({"topic_id": topic_id, "source_material": context.get("source_material", []), "cycle_history": history, "final": final}),
+        "checkpoint_id": _stable_id({"topic_id": topic_id, "source_material": context.get("source_material", []), "cycle_history": history, "final": final, "prior_checkpoint_id": prior.get("checkpoint_id") if prior else None}),
         "record_type": "SELF_COGNITION_DEPTH_CHECKPOINT",
         "envelope": "SELF_COGNITION_LEARNING_ENVELOPE",
         "topic_id": topic_id, "source_material": context.get("source_material", []),
