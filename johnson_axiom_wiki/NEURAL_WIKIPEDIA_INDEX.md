@@ -129,3 +129,10 @@
 ---
 
 [פתח את README של פרויקט Johnson Axiom Neural Wiki](README.md) · [פתח את סכמת הגרף](JOHNSON_NEURAL_GRAPH_SCHEMA.md) · [פתח את רישום המקורות](SOURCE_REGISTER_AND_SNAPSHOTS.md)
+
+
+## תוכנית הפיתוח של Semantic 180
+
+[מסמך פיתוח עצמאי — תוכנית הנדסית, נוירוקוגניטיבית ואפיסטמית](../semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md)
+
+המסמך מחבר בין ארכיטקטורת GES/LES, רכיבי Semantic Core, תשתיות LCO/PCE/MCP/Genesis/Browser/Evidence Vault, חבילות העבודה, מדדי הבדיקה, דרישות המשאבים ותוכנית הפיתוח לרשות החדשנות. זהו מסמך תכנון; הוא אינו מעיד שכל הרכיבים מומשו או אומתו.
