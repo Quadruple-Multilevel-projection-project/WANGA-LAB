@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Johnson Neural Medusa Cell Input Envelope",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["cell_id","block_id","terms","source_refs","truth_status","operational_state"],
+  "properties":{
+    "cell_id":{"type":"string","minLength":1},
+    "block_id":{"type":"string","pattern":"^W-BLK-(0[1-9]|1[0-4])$"},
+    "terms":{"type":"array","items":{"type":"object","required":["term_id","value"],"properties":{"term_id":{"type":"string","pattern":"^LOGIC-[0-9]{3}$"},"value":{},"source_refs":{"type":"array","items":{"type":"string"}}}}},
+    "assertive":{"type":["boolean","null"]},
+    "source_refs":{"type":"array","minItems":1,"items":{"type":"string"}},
+    "truth_status":{"enum":["SEMANTICS","INTERPRETATION","FALSEHOOD","UNKNOWN"]},
+    "operational_state":{"enum":["PASS","ABSTAIN","LOCK","FAIL"]},
+    "context":{"type":"object"}
+  }
+}
