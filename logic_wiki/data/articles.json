@@ -1186,7 +1186,9 @@
         "external-repository-inventory",
         "johnson-abstract-point",
         "johnson-mapping-processor"
-      ]
+      ],
+      "scope_note": "Prioritization plan only; it is not a completed external-code audit, benchmark, or finding that the listed projects lack capabilities. Each external system requires a source-specific review before any comparative conclusion.",
+      "sources": []
     },
     {
       "id": "agi",
