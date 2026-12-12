@@ -8,6 +8,10 @@ Central synchronizer coordinates them.
 
 - [Johnson Neural Graph — Research Scaffold v0.1](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md): source-linked working map of the existing Johnson point catalog, reduction proposal, execution proposal, and open Atzilut / three-world / Rashash research targets. Dashed relations are unresolved, not established facts.
 
+## Blueprint research
+
+- [Johnson Neural Blueprints — Emergent Properties V0.1](blueprints/JOHNSON_NEURAL_BLUEPRINTS_EMERGENT_PROPERTIES_V0_1.md): compares BP-A source-preserving registry, BP-B recursive composer, BP-C adversarial rectifier network and BP-D federated blueprint; defines ten candidate emergent properties, quality/acceleration metrics, 6/12-hour evidence limits and experiment sequence. These are architecture candidates, not measured or deployed capabilities.
+
 ## Source-grounded architecture pages
 
 These pages expand the Neural Wikipedia using the available Recall Magma X architecture cards and the existing Johnson graph/catalog files. They are documentation projections, not independent primary-source editions or proof of deployment.
