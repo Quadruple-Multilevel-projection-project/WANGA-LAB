@@ -1,0 +1,102 @@
+# Johnson Axiom Neural Wiki — V1
+
+**Status:** INITIAL RESEARCH CATALOG · PROVISIONAL · SOURCE REVIEW REQUIRED  
+**Purpose:** A source-first, versioned encyclopedia and graph for reconstructing the lineage, configuration, and transformation of axioms across systems and editions. This is a project research wiki, not an official Wikipedia project and not a claim that the proposed graph is already a trained neural network.
+
+## Relationship to the existing Logic Wiki
+
+This is a dedicated Johnson research layer, not a replacement for `logic_wiki/`. The existing Logic Wiki catalogs general logical concepts, relations, and fractal-composition research. The Johnson Axiom Wiki focuses on:
+- learning a source system before assigning values or translating it into another system;
+- distinguishing historical, textual, editorial, and study-order sequences;
+- reconstructing axiom lineage across editions and source layers;
+- tracing bottlenecks backward to earlier evidence;
+- preserving unresolved alternatives and the exact version that supports a decisive finding;
+- recording each extraction cycle and any proposed reconfiguration for the next cycle.
+
+## Core method recorded from the project discussion
+
+1. **Source immersion:** study the source in its own terms; preserve wording, order, context, and source boundaries.
+2. **System mastery:** build demonstrated familiarity with the whole system before assigning values, categories, weights, or external equivalents.
+3. **Axiom reconstruction:** identify candidate axioms only after the system's recurring operations, distinctions, and dependencies have been studied.
+4. **Comparative configuration:** compare systems only after their internal structures have been reconstructed independently.
+5. **Backward evidence reconstruction:** when a decisive claim cannot be supported in the latest edition/layer, trace backward to the previous version and continue until evidence is found or the question remains UNKNOWN.
+6. **Cycle learning:** treat each bottleneck and its resolution as input to review the extraction configuration for the next cycle. A configuration change is a proposal until explicitly reviewed and approved.
+
+These are project-method candidates recorded from the current research discussion. Their status is not upgraded to universal or historically established rules merely by appearing here.
+
+## Four independent orderings
+
+Never collapse these into one timeline:
+
+| Ordering | Question |
+|---|---|
+| Historical / production chronology | Who authored, transmitted, copied, collected, edited, or arranged each layer, and when? |
+| Textual / edition structure | Where does each unit occur in each witness or edition? |
+| Study order | What sequence do an introduction, editor, or teacher recommend, and for whom? |
+| Axiom-reconstruction order | In what order can a researcher responsibly infer the system's rules after sufficient study? |
+
+An introduction may be printed at the beginning while describing a later editorial state, an earlier source, or a recommended study path. Its physical location alone does not determine its historical or logical position.
+
+## Source and evidence policy
+
+- Keep primary text, manuscript witness, printed edition, editor's introduction, commentary, and later research as distinct source types.
+- Do not attribute an editor's statement to an earlier author without evidence.
+- Do not infer influence, copying, or derivation from similarity alone.
+- Preserve exact source location: work, edition/witness, section, page/folio, and quotation/span where available.
+- A later edition is not automatically more authoritative; an earlier edition is not automatically more original or correct.
+- A search failure is not proof that a source or reading does not exist.
+- If no sufficient evidence is found after backward tracing, retain `UNKNOWN` and document the search boundary.
+
+## Article schema
+
+Each article in `data/articles.json` has:
+- stable `id`, `title`, `category`;
+- `record_kind` and `epistemic_status`;
+- bounded `definition` and `scope_note`;
+- `claims` with source references and evidence status;
+- `relations` as typed, explicitly scoped edges;
+- `open_questions` and `revision_history`.
+
+The initial catalog deliberately separates the methodological principles from claims about the historical Kabbalistic corpus. Historical claims remain provisional until checked against the relevant editions and witnesses.
+
+## Initial source family under investigation
+
+- *Etz Chaim* — source structure, gate/chapter placement, introductions and editorial apparatus.
+- *Otzrot Chaim* — a distinct textual and editorial witness to compare with *Etz Chaim*, not assumed to be a simple abridgment or equivalent edition.
+- Introductions and notes attributed to or associated with Rabbi Yaakov Tzemach, Rabbi Meir Poppers, Rabbi Chaim Vital, later editors, and commentators — each attribution and textual layer must be checked independently.
+
+The project discussion identifies *Otzrot Chaim* as a key comparative edition/layer. The exact bibliographic meaning of labels such as "second edition" or "second arrangement" must be verified from title pages, introductions, colophons, and catalog records before being encoded as fact.
+
+## Suggested workflow
+
+```text
+SOURCE REGISTER
+  -> EDITION / WITNESS REGISTER
+  -> INTRODUCTION & EDITORIAL LAYER EXTRACTION
+  -> SOURCE IMMERSION
+  -> SYSTEM MASTERY RECORD
+  -> BOTTLENECK REGISTER
+  -> BACKWARD EVIDENCE TRACE
+  -> CLAIM / AXIOM CANDIDATES
+  -> INDEPENDENT REVIEW
+  -> COMPARATIVE CONFIGURATION
+  -> NEXT-CYCLE CONFIGURATION PROPOSAL
+```
+
+## Non-goals and safeguards
+
+- No numerical values or weights are assigned to source concepts in V1.
+- No Kabbalistic concept is translated into a Johnson node type merely because the labels appear similar.
+- No claim is made that the source tradition is a neural network, computational architecture, or AGI design.
+- No axiom is marked canonical solely because it appears in an introduction or at the end of a book.
+- No proposed next-cycle configuration is treated as approved or self-modifying production behavior.
+
+## Files
+
+- `data/articles.json` — initial article catalog.
+- `data/relations.json` — typed relation candidates and their evidence status.
+- `README.md` — method, boundaries, and operating instructions.
+
+## Current readiness
+
+**INITIAL CATALOG ONLY.** The repository branch contains a first structured vocabulary and relation map. It does not yet contain a complete extraction of all fifty gates, all introductions, or a verified edition-by-edition collation. The next evidence task is to register the actual source files and extract the introductions and editorial notes as separate records before expanding axiom claims.
