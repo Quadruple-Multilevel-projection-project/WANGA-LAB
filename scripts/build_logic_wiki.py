@@ -160,7 +160,10 @@ def render(root, out):
         md.append("")
     md += ["## Research sources", ""]
     for s in catalog["sources"]:
-        md.append("- [%s](%s) — %s." % (s["title"], s["uri"], s["status"]))
+        if s.get("uri"):
+            md.append("- [%s](%s) — %s." % (s["title"], s["uri"], s["status"]))
+        else:
+            md.append("- %s — %s (no public URI; incomplete user-provided source)." % (s["title"], s["status"]))
     (out / "INDEX.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     cards = []
     for a in articles:
