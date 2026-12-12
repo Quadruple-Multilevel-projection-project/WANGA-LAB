@@ -30,6 +30,8 @@ jobs:
         run: python3 -m unittest discover -s johnson_neural_system/tests -v
       - name: Validate imported source indexes
         run: python3 johnson_neural_system/scripts/validate_source_indexes.py --root .
+      - name: Validate 175-term mapping extraction
+        run: python3 johnson_neural_system/scripts/load_logic_175_registry.py --root .
       - name: Build integrated source graph
         run: python3 johnson_neural_system/scripts/build_source_graph.py --root .
       - name: Build source-led Wiki export
