@@ -616,9 +616,7 @@
         "johnson-abstract-point",
         "total-and-particular-place",
         "abstract-point-cloud",
-        "semantic-superposition",
-        "eye-derived-circularity-and-cognitive-orientation",
-        "principle-of-representational-completeness"
+        "semantic-superposition"
       ]
     },
     {
@@ -961,8 +959,7 @@
         "johnson-mapping-processor",
         "prospectron-expansion",
         "respectron-filtering",
-        "cancellation-collapse",
-        "axiom-genuine-cognition-versus-cognitive-imitation"
+        "cancellation-collapse"
       ]
     },
     {
@@ -1052,9 +1049,7 @@
         "cognitive-execution-graph",
         "point-provenance-and-epistemic-state",
         "respectron-filtering",
-        "johnson-mapping-processor",
-        "eye-derived-circularity-and-cognitive-orientation",
-        "axiom-genuine-cognition-versus-cognitive-imitation"
+        "johnson-mapping-processor"
       ]
     },
     {
@@ -1191,6 +1186,10 @@
         "external-repository-inventory",
         "johnson-abstract-point",
         "johnson-mapping-processor"
+      ],
+      "scope_note": "Prioritization plan only; it is not a completed external-code audit, benchmark, or finding that the listed projects lack capabilities. Each external system requires a source-specific review before any comparative conclusion.",
+      "sources": [
+        "SRC-JOHNSON-RESEARCH-PRIORITY-TREE"
       ]
     },
     {
@@ -2105,6 +2104,14 @@
       "type": "USER_SUPPLIED_DIRECT_SOURCE_TRANSCRIPTION",
       "status": "DIRECT_TEXT_SUPPLIED_IN_CONVERSATION; BIBLIOGRAPHIC_LOCATION_NOT_YET_VERIFIED",
       "note": "הקטע הובא ישירות בידי המשתמש בשיחה ביום 2026-12-12 ומיוחס לשער ההקדמות. נשמר כלשונו כפי שסופק. לא הוסף מספר שער/עמוד ולא נטען לאימות עצמאי של המיקום הביבליוגרפי."
+    },
+    {
+      "id": "SRC-JOHNSON-RESEARCH-PRIORITY-TREE",
+      "title": "Johnson Research Priority Tree V1",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/feature/johnson-axiom-neural-wiki-v1/research/JOHNSON_RESEARCH_PRIORITY_TREE_V1.md",
+      "type": "PROJECT_RESEARCH_PLAN",
+      "status": "PROJECT_DOCUMENT_AVAILABLE",
+      "note": "Project prioritization plan; records an audit work order and does not establish completed external code audits, benchmark results, AGI capability, or comparative superiority."
     }
   ]
 }
