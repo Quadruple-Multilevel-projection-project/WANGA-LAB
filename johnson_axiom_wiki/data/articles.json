@@ -1,7 +1,7 @@
 {
   "schema_version": "johnson-axiom-wiki/1.0",
   "catalog_status": "DYNAMIC_RESEARCH_CATALOG_WITH_LITERATURE_SEEDED_TERMS",
-  "generated_from": "Semantic 180 / Johnson Neural Wiki — Cycle 004; structure-preservation contract linked to Secondbrain document 1062",
+  "generated_from": "Semantic 180 / Johnson Neural Wiki — Cycle 005; project purpose and staged run-mode specification linked to Secondbrain document 1063",
   "articles": [
     {
       "id": "johnson-axiom-wiki",
@@ -34,7 +34,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -84,7 +84,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -133,7 +135,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -183,7 +185,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -224,7 +228,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -274,7 +278,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -324,7 +330,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -374,7 +380,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -416,7 +424,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -466,7 +474,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -516,7 +526,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -566,7 +576,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -607,7 +619,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -657,7 +669,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -698,7 +712,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -748,7 +762,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -789,7 +805,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -839,7 +855,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -889,7 +907,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -939,7 +957,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -981,7 +1001,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1031,7 +1051,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1072,7 +1094,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1122,7 +1144,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1163,7 +1187,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1213,7 +1237,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1262,7 +1288,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1312,7 +1338,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1362,7 +1390,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1412,7 +1440,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1462,7 +1492,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1512,7 +1542,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1562,7 +1594,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1612,7 +1644,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1662,7 +1696,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1712,7 +1746,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1762,7 +1798,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1812,7 +1848,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1862,7 +1900,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1912,7 +1950,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -1963,7 +2003,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2013,7 +2053,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2063,7 +2105,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2113,7 +2155,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2163,7 +2207,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2213,7 +2257,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2264,7 +2310,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2314,7 +2360,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2364,7 +2412,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2414,7 +2462,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2464,7 +2514,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2514,7 +2564,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2564,7 +2616,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2614,7 +2666,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2664,7 +2718,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2714,7 +2768,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2764,7 +2820,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2814,7 +2870,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2864,7 +2922,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2914,7 +2972,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -2965,7 +3025,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3015,7 +3075,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3065,7 +3127,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3115,7 +3177,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3165,7 +3229,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3215,7 +3279,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3266,7 +3332,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3316,7 +3382,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3366,7 +3434,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3416,7 +3484,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3466,7 +3536,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3516,7 +3586,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3566,7 +3638,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3616,7 +3688,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3667,7 +3741,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3717,7 +3791,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3768,7 +3844,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3818,7 +3894,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3869,7 +3947,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3919,7 +3997,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -3970,7 +4050,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4020,7 +4100,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4070,7 +4152,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4120,7 +4202,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4170,7 +4254,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4220,7 +4304,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4270,7 +4356,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4320,7 +4406,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4371,7 +4459,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4421,7 +4509,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4471,7 +4561,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4521,7 +4611,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4571,7 +4663,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4621,7 +4713,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4698,7 +4792,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4748,7 +4842,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4809,7 +4905,7 @@
         "cycle_id": "JAW-CYCLE-003",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
         "catalog_version": "1.2.0",
-        "terms_extracted_to_date": 49,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4859,7 +4955,9 @@
           "distillation-quantization",
           "neural-architecture-search",
           "infinite-worlds-multiverse",
-          "dual-representation-of-multiversal-structure"
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ],
         "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
@@ -4916,7 +5014,7 @@
         "cycle_id": "JAW-CYCLE-004",
         "snapshot_id": "JAW-SNAPSHOT-2026-12-12-SEMANTIC180-CONTRACT",
         "catalog_version": "1.2.1",
-        "terms_extracted_to_date": 50,
+        "terms_extracted_to_date": 51,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4967,7 +5065,8 @@
           "neural-architecture-search",
           "infinite-worlds-multiverse",
           "dual-representation-of-multiversal-structure",
-          "semantic180-run-mode-contract"
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
         ]
       },
       "revision_history": [
@@ -4977,6 +5076,114 @@
           "cycle_id": "JAW-CYCLE-004",
           "change": "Added the Semantic 180 per-run mode-selection and structure-preservation contract; runtime enforcement explicitly remains unverified.",
           "status": "USER_DIRECTED_OPERATIONAL_CONTRACT"
+        }
+      ]
+    },
+    {
+      "id": "semantic180-project-purpose-run-mode",
+      "title": "Semantic 180 — Project purpose and run-mode specification",
+      "category": "Epistemic methodology and architecture governance",
+      "record_kind": "PROJECT_DIRECTION_AND_OPERATIONAL_SPECIFICATION",
+      "epistemic_status": "USER_DIRECTED_PROJECT_SPECIFICATION_REQUIRES_IMPLEMENTATION_TESTS",
+      "definition": "Defines the project's overall objective and a staged run-mode decision: ordinary representation, early architecture-compatible graph preparation, preliminary semantic-structural representation, and actual epistemic activation only when defined and required.",
+      "scope_note": "R1 is a preparatory path: it does not activate epistemic layers, but preserves identifiers, sources, typed relations, boundaries, status and reversibility so early interface work can later connect to Semantic 180. This specification does not claim that the complete architecture or all layer counts are finalized.",
+      "claims": [
+        {
+          "claim": "The project must distinguish future compatibility from present activation: an early graph may be preparatory without executing epistemic layers.",
+          "evidence_status": "USER_DIRECTED_PROJECT_REQUIREMENT",
+          "source_refs": [
+            "SRC-SEMANTIC180-SECOND-BRAIN-1063"
+          ]
+        },
+        {
+          "claim": "Each run must classify R0, R1, R2, R3 or CLASSIFICATION_UNKNOWN before selecting a representation.",
+          "evidence_status": "USER_DIRECTED_OPERATIONAL_CONTRACT",
+          "source_refs": [
+            "SRC-SEMANTIC180-SECOND-BRAIN-1063"
+          ]
+        },
+        {
+          "claim": "A stored instruction is not proof of runtime enforcement; external gating and repeatable tests are required.",
+          "evidence_status": "IMPLEMENTATION_REQUIREMENT_NOT_VERIFIED",
+          "source_refs": [
+            "SRC-SEMANTIC180-SECOND-BRAIN-1063"
+          ]
+        }
+      ],
+      "relations": [
+        "semantic180-run-mode-contract",
+        "knowledge-representation",
+        "meta-cognition",
+        "source-immersion"
+      ],
+      "page_metadata": {
+        "last_updated_at_utc": "2026-12-12T21:43:47.915Z",
+        "last_updated_at_local": "2026-12-12 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-005",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-RUNMODE-SPEC",
+        "catalog_version": "1.2.2",
+        "terms_extracted_to_date": 51,
+        "term_snapshot": [
+          "johnson-axiom-wiki",
+          "source-immersion",
+          "system-mastery",
+          "axiom-reconstruction",
+          "axiom-lineage",
+          "backward-evidence-reconstruction",
+          "bottleneck-record",
+          "decisive-version",
+          "decisive-understanding",
+          "four-orderings",
+          "editorial-layer",
+          "edition-witness",
+          "source-layer",
+          "cycle-configuration",
+          "dense-transformer",
+          "mixture-of-experts",
+          "state-space-models",
+          "linear-attention",
+          "rag",
+          "graph-memory",
+          "agentic-systems",
+          "symbolic-planning",
+          "neural-generative-agents",
+          "multi-agent-systems",
+          "test-time-compute",
+          "verifier-models",
+          "world-models-jepa",
+          "neuro-symbolic-ai",
+          "continual-learning",
+          "liquid-neural-networks",
+          "gpu-accelerators",
+          "tpu-accelerators",
+          "npu-accelerators",
+          "asic-accelerators",
+          "fpga-accelerators",
+          "chiplet-architecture",
+          "network-on-chip",
+          "photonic-computing",
+          "neuromorphic-computing",
+          "analog-in-memory-computing",
+          "memory-centric-computing",
+          "hardware-software-co-design",
+          "edge-cloud-routing",
+          "knowledge-representation",
+          "meta-cognition",
+          "distillation-quantization",
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract",
+          "semantic180-project-purpose-run-mode"
+        ]
+      },
+      "revision_history": [
+        {
+          "at_utc": "2026-12-12T21:43:47.915Z",
+          "at_local": "2026-12-12 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-005",
+          "change": "Added project purpose, four run modes, early-stage architecture-compatible graph path, and failure-prevention rules.",
+          "status": "USER_DIRECTED_PROJECT_SPECIFICATION"
         }
       ]
     }
@@ -5069,16 +5276,23 @@
       "type": "PRIVATE_PROJECT_MEMORY_DOCUMENT",
       "status": "USER_DIRECTED_PROJECT_CONTRACT",
       "note": "Private source record in Secondbrain, document_id=1062, child of document_id=1059. The public wiki page is a project-facing derivative; this source record does not expose the private Secondbrain document."
+    },
+    {
+      "id": "SRC-SEMANTIC180-SECOND-BRAIN-1063",
+      "title": "Semantic 180 — Project purpose, run-mode selection and prevention of structural overwrite, Secondbrain document 1063",
+      "type": "PRIVATE_PROJECT_MEMORY_DOCUMENT",
+      "status": "USER_DIRECTED_PROJECT_SPECIFICATION",
+      "note": "Private Secondbrain source document 1063, child of 1059. Public wiki page is a project-facing derivative."
     }
   ],
   "snapshot": {
-    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-SEMANTIC180-CONTRACT",
-    "cycle_id": "JAW-CYCLE-004",
-    "captured_at_utc": "2026-12-12T21:39:19.155Z",
+    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-RUNMODE-SPEC",
+    "cycle_id": "JAW-CYCLE-005",
+    "captured_at_utc": "2026-12-12T21:43:47.915Z",
     "captured_at_local": "2026-12-12 Asia/Jerusalem",
     "timezone": "Asia/Jerusalem",
-    "catalog_version": "1.2.1",
-    "terms_extracted_to_date": 50,
+    "catalog_version": "1.2.2",
+    "terms_extracted_to_date": 51,
     "terms": [
       {
         "id": "johnson-axiom-wiki",
@@ -5379,9 +5593,15 @@
         "title": "Semantic 180 — Run-mode selection and structure-preservation contract",
         "category": "Epistemic methodology and runtime governance",
         "epistemic_status": "USER_DIRECTED_OPERATIONAL_CONTRACT_REQUIRES_RUNTIME_ENFORCEMENT_TEST"
+      },
+      {
+        "id": "semantic180-project-purpose-run-mode",
+        "title": "Semantic 180 — Project purpose and run-mode specification",
+        "category": "Epistemic methodology and architecture governance",
+        "epistemic_status": "USER_DIRECTED_PROJECT_SPECIFICATION_REQUIRES_IMPLEMENTATION_TESTS"
       }
     ],
-    "scope_note": "Snapshot of terms present in the wiki catalog at this revision. It is not a claim that all AI architectures worldwide have been exhaustively enumerated."
+    "scope_note": "Snapshot of terms present in the wiki catalog at this revision. It is not a claim of exhaustive coverage."
   },
   "catalog_version": "1.2.0",
   "cycle": {
