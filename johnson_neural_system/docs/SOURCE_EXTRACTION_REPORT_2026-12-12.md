@@ -1,0 +1,89 @@
+# Johnson Neural System — Source Extraction Report
+**Date:** 2026-12-12  
+**Status:** PARTIAL LIVE EXTRACTION / SOURCE-BOUNDED GRAPH BUILD  
+**Publication:** NOT PUBLISHED
+
+## Work completed
+
+### 1. GitHub source scan
+A live metadata/branch/tree scan was completed for the 15 prioritized GitHub entries in the priority workbook:
+- 15 repository records located.
+- 14 recursive trees scanned and pinned to commit/tree identifiers.
+- One private AI231 repository received root-contents inspection only because its default branch name is nonstandard.
+- Selected README, architecture, schema, registry and source-index files were read for the repositories listed in `config/github_source_scan_2026-12-12.json`.
+
+Important identity corrections:
+- `AmbassadorOv/SEMANTIC_AXIOM.md` is a repository whose README identifies it as GitHub Platform sample code. It is quarantined from the Semantic 180 authority role.
+- `Quadruple-Multilevel-projection-project/-logicl-neural-order` has a README containing only `# Nanomathematics`; it is not assumed to be the main neural-order source.
+- Repositories named Qualia and WANGA-LAB under different owners have different tree hashes at the captured commits; mirror equivalence is not established.
+- `tribal-archery/-logicl-neural-order` is the primary inspected source for the current Medusot, neural orchestration and Semantic 180 architecture scaffold.
+
+### 2. Source snapshots imported from the neural-order repository
+Pinned source commit: `6e286c1639b158a7b7b135f0408a0b4d823f2a2e`.
+
+Imported without changing the source repository:
+- 14 chapter registry: CH-01…CH-14 reserved; titles, boundaries and assignments remain blank.
+- 175 unit registry: MED-001…MED-175 reserved; term names, chapter IDs and source locators remain blank.
+- 48-term initial concept index: names and source-node paths imported as candidates. Individual node records explicitly state that primary-source word-for-word validation is pending.
+
+The source specification states that the 175 term repositories and 14 chapter teams are target topology, not already-created repositories/teams. No mass repository creation is claimed.
+
+### 3. Etz Chaim index import
+Imported the 306-row `אינדקס מילון` sheet from `Johnson_Etz_Chaim_Lexicon_v0.1.xlsx` as a compressed JSON source index.
+
+- Source workbook SHA-256: `7f76f9497069f523648ed714b731e7f79006150b53a49b03cbe16a8136a2e6c5`
+- 306 unique source record IDs.
+- Definition fields populated: 0.
+- Johnson expression fields populated: 0.
+- Status: `INDEX_ONLY_DEFINITIONS_NOT_EXTRACTED`.
+
+The imported records preserve source titles, hierarchical placement, unit type/number, edition and source notes. They do not constitute extraction of the underlying Etz Chaim primary text.
+
+### 4. Integrated graph and Wiki projection
+The deterministic graph builder composes:
+- scanned GitHub repository nodes and exact file-presence edges;
+- 306 Etz Chaim source-index records;
+- 48 Medusot term candidates;
+- 14 chapter placeholders;
+- 175 unit placeholders;
+- 13 proposed repository-to-component integration edges.
+
+Expected deterministic graph size from these source snapshots:
+- 586 nodes;
+- 580 edges;
+- 567 source-structural edges;
+- 13 candidate integration edges.
+
+The Wiki generator projects:
+- 18 architecture/source catalog articles;
+- 306 Etz Chaim index pages;
+- 15 repository pages;
+- 48 candidate term pages;
+- 14 chapter placeholder pages;
+- 175 unit placeholder pages.
+
+Expected total: 576 Wiki pages.
+
+These are source-index and registry pages, not 576 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
+
+## Relation and coordinate discipline
+
+- Exact file containment and index membership are structural facts.
+- Repository-to-component relations are candidates, marked INTERPRETATION / ABSTAIN.
+- No geometric coordinates are assigned to source records without an approved mapping.
+- No 14×175 relation matrix is generated.
+- No Johnson syntax, expression, or processor semantics are invented.
+- The source graph is not a trained neural network and does not imply end-to-end runtime integration.
+
+## Next extraction work
+
+1. Obtain primary source text for each Etz Chaim unit and extract literal definitions with exact edition/page/section locators.
+2. Retrieve the authoritative source workbook for the 175 terms, 14 chapter boundaries, Weight Blocks, Gate-13 and Relations/Unifying Hub.
+3. Validate the 48 candidate nodes against Moreh Nevukhim primary text before promoting any semantic text or relation.
+4. Inspect the remaining files of the 15 repositories, prioritizing ARTIFICAL-LOGICAL-ORDERS, WANGA-LAB.-01, AI231.meta.io and ARK.
+5. Resolve private repository identity/branch anomalies and Wix URLs before claiming full coverage.
+6. Add point coordinates only after frame-specific mapping rules are source-approved.
+
+## Authorization boundary
+
+This work is on the draft integration branch. No source repository was changed, no Wix page was published, no PR was merged, and no FEK/REL source was mutated.
