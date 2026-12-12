@@ -100,3 +100,29 @@ SOURCE REGISTER
 ## Current readiness
 
 **INITIAL CATALOG ONLY.** The repository branch contains a first structured vocabulary and relation map. It does not yet contain a complete extraction of all fifty gates, all introductions, or a verified edition-by-edition collation. The next evidence task is to register the actual source files and extract the introductions and editorial notes as separate records before expanding axiom claims.
+
+
+## Dynamic architecture and hardware registry — Cycle 002
+
+Every article page and the graph registry must carry a dated extraction snapshot. Each update records:
+- exact UTC and Israel-local timestamp;
+- cycle ID and catalog version;
+- cumulative list of all terms present in the catalog at that revision;
+- new, changed and unresolved terms/edges;
+- source references and epistemic status;
+- relevant hardware/platform generation and measured workload constraints where known.
+
+### Current architecture families indexed
+The catalog now includes dense Transformers, sparse MoE, state-space/recurrent models, linear-attention hybrids, RAG, graph memory/GraphRAG, agentic and multi-agent systems, symbolic planning, inference-time search/test-time compute, verifiers/process reward models, JEPA/world models, neuro-symbolic AI, continual learning, liquid neural networks, meta-cognition, knowledge representation, distillation/quantization and neural architecture search.
+
+### Current hardware and co-design families indexed
+GPU, TPU/tensor accelerators, NPU, AI ASIC, FPGA, chiplets, NoC, photonic computing, neuromorphic computing, analog/in-memory computing, memory-centric systems, edge-cloud routing and algorithm–hardware co-design.
+
+### Evidence and completeness boundary
+This is a research taxonomy seeded from current review literature, not an exhaustive census of every architecture, chip, vendor, product or active deployment. Review-level evidence is not implementation-level proof. Each concrete model/chip must receive its own versioned article with primary technical documentation, dated availability, benchmark conditions, memory/compute/energy/latency data and deployment status. Do not infer production maturity from a family label.
+
+### Hardware-driven iteration rule
+At every cycle, check whether a new chip generation, memory system, interconnect, precision mode, compiler or packaging approach changes the feasible model/system configuration. Record the hardware generation and workload. Re-evaluate architecture relations; do not silently move or reweight terms. Any change to the next extraction configuration remains a reviewed proposal.
+
+### Per-page timestamp rule
+Every article must expose `page_metadata.last_updated_at_local`, `last_updated_at_utc`, `cycle_id`, `snapshot_id`, `catalog_version`, `terms_extracted_to_date`, and `term_snapshot`. The snapshot is the cumulative catalog state at that revision, not a claim of universal completeness.
