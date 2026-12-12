@@ -1,0 +1,308 @@
+{
+  "schema": "semantic180-meduzot-index/v1",
+  "title": "Semantic 180 — Meduzot initial concept corpus",
+  "repository": "tribal-archery/-logicl-neural-order",
+  "scope": "Named terms in the supplied extraction summary, focused on Moreh Nevukhim Part I chapters 1–30 (D-01a through D-01d).",
+  "count": 48,
+  "nodes": [
+    {
+      "term_he": "צלם",
+      "slug": "tzelem",
+      "path": "nodes/tzelem.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/tzelem.json"
+    },
+    {
+      "term_he": "דמות",
+      "slug": "demut",
+      "path": "nodes/demut.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/demut.json"
+    },
+    {
+      "term_he": "תאר",
+      "slug": "toar",
+      "path": "nodes/toar.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/toar.json"
+    },
+    {
+      "term_he": "אלהים",
+      "slug": "elohim",
+      "path": "nodes/elohim.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/elohim.json"
+    },
+    {
+      "term_he": "אמת",
+      "slug": "emet",
+      "path": "nodes/emet.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/emet.json"
+    },
+    {
+      "term_he": "שקר",
+      "slug": "sheker",
+      "path": "nodes/sheker.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/sheker.json"
+    },
+    {
+      "term_he": "טוב",
+      "slug": "tov",
+      "path": "nodes/tov.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/tov.json"
+    },
+    {
+      "term_he": "רע",
+      "slug": "ra",
+      "path": "nodes/ra.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/ra.json"
+    },
+    {
+      "term_he": "פקוח",
+      "slug": "pikuach",
+      "path": "nodes/pikuach.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/pikuach.json"
+    },
+    {
+      "term_he": "פנים",
+      "slug": "panim",
+      "path": "nodes/panim.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/panim.json"
+    },
+    {
+      "term_he": "תבנית",
+      "slug": "tavnit",
+      "path": "nodes/tavnit.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/tavnit.json"
+    },
+    {
+      "term_he": "תמונה",
+      "slug": "temunah",
+      "path": "nodes/temunah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/temunah.json"
+    },
+    {
+      "term_he": "ראה",
+      "slug": "raah",
+      "path": "nodes/raah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/raah.json"
+    },
+    {
+      "term_he": "הביט",
+      "slug": "hibit",
+      "path": "nodes/hibit.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/hibit.json"
+    },
+    {
+      "term_he": "חזה",
+      "slug": "chazah",
+      "path": "nodes/chazah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/chazah.json"
+    },
+    {
+      "term_he": "איש",
+      "slug": "ish",
+      "path": "nodes/ish.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/ish.json"
+    },
+    {
+      "term_he": "אשה",
+      "slug": "isha",
+      "path": "nodes/isha.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/isha.json"
+    },
+    {
+      "term_he": "ילד",
+      "slug": "yeled",
+      "path": "nodes/yeled.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/yeled.json"
+    },
+    {
+      "term_he": "שת",
+      "slug": "shet",
+      "path": "nodes/shet.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/shet.json"
+    },
+    {
+      "term_he": "מקום",
+      "slug": "makom",
+      "path": "nodes/makom.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/makom.json"
+    },
+    {
+      "term_he": "כסא",
+      "slug": "kise",
+      "path": "nodes/kise.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/kise.json"
+    },
+    {
+      "term_he": "ירד",
+      "slug": "yarad",
+      "path": "nodes/yarad.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/yarad.json"
+    },
+    {
+      "term_he": "עלה",
+      "slug": "alah",
+      "path": "nodes/alah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/alah.json"
+    },
+    {
+      "term_he": "ישיבה",
+      "slug": "yeshivah",
+      "path": "nodes/yeshivah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/yeshivah.json"
+    },
+    {
+      "term_he": "קימה",
+      "slug": "kimah",
+      "path": "nodes/kimah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/kimah.json"
+    },
+    {
+      "term_he": "עמידה",
+      "slug": "amidah",
+      "path": "nodes/amidah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/amidah.json"
+    },
+    {
+      "term_he": "נצב",
+      "slug": "nitzav",
+      "path": "nodes/nitzav.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/nitzav.json"
+    },
+    {
+      "term_he": "יצב",
+      "slug": "yatzav",
+      "path": "nodes/yatzav.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/yatzav.json"
+    },
+    {
+      "term_he": "צור",
+      "slug": "tzur",
+      "path": "nodes/tzur.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/tzur.json"
+    },
+    {
+      "term_he": "קרוב",
+      "slug": "karov",
+      "path": "nodes/karov.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/karov.json"
+    },
+    {
+      "term_he": "נגוע",
+      "slug": "nagua",
+      "path": "nodes/nagua.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/nagua.json"
+    },
+    {
+      "term_he": "נגוש",
+      "slug": "nagush",
+      "path": "nodes/nagush.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/nagush.json"
+    },
+    {
+      "term_he": "מלא",
+      "slug": "male",
+      "path": "nodes/male.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/male.json"
+    },
+    {
+      "term_he": "רם",
+      "slug": "ram",
+      "path": "nodes/ram.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/ram.json"
+    },
+    {
+      "term_he": "נשא",
+      "slug": "nasa",
+      "path": "nodes/nasa.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/nasa.json"
+    },
+    {
+      "term_he": "עבור",
+      "slug": "avar",
+      "path": "nodes/avar.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/avar.json"
+    },
+    {
+      "term_he": "בא",
+      "slug": "ba",
+      "path": "nodes/ba.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/ba.json"
+    },
+    {
+      "term_he": "יציאה",
+      "slug": "yetziyah",
+      "path": "nodes/yetziyah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/yetziyah.json"
+    },
+    {
+      "term_he": "שיבה",
+      "slug": "shiva",
+      "path": "nodes/shiva.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/shiva.json"
+    },
+    {
+      "term_he": "הליכה",
+      "slug": "halikhah",
+      "path": "nodes/halikhah.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/halikhah.json"
+    },
+    {
+      "term_he": "שכון",
+      "slug": "shakhon",
+      "path": "nodes/shakhon.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/shakhon.json"
+    },
+    {
+      "term_he": "רגל",
+      "slug": "regel",
+      "path": "nodes/regel.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/regel.json"
+    },
+    {
+      "term_he": "לבנת הספיר",
+      "slug": "livnat-hasapir",
+      "path": "nodes/livnat-hasapir.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/livnat-hasapir.json"
+    },
+    {
+      "term_he": "עצב",
+      "slug": "etzev",
+      "path": "nodes/etzev.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/etzev.json"
+    },
+    {
+      "term_he": "אכול",
+      "slug": "akhol",
+      "path": "nodes/akhol.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/akhol.json"
+    },
+    {
+      "term_he": "מים",
+      "slug": "mayim",
+      "path": "nodes/mayim.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/mayim.json"
+    },
+    {
+      "term_he": "רעב",
+      "slug": "raav",
+      "path": "nodes/raav.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/raav.json"
+    },
+    {
+      "term_he": "צמא",
+      "slug": "tzama",
+      "path": "nodes/tzama.json",
+      "url": "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/nodes/tzama.json"
+    }
+  ],
+  "coverage": {
+    "detailed_extraction": "Opening material and Part I chapters 1–30 as represented in the user-provided summary",
+    "not_yet_extracted": "Part I chapters 31–49 and units D-02 through D-10",
+    "source_validation": "All entries are provisional structures derived from the provided summary and require line-by-line validation against the primary text and the 14 gates."
+  },
+  "runtime_status": {
+    "neural_engine": false,
+    "trained_weights": false,
+    "activation_engine": false,
+    "meaning": "These are structured data nodes, not a running or trained neural network."
+  }
+}
