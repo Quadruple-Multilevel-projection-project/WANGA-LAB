@@ -1,0 +1,311 @@
+{
+  "schema_version": "johnson-axiom-wiki/1.0",
+  "catalog_status": "INITIAL_PROVISIONAL_CATALOG",
+  "generated_from": "Semantic 180 / Johnson Axiom Graph discussion, 2026-12-12",
+  "articles": [
+    {
+      "id": "johnson-axiom-wiki",
+      "title": "Johnson Axiom Neural Wiki",
+      "category": "Research infrastructure",
+      "record_kind": "PROJECT_SPECIFICATION",
+      "epistemic_status": "INITIAL_CATALOG_IN_PROGRESS",
+      "definition": "A version-controlled research encyclopedia and typed graph for source-first study, axiom-lineage reconstruction, backward evidence tracing, and iterative configuration research.",
+      "scope_note": "A wiki and graph specification; not evidence of a trained neural network or completed historical extraction.",
+      "claims": [
+        {
+          "claim": "The wiki is intended as a dedicated Johnson layer alongside, not a replacement for, the existing Logic Wiki.",
+          "evidence_status": "PROJECT_DECISION",
+          "source_refs": [
+            "SRC-WANGA-LOGIC-WIKI-README",
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "source-immersion",
+        "axiom-lineage",
+        "backward-evidence-reconstruction",
+        "bottleneck-record",
+        "cycle-configuration"
+      ]
+    },
+    {
+      "id": "source-immersion",
+      "title": "Source immersion before valuation",
+      "category": "Methodology",
+      "record_kind": "PROJECT_METHOD_CANDIDATE",
+      "epistemic_status": "USER_DIRECTED_METHOD_REQUIRES_OPERATIONAL_TEST",
+      "definition": "A research stage in which a source system is studied in its own vocabulary, structure, contexts, and internal distinctions before assigning external values, weights, categories, or translations.",
+      "scope_note": "A methodological requirement from the project discussion; its adequacy and stopping criteria still require operational definition.",
+      "claims": [
+        {
+          "claim": "The user requires demonstrated study and familiarity before assigning values or external equivalents to abstract axioms.",
+          "evidence_status": "USER_DIRECTED_METHOD",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "system-mastery",
+        "axiom-reconstruction",
+        "source-layer"
+      ]
+    },
+    {
+      "id": "system-mastery",
+      "title": "System mastery record",
+      "category": "Methodology",
+      "record_kind": "RESEARCH_PROCESS",
+      "epistemic_status": "SPECIFICATION_REQUIRED",
+      "definition": "A documented record of the researcher's coverage and demonstrated familiarity with a source system, including terms, recurring operations, dependencies, distinctions, exceptions, and unresolved areas.",
+      "scope_note": "Do not equate reading completion or summary production with mastery. Define evidence of coverage and comprehension for each corpus.",
+      "claims": [],
+      "relations": [
+        "source-immersion",
+        "axiom-reconstruction",
+        "study-order"
+      ]
+    },
+    {
+      "id": "axiom-reconstruction",
+      "title": "Axiom reconstruction",
+      "category": "Axiom research",
+      "record_kind": "RESEARCH_METHOD",
+      "epistemic_status": "PROVISIONAL_METHOD",
+      "definition": "The process of identifying candidate axioms from a studied system by tracing recurring rules, dependencies, transformations, and explanatory roles back to source evidence.",
+      "scope_note": "A candidate axiom is not canonical until its source, scope, counterexamples, and relation to other rules have been reviewed.",
+      "claims": [
+        {
+          "claim": "Axiom identification follows source study and system familiarity rather than preceding them.",
+          "evidence_status": "USER_DIRECTED_METHOD",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "source-immersion",
+        "system-mastery",
+        "axiom-lineage",
+        "backward-evidence-reconstruction"
+      ]
+    },
+    {
+      "id": "axiom-lineage",
+      "title": "Axiom lineage",
+      "category": "Axiom research",
+      "record_kind": "GRAPH_CONCEPT",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "A provenance-bearing account of how a rule or axiom candidate appears, changes, is transmitted, is reformulated, or is omitted across source layers, witnesses, editions, and later interpretations.",
+      "scope_note": "Lineage edges require documentary evidence and a typed relationship; similarity alone does not establish descent or influence.",
+      "claims": [],
+      "relations": [
+        "source-layer",
+        "edition-witness",
+        "backward-evidence-reconstruction",
+        "editorial-layer"
+      ]
+    },
+    {
+      "id": "backward-evidence-reconstruction",
+      "title": "Backward evidence reconstruction",
+      "category": "Evidence method",
+      "record_kind": "PROJECT_METHOD_CANDIDATE",
+      "epistemic_status": "USER_DIRECTED_METHOD_REQUIRES_CASE_TESTS",
+      "definition": "When the latest version does not contain sufficient evidence for a claim or decision, trace the question to the preceding version or source layer, continuing backward until evidence is found or the result remains unknown.",
+      "scope_note": "Earlier material is additional evidence, not automatically superior evidence. Record each searched version, result, and stopping boundary.",
+      "claims": [
+        {
+          "claim": "The user specifies returning to the previous version when the latest version lacks decisive evidence.",
+          "evidence_status": "USER_DIRECTED_METHOD",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "bottleneck-record",
+        "decisive-version",
+        "edition-witness",
+        "axiom-lineage"
+      ]
+    },
+    {
+      "id": "bottleneck-record",
+      "title": "Bottleneck record",
+      "category": "Evidence method",
+      "record_kind": "RESEARCH_EVENT",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "A record of a blockage, contradiction, missing evidence, or unresolved dependency encountered during extraction, with its originating version, missing requirement, attempted resolution, and downstream effects.",
+      "scope_note": "A bottleneck is not automatically a defect in the source; it may reveal a limitation in the extraction method, available evidence, toolchain, or researcher's current understanding.",
+      "claims": [],
+      "relations": [
+        "backward-evidence-reconstruction",
+        "decisive-understanding",
+        "cycle-configuration"
+      ]
+    },
+    {
+      "id": "decisive-version",
+      "title": "Decisive version",
+      "category": "Evidence method",
+      "record_kind": "EVIDENCE_REFERENCE",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "The exact edition, witness, version, or source layer in which the evidence supporting a specific finding was located.",
+      "scope_note": "The decisive version is claim-specific. It does not establish that the entire version is globally authoritative.",
+      "claims": [],
+      "relations": [
+        "backward-evidence-reconstruction",
+        "edition-witness",
+        "axiom-lineage"
+      ]
+    },
+    {
+      "id": "decisive-understanding",
+      "title": "Decisive understanding",
+      "category": "Research findings",
+      "record_kind": "RESEARCH_FINDING",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "A bounded interpretation reached after comparing the relevant evidence across source layers and documenting why it resolves a previously stated question or bottleneck.",
+      "scope_note": "Must retain the underlying quotations, source spans, alternatives, and reviewer status; do not store only the conclusion.",
+      "claims": [],
+      "relations": [
+        "bottleneck-record",
+        "decisive-version",
+        "cycle-configuration"
+      ]
+    },
+    {
+      "id": "four-orderings",
+      "title": "Four independent orderings",
+      "category": "Source architecture",
+      "record_kind": "METHOD_DISTINCTION",
+      "epistemic_status": "PROJECT_METHOD_CANDIDATE",
+      "definition": "A distinction among historical/production chronology, textual/edition structure, recommended study order, and the order of responsible axiom reconstruction.",
+      "scope_note": "These orderings may intersect but must not be collapsed into one sequence. A text's printed location does not by itself determine its historical date or logical function.",
+      "claims": [
+        {
+          "claim": "The project requires separating historical chronology, source placement, study order, and axiom-reconstruction order.",
+          "evidence_status": "USER_DIRECTED_METHOD",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "editorial-layer",
+        "study-order",
+        "edition-witness",
+        "axiom-reconstruction"
+      ]
+    },
+    {
+      "id": "editorial-layer",
+      "title": "Editorial and introductory layer",
+      "category": "Source architecture",
+      "record_kind": "SOURCE_LAYER_TYPE",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "A separately registered layer containing introductions, editorial notes, arrangement explanations, glosses, and later commentary associated with a text or edition.",
+      "scope_note": "Attribute each statement to its actual author/editor and edition. Do not automatically treat an introduction as the original author's axiom system.",
+      "claims": [],
+      "relations": [
+        "source-layer",
+        "four-orderings",
+        "edition-witness",
+        "axiom-lineage"
+      ]
+    },
+    {
+      "id": "edition-witness",
+      "title": "Edition and witness",
+      "category": "Source architecture",
+      "record_kind": "SOURCE_ENTITY_TYPE",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "A specific manuscript witness, printed edition, reprint, recension, or other identifiable textual state, with bibliographic metadata and exact locators.",
+      "scope_note": "Terms such as first edition, second edition, recension, and later arrangement require bibliographic verification; avoid conflating print chronology with textual genealogy.",
+      "claims": [],
+      "relations": [
+        "source-layer",
+        "editorial-layer",
+        "backward-evidence-reconstruction"
+      ]
+    },
+    {
+      "id": "source-layer",
+      "title": "Source layer",
+      "category": "Source architecture",
+      "record_kind": "SOURCE_ENTITY_TYPE",
+      "epistemic_status": "SCHEMA_CANDIDATE",
+      "definition": "A bounded source component such as an original text, manuscript copy, editor's introduction, collected material, commentary, diagram, or later explanatory note.",
+      "scope_note": "A source layer has its own author attribution, date range, transmission status, and evidence boundary.",
+      "claims": [],
+      "relations": [
+        "editorial-layer",
+        "edition-witness",
+        "axiom-lineage"
+      ]
+    },
+    {
+      "id": "cycle-configuration",
+      "title": "Next-cycle configuration",
+      "category": "Iterative research",
+      "record_kind": "CONFIGURATION_PROPOSAL",
+      "epistemic_status": "PROPOSAL_ONLY_NOT_APPROVED",
+      "definition": "A documented proposal to alter the extraction process for a subsequent cycle based on bottlenecks, decisive findings, missed evidence, or demonstrated inefficiencies in the previous cycle.",
+      "scope_note": "A result from one cycle does not silently modify production axioms or tools. Proposed changes require review, versioning, and explicit approval.",
+      "claims": [
+        {
+          "claim": "The user describes each extraction cycle as a source of learning for reconfiguring the next cycle.",
+          "evidence_status": "USER_DIRECTED_METHOD",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "bottleneck-record",
+        "decisive-understanding",
+        "axiom-reconstruction"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-WANGA-LOGIC-WIKI-README",
+      "title": "WANGA Logic Wiki README",
+      "uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/logic_wiki/README.md",
+      "type": "PROJECT_REPOSITORY_DOCUMENT",
+      "status": "REPOSITORY_FILE_RETRIEVED",
+      "note": "Defines the existing Logic Wiki as a source-linked encyclopedia and requires editing canonical data rather than generated output."
+    },
+    {
+      "id": "SRC-USER-DISCUSSION-2026-12-12",
+      "title": "User-directed Johnson axiom research method, conversation dated 2026-12-12",
+      "type": "USER_PROVIDED_CONVERSATION",
+      "status": "CURRENT_CONVERSATION_SOURCE",
+      "note": "Records methodological requirements in this conversation. Not an independent historical or scholarly source."
+    },
+    {
+      "id": "SRC-ETZ-CHAIM-CORPUS",
+      "title": "Etz Chaim source corpus",
+      "type": "PRIMARY_TEXT_CORPUS",
+      "status": "SOURCE_REGISTER_REQUIRED",
+      "note": "Specific editions, manuscript witnesses, page/folio locators, and digital files must be registered before claims are attributed."
+    },
+    {
+      "id": "SRC-OTZROT-CHAIM-CORPUS",
+      "title": "Otzrot Chaim source corpus",
+      "type": "PRIMARY_TEXT_CORPUS",
+      "status": "SOURCE_REGISTER_REQUIRED",
+      "note": "Treat as a distinct comparative textual/editorial layer; exact bibliographic relationship and edition terminology require verification."
+    },
+    {
+      "id": "SRC-INTRODUCTIONS-CORPUS",
+      "title": "Introductions and editorial notes associated with the Etz Chaim/Otzrot Chaim corpus",
+      "type": "EDITORIAL_SOURCE_CORPUS",
+      "status": "EXTRACTION_PENDING",
+      "note": "Register each introduction/note separately by author attribution, edition, and exact location."
+    }
+  ]
+}
