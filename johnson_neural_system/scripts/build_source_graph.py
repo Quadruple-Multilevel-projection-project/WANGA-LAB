@@ -85,6 +85,12 @@ def main():
         add_node({"node_id":nid,"node_type":"CHAPTER_PLACEHOLDER","title":cid,"source_frame":"SOURCE","point_address_status":"PENDING",
                   "truth_status":"UNKNOWN","operational_state":"ABSTAIN","status":"AWAITING_AUTHORITATIVE_CHAPTER_MAP"})
         add_edge(edges,nid,"file:local:meduzot-14-registry","RESERVED_IN",source_ref="johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md",purpose="Reserved chapter ID only; no title or boundary assigned.")
+    for index, gate_id in enumerate(sorted(logic_report["gate_record_counts"]), 1):
+        chapter_id = f"CH-{index:02d}"
+        add_edge(edges,"source:meduzot:"+chapter_id,"gate:"+gate_id,"CHAPTER_GATE_CROSSWALK_CANDIDATE",
+                 truth="INTERPRETATION",state="ABSTAIN",candidate=True,
+                 source_ref="johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md",
+                 purpose="Provisional ordinal alignment between chapter placeholder and gate; not approved.")
     units=list(csv.DictReader(io.StringIO(units_text)))
     for unit in units:
         uid=unit["unit_id"]
@@ -104,7 +110,7 @@ def main():
         "candidate_integration_edge_count":sum(1 for e in edges if e.get("candidate_only")),
         "counts":{"repositories":len(scan["repositories"]),"etz_source_records":len(etz["records"]),"meduzot_term_candidates":len(concepts.get("nodes",[])),"chapter_placeholders":len(chapter_ids),"unit_placeholders":len(units),"logic_terms":len(logic_records),"logic_gates":len(logic_report["gate_record_counts"]),"logic_port_reference_candidates":logic_report["total_port_reference_candidates"],"med_registry_crosswalk_candidates":len(logic_records),"chapter_gate_crosswalk_candidates":len(logic_report["gate_record_counts"])},
         "nodes":nodes,"edges":edges,
-        "invariants":["Source-index membership is not semantic meaning.","Term candidates remain INTERPRETATION/ABSTAIN until primary-source review.","Chapter and 175-unit placeholders retain blank fields.","No coordinates are invented; SOURCE-frame addresses remain pending.","Candidate integration edges are not runtime connections."]
+        "invariants":["Source-index membership is not semantic meaning.","Term candidates remain INTERPRETATION/ABSTAIN until primary-source review.","Chapter and 175-unit placeholders retain blank fields.","No coordinates are invented; SOURCE-frame addresses remain pending.","Candidate integration edges are not runtime connections.","LOGIC-### to MED-### and CH-## to G## mappings remain candidate crosswalks.","Gate-local numbering inconsistencies are preserved and not normalized."]
     }
     out=base/"output";out.mkdir(parents=True,exist_ok=True)
     target=out/"source_network.json"
