@@ -121,7 +121,7 @@ def render(root, out):
             "**Kind:** %s  " % a["kind"],
             "**Status:** %s" % a["status"], "",
             "## Definition", "", a["definition"], "",
-            "## Scope and limitations", "", a["scope_note"], "",
+            "## Scope and limitations", "", a.get("scope_note") or "Scope note not supplied; validation must flag this record.", "",
             "## Sources", ""
         ]
         for ref in a.get("sources", []):
@@ -161,13 +161,13 @@ def render(root, out):
             ('<a href="%s">%s</a>' % (html.escape(sources[r]["uri"], quote=True), html.escape(sources[r]["title"])))
             if sources[r].get("uri") else
             ('<span title="%s">%s (URI unavailable)</span>' % (html.escape(sources[r].get("status", "UNKNOWN"), quote=True), html.escape(sources[r]["title"])))
-            for r in a["sources"]
+            for r in a.get("sources", [])
         )
         rel_links = " ".join('<a href="#%s">%s</a>' % (html.escape(r, quote=True), html.escape(by_id[r]["title"])) for r in a["relations"])
         cards.append('<article class="entry" id="%s" data-search="%s"><div class="meta">%s · %s</div><h2>%s</h2><p>%s</p><p class="scope"><b>Boundary:</b> %s</p><p><b>Sources:</b> %s</p><p><b>Related:</b> %s</p></article>' % (
           html.escape(a["id"], quote=True), html.escape((a["title"]+" "+a["category"]+" "+a["definition"]).casefold(), quote=True),
           html.escape(a["kind"]), html.escape(a["status"]), html.escape(a["title"]), html.escape(a["definition"]),
-          html.escape(a["scope_note"]), source_links, rel_links))
+          html.escape(a.get("scope_note") or "Scope note not supplied."), source_links, rel_links))
     page_template = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WANGA Logic Wiki</title>
     <style>body{font:16px/1.6 system-ui,sans-serif;max-width:1100px;margin:auto;padding:24px;background:#f6f7f3;color:#19251f}header,.entry{background:#fff;border:1px solid #d9dfd8;border-radius:12px;padding:18px;margin:14px 0}h1{font-size:2.4rem}input{width:100%;padding:12px;border:1px solid #aab5ab;border-radius:8px;font-size:1rem}.meta{font-size:.8rem;color:#27684f;text-transform:uppercase}.scope{color:#5e685f}a{color:#27684f}</style>
     </head><body><header><p>WANGA-LAB · RESEARCH ENCYCLOPEDIA</p><h1>Logic Wiki</h1><p>Versioned concepts, source-linked claims, logical relations and candidate fractal compositions.</p>
