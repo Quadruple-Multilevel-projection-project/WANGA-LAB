@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wanga-lab.example/schemas/johnson/relation-0.1.0.json",
+  "title": "Johnson Neural Relation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "edge_id",
+    "source_id",
+    "target_id",
+    "relation_type",
+    "direction",
+    "purpose",
+    "scope",
+    "provenance",
+    "truth_status",
+    "operational_state"
+  ],
+  "properties": {
+    "edge_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relation_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "direction": {
+      "enum": [
+        "DIRECTED",
+        "UNDIRECTED",
+        "SYMMETRIC",
+        "ASYMMETRIC",
+        "UNKNOWN"
+      ]
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_refs",
+        "creation_method"
+      ],
+      "properties": {
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "creation_method": {
+          "type": "string"
+        },
+        "source_spans": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "truth_status": {
+      "enum": [
+        "SEMANTICS",
+        "INTERPRETATION",
+        "FALSEHOOD",
+        "UNKNOWN"
+      ]
+    },
+    "operational_state": {
+      "enum": [
+        "PASS",
+        "ABSTAIN",
+        "LOCK",
+        "FAIL"
+      ]
+    },
+    "confidence_note": {
+      "type": "string"
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidate_only": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

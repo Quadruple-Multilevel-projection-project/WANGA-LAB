@@ -1,0 +1,939 @@
+{
+  "schema_version": "semantic180-weight-blocks/0.1.0",
+  "status": "14_BLOCKS_EXTRACTED_FROM_PROJECT_CONFIGURATION_PDF_EXECUTION_REVIEW_PENDING",
+  "source_sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+  "required_fields": [
+    "GATE_AND_BLOCK_ID",
+    "TRIGGER_NODES",
+    "EXECUTION_RULE",
+    "WEIGHT_PRIORITY",
+    "HARD_BLOCK_VETO",
+    "NEXT_ROUTE"
+  ],
+  "groups": [
+    {
+      "group_id": "A",
+      "title": "Input, structure and derivation",
+      "blocks": [
+        "W-BLK-01",
+        "W-BLK-02",
+        "W-BLK-03",
+        "W-BLK-04",
+        "W-BLK-05",
+        "W-BLK-06",
+        "W-BLK-07"
+      ]
+    },
+    {
+      "group_id": "B",
+      "title": "Validation, ontology, language and purpose",
+      "blocks": [
+        "W-BLK-08",
+        "W-BLK-09",
+        "W-BLK-10",
+        "W-BLK-11",
+        "W-BLK-12",
+        "W-BLK-13",
+        "W-BLK-14"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "W-BLK-01",
+      "gate_id": "G01",
+      "gate_label": "א'",
+      "title_en": "Atom Assembly",
+      "title_he": "בלוק הרכבת האטום",
+      "term_range": [
+        1,
+        4
+      ],
+      "trigger_term_ids": [
+        "LOGIC-001",
+        "LOGIC-002",
+        "LOGIC-003",
+        "LOGIC-004"
+      ],
+      "execution_rule": "BIND(001,002) -> EMIT(003 == 004): bind subject and predicate into an assertive proposition and emit a binary truth-bearing unit.",
+      "weight_priority": {
+        "kind": "scalar",
+        "value": 1,
+        "label": "absolute atom; no operation starts before proposition closure (004)"
+      },
+      "hard_block_veto": {
+        "code": "REJECT_NON_ASSERTIVE",
+        "conditions": [
+          "001 missing",
+          "002 missing",
+          "input is a question, command or request"
+        ],
+        "action": "LOCK_AND_REJECT"
+      },
+      "next_route": [
+        "W-BLK-02",
+        "W-BLK-03"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-02",
+      "gate_id": "G02",
+      "gate_label": "ב'",
+      "title_en": "Quantity and Quality",
+      "title_he": "בלוק שקילת ההיקף והאיכות",
+      "term_range": [
+        5,
+        18
+      ],
+      "trigger_term_ids": [
+        "LOGIC-005",
+        "LOGIC-006",
+        "LOGIC-007",
+        "LOGIC-008",
+        "LOGIC-009",
+        "LOGIC-010",
+        "LOGIC-011",
+        "LOGIC-012",
+        "LOGIC-013",
+        "LOGIC-014",
+        "LOGIC-015",
+        "LOGIC-016",
+        "LOGIC-017",
+        "LOGIC-018"
+      ],
+      "execution_rule": "CLASSIFY(003) on orthogonal axes: quality (018) × quantity (017). If 011 is unspecified, force a particular reading (008 or 010).",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "007",
+          "009",
+          "012",
+          "008",
+          "010",
+          "011"
+        ],
+        "label": "universal before particular; particular before partial/unspecified"
+      },
+      "hard_block_veto": {
+        "code": "UNSPECIFIED_SCOPE_GENERALIZATION_VETO",
+        "conditions": [
+          "011 converted to universal 007 or 009"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-04",
+        "W-BLK-05",
+        "W-BLK-06"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-03",
+      "gate_id": "G03",
+      "gate_label": "ג'",
+      "title_en": "Time and Modality",
+      "title_he": "בלוק זמן ואופנות",
+      "term_range": [
+        19,
+        23
+      ],
+      "trigger_term_ids": [
+        "LOGIC-019",
+        "LOGIC-020",
+        "LOGIC-021",
+        "LOGIC-022",
+        "LOGIC-023"
+      ],
+      "execution_rule": "If predicate is verb (023), mark 019 as two-term. If predicate is a noun, inject copula/time (021) and mark 020 as three-term. Attach modality (022).",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "022",
+          "035"
+        ],
+        "label": "explicit modality before absolute"
+      },
+      "hard_block_veto": {
+        "code": "COPULA_OMISSION_VETO",
+        "conditions": [
+          "present-tense Hebrew noun predicate omits logical copula 021"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-04",
+        "W-BLK-06"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-04",
+      "gate_id": "G04",
+      "gate_label": "ד'",
+      "title_en": "Contradiction and Opposition Control",
+      "title_he": "בלוק בקרת סתירה והתנגדות",
+      "term_range": [
+        24,
+        36
+      ],
+      "trigger_term_ids": [
+        "LOGIC-024",
+        "LOGIC-025",
+        "LOGIC-026",
+        "LOGIC-027",
+        "LOGIC-028",
+        "LOGIC-029",
+        "LOGIC-030",
+        "LOGIC-031",
+        "LOGIC-032",
+        "LOGIC-033",
+        "LOGIC-034",
+        "LOGIC-035",
+        "LOGIC-036"
+      ],
+      "execution_rule": "Compare propositions with identical subject (001) and predicate (002). Contradictories 030/031 require XOR; opposites 025 prohibit AND(TRUE,TRUE); subaltern/subcontrary constraints are checked through 028.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "029",
+          "032",
+          "034",
+          "033"
+        ],
+        "label": "contradiction dominates; necessary/impossible before possible"
+      },
+      "hard_block_veto": {
+        "code": "CONTRADICTION_HALT",
+        "conditions": [
+          "AND(TRUE,TRUE) detected between contradictory propositions 030/031"
+        ],
+        "action": "LOCK_AND_ROUTE_TO_061"
+      },
+      "next_route": [
+        "W-BLK-07"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-05",
+      "gate_id": "G05",
+      "gate_label": "ה'",
+      "title_en": "Proposition Conversion",
+      "title_he": "בלוק המרת כיוון",
+      "term_range": [
+        37,
+        40
+      ],
+      "trigger_term_ids": [
+        "LOGIC-037",
+        "LOGIC-038",
+        "LOGIC-039",
+        "LOGIC-040"
+      ],
+      "execution_rule": "Swap subject and predicate (001 ↔ 002) while preserving quality (018), applying the conversion limits for 007–010.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "038",
+          "009"
+        ],
+        "label": "truth-preserving conversion before universal-negative fallback"
+      },
+      "hard_block_veto": {
+        "code": "NON_CONVERTIBLE_VETO",
+        "conditions": [
+          "particular negative 010 is submitted for conversion",
+          "universal affirmative 007 is expanded universally after conversion"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-07"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-06",
+      "gate_id": "G06",
+      "gate_label": "ו'",
+      "title_en": "Syllogism Assembly",
+      "title_he": "בלוק הרכבת ההיקש",
+      "term_range": [
+        41,
+        51
+      ],
+      "trigger_term_ids": [
+        "LOGIC-041",
+        "LOGIC-042",
+        "LOGIC-043",
+        "LOGIC-044",
+        "LOGIC-045",
+        "LOGIC-046",
+        "LOGIC-047",
+        "LOGIC-048",
+        "LOGIC-049",
+        "LOGIC-050",
+        "LOGIC-051"
+      ],
+      "execution_rule": "Find shared middle term 045 in both premises, remove it, and assemble conclusion 043 with subject 048 (minor) and predicate 047 (major).",
+      "weight_priority": {
+        "kind": "weakest-premise",
+        "rule": "conclusion inherits the weaker value: any negative premise makes conclusion negative; any particular premise makes conclusion particular"
+      },
+      "hard_block_veto": {
+        "code": "SYLLOGISM_FORM_VETO",
+        "conditions": [
+          "middle term 045 appears in conclusion 043",
+          "both premises are negative",
+          "both premises are particular",
+          "invalid premise placement for figure A"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-07"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-07",
+      "gate_id": "G07",
+      "gate_label": "ז'",
+      "title_en": "Figures and Forms of Syllogism",
+      "title_he": "בלוק תמונות וצורות ההיקש",
+      "term_range": [
+        52,
+        63
+      ],
+      "trigger_term_ids": [
+        "LOGIC-052",
+        "LOGIC-053",
+        "LOGIC-054",
+        "LOGIC-055",
+        "LOGIC-056",
+        "LOGIC-057",
+        "LOGIC-058",
+        "LOGIC-059",
+        "LOGIC-060",
+        "LOGIC-061",
+        "LOGIC-062",
+        "LOGIC-063"
+      ],
+      "execution_rule": "Classify middle-term position into figure 052/053/054, validate against the 14 valid moods (055), and apply conditional/disjunctive rules 058/059.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "060",
+          "061",
+          "062",
+          "063"
+        ],
+        "label": "direct first figure, converted figures, complete induction, analogy"
+      },
+      "hard_block_veto": {
+        "code": "INVALID_MOOD_AND_ANALOGY_VETO",
+        "conditions": [
+          "mood outside the 14 valid moods 055",
+          "induction 062 generalizes without all particulars",
+          "analogy 063 is promoted to certainty"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-08"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-08",
+      "gate_id": "G08",
+      "gate_label": "ח'",
+      "title_en": "Certainty and Syllogistic Arts",
+      "title_he": "בלוק מסנן הוודאות ואומנויות ההיקש",
+      "term_range": [
+        64,
+        79
+      ],
+      "trigger_term_ids": [
+        "LOGIC-064",
+        "LOGIC-065",
+        "LOGIC-066",
+        "LOGIC-067",
+        "LOGIC-068",
+        "LOGIC-069",
+        "LOGIC-070",
+        "LOGIC-071",
+        "LOGIC-072",
+        "LOGIC-073",
+        "LOGIC-074",
+        "LOGIC-075",
+        "LOGIC-076",
+        "LOGIC-077",
+        "LOGIC-078",
+        "LOGIC-079"
+      ],
+      "execution_rule": "Label each premise by source and route it to the corresponding syllogistic art: demonstrative, dialectical, rhetorical, poetic or misleading.",
+      "weight_priority": {
+        "kind": "scalar-ranked",
+        "order": [
+          {
+            "term": "070",
+            "weight": 1
+          },
+          {
+            "term": "072",
+            "weight": 0.7
+          },
+          {
+            "term": "074",
+            "weight": 0.5
+          },
+          {
+            "term": "078",
+            "weight": 0.2
+          },
+          {
+            "term": "076",
+            "weight": 0
+          }
+        ],
+        "label": "demonstrative > dialectical > rhetorical > poetic > misleading/error"
+      },
+      "hard_block_veto": {
+        "code": "DEMO_VETO",
+        "conditions": [
+          "chain contains public opinion 066",
+          "chain contains unresolved common name 144"
+        ],
+        "action": "LOCK_AND_ROUTE_TO_076"
+      },
+      "next_route": [
+        "W-BLK-09",
+        "W-BLK-10",
+        "W-BLK-14"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-09",
+      "gate_id": "G09",
+      "gate_label": "ט'",
+      "title_en": "Causes and Matter Analysis",
+      "title_he": "בלוק ניתוח הסיבות והחומר",
+      "term_range": [
+        80,
+        89
+      ],
+      "trigger_term_ids": [
+        "LOGIC-080",
+        "LOGIC-081",
+        "LOGIC-082",
+        "LOGIC-083",
+        "LOGIC-084",
+        "LOGIC-085",
+        "LOGIC-086",
+        "LOGIC-087",
+        "LOGIC-088",
+        "LOGIC-089"
+      ],
+      "execution_rule": "Decompose a demonstrative phenomenon (070) into matter 080, form 081, agent 082 and end 083; distinguish proximate (084) from remote (085) causes.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "084",
+          "085",
+          "081",
+          "083",
+          "080"
+        ],
+        "label": "proximate over remote cause; form/end over matter in essence definition"
+      },
+      "hard_block_veto": {
+        "code": "FORMLESS_MATTER_VETO",
+        "conditions": [
+          "independent form assigned to first matter 087 or hyle 088 without form 081"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-10",
+        "W-BLK-11",
+        "W-BLK-12"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-10",
+      "gate_id": "G10",
+      "gate_label": "י'",
+      "title_en": "Essence, Definition and Categories Hierarchy",
+      "title_he": "בלוק היררכיית המהות, הגדר והמאמרות",
+      "term_range": [
+        90,
+        107
+      ],
+      "trigger_term_ids": [
+        "LOGIC-090",
+        "LOGIC-091",
+        "LOGIC-092",
+        "LOGIC-093",
+        "LOGIC-094",
+        "LOGIC-095",
+        "LOGIC-096",
+        "LOGIC-097",
+        "LOGIC-098",
+        "LOGIC-099",
+        "LOGIC-100",
+        "LOGIC-101",
+        "LOGIC-102",
+        "LOGIC-103",
+        "LOGIC-104",
+        "LOGIC-105",
+        "LOGIC-106",
+        "LOGIC-107"
+      ],
+      "execution_rule": "Place an entity in one of the ten categories (104), treat substance (105) as primary, construct definition (106) only from proximate genus (091) and specific difference (092), and distinguish property/accident.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "106",
+          "107",
+          "105"
+        ],
+        "label": "definition over property; substance over accidental categories"
+      },
+      "hard_block_veto": {
+        "code": "DEF_VETO",
+        "conditions": [
+          "property 093 or accident 094 enters definition 106",
+          "definition is broader or narrower than the defined term"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-11",
+        "W-BLK-12"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-11",
+      "gate_id": "G11",
+      "gate_label": "י״א",
+      "title_en": "Essence/Accident, Potency/Act and Contraries",
+      "title_he": "בלוק עצמות/מקרה, כח/פועל וניגודים",
+      "term_range": [
+        108,
+        123
+      ],
+      "trigger_term_ids": [
+        "LOGIC-108",
+        "LOGIC-109",
+        "LOGIC-110",
+        "LOGIC-111",
+        "LOGIC-112",
+        "LOGIC-113",
+        "LOGIC-114",
+        "LOGIC-115",
+        "LOGIC-116",
+        "LOGIC-117",
+        "LOGIC-118",
+        "LOGIC-119",
+        "LOGIC-120",
+        "LOGIC-121",
+        "LOGIC-122",
+        "LOGIC-123"
+      ],
+      "execution_rule": "Classify a property as essential (108) or accidental (109); manage potential-to-actual transition only through an already-actual agent (082); classify opposition types.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "113",
+          "114",
+          "115",
+          "108",
+          "109"
+        ],
+        "label": "actual > proximate potency > remote potency; essential > accidental"
+      },
+      "hard_block_veto": {
+        "code": "SELF_ACTUALIZATION_VETO",
+        "conditions": [
+          "potential 112 becomes actual 113 without actual agent 082"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-12",
+        "W-BLK-14"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-12",
+      "gate_id": "G12",
+      "gate_label": "י״ב",
+      "title_en": "Priority and Simultaneity",
+      "title_he": "בלוק סדר הקדימה והיחד",
+      "term_range": [
+        124,
+        132
+      ],
+      "trigger_term_ids": [
+        "LOGIC-124",
+        "LOGIC-125",
+        "LOGIC-126",
+        "LOGIC-127",
+        "LOGIC-128",
+        "LOGIC-129",
+        "LOGIC-130",
+        "LOGIC-131",
+        "LOGIC-132"
+      ],
+      "execution_rule": "Compute priority and simultaneity between two nodes: distinguish priority by nature (125), causal priority (128), temporal simultaneity (129) and correlatives (122).",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "128",
+          "125",
+          "124",
+          "126",
+          "127"
+        ],
+        "label": "causal/natural priority > temporal priority > degree/merit"
+      },
+      "hard_block_veto": {
+        "code": "CAUSAL_TEMPORAL_COLLAPSE_VETO",
+        "conditions": [
+          "temporal simultaneity 129 is treated as cancelling causal priority 128"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "W-BLK-14"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-13",
+      "gate_id": "G13",
+      "gate_label": "י״ג",
+      "title_en": "Linguistic-Semantic Filter",
+      "title_he": "בלוק המסנן הלשוני-סמנטי",
+      "term_range": [
+        133,
+        149
+      ],
+      "trigger_term_ids": [
+        "LOGIC-133",
+        "LOGIC-134",
+        "LOGIC-135",
+        "LOGIC-136",
+        "LOGIC-137",
+        "LOGIC-138",
+        "LOGIC-139",
+        "LOGIC-140",
+        "LOGIC-141",
+        "LOGIC-142",
+        "LOGIC-143",
+        "LOGIC-144",
+        "LOGIC-145",
+        "LOGIC-146",
+        "LOGIC-147",
+        "LOGIC-148",
+        "LOGIC-149"
+      ],
+      "execution_rule": "Normalize each incoming word before W-BLK-01; unify synonyms (142), pass conventional/transferred names (145/149), and split homonyms/equivocal terms (144/146) into separate identifiers.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "145",
+          "149",
+          "146",
+          "144",
+          "148"
+        ],
+        "label": "conventional > transferred > equivocal > absolute homonym > metaphorical"
+      },
+      "hard_block_veto": {
+        "code": "HOMONYM_METAPHOR_INJECTION_VETO",
+        "conditions": [
+          "144 or 148 enters W-BLK-06 or W-BLK-08 without explicit split"
+        ],
+        "action": "LOCK_AND_ROUTE_TO_076"
+      },
+      "next_route": [
+        "W-BLK-01",
+        "W-BLK-14"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    },
+    {
+      "block_id": "W-BLK-14",
+      "gate_id": "G14",
+      "gate_label": "י״ד",
+      "title_en": "Intellect and Sciences Architecture",
+      "title_he": "בלוק ארכיטקטורת השכל והמדעים",
+      "term_range": [
+        150,
+        175
+      ],
+      "trigger_term_ids": [
+        "LOGIC-150",
+        "LOGIC-151",
+        "LOGIC-152",
+        "LOGIC-153",
+        "LOGIC-154",
+        "LOGIC-155",
+        "LOGIC-156",
+        "LOGIC-157",
+        "LOGIC-158",
+        "LOGIC-159",
+        "LOGIC-160",
+        "LOGIC-161",
+        "LOGIC-162",
+        "LOGIC-163",
+        "LOGIC-164",
+        "LOGIC-165",
+        "LOGIC-166",
+        "LOGIC-167",
+        "LOGIC-168",
+        "LOGIC-169",
+        "LOGIC-170",
+        "LOGIC-171",
+        "LOGIC-172",
+        "LOGIC-173",
+        "LOGIC-174",
+        "LOGIC-175"
+      ],
+      "execution_rule": "Collect demonstration (070), causes (080–083), definition (106) and speech (151–152) into logic (153), then route to the appropriate science and governance domain.",
+      "weight_priority": {
+        "kind": "ordered_precedence",
+        "order": [
+          "175",
+          "161",
+          "160",
+          "158",
+          "157"
+        ],
+        "label": "discursive virtues/divine science > natural science > mathematical > practical philosophy"
+      },
+      "hard_block_veto": {
+        "code": "LOGIC_BYPASS_VETO",
+        "conditions": [
+          "claim in philosophy 156 or metaphysics 161 bypasses W-BLK-01 through W-BLK-13"
+        ],
+        "action": "LOCK"
+      },
+      "next_route": [
+        "SYSTEM_VERIFIED_OUTPUT"
+      ],
+      "source_locator": {
+        "file": "היה לנו דיאגרמות של מילות ההיגיון אנחנו צריכים דיאגרמות יותר ממוקדות שיתאימו ל-175 מונחים אני לא יודע אם אתה רואה את הדיאגרמ(1).PDF",
+        "sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+        "pages": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "extraction_status": "PROJECT_CONFIGURATION_EXTRACTED",
+      "execution_status": "NOT_IMPLEMENTED_OR_VALIDATED"
+    }
+  ],
+  "global_invariants": [
+    "Truth status is distinct from operational status.",
+    "VETO rules stop or lock a path; they do not create an alternate semantic interpretation.",
+    "All port references remain traceable to global term IDs.",
+    "Unknown or unimplemented block behavior returns ABSTAIN; never silently PASS.",
+    "The configuration is project-authored design content, not independent validation of classical source texts."
+  ]
+}

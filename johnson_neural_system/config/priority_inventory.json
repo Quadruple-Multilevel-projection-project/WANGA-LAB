@@ -1,0 +1,508 @@
+{
+  "schema_version": "semantic180-priority-inventory/0.1.0",
+  "source_file": "Semantic_180_Wix_GitHub_Priority.xlsx",
+  "source_status": "INITIAL_RANKING_NOT_FULL_VERIFICATION",
+  "tabs": [
+    "Wix - אתרים",
+    "GitHub - מאגרים",
+    "סדר ביצוע",
+    "הערות ואימות"
+  ],
+  "wix": {
+    "listed_count": 39,
+    "claimed_target_catalog_count": 400,
+    "records": [
+      {
+        "priority_rank": 1,
+        "name": "Semantic 180 Epistemic Graph",
+        "priority": "קריטית",
+        "architectural_role": "גרף הידע והיחסים האפיסטמיים",
+        "url": "https://headless-garuwvtbsql-artsemcontract-140e.wix-site-host.com/",
+        "verification_note": "נבדק: פורסם; נדרש אימות תוכן",
+        "record_status": "URL_PRESENT_CONTENT_REVIEW_REQUIRED"
+      },
+      {
+        "priority_rank": 2,
+        "name": "Semantic 180 — Epistemic",
+        "priority": "קריטית",
+        "architectural_role": "המערכת האפיסטמית",
+        "url": "https://headless-knthshnuxzg-artsemcontract-140e.wix-site-host.com/",
+        "verification_note": "נבדק: פורסם; נדרש אימות תוכן",
+        "record_status": "URL_PRESENT_CONTENT_REVIEW_REQUIRED"
+      },
+      {
+        "priority_rank": 3,
+        "name": "The Epistemic Layer",
+        "priority": "קריטית",
+        "architectural_role": "שכבת הסמכות העליונה",
+        "url": null,
+        "verification_note": "שם הופיע ברשימה הראשונית; פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 4,
+        "name": "Semantic 180",
+        "priority": "קריטית",
+        "architectural_role": "המערכת הסמנטית המרכזית",
+        "url": null,
+        "verification_note": "נדרשת התאמה מול אתרים בעלי שם דומה",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 5,
+        "name": "Semantic 180 — General",
+        "priority": "קריטית",
+        "architectural_role": "המעטפת הכללית",
+        "url": "https://headless-lstmiiqzxvl-artsemcontract-140e.wix-site-host.com/",
+        "verification_note": "נבדק: פורסם; נדרש אימות תוכן",
+        "record_status": "URL_PRESENT_CONTENT_REVIEW_REQUIRED"
+      },
+      {
+        "priority_rank": 6,
+        "name": "Semantic 180 Concept Engine",
+        "priority": "קריטית",
+        "architectural_role": "מנוע יצירת המושגים",
+        "url": "https://headless-qvafnymmqfu-artsemcontract-140e.wix-site-host.com/",
+        "verification_note": "נבדק: פורסם; נדרש אימות תוכן",
+        "record_status": "URL_PRESENT_CONTENT_REVIEW_REQUIRED"
+      },
+      {
+        "priority_rank": 7,
+        "name": "Semantic 180 — השכבה",
+        "priority": "קריטית",
+        "architectural_role": "שכבות המערכת והיחסים ביניהן",
+        "url": null,
+        "verification_note": "שם הופיע ברשימה הראשונית; פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 8,
+        "name": "Semantic 180 — שער",
+        "priority": "קריטית",
+        "architectural_role": "שער כניסה וניתוב",
+        "url": null,
+        "verification_note": "שם הופיע ברשימה הראשונית; פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 9,
+        "name": "Semantic 180 Logic Runtime",
+        "priority": "גבוהה",
+        "architectural_role": "סביבת הרצת הלוגיקה",
+        "url": "https://headless-qhfehrcsucy-artsemcontract-140e.wix-site-host.com/",
+        "verification_note": "נבדק: פורסם; נדרש אימות תוכן",
+        "record_status": "URL_PRESENT_CONTENT_REVIEW_REQUIRED"
+      },
+      {
+        "priority_rank": 10,
+        "name": "Language Logic Engine",
+        "priority": "גבוהה",
+        "architectural_role": "מנוע שפה ולוגיקה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 11,
+        "name": "Semantic 180 Language Formation",
+        "priority": "גבוהה",
+        "architectural_role": "היווצרות שפה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 12,
+        "name": "דקדוק לוגיקה",
+        "priority": "גבוהה",
+        "architectural_role": "מבנה דקדוקי ולוגי",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 13,
+        "name": "Semantic 180 Corpus Layer",
+        "priority": "גבוהה",
+        "architectural_role": "שכבת הקורפוס",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 14,
+        "name": "Semantic 180 — Anti-Anachronism",
+        "priority": "גבוהה",
+        "architectural_role": "מניעת אנכרוניזם וסטייה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 15,
+        "name": "Semantic 180 Architecture Diagrams",
+        "priority": "גבוהה",
+        "architectural_role": "מיפוי ארכיטקטוני",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 16,
+        "name": "Semantic 180 Architecture",
+        "priority": "גבוהה",
+        "architectural_role": "המבנה הכולל",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 17,
+        "name": "Neural Persona — Semantic",
+        "priority": "גבוהה",
+        "architectural_role": "זהות סמנטית של פרסונות",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 18,
+        "name": "Semantic 180 Neural Cluster",
+        "priority": "גבוהה",
+        "architectural_role": "אשכול רשתות עצביות",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 19,
+        "name": "Semantic 180 — Neuro-Semantic",
+        "priority": "גבוהה",
+        "architectural_role": "החיבור העצבי-סמנטי",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 20,
+        "name": "Semantic 180 — Cognitive",
+        "priority": "גבוהה",
+        "architectural_role": "שכבה קוגניטיבית",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 21,
+        "name": "Semantic 180 Robotics Research",
+        "priority": "בינונית",
+        "architectural_role": "מחקר רובוטיקה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 22,
+        "name": "Drift AI Lab",
+        "priority": "גבוהה",
+        "architectural_role": "מחקר סטייה ובקרה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 23,
+        "name": "Drift AI Lab —",
+        "priority": "גבוהה",
+        "architectural_role": "אתר מחקר נוסף",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 24,
+        "name": "Institute for Neuro-Governance —",
+        "priority": "גבוהה",
+        "architectural_role": "ממשל נוירו-סמנטי",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 25,
+        "name": "Semantic 180 — Innovation",
+        "priority": "בינונית",
+        "architectural_role": "חדשנות",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 26,
+        "name": "Semantic 180 Evaluation Lab",
+        "priority": "גבוהה",
+        "architectural_role": "בדיקות והערכה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 27,
+        "name": "Semantic 180 Architecture Hub",
+        "priority": "בינונית",
+        "architectural_role": "ריכוז ארכיטקטורה",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 28,
+        "name": "Semantic 180 Brain Hub",
+        "priority": "בינונית",
+        "architectural_role": "תיאום מאגרי ידע",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 29,
+        "name": "Semantic 180 TX800 Hub",
+        "priority": "בינונית",
+        "architectural_role": "ריכוז תשתיות TX800",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 30,
+        "name": "Semantic 180 Portal",
+        "priority": "בינונית",
+        "architectural_role": "פורטל מרכזי",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 31,
+        "name": "Semantic 180 — Deep",
+        "priority": "בינונית",
+        "architectural_role": "מחקר עומק",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 32,
+        "name": "Semantic 180 — Deep (אתר נוסף)",
+        "priority": "בינונית",
+        "architectural_role": "מחקר עומק נוסף; כפילות אפשרית",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 33,
+        "name": "Semantic 180 — Makom",
+        "priority": "בינונית",
+        "architectural_role": "שכבת המקום",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 34,
+        "name": "Semantic 180 — רשות",
+        "priority": "בינונית",
+        "architectural_role": "ממשק רשות וממשל",
+        "url": null,
+        "verification_note": "פרטי אתר לא אומתו",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 35,
+        "name": "Semantic 180 (אתר נוסף 1)",
+        "priority": "בדיקה",
+        "architectural_role": "אתר נוסף; נדרש זיהוי תפקיד",
+        "url": null,
+        "verification_note": "נדרש אימות שם ותוכן",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 36,
+        "name": "Semantic 180 (אתר נוסף 2)",
+        "priority": "בדיקה",
+        "architectural_role": "אתר נוסף; נדרש זיהוי תפקיד",
+        "url": null,
+        "verification_note": "נדרש אימות שם ותוכן",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 37,
+        "name": "Semantic 180 (אתר נוסף 3)",
+        "priority": "בדיקה",
+        "architectural_role": "אתר נוסף; נדרש זיהוי תפקיד",
+        "url": null,
+        "verification_note": "נדרש אימות שם ותוכן",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 38,
+        "name": "Semantic 180 Hebrew Transcriber",
+        "priority": "בינונית",
+        "architectural_role": "תמלול עברית",
+        "url": null,
+        "verification_note": "נדרש אימות אתר",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      },
+      {
+        "priority_rank": 39,
+        "name": "Semantic 180 Hebrew Transcriber (אתר נוסף)",
+        "priority": "בדיקה",
+        "architectural_role": "תמלול עברית; כפילות אפשרית",
+        "url": null,
+        "verification_note": "נדרש אימות שם ותוכן",
+        "record_status": "URL_OR_IDENTITY_UNVERIFIED"
+      }
+    ],
+    "important_boundary": "The workbook contains 39 Wix site rows. The 400 figure is a target catalog count, not 400 verified site records."
+  },
+  "github": {
+    "listed_count": 15,
+    "records": [
+      {
+        "priority_rank": 1,
+        "full_name": "AmbassadorOv/SEMANTIC_AXIOM.md",
+        "priority": "קריטית",
+        "proposed_role": "אקסיומות סמנטיות",
+        "source_status": "FILE_OR_REPOSITORY_UNRESOLVED",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 2,
+        "full_name": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "priority": "קריטית",
+        "proposed_role": "סדרים לוגיים מלאכותיים; נמצאו agents/adapters/classifiers ומסמכי ניתוב",
+        "source_status": "DIRECTORY_REVIEWED",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 3,
+        "full_name": "AmbassadorOv/Project-AI231-Miorna",
+        "priority": "קריטית",
+        "proposed_role": "פרויקט AI231",
+        "source_status": "README_ENTRY_FOUND",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 4,
+        "full_name": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+        "priority": "גבוהה",
+        "proposed_role": "סדר עצבי-לוגי",
+        "source_status": "INITIAL_STRUCTURE_REVIEWED",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 5,
+        "full_name": "tribal-archery/MAM-parsed",
+        "priority": "גבוהה",
+        "proposed_role": "חומר MAM מפוענח; תיקיות ARCHITECTURE/plain/plus",
+        "source_status": "README_AND_EXTRACTION_SUMMARY_FOUND",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 6,
+        "full_name": "AmbassadorOv/Qualia",
+        "priority": "גבוהה",
+        "proposed_role": "Qualia",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 7,
+        "full_name": "AmbassadorOv/WANGA-LAB.-01",
+        "priority": "גבוהה",
+        "proposed_role": "WANGA LAB",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 8,
+        "full_name": "AmbassadorOv/Nanomathematics",
+        "priority": "בינונית",
+        "proposed_role": "Nanomathematics",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 9,
+        "full_name": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "priority": "גבוהה",
+        "proposed_role": "AI231 meta",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 10,
+        "full_name": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "priority": "גבוהה",
+        "proposed_role": "פיקוח Kernel של ARK",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 11,
+        "full_name": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+        "priority": "בינונית",
+        "proposed_role": "WANGA LAB",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 12,
+        "full_name": "Quadruple-Multilevel-projection-project/Qualia",
+        "priority": "בינונית",
+        "proposed_role": "Qualia; ייתכן מאגר מקביל",
+        "source_status": "EQUIVALENCE_CHECK_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 13,
+        "full_name": "tribal-archery/MAM-parse",
+        "priority": "בינונית",
+        "proposed_role": "תהליך פענוח MAM",
+        "source_status": "CONTENT_REVIEW_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 14,
+        "full_name": "tribal-archery/-logicl-neural-order",
+        "priority": "בינונית",
+        "proposed_role": "סדר עצבי-לוגי; מאגר מקביל",
+        "source_status": "EQUIVALENCE_CHECK_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      },
+      {
+        "priority_rank": 15,
+        "full_name": "tribal-archery/AI231.meta.io",
+        "priority": "בינונית",
+        "proposed_role": "AI231 meta; מאגר פרטי",
+        "source_status": "EQUIVALENCE_CHECK_PENDING",
+        "equivalence": "UNVERIFIED_UNLESS_EXPLICITLY_PROVEN"
+      }
+    ]
+  },
+  "execution_order": [
+    "Verify semantic axioms and authority: SEMANTIC_AXIOM + Epistemic Graph + Epistemic Layer",
+    "Unify semantic system: Semantic 180 + Concept Engine + Corpus Layer",
+    "Activate logic and language engines: Logic Runtime + Language Logic Engine + ARTIFICAL-LOGICAL-ORDERS",
+    "Unify networks and personas: Neural Persona + Neural Cluster + AI231 + MAM",
+    "Control, evaluation and governance: Anti-Anachronism + Evaluation Lab + Institute for Neuro-Governance",
+    "External presentation: Portal + Architecture Hub + authority site"
+  ],
+  "notes": [
+    "Workbook states 67 repositories in the account and 15 relevant repositories found in an initial name scan.",
+    "Workbook states 39 Wix site records, not 400 verified live sites.",
+    "Priority is an architectural ranking, not implementation approval or completeness evidence.",
+    "Do not collapse duplicate-looking sites or repositories without identity/content comparison."
+  ]
+}
