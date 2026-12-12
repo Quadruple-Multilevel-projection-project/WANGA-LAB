@@ -43,7 +43,14 @@ def validate(root):
         if article.get("kind") != "ESTABLISHED_REFERENCE" and not article.get("scope_note"):
             errors.append("Non-reference article %s must declare scope_note." % article.get("id"))
     for source in sources:
-        if not source.get("uri") or not source.get("status"):
+        # User-supplied excerpts may have no public URI. Preserve them as incomplete
+        # provenance records; do not fabricate a URL. All other source records need a URI.
+        uri_missing_allowed = (
+            source.get("type") == "USER_PROVIDED_TRUNCATED_SOURCE"
+            and source.get("status") == "SOURCE_INCOMPLETE_NOT_FULLY_REPRODUCIBLE"
+            and bool(source.get("note"))
+        )
+        if (not source.get("uri") and not uri_missing_allowed) or not source.get("status"):
             errors.append("Source %r missing URI or status." % source.get("id"))
     if not articles:
         errors.append("No wiki articles configured.")
@@ -119,7 +126,10 @@ def render(root, out):
         ]
         for ref in a.get("sources", []):
             s = sources[ref]
-            rows.append("- [%s](%s) — %s (%s)." % (s["title"], s["uri"], s["id"], s["status"]))
+            if s.get("uri"):
+                rows.append("- [%s](%s) — %s (%s)." % (s["title"], s["uri"], s["id"], s["status"]))
+            else:
+                rows.append("- %s — %s (%s; no public URI; incomplete user-provided source)." % (s["title"], s["id"], s["status"]))
         rows += ["", "## Related entries", ""]
         for ref in a.get("relations", []):
             rows.append("- [%s](%s.md)" % (by_id[ref]["title"], ref))
@@ -147,7 +157,12 @@ def render(root, out):
     (out / "INDEX.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     cards = []
     for a in articles:
-        source_links = " ".join('<a href="%s">%s</a>' % (html.escape(sources[r]["uri"], quote=True), html.escape(sources[r]["title"])) for r in a["sources"])
+        source_links = " ".join(
+            ('<a href="%s">%s</a>' % (html.escape(sources[r]["uri"], quote=True), html.escape(sources[r]["title"])))
+            if sources[r].get("uri") else
+            ('<span title="%s">%s (URI unavailable)</span>' % (html.escape(sources[r].get("status", "UNKNOWN"), quote=True), html.escape(sources[r]["title"])))
+            for r in a["sources"]
+        )
         rel_links = " ".join('<a href="#%s">%s</a>' % (html.escape(r, quote=True), html.escape(by_id[r]["title"])) for r in a["relations"])
         cards.append('<article class="entry" id="%s" data-search="%s"><div class="meta">%s · %s</div><h2>%s</h2><p>%s</p><p class="scope"><b>Boundary:</b> %s</p><p><b>Sources:</b> %s</p><p><b>Related:</b> %s</p></article>' % (
           html.escape(a["id"], quote=True), html.escape((a["title"]+" "+a["category"]+" "+a["definition"]).casefold(), quote=True),
