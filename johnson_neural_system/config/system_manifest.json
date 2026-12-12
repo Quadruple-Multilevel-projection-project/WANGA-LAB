@@ -387,9 +387,9 @@
     "page_count": 782,
     "publication_status": "NOT_PUBLISHED",
     "status": "CI_VALIDATED",
-    "workflow_run_id": 48908648501,
-    "artifact_id": 16587166024,
-    "artifact_sha256": "c5d136d594c5bae0dcf57aaee8211dd1cf3baa0184bb9b6e32eb46c8fd9caa6a"
+    "workflow_run_id": 48908939809,
+    "artifact_id": 16587386049,
+    "artifact_sha256": "333e9ba77e735dd2d75b1b7a284ce35f19be232bbf7a857a4b5037d43887fee5"
   },
   "medusa_cell_runtime": {
     "engine_ref": "johnson_neural_system/engine/medusa_cell.py",
