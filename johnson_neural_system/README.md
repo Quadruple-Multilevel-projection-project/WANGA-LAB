@@ -3,7 +3,7 @@
 **Version:** 0.1.0  
 **Status:** IMPLEMENTATION_SEED / SOURCE_REVIEW_REQUIRED  
 **Repository:** WANGA-LAB  
-**Branch:** `feat/johnson-neural-wikipedia-360-unified-v0-1`
+**Integration branch:** `feat/johnson-neural-runtime-network-v0-1`
 
 This package joins three mutually connected subsystems in one configurable architecture:
 
@@ -74,6 +74,8 @@ It does not manufacture definitions for the Johnson grammar, the 175 receptors, 
 ## Run tests and build the initial Wiki export
 
 ```bash
+python3 johnson_neural_system/scripts/build_source_graph.py --root .
+python3 johnson_neural_system/scripts/build_neural_processing_network.py --root .
 python3 -m unittest discover -s johnson_neural_system/tests -v
 python3 johnson_neural_system/scripts/validate_source_indexes.py --root .
 python3 johnson_neural_system/scripts/build_source_graph.py --root .
@@ -81,6 +83,20 @@ python3 johnson_neural_system/scripts/build_wiki.py --root .
 ```
 
 Generated output is written under `johnson_neural_system/output/` and is a derived artifact, not a canonical source.
+
+## Config-derived neural processing network
+
+The runtime topology is built as a projection of the existing source graph: the 14 Medusa Cells link to canonical `block:` and `gate:` records, and their trigger terms link to canonical `logic:` nodes. Missing source endpoints fail closed. The scheduler and topology are documented in [Neural Processing Network v0.1](docs/NEURAL_PROCESSING_NETWORK_V0_1.md) and implemented in:
+- `engine/neural_processing_network.py`
+- `tests/test_neural_processing_network.py`
+
+It derives 14 Medusa Cell nodes, term-trigger edges, declared routes, rule-priority nodes and hard-veto nodes from `config/weight_blocks_14.json`. It executes only the existing cell operators. PASS follows configured routes; ABSTAIN halts the affected route; LOCK/FAIL stops the run. Truth remains UNKNOWN.
+
+**Boundary:** the configuration's `weight_priority` is a logical rule priority, not a trained synaptic weight. W-BLK-01…06 are the implemented rule slices; W-BLK-07…14 remain ABSTAIN. This is a runnable processing-network scaffold, not a trained neural model.
+
+```bash
+python3 -m unittest discover -s johnson_neural_system/tests -v
+```
 
 ## Source extraction milestone — 2026-12-12
 
