@@ -42,6 +42,10 @@ class UnifiedSystemTests(unittest.TestCase):
             root = Path(tmp)
             shutil.copytree(PACKAGE, root / "johnson_neural_system")
             shutil.copytree(ROOT / "neural_johnson_repository_graph", root / "neural_johnson_repository_graph")
+            subprocess.run([sys.executable, str(root / "johnson_neural_system/scripts/validate_source_indexes.py"),
+                            "--root", str(root)], check=True, capture_output=True, text=True)
+            subprocess.run([sys.executable, str(root / "johnson_neural_system/scripts/build_source_graph.py"),
+                            "--root", str(root)], check=True, capture_output=True, text=True)
             subprocess.run([sys.executable, str(root / "johnson_neural_system/scripts/build_wiki.py"),
                             "--root", str(root)], check=True, capture_output=True, text=True)
             result = json.loads((root / "johnson_neural_system/output/wiki_catalog.json").read_text(encoding="utf-8"))
@@ -54,13 +58,15 @@ class UnifiedSystemTests(unittest.TestCase):
             self.assertEqual(result["etz_source_index_count"], 306)
             self.assertEqual(result["github_live_scan_count"], 15)
             self.assertEqual(result["github_tree_scanned_count"], 14)
-            self.assertEqual(result["source_graph_node_count"], 15)
-            self.assertEqual(result["source_graph_edge_count"], 37)
+            self.assertEqual(result["source_graph_node_count"], 586)
+            self.assertEqual(result["source_graph_edge_count"], 580)
             self.assertEqual(result["source_graph_candidate_edge_count"], 13)
+            self.assertEqual(result["source_graph"]["verified_structural_edge_count"], 567)
             self.assertEqual(result["meduzot_concept_candidate_count"], 48)
             self.assertEqual(result["meduzot_chapter_placeholder_count"], 14)
             self.assertEqual(result["medusa_unit_placeholder_count"], 175)
-            self.assertEqual(len(result["source_graph"]["edges"]), 37)
+            self.assertEqual(len(result["source_graph"]["edges"]), 580)
+            self.assertEqual(result["article_count"], 576)
             self.assertGreaterEqual(result["wix_surface_count"], 1)
 
 if __name__ == "__main__":
