@@ -337,3 +337,15 @@ The architecture cannot build itself. Funding and infrastructure are requested t
 ## Five-axiom dynamic cognition specification
 
 Canonical file: `semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md` on the current Semantic 180 integration branch. This working specification defines dynamic, versioned knowledge-graph projections. It must be presented as a specification until executable update logic, regression tests and measured runs exist.
+
+
+## Johnson Neural System and source-grounded Wiki links
+
+The Wix development/evidence pages should link to these canonical GitHub files:
+
+- `johnson_neural_system/README.md` — implementation seed, registry boundaries and blockers.
+- `johnson_neural_system/docs/SOURCE_EXTRACTION_REPORT_2026-12-12.md` — source scan, extracted indexes, execution seed and unresolved verification.
+- `neural_johnson_repository_graph/README.md` — read-only graph scaffold.
+- `neural_wikipedia/README.md` — four-Wikipedia navigation plus blueprint and source-grounded pages.
+
+**Required public boundary:** 14 Medusot/chapter placeholders, 14 Weight Blocks, 175 MED units and 175 LOGIC terms are distinct registries. No automatic 14×175 matrix or unapproved one-to-one crosswalk is permitted. W-BLK-01–06 have narrow execution slices; W-BLK-07–14 remain ABSTAIN. Source extraction and runtime status must remain separate from independent semantic validation.
