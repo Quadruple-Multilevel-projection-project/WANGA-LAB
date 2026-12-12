@@ -136,6 +136,49 @@ def evaluate(block_id: str, envelope: dict, config: dict):
                 "limits":["The relation kind is supplied by the caller; this slice does not infer it from natural language.",
                           "PASS classifies the relation only; it does not assert the truth of either proposition."]}
 
+    if block_id=="W-BLK-06":
+        major=envelope.get("major_premise",{})
+        minor=envelope.get("minor_premise",{})
+        middle=envelope.get("middle_term")
+        major_term=envelope.get("major_term")
+        minor_term=envelope.get("minor_term")
+        figure=str(envelope.get("figure","")).strip().upper()
+        if not all([major,minor,middle,major_term,minor_term,figure]):
+            return _abstain(block_id,trace,"TWO_PREMISES_MIDDLE_AND_EXTREMES_REQUIRED",block["next_route"])
+        major_terms={major.get("subject"),major.get("predicate")}
+        minor_terms={minor.get("subject"),minor.get("predicate")}
+        if middle not in major_terms or middle not in minor_terms:
+            return _abstain(block_id,trace,"MIDDLE_TERM_NOT_COMMON_TO_BOTH_PREMISES",block["next_route"])
+        if major_term not in major_terms or minor_term not in minor_terms:
+            return _abstain(block_id,trace,"EXTREME_TERM_NOT_PRESENT_IN_EXPECTED_PREMISE",block["next_route"])
+        if middle in {major_term,minor_term}:
+            return _lock(block_id,trace,"MIDDLE_TERM_CANNOT_APPEAR_IN_CONCLUSION","SYLLOGISM_FORM_VETO")
+        major_quality=str(major.get("quality","")).strip().upper()
+        minor_quality=str(minor.get("quality","")).strip().upper()
+        major_quantity=str(major.get("quantity","")).strip().upper()
+        minor_quantity=str(minor.get("quantity","")).strip().upper()
+        if major_quality not in {"AFFIRMATIVE","NEGATIVE"} or minor_quality not in {"AFFIRMATIVE","NEGATIVE"}:
+            return _abstain(block_id,trace,"PREMISE_QUALITY_UNRECOGNIZED",block["next_route"])
+        if major_quantity not in {"UNIVERSAL","PARTICULAR"} or minor_quantity not in {"UNIVERSAL","PARTICULAR"}:
+            return _abstain(block_id,trace,"PREMISE_QUANTITY_UNRECOGNIZED",block["next_route"])
+        if major_quality=="NEGATIVE" and minor_quality=="NEGATIVE":
+            return _lock(block_id,trace,"BOTH_PREMISES_NEGATIVE","SYLLOGISM_FORM_VETO")
+        if major_quantity=="PARTICULAR" and minor_quantity=="PARTICULAR":
+            return _lock(block_id,trace,"BOTH_PREMISES_PARTICULAR","SYLLOGISM_FORM_VETO")
+        if figure in {"FIRST","FIGURE_1","A"} and (minor_quality=="NEGATIVE" or major_quantity=="PARTICULAR"):
+            return _lock(block_id,trace,"FIRST_FIGURE_PREMISE_RESTRICTION_VIOLATED","SYLLOGISM_FORM_VETO")
+        conclusion_quality="NEGATIVE" if "NEGATIVE" in {major_quality,minor_quality} else "AFFIRMATIVE"
+        conclusion_quantity="PARTICULAR" if "PARTICULAR" in {major_quantity,minor_quantity} else "UNIVERSAL"
+        conclusion={"subject":minor_term,"predicate":major_term,"quantity":conclusion_quantity,"quality":conclusion_quality}
+        trace.append({"event":"ELIMINATE_MIDDLE_TERM","middle_term":middle})
+        trace.append({"event":"ASSEMBLE_CONCLUSION","subject_term":"LOGIC-048","predicate_term":"LOGIC-047",
+                      "quantity":conclusion_quantity,"quality":conclusion_quality})
+        return {"verdict":"PASS","reason":"SYLLOGISM_CONCLUSION_FORMED","operational_state":"PASS","truth_status":"UNKNOWN",
+                "trace":trace,"output_terms":[{"term_id":"LOGIC-043","value":conclusion}],
+                "next_route":block["next_route"],
+                "limits":["This slice constructs the conclusion form only; W-BLK-07 mood validation remains separate.",
+                          "No truth value or validity of an unvalidated mood is inferred."]}
+
     if block_id=="W-BLK-05":
         proposition_type=str(envelope.get("proposition_type","")).strip().upper()
         subject=envelope.get("subject")
