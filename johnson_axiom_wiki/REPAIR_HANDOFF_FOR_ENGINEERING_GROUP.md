@@ -182,3 +182,16 @@ The repair is complete only when:
 ## 9. Important status statement
 
 The current branch is a **provisional research catalog**, not a finished graph engine. Cycle 002's JSON was successfully read back and parsed, but the validator, tests, CI workflow, automatic publisher, and complete generated-page system are **not yet verified as implemented**. The two dangling edges above are confirmed defects and should be the first repair task.
+
+
+## 10. Additional user requirement — dynamic AI/AGI and hardware-aware catalog
+
+Engineering must implement the requirements in [DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md](DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md). This is additive to the minimum work above.
+
+Required coverage includes model/sequence architectures; supervised and self-supervised learning; reinforcement learning and preference optimization; process/outcome supervision; continual, meta-, transfer and test-time learning; distillation/quantization; reasoning/search/verifiers; RAG and memory; agentic and multi-agent orchestration; evaluation/reliability/safety; and hardware generations including accelerators, memory, interconnect, chiplets, compilers and algorithm–hardware co-design.
+
+**Every article page updated or generated in every cycle must display the exact extraction timestamp (Asia/Jerusalem and UTC), cycle ID, snapshot ID, catalog/schema version, dynamically calculated cumulative term count, and link to the complete immutable term list.** The page must also identify terms changed in that cycle and show source/evidence status. All pages in a build must share one timestamp and snapshot. Counts and lists must be generated from canonical data, never hardcoded.
+
+Run three bounded passes per daily cycle: discovery/extraction; independent source and graph verification; build/regression/publication gate. Assign bounded agent tasks with explicit source requirements and outputs. Optimize task selection using measured coverage, unresolved claims, dangling edges, regression rates and hardware changes—not raw term or edge count. Do not let an agent silently rewrite source definitions, FEK, or runtime authority. Failed checks block publication and retain the last known-good snapshot.
+
+Current workflows in this branch include daily autonomous operations, daily scientific digest, ecosystem agent sweep, and global drift daily run. They are not evidence that this Johnson wiki-specific three-pass pipeline exists. Engineering must inspect and reuse suitable workflows where possible, avoid duplicate schedules, and provide logs/artifacts proving the actual Johnson wiki cycle, page stamping, tests and publication behavior.
