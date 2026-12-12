@@ -79,6 +79,42 @@ def main():
                   "source_frame":"SOURCE","point_address_status":"PENDING_SOURCE_BOUNDARY_AND_COORDINATE_MAPPING",
                   "truth_status":"INTERPRETATION","operational_state":"ABSTAIN","status":"PRIMARY_SOURCE_VALIDATION_REQUIRED"})
         add_edge(edges,nid,"file:local:meduzot-48-index","LISTED_IN",source_ref="johnson_neural_system/source_indexes/meduzot_concept_index_48.snapshot.json",purpose="Exact membership in the imported 48-term index; semantic candidate remains unverified.")
+    # Import the 175 source-mapped logic terms as individual nodes with independent ports.
+    for gate_id, gate_count in logic_report["gate_record_counts"].items():
+        gate_label = next(r["gate_label"] for r in logic_records if r["gate_id"] == gate_id)
+        add_node({"node_id":"gate:"+gate_id,"node_type":"LOGIC_GATE","title":gate_id,
+                  "gate_label":gate_label,"term_count":gate_count,"source_frame":"SOURCE",
+                  "point_address_status":"PENDING_APPROVED_SEMANTIC_COORDINATE_MAPPING",
+                  "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+                  "limits":["Source narrative has unresolved local-ID count inconsistencies."]})
+    for record in logic_records:
+        nid = "logic:" + record["global_id"]
+        add_node({"node_id":nid,"node_type":"LOGIC_TERM","title":record["term"],
+                  "global_id":record["global_id"],"gate_id":record["gate_id"],"gate_label":record["gate_label"],
+                  "gate_local_id_candidate":record["gate_local_id_candidate"],
+                  "registry_unit_id_candidate":record["registry_unit_id_candidate"],
+                  "registry_crosswalk_status":record["registry_crosswalk_status"],
+                  "input_port":record["input_port"],"output_port":record["output_port"],
+                  "boundary":record["boundary"],"input_refs_candidate":record["input_refs_candidate"],
+                  "output_refs_candidate":record["output_refs_candidate"],"source_locator":record["source_locator"],
+                  "source_frame":"SOURCE","point_address_status":"PENDING_APPROVED_SEMANTIC_COORDINATE_MAPPING",
+                  "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+                  "primary_text_status":record["primary_text_status"]})
+        add_edge(edges,nid,"gate:"+record["gate_id"],"BELONGS_TO_GATE",
+                 source_ref="johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz",
+                 purpose="Gate assignment stated in the project mapping table; original workbook verification pending.")
+        for ref in record["input_refs_candidate"]:
+            add_edge(edges,"logic:"+ref,nid,"INPUT_PORT_REFERENCE",truth="INTERPRETATION",state="ABSTAIN",candidate=True,
+                     source_ref="johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz",
+                     purpose="Candidate incoming port reference parsed from source table; relation semantics require review.")
+        for ref in record["output_refs_candidate"]:
+            add_edge(edges,nid,"logic:"+ref,"OUTPUT_PORT_REFERENCE",truth="INTERPRETATION",state="ABSTAIN",candidate=True,
+                     source_ref="johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz",
+                     purpose="Candidate outgoing port reference parsed from source table; relation semantics require review.")
+        add_edge(edges,"source:meduzot:"+record["registry_unit_id_candidate"],nid,"MED_REGISTRY_CROSSWALK_CANDIDATE",
+                 truth="INTERPRETATION",state="ABSTAIN",candidate=True,
+                 source_ref="johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv",
+                 purpose="Provisional ordinal alignment between MED-### and LOGIC-###; not approved.")
     chapter_ids=sorted(set(re.findall(r"CH-\d{2}",chapters_text)))
     for cid in chapter_ids:
         nid="source:meduzot:"+cid
