@@ -92,6 +92,7 @@ class CrashRecoveryTests(unittest.TestCase):
                 active, {"semantic_boundary_unresolved": True},
                 AppendOnlyCheckpointStore(Path(tmp) / "cognition.jsonl"),
                 incomplete, recovery_envelope=controller,
+                recovery_baseline_context=self.context,
             )
             self.assertEqual(result["status"], "AUTO_RECOVERED")
             self.assertEqual(result["recovery"]["restored_context"]["active_stage"], "SOURCE_REVIEW_COMPLETE")
