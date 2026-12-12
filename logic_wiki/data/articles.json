@@ -1668,7 +1668,10 @@
         "article_id": "axiom-genuine-cognition-versus-cognitive-imitation",
         "statement": "ההבחנה בין קוגניציה אמיתית לבין חיקוי קוגניציה היא מסנן מסכם: היא קובעת אם רכיב מתאר את פעולת ההבנה עצמה או רק מציג את צורתה החיצונית.",
         "note": "אין להסיק שהמקור ההיסטורי ניסח את האקסיומה במונחים מודרניים; המקור מספק את הבחנת הציור והייצוג, והאקסיומה היא הרחבה ארכיטקטונית של Semantic 180."
-      }
+      },
+      "sources": [
+        "SRC-USER-SHAAR-HAHAKDAMOT-FIGURES-LETTERS-2026-12-12"
+      ]
     },
     {
       "id": "axiom-genuine-cognition-versus-cognitive-imitation",
@@ -1743,6 +1746,9 @@
         "point-provenance-and-epistemic-state",
         "johnson-abstract-point",
         "360-degree-representation"
+      ],
+      "sources": [
+        "SRC-USER-SHAAR-HAHAKDAMOT-FIGURES-LETTERS-2026-12-12"
       ]
     }
   ],
