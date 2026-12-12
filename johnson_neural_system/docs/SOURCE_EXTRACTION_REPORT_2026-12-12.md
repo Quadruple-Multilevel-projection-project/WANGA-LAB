@@ -48,7 +48,7 @@ The deterministic graph builder composes:
 - 175 unit placeholders;
 - 13 proposed repository-to-component integration edges.
 
-Expected deterministic graph size from these source snapshots:
+CI-validated deterministic graph size from these source snapshots (run 48906900805):
 - 586 nodes;
 - 580 edges;
 - 567 source-structural edges;
@@ -62,7 +62,7 @@ The Wiki generator projects:
 - 14 chapter placeholder pages;
 - 175 unit placeholder pages.
 
-Expected total: 576 Wiki pages.
+CI-validated total: 576 Wiki pages. The run passed all four unit tests, source-index validation, graph build, Wiki build and JSON validation.
 
 These are source-index and registry pages, not 576 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
 
