@@ -23,6 +23,18 @@ class UnifiedSystemTests(unittest.TestCase):
         self.assertIn("UNKNOWN", manifest["epistemic_contract"]["truth_status"])
         self.assertIn("ABSTAIN", manifest["epistemic_contract"]["operational_state"])
 
+    def test_306_row_etz_source_index_is_preserved(self):
+        from importlib.util import spec_from_file_location, module_from_spec
+        spec = spec_from_file_location("validate_source_indexes", PACKAGE / "scripts/validate_source_indexes.py")
+        module = module_from_spec(spec)
+        spec.loader.exec_module(module)
+        payload, report = module.load_index(ROOT)
+        self.assertEqual(report["record_count"], 306)
+        self.assertEqual(report["unique_ids"], 306)
+        self.assertEqual(report["definitions_present"], 0)
+        self.assertEqual(report["johnson_expressions_present"], 0)
+        self.assertEqual(payload["extraction_status"], "INDEX_ONLY_DEFINITIONS_NOT_EXTRACTED")
+
     def test_wiki_build_is_derived_and_not_published(self):
         with tempfile.TemporaryDirectory() as tmp:
             # Build from a temporary copy of only the required config/catalog/seed/registry inputs.
@@ -39,6 +51,16 @@ class UnifiedSystemTests(unittest.TestCase):
             self.assertEqual(result["priority_github_repository_count"], 15)
             self.assertEqual(result["priority_wix_site_count"], 39)
             self.assertEqual(result["wix_target_catalog_count"], 400)
+            self.assertEqual(result["etz_source_index_count"], 306)
+            self.assertEqual(result["github_live_scan_count"], 15)
+            self.assertEqual(result["github_tree_scanned_count"], 14)
+            self.assertEqual(result["source_graph_node_count"], 15)
+            self.assertEqual(result["source_graph_edge_count"], 37)
+            self.assertEqual(result["source_graph_candidate_edge_count"], 13)
+            self.assertEqual(result["meduzot_concept_candidate_count"], 48)
+            self.assertEqual(result["meduzot_chapter_placeholder_count"], 14)
+            self.assertEqual(result["medusa_unit_placeholder_count"], 175)
+            self.assertEqual(len(result["source_graph"]["edges"]), 37)
             self.assertGreaterEqual(result["wix_surface_count"], 1)
 
 if __name__ == "__main__":
