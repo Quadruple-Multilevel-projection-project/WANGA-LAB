@@ -1,0 +1,294 @@
+{
+  "schema_version": "johnson-neural-wikipedia/0.1.0",
+  "status": "INITIAL_SOURCE_LED_CATALOG",
+  "publication_status": "NOT_PUBLISHED",
+  "articles": [
+    {
+      "id": "johnson-neural-system",
+      "title": "Johnson Neural System",
+      "kind": "PROJECT_ARCHITECTURE",
+      "status": "ARCHITECTURE_SEED",
+      "definition": "A unified project architecture connecting the 360° Abstract Point Field, Neural Johnson Graph and Johnson Neural Wikipedia through explicit typed interfaces.",
+      "source_refs": [
+        "johnson_neural_system/README.md",
+        "johnson_neural_system/config/system_manifest.json"
+      ],
+      "point_frame_refs": [
+        "SEMANTIC",
+        "LOGICAL",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "ABSTRACT_360_POINT_FIELD",
+        "NEURAL_JOHNSON_GRAPH",
+        "JOHNSON_NEURAL_WIKIPEDIA"
+      ],
+      "relations": [
+        "abstract-360-point-field",
+        "neural-johnson-graph",
+        "johnson-neural-wikipedia"
+      ],
+      "limits": [
+        "Architecture seed, not a verified complete network.",
+        "No claim of AGI or completed runtime."
+      ]
+    },
+    {
+      "id": "abstract-360-point-field",
+      "title": "360° Abstract Point Field",
+      "kind": "ARCHITECTURE_COMPONENT",
+      "status": "SEED_IMPLEMENTED",
+      "definition": "A continuous representational address field for points, nested frames, arbitrary requested precision and versioned states; it is not restricted to 360 discrete bins.",
+      "source_refs": [
+        "neural_johnson_repository_graph/geometry/ABSTRACT_360_POINT_FIELD_SPEC_V0_1.md",
+        "neural_johnson_repository_graph/geometry/point_record.schema.json"
+      ],
+      "point_frame_refs": [
+        "SEMANTIC",
+        "LOGICAL",
+        "EPISTEMIC",
+        "SOURCE",
+        "TEMPORAL_STATE"
+      ],
+      "graph_refs": [
+        "ABSTRACT_360_POINT_FIELD"
+      ],
+      "relations": [
+        "neural-johnson-graph",
+        "coordinate-frame",
+        "resolution-hierarchy"
+      ],
+      "limits": [
+        "A coordinate address does not itself establish meaning or ontology.",
+        "Domain mappings for Maqom, Olamot and Reshimu remain pending."
+      ]
+    },
+    {
+      "id": "neural-johnson-graph",
+      "title": "Neural Johnson Graph",
+      "kind": "ARCHITECTURE_COMPONENT",
+      "status": "SEED_IMPLEMENTED",
+      "definition": "A graph layer that connects point addresses, repositories, source records, Wix surfaces and Wiki articles through typed, scoped and provenance-bearing relations.",
+      "source_refs": [
+        "neural_johnson_repository_graph/README.md",
+        "neural_johnson_repository_graph/config/source_registry.json"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "SEMANTIC",
+        "LOGICAL"
+      ],
+      "graph_refs": [
+        "NEURAL_JOHNSON_GRAPH"
+      ],
+      "relations": [
+        "abstract-360-point-field",
+        "johnson-neural-wikipedia",
+        "typed-relation"
+      ],
+      "limits": [
+        "Graph adjacency, similarity or shared membership is not proof of semantic identity.",
+        "Every proposed edge requires review before promotion."
+      ]
+    },
+    {
+      "id": "johnson-neural-wikipedia",
+      "title": "Johnson Neural Wikipedia",
+      "kind": "KNOWLEDGE_PROJECTION",
+      "status": "INITIAL_GENERATOR_IMPLEMENTED",
+      "definition": "A source-led Wiki projection whose articles are linked to point records and graph nodes while preserving source references, claim status, review state and unresolved limits.",
+      "source_refs": [
+        "johnson_neural_system/wiki/articles.json",
+        "logic_wiki/data/articles.json"
+      ],
+      "point_frame_refs": [
+        "SEMANTIC",
+        "SOURCE",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "JOHNSON_NEURAL_WIKIPEDIA"
+      ],
+      "relations": [
+        "neural-johnson-graph",
+        "johnson-language",
+        "johnson-processor"
+      ],
+      "limits": [
+        "Initial entries are architecture records, not canonical doctrinal definitions.",
+        "Publication remains disabled pending human approval."
+      ]
+    },
+    {
+      "id": "johnson-language",
+      "title": "Johnson Language",
+      "kind": "LANGUAGE_COMPONENT",
+      "status": "GRAMMAR_PENDING",
+      "definition": "The project-designated language intended to express Johnson structures, types and relations. Its canonical grammar, type system and semantics have not yet been established in the reviewed source set.",
+      "source_refs": [
+        "johnson_neural_system/config/system_manifest.json"
+      ],
+      "point_frame_refs": [
+        "LOGICAL",
+        "SEMANTIC"
+      ],
+      "graph_refs": [
+        "JOHNSON_LANGUAGE"
+      ],
+      "relations": [
+        "johnson-processor",
+        "neural-johnson-graph"
+      ],
+      "limits": [
+        "Do not invent syntax or claim a parser is conformant before grammar approval."
+      ]
+    },
+    {
+      "id": "johnson-processor",
+      "title": "Johnson Processor",
+      "kind": "PROCESSOR_COMPONENT",
+      "status": "CONTRACT_PENDING",
+      "definition": "The proposed processor boundary for parsing, validating and compiling Johnson Language expressions into typed graph and Wiki changes.",
+      "source_refs": [
+        "johnson_neural_system/config/system_manifest.json"
+      ],
+      "point_frame_refs": [
+        "LOGICAL",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "JOHNSON_PROCESSOR"
+      ],
+      "relations": [
+        "johnson-language",
+        "neural-johnson-graph"
+      ],
+      "limits": [
+        "Parser, AST, compiler, runtime, error and provenance contracts remain to be specified."
+      ]
+    },
+    {
+      "id": "johnson-persona",
+      "title": "Johnson Persona",
+      "kind": "PERSONA_COMPONENT",
+      "status": "ARCHITECTURE_DEFINED_REGISTRY_PENDING",
+      "definition": "A stable project persona identity/profile boundary that must remain distinct from a model provider and from a particular runtime instance.",
+      "source_refs": [
+        "Recall:686dc2c9-a650-4e0b-b18e-b433e5800d61",
+        "Recall:d8c9000d-be66-4127-a7b6-4e47022c2048"
+      ],
+      "point_frame_refs": [
+        "EPISTEMIC",
+        "TEMPORAL_STATE"
+      ],
+      "graph_refs": [
+        "JOHNSON_PERSONA"
+      ],
+      "relations": [
+        "johnson-processor",
+        "epistemic-bridge"
+      ],
+      "limits": [
+        "Full registry and authorization integration are pending."
+      ]
+    },
+    {
+      "id": "epistemic-bridge",
+      "title": "Epistemic Bridge: Retina, Bat Ayin and Bat Kol",
+      "kind": "EPISTEMIC_COMPONENT",
+      "status": "CONTRACT_REFERENCED_RUNTIME_PENDING",
+      "definition": "The project architecture separates source intake and segmentation (R0–R8), Bat Ayin focus and the distinct Or Av/Or Sag channels from Bat Kol's operational decision authority.",
+      "source_refs": [
+        "Recall:686dc2c9-a650-4e0b-b18e-b433e5800d61",
+        "Recall:d8c9000d-be66-4127-a7b6-4e47022c2048"
+      ],
+      "point_frame_refs": [
+        "EPISTEMIC",
+        "SOURCE"
+      ],
+      "graph_refs": [
+        "EPISTEMIC_BRIDGE"
+      ],
+      "relations": [
+        "johnson-persona",
+        "johnson-neural-system"
+      ],
+      "limits": [
+        "The exact internal contracts for Nano-Core 1/2 and all source definitions remain incomplete."
+      ]
+    },
+    {
+      "id": "source-repository-network",
+      "title": "Source Repository Network",
+      "kind": "SOURCE_INDEX",
+      "status": "SEED_REQUIRES_LIVE_REVALIDATION",
+      "definition": "An eight-repository seed inventory grouped into semantic core, neural logic, governance kernel and research corpora, with mirror equivalence explicitly unverified.",
+      "source_refs": [
+        "neural_johnson_repository_graph/config/source_registry.json"
+      ],
+      "point_frame_refs": [
+        "SOURCE"
+      ],
+      "graph_refs": [
+        "SOURCE_REPOSITORY_NETWORK"
+      ],
+      "relations": [
+        "neural-johnson-graph",
+        "wix-publication-network"
+      ],
+      "limits": [
+        "Seed inventory is not proof of completeness or current repository state."
+      ]
+    },
+    {
+      "id": "wix-publication-network",
+      "title": "Wix Publication Network",
+      "kind": "PUBLICATION_INDEX",
+      "status": "PARTIAL_INVENTORY_CONTENT_REVIEW_PENDING",
+      "definition": "A configured list of Wix publication surfaces associated with repository and functional groups; public reachability and sitemap observations do not establish full content extraction or semantic validation.",
+      "source_refs": [
+        "neural_johnson_repository_graph/config/source_registry.json"
+      ],
+      "point_frame_refs": [
+        "SOURCE"
+      ],
+      "graph_refs": [
+        "WIX_PUBLICATION_NETWORK"
+      ],
+      "relations": [
+        "source-repository-network",
+        "johnson-neural-wikipedia"
+      ],
+      "limits": [
+        "The 400-site target requires full inventory and live validation.",
+        "No Wix publication is triggered by this catalog."
+      ]
+    },
+    {
+      "id": "receptor-medusot-catalog",
+      "title": "175 Receptors and 14 Medusot",
+      "kind": "SOURCE_EXTRACTION_BACKLOG",
+      "status": "BLOCKED_PRIMARY_SOURCE_EXTRACTION",
+      "definition": "A reserved Wiki entry for the project's 175-receptor and 14-medusot catalogs. Canonical names, boundaries, definitions and relation mappings must be extracted from approved primary sources before graph population.",
+      "source_refs": [
+        "Recall:686dc2c9-a650-4e0b-b18e-b433e5800d61"
+      ],
+      "point_frame_refs": [
+        "LOGICAL",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "RECEPTOR_CATALOG",
+        "MEDUSOT_CATALOG"
+      ],
+      "relations": [
+        "epistemic-bridge",
+        "neural-johnson-graph"
+      ],
+      "limits": [
+        "Do not assume the 14 medusot are identical to 14 gates.",
+        "Do not auto-generate 4,900 receptor-medusot edges."
+      ]
+    }
+  ]
+}
