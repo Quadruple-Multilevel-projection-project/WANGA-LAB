@@ -367,7 +367,7 @@
     "med_registry_to_logic_175_crosswalk": "BLOCKED_CANDIDATE_ONLY_NO_APPROVED_1_TO_1_ALIGNMENT",
     "chapter_to_gate_crosswalk": "BLOCKED_CANDIDATE_ONLY_NO_APPROVED_ALIGNMENT",
     "gate_local_numbering": "G07_AND_G14_SOURCE_COUNT_CONFLICTS_UNRESOLVED",
-    "weight_block_runtime": "W-BLK-01_TO_05_EXECUTABLE_OTHER_9_ABSTAIN"
+    "weight_block_runtime": "W-BLK-01_TO_06_EXECUTABLE_OTHER_8_ABSTAIN"
   },
   "priority_inventory_ref": "johnson_neural_system/config/priority_inventory.json",
   "source_inventory_counts": {
@@ -398,10 +398,10 @@
       "W-BLK-02",
       "W-BLK-03",
       "W-BLK-04",
-      "W-BLK-05"
+      "W-BLK-05",
+      "W-BLK-06"
     ],
     "unimplemented_blocks": [
-      "W-BLK-06",
       "W-BLK-07",
       "W-BLK-08",
       "W-BLK-09",
