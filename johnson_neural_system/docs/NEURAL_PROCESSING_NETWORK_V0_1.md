@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Project the existing 819-node source-derived graph and its 14 Weight Block configuration into a runnable, typed processing topology. The builder links each cell to the canonical source-graph block and gate nodes, and each trigger to the corresponding source-graph LOGIC term node. Missing source endpoints fail the build. This is an additive runtime layer; it does not replace the source graph, the 175-term registry, the 14-gate registry, the Wiki, or the epistemic authority layer.
+Project the existing 819-node source-derived graph and its 14 Weight Block configuration into a runnable, typed processing topology. The builder links each cell to the canonical source-graph block and gate nodes, and each `LOGIC-###` trigger ID to the source graph's canonical `logic:###` node ID (a formatting crosswalk only). Missing source endpoints fail the build. This is an additive runtime layer; it does not replace the source graph, the 175-term registry, the 14-gate registry, the Wiki, or the epistemic authority layer.
 
 ## What is connected
 
