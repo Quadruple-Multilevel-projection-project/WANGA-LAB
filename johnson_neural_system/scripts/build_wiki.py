@@ -197,13 +197,13 @@ def main():
         })
     graph.append({
         "node_id":"wiki:medusa-cell-engine","node_type":"ENGINE_ARTICLE","title":"Johnson Neural Medusa Cell Engine",
-        "status":"PARTIAL_RUNTIME_WBLK01_TO05",
+        "status":"PARTIAL_RUNTIME_WBLK01_TO06",
         "source_refs":["johnson_neural_system/engine/medusa_cell.py","johnson_neural_system/config/weight_blocks_14.json"],
         "point_frame_refs":["SOURCE","LOGICAL","EPISTEMIC"],
         "graph_refs":["MEDUSA_CELL_ENGINE","NEURAL_JOHNSON_GRAPH"],
         "relations":["weight-blocks-14","johnson-processor"],
         "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
-        "limits":["W-BLK-01 proposition assembly; W-BLK-02 quantity/quality classification; W-BLK-03 two-term/three-term classification; W-BLK-04 opposition checks; and W-BLK-05 conversion limits are executable slices.","W-BLK-06 through W-BLK-14 return ABSTAIN pending atomic rule implementation and tests.","PASS means structure was classified or assembled, not proposition truth."]
+        "limits":["W-BLK-01 proposition assembly; W-BLK-02 quantity/quality classification; W-BLK-03 two-term/three-term classification; W-BLK-04 opposition checks; W-BLK-05 conversion limits; and W-BLK-06 middle-term elimination/conclusion assembly are executable slices.","W-BLK-07 through W-BLK-14 return ABSTAIN pending atomic rule implementation and tests.","PASS means structure was classified or assembled, not proposition truth."]
     })
     output = {
         "schema_version": "johnson-neural-wikipedia-export/0.1.0",
@@ -226,7 +226,7 @@ def main():
         "logic_chapter_gate_crosswalk_candidate_count": len(logic_report["gate_record_counts"]),
         "weight_block_count": len(weight_config["blocks"]),
         "weight_block_route_count": sum(len(b["next_route"]) for b in weight_config["blocks"]),
-        "medusa_cell_runtime_implemented_blocks": ["W-BLK-01","W-BLK-02","W-BLK-03","W-BLK-04","W-BLK-05"],
+        "medusa_cell_runtime_implemented_blocks": ["W-BLK-01","W-BLK-02","W-BLK-03","W-BLK-04","W-BLK-05","W-BLK-06"],
         "logic_source_integrity_findings": logic_report["source_integrity_findings"],
         "github_tree_scanned_count": sum(1 for s in source_scan["repositories"] if s.get("tree")),
         "source_registry_status": source_registry.get("status", "UNKNOWN"),
