@@ -1,0 +1,36 @@
+name: Johnson Graph Engine Tests
+
+on:
+  push:
+    branches:
+      - work/johnson-graph-engine-v0.1
+  pull_request:
+    paths:
+      - "johnson_axiom_wiki/engine/**"
+      - "johnson_axiom_wiki/data/**"
+      - "tests/test_johnson_graph*.py"
+      - ".github/workflows/johnson-graph-engine-tests.yml"
+
+jobs:
+  graph-engine-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile engine and tests
+        run: python -m compileall -q johnson_axiom_wiki/engine tests
+      - name: Run graph engine tests
+        run: python -m unittest discover -s tests -p "test_johnson_graph*.py" -v
+      - name: Run canonical graph validator and preserve expected defect status
+        shell: bash
+        run: |
+          set +e
+          python -m johnson_axiom_wiki.engine.validate --root .
+          status=$?
+          set -e
+          if [ "$status" -ne 1 ]; then
+            echo "Expected validator to report the two documented dangling relation targets (exit 1). Actual exit: $status"
+            exit 1
+          fi
