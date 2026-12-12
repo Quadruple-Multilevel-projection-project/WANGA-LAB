@@ -91,7 +91,7 @@ def build_topology(config: dict[str, Any], source_graph: dict[str, Any] | None =
 
         for term_id in block.get("trigger_term_ids", []):
             term_ids.add(term_id)
-            source_term_id = "logic:" + term_id
+            source_term_id = "logic:" + term_id.removeprefix("LOGIC-")
             if source_graph is not None:
                 if source_term_id not in source_node_ids:
                     raise ValueError("SOURCE_GRAPH_NODE_MISSING:" + source_term_id)
