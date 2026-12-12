@@ -296,6 +296,7 @@ H. **Validation & Control** — בדיקות, ביקורת, החלטות שער,
 ## 15. קבצי יסוד וקישורים
 
 ### ארכיטקטורה
+- [Neurocognitive Architecture and Comparative Positioning](../architecture/NEUROCOGNITIVE_ARCHITECTURE_AND_COMPARISON_v1.md)
 - [Global and Local Epistemic Architecture](../architecture/GLOBAL_AND_LOCAL_EPISTEMIC_ARCHITECTURE_v1.md)
 - [Semantic 180 AGI Wix Site Package](../../site/SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md)
 
@@ -313,7 +314,7 @@ H. **Validation & Control** — בדיקות, ביקורת, החלטות שער,
 ### מדדי מחקר
 - [Research Metrics](../../logic_wiki/data/research_metrics.json)
 
-**הערת מקור:** קישור למסמך נוירוקוגניטיבי בשם NEUROCOGNITIVE_ARCHITECTURE_AND_COMPARISON_v1.md לא אומת בנתיב שנבדק בענף העבודה בעת יצירת גרסה זו; אין להציגו כקובץ זמין עד לאיתורו ואימותו. מסמך זה משתמש במפרט GES/LES ובמסמכים הקיימים לעיל כקישורים מאומתים.
+**הערת מקור:** המסמך הנוירוקוגניטיבי הועתק לענף העבודה מתוך הגרסה הקנונית שאותרה ב-GitHub, ונקשר כאן כקובץ ארכיטקטורה נפרד. הוא נשאר הצעת ארכיטקטורה ולא תוצאה מאומתת.
 
 ---
 
