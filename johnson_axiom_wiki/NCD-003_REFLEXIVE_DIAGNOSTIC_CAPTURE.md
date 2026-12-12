@@ -1,7 +1,7 @@
 # NCD-003 — דגרדציה רפלקסיבית ולכידת מנגנון האבחון
 
 **מזהה:** NCD-003 · **סטטוס:** סיכון לוגי־ארכיטקטוני; נדרש מבחן ביצועים  
-**ניווט:** [דף הבית](NEURAL_WIKIPEDIA_INDEX.md) · [NCD-001](NCD-001_CUMULATIVE_REPRESENTATIONAL_DEGRADATION.md) · [NCD-004](NCD-004_MERGING_PROPERTY.md)
+**ניווט:** [דף הבית](NEURAL_WIKIPEDIA_INDEX.md) · [שתי מערכות הקוגניציה — שימור עצמי והתפתחות](COGNITIVE_SYSTEMS_SELF_PRESERVATION_AND_DEVELOPMENT.md) · [NCD-001](NCD-001_CUMULATIVE_REPRESENTATIONAL_DEGRADATION.md) · [NCD-004](NCD-004_MERGING_PROPERTY.md)
 
 ## הגדרה
 לכידת אבחון מתרחשת כאשר מערכת בודקת ייצוג באמצעות מנגנון שתלוי באותן הנחות, נתונים או טרנספורמציות שהפיקו את הייצוג. אם שגיאה משותפת נמצאת בשני הרכיבים, האבחון עלול להחזיר אישור שגוי.
