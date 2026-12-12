@@ -137,3 +137,16 @@ The mandatory engineering protocol is documented in [DYNAMIC_ARCHITECTURE_CYCLE_
 The three-pass daily cycle is: (A) source discovery and extraction; (B) independent source/definition/edge verification; (C) deterministic build, regression tests, cycle report, and publication gate. Failed validation must preserve the last known-good publication. The daily cadence is a proposed target until a workflow and successful run logs verify it.
 
 The Cycle 002 baseline remains 47 article records, 33 architecture/hardware taxonomy entries, and 24 relation edges as recorded in its immutable snapshot. These are historical snapshot counts, not current live counts or proof of exhaustive coverage.
+
+
+## Cycle 003 — multiversal world-graph and encompassing structure
+
+Two new axiom records were added to `data/articles.json`:
+
+1. **Infinite worlds and Adam Kadmon as an encompassing structure** (`infinite-worlds-multiverse`). The user-supplied *Etz Chaim* excerpt explicitly describes “כמה אלפים ורבבות מיני עולמות”, an aspect that “כולל את כל החלל הזה אשר ממנו מתפשטים כל העולמות”, and “כמה וכמה עולמות לאין קץ” preceding the ten sefirot of Atzilut. The modern label **multiverse** is an interpretive descriptor for this multiplicity, not a claim of physical-cosmology proof. Exact edition and pagination remain unverified.
+
+2. **Dual representation: world-graph and encompassing point** (`dual-representation-of-multiversal-structure`). This is a Semantic 180 architectural axiom derived by mapping the source distinction into the neural encyclopedia: preserve (a) a graph of worlds, levels and typed relations, and (b) a separate encompassing representation of the whole structure. Do not reduce the encompassing structure to a mere sum of graph nodes, and do not replace the graph with a single top-level node.
+
+The source-derived claims and the modern architecture mapping are stored as separate epistemic layers. New typed relations are recorded in `data/relations.json`. The Kabbalistic source is not described as a neural network; the wiki's graph model is a contemporary project interpretation.
+
+**Cycle 003 snapshot:** `JAW-SNAPSHOT-2026-12-12-133800-IL` · `2026-12-12 13:38:00 Asia/Jerusalem` · 49 catalog terms. Bibliographic verification of the precise *Etz Chaim* witness/page remains open.
