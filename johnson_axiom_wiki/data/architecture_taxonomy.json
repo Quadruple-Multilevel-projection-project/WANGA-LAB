@@ -1,0 +1,705 @@
+{
+  "schema_version": "johnson-architecture-taxonomy/1.0",
+  "snapshot": {
+    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
+    "cycle_id": "JAW-CYCLE-002",
+    "captured_at_utc": "2026-12-12T08:59:20Z",
+    "captured_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
+    "timezone": "Asia/Jerusalem",
+    "catalog_version": "1.1.0",
+    "terms_extracted_to_date": 47,
+    "terms": [
+      {
+        "id": "johnson-axiom-wiki",
+        "title": "Johnson Axiom Neural Wiki",
+        "category": "Research infrastructure",
+        "epistemic_status": "INITIAL_CATALOG_IN_PROGRESS"
+      },
+      {
+        "id": "source-immersion",
+        "title": "Source immersion before valuation",
+        "category": "Methodology",
+        "epistemic_status": "USER_DIRECTED_METHOD_REQUIRES_OPERATIONAL_TEST"
+      },
+      {
+        "id": "system-mastery",
+        "title": "System mastery record",
+        "category": "Methodology",
+        "epistemic_status": "SPECIFICATION_REQUIRED"
+      },
+      {
+        "id": "axiom-reconstruction",
+        "title": "Axiom reconstruction",
+        "category": "Axiom research",
+        "epistemic_status": "PROVISIONAL_METHOD"
+      },
+      {
+        "id": "axiom-lineage",
+        "title": "Axiom lineage",
+        "category": "Axiom research",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "backward-evidence-reconstruction",
+        "title": "Backward evidence reconstruction",
+        "category": "Evidence method",
+        "epistemic_status": "USER_DIRECTED_METHOD_REQUIRES_CASE_TESTS"
+      },
+      {
+        "id": "bottleneck-record",
+        "title": "Bottleneck record",
+        "category": "Evidence method",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "decisive-version",
+        "title": "Decisive version",
+        "category": "Evidence method",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "decisive-understanding",
+        "title": "Decisive understanding",
+        "category": "Research findings",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "four-orderings",
+        "title": "Four independent orderings",
+        "category": "Source architecture",
+        "epistemic_status": "PROJECT_METHOD_CANDIDATE"
+      },
+      {
+        "id": "editorial-layer",
+        "title": "Editorial and introductory layer",
+        "category": "Source architecture",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "edition-witness",
+        "title": "Edition and witness",
+        "category": "Source architecture",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "source-layer",
+        "title": "Source layer",
+        "category": "Source architecture",
+        "epistemic_status": "SCHEMA_CANDIDATE"
+      },
+      {
+        "id": "cycle-configuration",
+        "title": "Next-cycle configuration",
+        "category": "Iterative research",
+        "epistemic_status": "PROPOSAL_ONLY_NOT_APPROVED"
+      },
+      {
+        "id": "dense-transformer",
+        "title": "Dense Transformer",
+        "category": "Model architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "mixture-of-experts",
+        "title": "Sparse Mixture of Experts (MoE)",
+        "category": "Conditional computation",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "state-space-models",
+        "title": "State-space and recurrent models",
+        "category": "Sequence modeling",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "linear-attention",
+        "title": "Linear attention and attention hybrids",
+        "category": "Sequence modeling",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "rag",
+        "title": "Retrieval-augmented generation (RAG)",
+        "category": "Knowledge and memory",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "graph-memory",
+        "title": "Graph-based memory and GraphRAG",
+        "category": "Knowledge and memory",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "agentic-systems",
+        "title": "Agentic systems and tool orchestration",
+        "category": "System orchestration",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "symbolic-planning",
+        "title": "Symbolic planning and classical agents",
+        "category": "Reasoning and planning",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "neural-generative-agents",
+        "title": "Neural/generative agents",
+        "category": "Reasoning and planning",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "multi-agent-systems",
+        "title": "Multi-agent systems",
+        "category": "System orchestration",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "test-time-compute",
+        "title": "Test-time compute and inference-time search",
+        "category": "Learning and inference optimization",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "verifier-models",
+        "title": "Verifiers and process/reward models",
+        "category": "Evaluation and control",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "world-models-jepa",
+        "title": "Latent world models and JEPA-style learning",
+        "category": "World modeling",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "neuro-symbolic-ai",
+        "title": "Neuro-symbolic AI",
+        "category": "Reasoning and representation",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "continual-learning",
+        "title": "Continual and lifelong learning",
+        "category": "Learning and adaptation",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "liquid-neural-networks",
+        "title": "Liquid neural networks",
+        "category": "Model architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "gpu-accelerators",
+        "title": "GPU accelerators",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "tpu-accelerators",
+        "title": "TPU and tensor accelerators",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "npu-accelerators",
+        "title": "Neural processing units (NPU)",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "asic-accelerators",
+        "title": "AI ASIC accelerators",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "fpga-accelerators",
+        "title": "FPGA AI accelerators",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "chiplet-architecture",
+        "title": "Chiplet-based AI systems",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "network-on-chip",
+        "title": "Network-on-Chip (NoC)",
+        "category": "Hardware architecture",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "photonic-computing",
+        "title": "Photonic computing",
+        "category": "Emerging compute",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "neuromorphic-computing",
+        "title": "Neuromorphic computing",
+        "category": "Emerging compute",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "analog-in-memory-computing",
+        "title": "Analog and in-memory computing",
+        "category": "Emerging compute",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "memory-centric-computing",
+        "title": "Memory-centric AI architecture",
+        "category": "Hardware/software co-design",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "hardware-software-co-design",
+        "title": "Algorithm–hardware co-design",
+        "category": "Hardware/software co-design",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "edge-cloud-routing",
+        "title": "Edge–cloud model routing",
+        "category": "System orchestration",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "knowledge-representation",
+        "title": "Knowledge representation in neuro-symbolic systems",
+        "category": "Reasoning and representation",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "meta-cognition",
+        "title": "Meta-cognition and control",
+        "category": "Reasoning and control",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "distillation-quantization",
+        "title": "Distillation and quantization",
+        "category": "Optimization and efficiency",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "neural-architecture-search",
+        "title": "Neural architecture search (NAS)",
+        "category": "Optimization and design",
+        "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      }
+    ],
+    "scope_note": "Snapshot of terms present in the wiki catalog at this revision. It is not a claim that all AI architectures worldwide have been exhaustively enumerated."
+  },
+  "entries": [
+    {
+      "id": "dense-transformer",
+      "title": "Dense Transformer",
+      "category": "Model architecture",
+      "record_kind": "MODEL_ARCHITECTURE",
+      "definition": "Established baseline architecture using dense self-attention and feed-forward blocks; reference point for many current foundation models.",
+      "scope_note": "Strong tooling and broad validation; context cost, memory use and inference efficiency remain workload-dependent.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "mixture-of-experts",
+      "title": "Sparse Mixture of Experts (MoE)",
+      "category": "Conditional computation",
+      "record_kind": "MODEL_ARCHITECTURE",
+      "definition": "A model routes each token or input through a selected subset of expert subnetworks rather than activating all parameters.",
+      "scope_note": "Routing balance, expert specialization, communication overhead and training stability require separate evaluation.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "state-space-models",
+      "title": "State-space and recurrent models",
+      "category": "Sequence modeling",
+      "record_kind": "MODEL_ARCHITECTURE",
+      "definition": "Sequence architectures that update a compact latent state over time, including selective state-space designs.",
+      "scope_note": "Long-sequence efficiency is a design aim; compare retention, retrieval, reasoning and hardware performance against attention baselines.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "linear-attention",
+      "title": "Linear attention and attention hybrids",
+      "category": "Sequence modeling",
+      "record_kind": "MODEL_ARCHITECTURE",
+      "definition": "Attention approximations and hybrid designs intended to reduce sequence-length or KV-cache costs.",
+      "scope_note": "Not one architecture; record exact kernel, approximation, hybrid ratio and evaluation regime.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "rag",
+      "title": "Retrieval-augmented generation (RAG)",
+      "category": "Knowledge and memory",
+      "record_kind": "SYSTEM_ARCHITECTURE",
+      "definition": "A generation system retrieves external documents or records and conditions output on the retrieved material.",
+      "scope_note": "Retrieval quality, provenance, freshness, permissions, poisoning and citation verification are separate failure surfaces.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "graph-memory",
+      "title": "Graph-based memory and GraphRAG",
+      "category": "Knowledge and memory",
+      "record_kind": "SYSTEM_ARCHITECTURE",
+      "definition": "Knowledge representations and retrieval pipelines that use entities, relations or graph structure to support contextual retrieval and synthesis.",
+      "scope_note": "Graph construction quality and edge provenance must be measured; graph presence alone does not guarantee reasoning.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "agentic-systems",
+      "title": "Agentic systems and tool orchestration",
+      "category": "System orchestration",
+      "record_kind": "SYSTEM_ARCHITECTURE",
+      "definition": "Systems that combine models with planning, tools, state, memory, execution loops and feedback.",
+      "scope_note": "Tool permission, rollback, observability, human approval and long-horizon reliability must be explicit.",
+      "source_refs": [
+        "WEB-ARCH-2026-01",
+        "WEB-AGENTIC-2025-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "symbolic-planning",
+      "title": "Symbolic planning and classical agents",
+      "category": "Reasoning and planning",
+      "record_kind": "AGENT_ARCHITECTURE",
+      "definition": "Agent architectures using explicit state representations, operators, goals, search or algorithmic planning.",
+      "scope_note": "Keep distinct from prompt-orchestrated generative agents; hybrids are separate records.",
+      "source_refs": [
+        "WEB-AGENTIC-2025-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "neural-generative-agents",
+      "title": "Neural/generative agents",
+      "category": "Reasoning and planning",
+      "record_kind": "AGENT_ARCHITECTURE",
+      "definition": "Agent architectures centered on generative neural models that select steps, tools or actions through learned or prompted policies.",
+      "scope_note": "Planning reliability, state tracking and verification remain important open issues.",
+      "source_refs": [
+        "WEB-AGENTIC-2025-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "multi-agent-systems",
+      "title": "Multi-agent systems",
+      "category": "System orchestration",
+      "record_kind": "SYSTEM_ARCHITECTURE",
+      "definition": "Multiple agents or specialized processes coordinate, delegate, critique or negotiate to complete tasks.",
+      "scope_note": "Coordination overhead, correlated errors, authority boundaries and reproducibility must be tested.",
+      "source_refs": [
+        "WEB-AGENTIC-2025-01",
+        "WEB-NEUROSYM-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "test-time-compute",
+      "title": "Test-time compute and inference-time search",
+      "category": "Learning and inference optimization",
+      "record_kind": "INFERENCE_METHOD",
+      "definition": "Allocating additional computation during inference through candidate generation, search, verification, refinement or extended reasoning.",
+      "scope_note": "Compare quality against latency, compute, energy and failure rates; not equivalent to model self-improvement.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "verifier-models",
+      "title": "Verifiers and process/reward models",
+      "category": "Evaluation and control",
+      "record_kind": "TRAINING_AND_CONTROL_METHOD",
+      "definition": "Models or procedures that assess intermediate steps, candidate outputs or process quality and influence selection or training.",
+      "scope_note": "Verifier reward hacking, calibration and independence from the generator must be examined.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "world-models-jepa",
+      "title": "Latent world models and JEPA-style learning",
+      "category": "World modeling",
+      "record_kind": "LEARNING_ARCHITECTURE",
+      "definition": "Learning objectives predict abstract representations of future or masked states rather than reconstructing every surface detail.",
+      "scope_note": "Evidence for planning and causal competence must be distinguished from representation-learning benchmarks.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "neuro-symbolic-ai",
+      "title": "Neuro-symbolic AI",
+      "category": "Reasoning and representation",
+      "record_kind": "HYBRID_ARCHITECTURE",
+      "definition": "Architectures integrating neural learning or perception with symbolic representations, rules, constraints or inference.",
+      "scope_note": "Integration may occur in representation, learning, inference, reasoning or meta-cognition; these are distinct dimensions.",
+      "source_refs": [
+        "WEB-NEUROSYM-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "continual-learning",
+      "title": "Continual and lifelong learning",
+      "category": "Learning and adaptation",
+      "record_kind": "LEARNING_METHOD",
+      "definition": "Methods that update model capability across sequential tasks or data while attempting to manage forgetting and transfer.",
+      "scope_note": "Separate online adaptation, parameter updates, memory updates, retrieval refresh and periodic retraining.",
+      "source_refs": [
+        "WEB-AGENTIC-2025-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "liquid-neural-networks",
+      "title": "Liquid neural networks",
+      "category": "Model architecture",
+      "record_kind": "MODEL_ARCHITECTURE",
+      "definition": "Neural architectures with input-dependent or time-varying dynamics in their state evolution.",
+      "scope_note": "Maturity and applicability vary; do not conflate liquid models with all recurrent or adaptive systems.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "gpu-accelerators",
+      "title": "GPU accelerators",
+      "category": "Hardware architecture",
+      "record_kind": "COMPUTE_HARDWARE",
+      "definition": "Programmable massively parallel processors widely used for AI training and inference.",
+      "scope_note": "Measure compute, memory bandwidth/capacity, interconnect, precision, utilization, software stack and total system cost.",
+      "source_refs": [
+        "WEB-CHIP-2026-01",
+        "WEB-HARDWARE-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "tpu-accelerators",
+      "title": "TPU and tensor accelerators",
+      "category": "Hardware architecture",
+      "record_kind": "COMPUTE_HARDWARE",
+      "definition": "Domain-specific tensor-processing accelerators designed for high-throughput machine-learning operations.",
+      "scope_note": "Compare exact generation, supported precision, compiler/runtime, memory and interconnect.",
+      "source_refs": [
+        "WEB-HARDWARE-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "npu-accelerators",
+      "title": "Neural processing units (NPU)",
+      "category": "Hardware architecture",
+      "record_kind": "COMPUTE_HARDWARE",
+      "definition": "Specialized neural-network accelerators, often integrated into edge, mobile or embedded systems.",
+      "scope_note": "Performance is workload-, precision-, memory- and software-dependent.",
+      "source_refs": [
+        "WEB-CHIP-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "asic-accelerators",
+      "title": "AI ASIC accelerators",
+      "category": "Hardware architecture",
+      "record_kind": "COMPUTE_HARDWARE",
+      "definition": "Application-specific integrated circuits optimized for defined AI workloads.",
+      "scope_note": "Efficiency depends on workload stability, compiler maturity, utilization and manufacturing economics.",
+      "source_refs": [
+        "WEB-CHIP-2026-01",
+        "WEB-HARDWARE-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "fpga-accelerators",
+      "title": "FPGA AI accelerators",
+      "category": "Hardware architecture",
+      "record_kind": "RECONFIGURABLE_HARDWARE",
+      "definition": "Reconfigurable logic devices used to implement specialized AI datapaths or preprocessing pipelines.",
+      "scope_note": "Tradeoffs include programmability, development complexity, performance, power and memory architecture.",
+      "source_refs": [
+        "WEB-CHIP-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "chiplet-architecture",
+      "title": "Chiplet-based AI systems",
+      "category": "Hardware architecture",
+      "record_kind": "PACKAGING_AND_INTERCONNECT",
+      "definition": "Systems assembled from multiple dies connected through package-level links to scale compute, memory or I/O.",
+      "scope_note": "Inter-die bandwidth, latency, power, packaging yield and software scheduling matter.",
+      "source_refs": [
+        "WEB-CHIP-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "network-on-chip",
+      "title": "Network-on-Chip (NoC)",
+      "category": "Hardware architecture",
+      "record_kind": "INTERCONNECT",
+      "definition": "On-chip communication fabrics connecting compute, memory and I/O components.",
+      "scope_note": "Topology, routing, multicast, congestion and data locality influence effective accelerator throughput.",
+      "source_refs": [
+        "WEB-CHIP-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "photonic-computing",
+      "title": "Photonic computing",
+      "category": "Emerging compute",
+      "record_kind": "EMERGING_HARDWARE",
+      "definition": "Computing approaches that use optical signals for selected data movement or computation operations.",
+      "scope_note": "Distinguish optical interconnect from optical compute; conversion, precision, programmability and integration remain key constraints.",
+      "source_refs": [
+        "WEB-CHIP-2026-01",
+        "WEB-HARDWARE-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "neuromorphic-computing",
+      "title": "Neuromorphic computing",
+      "category": "Emerging compute",
+      "record_kind": "EMERGING_HARDWARE",
+      "definition": "Hardware inspired by neural systems, often using event-driven, sparse or spiking computation.",
+      "scope_note": "Do not assume biological fidelity or general-purpose AI capability; assess concrete chips, workloads and software.",
+      "source_refs": [
+        "WEB-CHIP-2026-01",
+        "WEB-HARDWARE-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "analog-in-memory-computing",
+      "title": "Analog and in-memory computing",
+      "category": "Emerging compute",
+      "record_kind": "EMERGING_HARDWARE",
+      "definition": "Computing approaches that perform selected operations within or near memory, including analog matrix operations.",
+      "scope_note": "Precision, noise, endurance, conversion overhead, programmability and workload mapping require measurement.",
+      "source_refs": [
+        "WEB-CHIP-2026-01",
+        "WEB-HARDWARE-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "memory-centric-computing",
+      "title": "Memory-centric AI architecture",
+      "category": "Hardware/software co-design",
+      "record_kind": "SYSTEM_HARDWARE_ARCHITECTURE",
+      "definition": "Architectures that treat memory capacity, bandwidth, locality and data movement as first-order design constraints.",
+      "scope_note": "Record memory hierarchy, HBM, cache/KV state, network topology and data reuse rather than peak FLOPs alone.",
+      "source_refs": [
+        "WEB-HARDWARE-2026-01",
+        "WEB-CHIP-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "hardware-software-co-design",
+      "title": "Algorithm–hardware co-design",
+      "category": "Hardware/software co-design",
+      "record_kind": "CO_DESIGN_METHOD",
+      "definition": "Joint optimization of model architecture, algorithms, compiler/runtime and hardware to meet workload constraints.",
+      "scope_note": "A chip change may require model, kernel, precision, batching and graph-scheduling changes; record exact platform generation.",
+      "source_refs": [
+        "WEB-CHIP-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "edge-cloud-routing",
+      "title": "Edge–cloud model routing",
+      "category": "System orchestration",
+      "record_kind": "DEPLOYMENT_ARCHITECTURE",
+      "definition": "A system distributes tasks among local/edge models and remote compute according to latency, privacy, cost or capability requirements.",
+      "scope_note": "Routing policy, fallback behavior, data movement and consistent state are part of the architecture.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "knowledge-representation",
+      "title": "Knowledge representation in neuro-symbolic systems",
+      "category": "Reasoning and representation",
+      "record_kind": "REPRESENTATION_METHOD",
+      "definition": "Explicit representations such as symbols, graphs, rules, types or constraints used alongside learned representations.",
+      "scope_note": "Representation choice and integration depth should be recorded separately from claims about reasoning quality.",
+      "source_refs": [
+        "WEB-NEUROSYM-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "meta-cognition",
+      "title": "Meta-cognition and control",
+      "category": "Reasoning and control",
+      "record_kind": "CONTROL_ARCHITECTURE",
+      "definition": "Mechanisms for monitoring uncertainty or process state and deciding whether to retrieve, verify, revise, defer or request human input.",
+      "scope_note": "Distinguish an implemented controller from a narrative description; require measurable control behavior.",
+      "source_refs": [
+        "WEB-NEUROSYM-2026-01",
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "distillation-quantization",
+      "title": "Distillation and quantization",
+      "category": "Optimization and efficiency",
+      "record_kind": "MODEL_OPTIMIZATION_METHOD",
+      "definition": "Methods that reduce model size, precision or deployment cost through teacher-student transfer or lower-bit representations.",
+      "scope_note": "Quality, calibration, throughput, memory and hardware support must be assessed together.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    },
+    {
+      "id": "neural-architecture-search",
+      "title": "Neural architecture search (NAS)",
+      "category": "Optimization and design",
+      "record_kind": "MODEL_OPTIMIZATION_METHOD",
+      "definition": "Automated or semi-automated search over model structures or configuration choices under defined objectives and constraints.",
+      "scope_note": "Search space, objective, compute budget, reproducibility and hardware-aware constraints must be explicit.",
+      "source_refs": [
+        "WEB-ARCH-2026-01"
+      ],
+      "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+    }
+  ],
+  "method_note": "Architecture family labels do not establish production maturity or equivalence. Concrete implementations and chip generations require separate records."
+}
