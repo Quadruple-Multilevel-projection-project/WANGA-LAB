@@ -300,6 +300,21 @@
           "status": "UNRESOLVED"
         }
       ]
+    },
+    "weight_blocks": {
+      "config_ref": "johnson_neural_system/config/weight_blocks_14.json",
+      "count": 14,
+      "required_fields": [
+        "gate_id",
+        "trigger_term_ids",
+        "execution_rule",
+        "weight_priority",
+        "hard_block_veto",
+        "next_route"
+      ],
+      "route_edge_count": 25,
+      "source_sha256": "c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66",
+      "status": "CONFIGURATION_EXTRACTED_RUNTIME_REVIEW_PENDING"
     }
   },
   "repository_families": [
@@ -351,7 +366,8 @@
     "logic_175_mapping": "175_ROWS_IMPORTED_FROM_PROJECT_MAPPING_PDF_PRIMARY_WORKBOOK_VERIFICATION_PENDING",
     "med_registry_to_logic_175_crosswalk": "BLOCKED_CANDIDATE_ONLY_NO_APPROVED_1_TO_1_ALIGNMENT",
     "chapter_to_gate_crosswalk": "BLOCKED_CANDIDATE_ONLY_NO_APPROVED_ALIGNMENT",
-    "gate_local_numbering": "G07_AND_G14_SOURCE_COUNT_CONFLICTS_UNRESOLVED"
+    "gate_local_numbering": "G07_AND_G14_SOURCE_COUNT_CONFLICTS_UNRESOLVED",
+    "weight_block_runtime": "W-BLK-01_EXECUTABLE_OTHER_13_ABSTAIN"
   },
   "priority_inventory_ref": "johnson_neural_system/config/priority_inventory.json",
   "source_inventory_counts": {
@@ -361,18 +377,41 @@
     "validation": "PRIORITY_LIST_NOT_FULL_LIVE_VERIFICATION"
   },
   "source_graph_status": {
-    "nodes": 776,
-    "edges": 1362,
-    "verified_structural_edges": 742,
+    "nodes": 819,
+    "edges": 1604,
+    "verified_structural_edges": 984,
     "candidate_edges": 620,
     "status": "CI_VALIDATED_2026-12-12"
   },
   "wiki_build_status": {
-    "page_count": 767,
+    "page_count": 782,
     "publication_status": "NOT_PUBLISHED",
     "status": "CI_VALIDATED",
-    "workflow_run_id": 48908223501,
-    "artifact_id": 16587415370,
-    "artifact_sha256": "67e9326138e10f516f39782b2d62ec5f6f454aa8e4669241cc3eabf29fe6f32f"
+    "workflow_run_id": 48908648501,
+    "artifact_id": 16587166024,
+    "artifact_sha256": "c5d136d594c5bae0dcf57aaee8211dd1cf3baa0184bb9b6e32eb46c8fd9caa6a"
+  },
+  "medusa_cell_runtime": {
+    "engine_ref": "johnson_neural_system/engine/medusa_cell.py",
+    "implemented_blocks": [
+      "W-BLK-01"
+    ],
+    "unimplemented_blocks": [
+      "W-BLK-02",
+      "W-BLK-03",
+      "W-BLK-04",
+      "W-BLK-05",
+      "W-BLK-06",
+      "W-BLK-07",
+      "W-BLK-08",
+      "W-BLK-09",
+      "W-BLK-10",
+      "W-BLK-11",
+      "W-BLK-12",
+      "W-BLK-13",
+      "W-BLK-14"
+    ],
+    "unimplemented_behavior": "ABSTAIN",
+    "status": "PARTIAL_RUNTIME_TESTED"
   }
 }
