@@ -221,10 +221,11 @@
       "id": "source-repository-network",
       "title": "Source Repository Network",
       "kind": "SOURCE_INDEX",
-      "status": "SEED_REQUIRES_LIVE_REVALIDATION",
-      "definition": "An eight-repository seed inventory grouped into semantic core, neural logic, governance kernel and research corpora, with mirror equivalence explicitly unverified.",
+      "status": "LIVE_SCAN_15_REPOSITORIES_14_TREES",
+      "definition": "A live scan of 15 prioritized GitHub repositories records branch commits and tree counts for 14, selected source file reads, identity mismatches and integration candidates. Repository identity and runtime integration remain distinct; no source repositories were modified.",
       "source_refs": [
-        "neural_johnson_repository_graph/config/source_registry.json"
+        "johnson_neural_system/config/github_source_scan_2026-12-12.json",
+        "johnson_neural_system/graph/source_network_seed.json"
       ],
       "point_frame_refs": [
         "SOURCE"
@@ -237,7 +238,9 @@
         "wix-publication-network"
       ],
       "limits": [
-        "Seed inventory is not proof of completeness or current repository state."
+        "One private repository has a nonstandard default branch and only root contents were inspected.",
+        "AmbassadorOv/SEMANTIC_AXIOM.md is a name/content mismatch and quarantined.",
+        "No end-to-end runtime integration has been verified."
       ]
     },
     {
@@ -341,6 +344,134 @@
         "The source hierarchy must be read unit by unit before definitions are entered.",
         "Johnson mappings remain pending until a canonical grammar and axioms are approved.",
         "Edition and numbering differences are explicitly noted in the source workbook."
+      ]
+    },
+    {
+      "id": "etz-chaim-source-index-306",
+      "title": "Etz Chaim Source Index — 306 Units",
+      "kind": "SOURCE_CORPUS_INDEX",
+      "status": "INDEX_IMPORTED_PRIMARY_TEXT_NOT_EXTRACTED",
+      "definition": "A 306-row hierarchy index was imported with original unit identifiers, section/gate labels, unit types, titles, edition notes and source statuses. Definition, related-term, explicit-relation and Johnson-expression fields are blank in this source workbook; this import is not a semantic dictionary.",
+      "source_refs": [
+        "johnson_neural_system/source_indexes/etz_chaim_index_v0.1.json.gz",
+        "Johnson_Etz_Chaim_Lexicon_v0.1.xlsx"
+      ],
+      "point_frame_refs": [
+        "SOURCE"
+      ],
+      "graph_refs": [
+        "ETZ_CHAIM_SOURCE_INDEX"
+      ],
+      "relations": [
+        "neural-johnson-graph",
+        "johnson-neural-wikipedia"
+      ],
+      "limits": [
+        "Primary Etz Chaim text is not included in this index import.",
+        "No definitions or Johnson expressions were inferred.",
+        "The source workbook's recorded SHA-256 is 7f76f9497069f523648ed714b731e7f79006150b53a49b03cbe16a8136a2e6c5."
+      ]
+    },
+    {
+      "id": "meduzot-14-chapter-registry",
+      "title": "14 Medusot Chapter Registry",
+      "kind": "STRUCTURAL_REGISTRY",
+      "status": "14_IDS_RESERVED_TITLES_BOUNDARIES_PENDING",
+      "definition": "The source repository reserves chapter IDs CH-01 through CH-14, but the authoritative chapter titles, boundaries and term assignments are explicitly pending. The integration imports these IDs as placeholders only.",
+      "source_refs": [
+        "johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md",
+        "https://github.com/tribal-archery/-logicl-neural-order/blob/6e286c1639b158a7b7b135f0408a0b4d823f2a2e/MEDUZOT/14_CHAPTER_MEDUSOT_REGISTRY.md"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "MEDUZOT_CHAPTER_REGISTRY"
+      ],
+      "relations": [
+        "meduzot-175-unit-registry"
+      ],
+      "limits": [
+        "No chapter title, source boundary or unit assignment has been invented."
+      ]
+    },
+    {
+      "id": "meduzot-175-unit-registry",
+      "title": "175 Medusot Unit Registry",
+      "kind": "STRUCTURAL_REGISTRY",
+      "status": "175_IDS_RESERVED_TERM_AND_SOURCE_LOCATORS_PENDING",
+      "definition": "The source repository provides 175 reserved IDs MED-001 through MED-175 with empty term name, chapter, principal medusa, source ID and source locator fields. The integration preserves the empty fields as placeholders.",
+      "source_refs": [
+        "johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv",
+        "https://github.com/tribal-archery/-logicl-neural-order/blob/6e286c1639b158a7b7b135f0408a0b4d823f2a2e/MEDUZOT/175_UNIT_REGISTRY_TEMPLATE.csv"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "LOGICAL"
+      ],
+      "graph_refs": [
+        "MEDUZOT_UNIT_REGISTRY"
+      ],
+      "relations": [
+        "meduzot-14-chapter-registry"
+      ],
+      "limits": [
+        "A reserved ID is not a verified term.",
+        "No chapter membership or semantic relation is inferred."
+      ]
+    },
+    {
+      "id": "meduzot-initial-concept-index-48",
+      "title": "Medusot Initial Concept Index — 48 Candidates",
+      "kind": "TERM_CANDIDATE_INDEX",
+      "status": "USER_SUMMARY_DERIVED_PRIMARY_SOURCE_VALIDATION_REQUIRED",
+      "definition": "The source repository indexes 48 Hebrew term nodes in an initial corpus scope covering Moreh Nevukhim Part I chapters 1–30 as summarized in that repository. Individual node records label semantic text as provisional and awaiting word-for-word primary-source validation. The integration imports the index, not the semantic claims as verified.",
+      "source_refs": [
+        "johnson_neural_system/source_indexes/meduzot_concept_index_48.snapshot.json",
+        "https://github.com/tribal-archery/-logicl-neural-order/blob/6e286c1639b158a7b7b135f0408a0b4d823f2a2e/MEDUZOT/index.json"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "SEMANTIC",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "MEDUZOT_CONCEPT_INDEX"
+      ],
+      "relations": [
+        "meduzot-14-chapter-registry",
+        "meduzot-175-unit-registry"
+      ],
+      "limits": [
+        "All 48 are candidates; primary text and gate mapping require independent review.",
+        "Candidate relations remain unverified and are not promoted to graph edges."
+      ]
+    },
+    {
+      "id": "github-source-identity-audit",
+      "title": "GitHub Source Identity Audit — 15 Repositories",
+      "kind": "SOURCE_AUDIT",
+      "status": "PARTIAL_LIVE_SOURCE_VERIFICATION",
+      "definition": "A live GitHub scan records 15 prioritized repositories, 14 recursive tree scans, commit/tree identifiers and selected source-file reads. The audit identifies name/content mismatches and separates source containment from candidate integration.",
+      "source_refs": [
+        "johnson_neural_system/config/github_source_scan_2026-12-12.json",
+        "johnson_neural_system/graph/source_network_seed.json"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "SOURCE_REPOSITORY_NETWORK"
+      ],
+      "relations": [
+        "neural-johnson-graph"
+      ],
+      "limits": [
+        "No complete content extraction across all 15 repositories.",
+        "One private AI231 repository received root-only inspection because of its unusual default branch.",
+        "No runtime integration is claimed."
       ]
     }
   ]
