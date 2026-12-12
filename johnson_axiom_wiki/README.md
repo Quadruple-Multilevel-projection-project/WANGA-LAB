@@ -55,6 +55,10 @@ The recurring pattern is treated as a demonstrated research finding from the exa
 
 הדף הראשי הוא שער הניווט של כל המערכת: הוא מציג את מטרת הוויקיפדיה, את ממצאי דפוס הסטייה בתרשימים, את שיטת השחזור, את תחומי הידע ואת הקישורים לכל דפי הנושא, המקורות, האקסיומות, הסכמות ומאגרי הנתונים. כל דף נושא צריך לקשר בחזרה לדף הראשי ולדפים הקשורים אליו.
 
+## שתי מערכות הקוגניציה — עקרון ארכיטקטוני מרכזי
+
+ההבחנה בין **מערכת קוגניציה של שימור עצמי** לבין **מערכת קוגניציה של התפתחות והתנהלות** מוגדרת בדף [COGNITIVE_SYSTEMS_SELF_PRESERVATION_AND_DEVELOPMENT.md](COGNITIVE_SYSTEMS_SELF_PRESERVATION_AND_DEVELOPMENT.md). מערכת השימור אחראית לכשירות, שלמות, אבחון, ויסות משאבים, טיפול, בידוד ושחזור; מערכת ההתפתחות אחראית לחקירה, הבנה, למידה והרחבת יכולות. השימור הוא תנאי־סף להפעלת ההתפתחות ונשאר פעיל ברציפות. זהו עיקרון תכנוני; אין להסיק ממנו שהמימוש הושלם.
+
 ## Core axiom architecture and evidence protocol
 
 The two axiom classes and their order of operation are defined in [JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md](JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md): **work axioms** govern the method before source learning; **learned axioms** are reconstructed only after studying the source. The page also defines the project's evidence-review protocol while preserving the distinction between existing scientific evidence status and the project's own evaluation status.
