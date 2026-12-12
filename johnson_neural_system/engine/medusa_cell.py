@@ -100,5 +100,58 @@ def evaluate(block_id: str, envelope: dict, config: dict):
                 "trace":trace,"output_terms":output,"next_route":block["next_route"],
                 "limits":["PASS means form classification only; no truth value is inferred.","No copula/time value is invented; nominal form abstains without an explicit value."]}
 
+    if block_id=="W-BLK-04":
+        propositions=envelope.get("propositions",[])
+        if len(propositions)!=2:
+            return _abstain(block_id,trace,"TWO_PROPOSITIONS_REQUIRED",block["next_route"])
+        left,right=propositions
+        if left.get("subject")!=right.get("subject") or left.get("predicate")!=right.get("predicate"):
+            return _abstain(block_id,trace,"SUBJECT_PREDICATE_PAIR_MISMATCH",block["next_route"])
+        relation_kind=str(envelope.get("relation_kind","")).strip().upper()
+        left_truth=left.get("truth_value")
+        right_truth=right.get("truth_value")
+        output_id=None
+        if relation_kind=="CONTRADICTORY":
+            contradiction_kind=str(envelope.get("contradiction_kind","")).strip().upper()
+            if contradiction_kind not in {"FIRST","SECOND"}:
+                return _abstain(block_id,trace,"CONTRADICTION_KIND_REQUIRED",block["next_route"])
+            if left_truth is not None and right_truth is not None and bool(left_truth)==bool(right_truth):
+                return _lock(block_id,trace,"CONTRADICTORIES_MUST_SATISFY_XOR","CONTRADICTION_HALT",["W-BLK-07"])
+            output_id="LOGIC-030" if contradiction_kind=="FIRST" else "LOGIC-031"
+        elif relation_kind=="CONTRARY":
+            if left_truth is True and right_truth is True:
+                return _lock(block_id,trace,"CONTRARIES_CANNOT_BOTH_BE_TRUE","CONTRADICTION_HALT",["W-BLK-07"])
+            output_id="LOGIC-025"
+        elif relation_kind=="SUBCONTRARY":
+            if left_truth is False and right_truth is False:
+                return _lock(block_id,trace,"SUBCONTRARIES_CANNOT_BOTH_BE_FALSE","CONTRADICTION_HALT",["W-BLK-07"])
+            output_id="LOGIC-028"
+        else:
+            return _abstain(block_id,trace,"RELATION_KIND_NOT_EXPLICIT",block["next_route"])
+        trace.append({"event":"CLASSIFY_OPPOSITION","relation_kind":relation_kind,"output_term":output_id,
+                      "truth_values_supplied":left_truth is not None and right_truth is not None})
+        return {"verdict":"PASS","reason":"OPPOSITION_PAIR_CLASSIFIED","operational_state":"PASS","truth_status":"UNKNOWN",
+                "trace":trace,"output_terms":[{"term_id":output_id,"value":{"left":left,"right":right,"relation_kind":relation_kind}}],
+                "next_route":block["next_route"],
+                "limits":["The relation kind is supplied by the caller; this slice does not infer it from natural language.",
+                          "PASS classifies the relation only; it does not assert the truth of either proposition."]}
+
+    if block_id=="W-BLK-05":
+        proposition_type=str(envelope.get("proposition_type","")).strip().upper()
+        subject=envelope.get("subject")
+        predicate=envelope.get("predicate")
+        if proposition_type not in {"LOGIC-007","LOGIC-008","LOGIC-009","LOGIC-010"} or subject is None or predicate is None:
+            return _abstain(block_id,trace,"PROPOSITION_TYPE_SUBJECT_AND_PREDICATE_REQUIRED",block["next_route"])
+        if proposition_type=="LOGIC-010":
+            return _lock(block_id,trace,"PARTICULAR_NEGATIVE_IS_NOT_CONVERTIBLE","NON_CONVERTIBLE_VETO")
+        output_id="LOGIC-008" if proposition_type=="LOGIC-007" else proposition_type
+        trace.append({"event":"CONVERT_PROPOSITION","input_type":proposition_type,"output_type":output_id,
+                      "subject_predicate_swapped":True})
+        return {"verdict":"PASS","reason":"PROPOSITION_CONVERTED_WITH_SOURCE_LIMITS","operational_state":"PASS","truth_status":"UNKNOWN",
+                "trace":trace,"output_terms":[{"term_id":output_id,"value":{"subject":predicate,"predicate":subject,
+                "conversion":"SIMPLE" if proposition_type in {"LOGIC-008","LOGIC-009"} else "PER_ACCIDENT"}}],
+                "next_route":block["next_route"],
+                "limits":["Universal affirmative converts only to particular affirmative.","Particular negative is blocked.","PASS describes the conversion form, not proposition truth."]}
+
     trace.append({"event":"RULE_NOT_IMPLEMENTED","block_id":block_id})
     return _abstain(block_id,trace,"BLOCK_RULE_NOT_IMPLEMENTED",block["next_route"])
