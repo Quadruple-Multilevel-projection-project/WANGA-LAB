@@ -50,7 +50,7 @@ Unknown remains unknown. Similarity, co-occurrence, shared repository membership
 
 ## Repository and Wix integration
 
-The imported inventory is referenced from `../neural_johnson_repository_graph/config/source_registry.json`. It contains eight repository records and Wix publication surfaces. These are discovery seeds, not a claim that all repositories or all 400 intended sites have been exhaustively validated. Live extraction and equivalence checks are separate jobs.
+The integrated source set references `../neural_johnson_repository_graph/config/source_registry.json` (eight seeded repositories) and `config/priority_inventory.json` (15 prioritized GitHub candidates and 39 Wix site rows). The 400 figure is the target catalog size, not 400 verified live sites. The workbook itself says the account had 67 repositories and that 15 relevant ones were found in an initial name scan. These are discovery/ranking records, not a claim of exhaustive validation. Live extraction, content review and equivalence checks are separate jobs.
 
 Three repository families are represented:
 - semantic/core and language infrastructure;
@@ -61,7 +61,7 @@ The underlying repository records retain their original names and branches. A mi
 
 ## Neural Wikipedia initial scope
 
-The initial catalog covers the architecture's own components and interfaces. Each entry records:
+The initial catalog covers the architecture's own components and interfaces, the priority source inventory and the Etz Chaim source index (306 indexed source units; definitions and Johnson mappings pending). Each entry records:
 - stable article ID and title;
 - article type and lifecycle status;
 - source references;
