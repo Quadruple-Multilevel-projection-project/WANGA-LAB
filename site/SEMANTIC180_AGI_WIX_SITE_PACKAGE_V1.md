@@ -280,3 +280,60 @@ This site describes a proposed architecture and an evaluation plan. Features sho
 Semantic 180 · Research prototype · Version 1.0  
 Architecture descriptions are research proposals, not claims of achieved AGI or independently validated superiority.  
 Canonical specifications and change history: WANGA-LAB repository.
+
+
+---
+
+# ARCHITECTURE ADDENDUM — Cognitive Integrity and Nonlinear Degradation
+
+**Status:** Proposed governance requirement; implementation and empirical validation required.
+
+Semantic 180 must not treat graph size, number of generated representations, or internal consistency as sufficient evidence of semantic progress. Derived representations must preserve source provenance, critical distinctions, temporal and causal boundaries, unresolved alternatives, and recoverability.
+
+## Required controls
+
+- Preserve original sources and immutable versioned snapshots.
+- Record every semantic transformation and distinctions preserved, merged, omitted, added, or left UNKNOWN.
+- Do not allow a derived representation to serve as the sole validator of its own source.
+- Measure source fidelity, boundary preservation, relation validity, provenance coverage, false validation, reconstruction, and audit cost separately.
+- Treat nonlinear or exponential degradation as a hypothesis until a controlled series of measurements supports it.
+- Use PASS, ABSTAIN, LOCK, and FAIL as scoped gate outcomes; missing evidence must not be converted into approval.
+- Preserve rollback and block publication when required integrity tests fail.
+
+The detailed research specification and six linked pages are maintained in the [Johnson Neural Wiki cognitive-integrity section](../johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md): NCD-001 through NCD-006. The terms **Merging Property**, **Nonlinear Degradation**, and **NDI** are project-defined proposals, not established scientific laws or proof of achieved AGI, consciousness, or a newly emerged cognitive faculty.
+
+## Evaluation gate
+
+Before describing these controls as implemented or validated, publish the schema, executable regression tests, benchmark corpus, baseline comparison, measured results, failure cases, and reproducible run artifacts. Until then, label the controls **specified / proposed**, not **implemented / validated**.
+
+
+---
+
+# DEVELOPMENT ADDENDUM — Engineering Development Plan
+
+## Canonical development document
+
+The current standalone engineering plan is maintained in WANGA-LAB:
+
+`semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md`
+
+Canonical repository URL: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/feature/johnson-axiom-neural-wiki-v1/semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md
+
+## Required Wix integration
+
+The Wix Innovation Authority briefing should link to this development plan from its home page and from the neurocognitive-authority page. The evidence page should list it as a planning artifact and display the status boundary below. The Epistemic Map and Epistemic Brain sites should link to the same canonical document rather than host divergent copies.
+
+## Public status statement
+
+This document is a versioned development plan. It specifies proposed work packages, dependencies, deliverables, acceptance criteria, infrastructure needs and evaluation steps. It does not claim that all components are implemented or that Semantic 180 has already passed empirical or independent validation.
+
+Use four distinct labels on all sites: SPECIFIED, IMPLEMENTED, TESTED, INDEPENDENTLY VALIDATED. A PR merge or website publication proves only that a repository/site change was integrated or published; it does not prove runtime implementation or scientific validation.
+
+## Funding rationale
+
+The architecture cannot build itself. Funding and infrastructure are requested to enable engineering implementation, integration, experiments, measurement and independent review. The absence of completed validation is a defined development task, not a claim that validation has already been achieved and not a reason to postpone the work required to produce evidence.
+
+
+## Five-axiom dynamic cognition specification
+
+Canonical file: `semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md` on the current Semantic 180 integration branch. This working specification defines dynamic, versioned knowledge-graph projections. It must be presented as a specification until executable update logic, regression tests and measured runs exist.
