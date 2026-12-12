@@ -86,7 +86,7 @@ class UnifiedSystemTests(unittest.TestCase):
             self.assertEqual(result["logic_med_registry_crosswalk_candidate_count"], 175)
             self.assertEqual(result["logic_chapter_gate_crosswalk_candidate_count"], 14)
             self.assertEqual(len(result["source_graph"]["edges"]), 1362)
-            self.assertEqual(result["article_count"], 765)
+            self.assertEqual(result["article_count"], 767)
             self.assertGreaterEqual(result["wix_surface_count"], 1)
 
 if __name__ == "__main__":
