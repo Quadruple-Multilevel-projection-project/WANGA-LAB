@@ -47,6 +47,62 @@ class MedusaCellTests(unittest.TestCase):
         self.assertEqual(result["verdict"], "LOCK")
         self.assertEqual(result["reason"], "REJECT_NON_ASSERTIVE")
 
+    def test_wblk02_reduces_unspecified_to_particular(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-02", {
+            "cell_id":"test-cell-004","source_refs":["test-source:row-4"],"assertive":True,
+            "terms":[{"term_id":"LOGIC-017","value":"UNSPECIFIED"},{"term_id":"LOGIC-018","value":"AFFIRMATIVE"}]
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["term_id"], "LOGIC-008")
+        self.assertEqual(result["output_terms"][0]["value"]["quantity"], "PARTICULAR")
+        self.assertEqual(result["truth_status"], "UNKNOWN")
+
+    def test_wblk02_vetoes_universalization_of_unspecified(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-02", {
+            "cell_id":"test-cell-005","source_refs":["test-source:row-5"],"assertive":True,
+            "context":{"requested_quantity":"UNIVERSAL"},
+            "terms":[{"term_id":"LOGIC-017","value":"UNSPECIFIED"},{"term_id":"LOGIC-018","value":"NEGATIVE"}]
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "UNSPECIFIED_SCOPE_CANNOT_BE_UNIVERSALIZED")
+
+    def test_wblk03_classifies_verb_as_two_term(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-03", {
+            "cell_id":"test-cell-006","source_refs":["test-source:row-6"],
+            "terms":[{"term_id":"LOGIC-001","value":"subject"},{"term_id":"LOGIC-002","value":"runs"},{"term_id":"LOGIC-023","value":"VERB"}]
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["term_id"], "LOGIC-019")
+        self.assertEqual(result["output_terms"][0]["value"]["form"], "TWO_TERM")
+
+    def test_wblk03_classifies_noun_as_three_term_with_explicit_copula(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-03", {
+            "cell_id":"test-cell-007","source_refs":["test-source:row-7"],
+            "terms":[{"term_id":"LOGIC-001","value":"subject"},{"term_id":"LOGIC-002","value":"wise"},{"term_id":"LOGIC-023","value":"NOUN"}],
+            "context":{"copula_time":"PRESENT"}
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["term_id"], "LOGIC-020")
+        self.assertEqual(result["output_terms"][0]["value"]["copula_time"], "PRESENT")
+
+    def test_wblk03_abstains_instead_of_inventing_copula(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-03", {
+            "cell_id":"test-cell-008","source_refs":["test-source:row-8"],
+            "terms":[{"term_id":"LOGIC-001","value":"subject"},{"term_id":"LOGIC-002","value":"wise"},{"term_id":"LOGIC-023","value":"NOUN"}]
+        }, config)
+        self.assertEqual(result["verdict"], "ABSTAIN")
+        self.assertEqual(result["reason"], "COPULA_TIME_REQUIRED_FOR_NOMINAL_PREDICATE")
+
     def test_unimplemented_blocks_abstain_instead_of_passing(self):
         engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
         config = engine.load_config(ROOT)
