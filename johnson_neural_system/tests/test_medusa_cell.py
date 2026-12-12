@@ -218,7 +218,7 @@ class MedusaCellTests(unittest.TestCase):
     def test_unimplemented_blocks_abstain_instead_of_passing(self):
         engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
         config = engine.load_config(ROOT)
-        result = engine.evaluate("W-BLK-02", {
+        result = engine.evaluate("W-BLK-07", {
             "cell_id":"test-cell-003",
             "source_refs":["test-source:row-3"],
             "assertive":True,
