@@ -317,7 +317,7 @@ The current standalone engineering plan is maintained in WANGA-LAB:
 
 `semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md`
 
-Canonical repository URL: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/feature/johnson-axiom-neural-wiki-v1/semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md
+Canonical repository URL: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md
 
 ## Required Wix integration
 
