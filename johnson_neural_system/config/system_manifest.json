@@ -371,8 +371,8 @@
     "page_count": 767,
     "publication_status": "NOT_PUBLISHED",
     "status": "CI_VALIDATED",
-    "workflow_run_id": 48908130428,
-    "artifact_id": 16587720512,
-    "artifact_sha256": "06cf22338f321ccc718af2f15cce79f8d8fe30c4982613920bd006bb16512e54"
+    "workflow_run_id": 48908223501,
+    "artifact_id": 16587415370,
+    "artifact_sha256": "67e9326138e10f516f39782b2d62ec5f6f454aa8e4669241cc3eabf29fe6f32f"
   }
 }
