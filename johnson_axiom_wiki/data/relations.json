@@ -1,6 +1,6 @@
 {
-  "schema_version": "johnson-axiom-relations/1.0",
-  "status": "CANDIDATE_EDGES_NOT_SEMANTICALLY_VALIDATED",
+  "schema_version": "johnson-axiom-relations/1.1",
+  "status": "CANDIDATE_EDGES_WITH_SOURCE_SCOPED_COSMOLOGY_AXIOMS",
   "relation_types": [
     {
       "type": "PREREQUISITE_FOR",
@@ -49,6 +49,18 @@
     {
       "type": "HYBRIDIZES_WITH",
       "definition": "Two architecture families are explicitly combined in a named design."
+    },
+    {
+      "type": "CONTAINS_AS_ENCOMPASSING_STRUCTURE",
+      "definition": "A source-described structure is presented as encompassing a whole domain; does not mean it is merely the sum of contained nodes."
+    },
+    {
+      "type": "EXPANDS_INTO",
+      "definition": "A source-described encompassing aspect is said to be the origin/point from which multiple worlds or levels spread."
+    },
+    {
+      "type": "DUAL_REPRESENTATION_OF",
+      "definition": "Two coordinated representations describe distinct aspects of one modeled domain and must not be collapsed into one another."
     }
   ],
   "edges": [
@@ -239,17 +251,47 @@
       "source_refs": [
         "WEB-AGENTIC-2025-01"
       ]
+    },
+    {
+      "from": "adam-kadmon",
+      "type": "CONTAINS_AS_ENCOMPASSING_STRUCTURE",
+      "to": "infinite-worlds-multiverse",
+      "status": "SOURCE_DERIVED_RELATION_FROM_USER_SUPPLIED_ETZ_CHAIM_EXCERPT",
+      "source_refs": [
+        "SRC-ETZ-CHAIM-INTRO-USER-EXCERPT"
+      ]
+    },
+    {
+      "from": "adam-kadmon",
+      "type": "EXPANDS_INTO",
+      "to": "infinite-worlds-multiverse",
+      "status": "SOURCE_DERIVED_RELATION_FROM_USER_SUPPLIED_ETZ_CHAIM_EXCERPT",
+      "source_refs": [
+        "SRC-ETZ-CHAIM-INTRO-USER-EXCERPT"
+      ]
+    },
+    {
+      "from": "dual-representation-of-multiversal-structure",
+      "type": "DUAL_REPRESENTATION_OF",
+      "to": "infinite-worlds-multiverse",
+      "status": "USER_DIRECTED_ARCHITECTURAL_MAPPING"
+    },
+    {
+      "from": "dual-representation-of-multiversal-structure",
+      "type": "DUAL_REPRESENTATION_OF",
+      "to": "knowledge-representation",
+      "status": "PROJECT_ARCHITECTURAL_MAPPING"
     }
   ],
-  "note": "Edges are editorial/methodological candidates. They do not assert logical entailment, historical influence, or verified causation. Each revision must update snapshot metadata and cumulative term list. New relation edges are candidates until implementation-level validation.",
+  "note": "Edges are editorial/methodological candidates. They do not assert logical entailment, historical influence, or verified causation. Each revision must update snapshot metadata and cumulative term list. New relation edges are candidates until implementation-level validation. Cycle 003 adds source-scoped edges for the multiplicity of worlds and the encompassing Adam Kadmon aspect, plus a distinct project-level dual-representation mapping. Modern 'multiverse' and neural-graph terminology are explicitly marked as interpretive/architectural labels, not source wording.",
   "snapshot": {
-    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-    "cycle_id": "JAW-CYCLE-002",
-    "captured_at_utc": "2026-12-12T08:59:20Z",
-    "captured_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
+    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+    "cycle_id": "JAW-CYCLE-003",
+    "captured_at_utc": "2026-12-12T11:38:00Z",
+    "captured_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
     "timezone": "Asia/Jerusalem",
-    "catalog_version": "1.1.0",
-    "terms_extracted_to_date": 47,
+    "catalog_version": "1.2.0",
+    "terms_extracted_to_date": 49,
     "terms": [
       {
         "id": "johnson-axiom-wiki",
@@ -532,6 +574,18 @@
         "title": "Neural architecture search (NAS)",
         "category": "Optimization and design",
         "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "infinite-worlds-multiverse",
+        "title": "Infinite worlds and Adam Kadmon as an encompassing structure",
+        "category": "Kabbalistic cosmology / source-derived axiom",
+        "epistemic_status": "TEXTUALLY_EXPLICIT_IN_USER_SUPPLIED_EXCERPT; EDITION_AND_PAGINATION_UNVERIFIED"
+      },
+      {
+        "id": "dual-representation-of-multiversal-structure",
+        "title": "Dual representation: world-graph and encompassing point",
+        "category": "Neural encyclopedia architecture / source-to-model mapping",
+        "epistemic_status": "PROJECT_ARCHITECTURAL_INTERPRETATION_GROUNDED_IN_SOURCE_EXCERPT; NOT_A_HISTORICAL_CLAIM_ABOUT_THE_TEXT"
       }
     ],
     "scope_note": "Snapshot of terms present in the wiki catalog at this revision. It is not a claim that all AI architectures worldwide have been exhaustively enumerated."
