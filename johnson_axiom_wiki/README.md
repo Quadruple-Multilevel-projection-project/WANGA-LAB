@@ -209,3 +209,16 @@ The source-derived claims and the modern architecture mapping are stored as sepa
 The project proposal for merge validation, source/boundary preservation, recursive contamination controls, independent auditability, and nonlinear degradation measurement is documented in [JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md](JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md). Its machine-readable proposal records and metrics are in [data/cognitive_integrity_module.json](data/cognitive_integrity_module.json).
 
 This is a project architecture proposal, not a claim of an implemented neural network or a scientifically established Merging Property. Implementation and empirical validation remain required.
+
+
+## NCD research pages — cognitive integrity and nonlinear degradation
+
+The six linked pages separate cumulative representational loss, graph/audit growth, diagnostic capture, Merging Property, the proposed NDI measurement protocol, and prevention/rollback:
+- [NCD-001](NCD-001_CUMULATIVE_REPRESENTATIONAL_DEGRADATION.md)
+- [NCD-002](NCD-002_NONLINEAR_GRAPH_GROWTH.md)
+- [NCD-003](NCD-003_REFLEXIVE_DIAGNOSTIC_CAPTURE.md)
+- [NCD-004](NCD-004_MERGING_PROPERTY.md)
+- [NCD-005](NCD-005_NDI_MEASUREMENT_PROTOCOL.md)
+- [NCD-006](NCD-006_PREVENTION_RECONSTRUCTION_ROLLBACK.md)
+
+They are project research specifications, not evidence that a neural network has been implemented or that historical degradation has been measured. The official architecture overview remains [Semantic 180 AGI-Oriented Architecture](../site/SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md).
