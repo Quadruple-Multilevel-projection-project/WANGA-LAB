@@ -16,6 +16,7 @@
 
 ## ארכיטקטורה ופרוטוקולים
 
+- [מנגנון קוגניציה עצמית והפשטה רקורסיבית — מעטפות קוגניטיביות V0.1](architecture/SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md): הבחנה בין מקור, ייצוג, יחסים לוגיים־אנליטיים, השגה מופשטת ואונטולוגיה; הפרדה בין מנגנון הקוגניציה למנגנון הבקרה והתיקון.
 - [מודל קוגניציה מתפתחת — מפה דינמית ואקסיומות הנוצרות בסוף התהליך](architecture/COGNITIVE_DYNAMICS_AXIOM_EMERGENCE_V0_1.md).
 - [פרוטוקול שחזור דיאגרמות מתוך המקור](research/SOURCE_FIRST_DIAGRAM_RECONSTRUCTION_PROTOCOL_V0_1.md).
 - [מפת הארכיטקטורה הדינמית וארבע הוויקיפדיות](../docs/semantic-180/dynamic-cognition-and-evolving-graph.md).
@@ -31,11 +32,9 @@
 
 **מצב:** מסמכי הארכיטקטורה והניווט פורסמו ב-Git. פרסום מסמך אינו הוכחה שמנגנון האינטגרציה או יכולות הקוגניציה כבר מומשו ונבדקו בזמן ריצה.
 
-
 ## Blueprint research
 
 - [Johnson Neural Blueprints — Emergent Properties V0.1](blueprints/JOHNSON_NEURAL_BLUEPRINTS_EMERGENT_PROPERTIES_V0_1.md): architecture candidates, candidate emergent properties and proposed measurement sequence. These are not measured or deployed capabilities.
-
 
 ## Source-grounded architecture pages
 
@@ -46,7 +45,6 @@ These pages summarize the available Recall Magma X architecture cards and existi
 3. [Receptors, Gates and the Johnson Graph](pages/03-receptors-gates-and-johnson-graph-v1.md)
 4. [Bat Ayin and Bat Kol — Focus, Channels and Decision Contract](pages/04-bat-ayin-bat-kol-contract-v1.md)
 5. [Authority, Execution and Audit — Role Boundaries](pages/05-authority-execution-audit-v1.md)
-
 
 ## Neural Johnson system implementation seed
 
@@ -59,7 +57,3 @@ These pages summarize the available Recall Magma X architecture cards and existi
 - The 175 logical receptors, 175 indexed terms, 14 gates and 14 medusot remain distinct registries.
 - The one-eye / two-eye architecture discrepancy remains open.
 - No 14×175 relation matrix or one-to-one MED/LOGIC/CHAPTER/GATE mapping is generated without source-backed approval.
-- Operational state (PASS / ABSTAIN / LOCK / FAIL) remains separate from epistemic status.
-- The Johnson language grammar and processor contract remain pending.
-- The 14 Weight Blocks are execution-configuration blocks from the project PDF; they are not identified as the 14 medusot.
-- The Medusa Cell runtime has executable slices for W-BLK-01–06; W-BLK-07–14 remain ABSTAIN pending implementation and tests.
