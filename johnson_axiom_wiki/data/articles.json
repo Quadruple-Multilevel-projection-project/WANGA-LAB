@@ -1,7 +1,7 @@
 {
   "schema_version": "johnson-axiom-wiki/1.0",
   "catalog_status": "DYNAMIC_RESEARCH_CATALOG_WITH_LITERATURE_SEEDED_TERMS",
-  "generated_from": "Semantic 180 / Johnson Axiom Graph discussion, 2026-12-12; Cycle 003",
+  "generated_from": "Semantic 180 / Johnson Neural Wiki — Cycle 004; structure-preservation contract linked to Secondbrain document 1062",
   "articles": [
     {
       "id": "johnson-axiom-wiki",
@@ -4872,6 +4872,113 @@
           "status": "PROJECT_ARCHITECTURAL_AXIOM_REQUIRES_SCHEMA_AND_VALIDATION"
         }
       ]
+    },
+    {
+      "id": "semantic180-run-mode-contract",
+      "title": "Semantic 180 — Run-mode selection and structure-preservation contract",
+      "category": "Epistemic methodology and runtime governance",
+      "record_kind": "MODEL_OPERATIONAL_CONTRACT",
+      "epistemic_status": "USER_DIRECTED_OPERATIONAL_CONTRACT_REQUIRES_RUNTIME_ENFORCEMENT_TEST",
+      "definition": "A mandatory per-run classification contract for deciding whether ordinary graph representation is sufficient or the Semantic 180 source-preserving protocol must be activated. When activated, the workflow preserves source boundaries, extracted units, nested or multiple envelopes and aggregates, explicit relations, preliminary formal representation of logic and analytics, and equivalence checks before accepting a transformed representation.",
+      "scope_note": "This is an operational contract for model behavior and a documented project requirement. Saving it in the wiki does not prove automatic runtime enforcement. The number and hierarchy of envelopes and aggregates are not specified here and must not be inferred.",
+      "claims": [
+        {
+          "claim": "Every run must first classify whether the task is ordinary representation or requires the Semantic 180 source-preserving protocol.",
+          "evidence_status": "USER_DIRECTED_OPERATIONAL_CONTRACT",
+          "source_refs": [
+            "SRC-SEMANTIC180-SECOND-BRAIN-1062"
+          ]
+        },
+        {
+          "claim": "If source reconstruction, axioms, semantic relations, ontology formation, nested envelopes, or equivalence-preserving transformation are involved, the ordinary graph-only workflow is insufficient.",
+          "evidence_status": "USER_DIRECTED_OPERATIONAL_CONTRACT",
+          "source_refs": [
+            "SRC-SEMANTIC180-SECOND-BRAIN-1062"
+          ]
+        },
+        {
+          "claim": "Automatic runtime enforcement remains unverified until an external gate and repeatable tests demonstrate that the protocol is invoked and can block a noncompliant action.",
+          "evidence_status": "IMPLEMENTATION_REQUIREMENT_NOT_VERIFIED",
+          "source_refs": [
+            "SRC-SEMANTIC180-SECOND-BRAIN-1062"
+          ]
+        }
+      ],
+      "relations": [
+        "source-immersion",
+        "axiom-reconstruction",
+        "knowledge-representation",
+        "meta-cognition"
+      ],
+      "page_metadata": {
+        "last_updated_at_utc": "2026-12-12T21:39:19.155Z",
+        "last_updated_at_local": "2026-12-12 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-004",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-SEMANTIC180-CONTRACT",
+        "catalog_version": "1.2.1",
+        "terms_extracted_to_date": 50,
+        "term_snapshot": [
+          "johnson-axiom-wiki",
+          "source-immersion",
+          "system-mastery",
+          "axiom-reconstruction",
+          "axiom-lineage",
+          "backward-evidence-reconstruction",
+          "bottleneck-record",
+          "decisive-version",
+          "decisive-understanding",
+          "four-orderings",
+          "editorial-layer",
+          "edition-witness",
+          "source-layer",
+          "cycle-configuration",
+          "dense-transformer",
+          "mixture-of-experts",
+          "state-space-models",
+          "linear-attention",
+          "rag",
+          "graph-memory",
+          "agentic-systems",
+          "symbolic-planning",
+          "neural-generative-agents",
+          "multi-agent-systems",
+          "test-time-compute",
+          "verifier-models",
+          "world-models-jepa",
+          "neuro-symbolic-ai",
+          "continual-learning",
+          "liquid-neural-networks",
+          "gpu-accelerators",
+          "tpu-accelerators",
+          "npu-accelerators",
+          "asic-accelerators",
+          "fpga-accelerators",
+          "chiplet-architecture",
+          "network-on-chip",
+          "photonic-computing",
+          "neuromorphic-computing",
+          "analog-in-memory-computing",
+          "memory-centric-computing",
+          "hardware-software-co-design",
+          "edge-cloud-routing",
+          "knowledge-representation",
+          "meta-cognition",
+          "distillation-quantization",
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure",
+          "semantic180-run-mode-contract"
+        ]
+      },
+      "revision_history": [
+        {
+          "at_utc": "2026-12-12T21:39:19.155Z",
+          "at_local": "2026-12-12 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-004",
+          "change": "Added the Semantic 180 per-run mode-selection and structure-preservation contract; runtime enforcement explicitly remains unverified.",
+          "status": "USER_DIRECTED_OPERATIONAL_CONTRACT"
+        }
+      ]
     }
   ],
   "sources": [
@@ -4955,16 +5062,23 @@
       "status": "EXTERNAL_REVIEW_RETRIEVED_2026-12-12",
       "date": "2026-08-28",
       "note": "Preprint surveys hardware architectures and argues memory bandwidth/data movement are key constraints; treat as preprint, not settled consensus."
+    },
+    {
+      "id": "SRC-SEMANTIC180-SECOND-BRAIN-1062",
+      "title": "Semantic 180 — structure-preserving operating protocol, Secondbrain document 1062",
+      "type": "PRIVATE_PROJECT_MEMORY_DOCUMENT",
+      "status": "USER_DIRECTED_PROJECT_CONTRACT",
+      "note": "Private source record in Secondbrain, document_id=1062, child of document_id=1059. The public wiki page is a project-facing derivative; this source record does not expose the private Secondbrain document."
     }
   ],
   "snapshot": {
-    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-    "cycle_id": "JAW-CYCLE-002",
-    "captured_at_utc": "2026-12-12T08:59:20Z",
-    "captured_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
+    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-SEMANTIC180-CONTRACT",
+    "cycle_id": "JAW-CYCLE-004",
+    "captured_at_utc": "2026-12-12T21:39:19.155Z",
+    "captured_at_local": "2026-12-12 Asia/Jerusalem",
     "timezone": "Asia/Jerusalem",
-    "catalog_version": "1.1.0",
-    "terms_extracted_to_date": 47,
+    "catalog_version": "1.2.1",
+    "terms_extracted_to_date": 50,
     "terms": [
       {
         "id": "johnson-axiom-wiki",
@@ -5247,6 +5361,24 @@
         "title": "Neural architecture search (NAS)",
         "category": "Optimization and design",
         "epistemic_status": "LITERATURE_SEEDED_CANDIDATE_REQUIRES_PRIMARY_SOURCE_AND_IMPLEMENTATION_REVIEW"
+      },
+      {
+        "id": "infinite-worlds-multiverse",
+        "title": "Infinite worlds and Adam Kadmon as an encompassing structure",
+        "category": "Kabbalistic cosmology / source-derived axiom",
+        "epistemic_status": "TEXTUALLY_EXPLICIT_IN_USER_SUPPLIED_EXCERPT; EDITION_AND_PAGINATION_UNVERIFIED"
+      },
+      {
+        "id": "dual-representation-of-multiversal-structure",
+        "title": "Dual representation: world-graph and encompassing point",
+        "category": "Neural encyclopedia architecture / source-to-model mapping",
+        "epistemic_status": "PROJECT_ARCHITECTURAL_INTERPRETATION_GROUNDED_IN_SOURCE_EXCERPT; NOT_A_HISTORICAL_CLAIM_ABOUT_THE_TEXT"
+      },
+      {
+        "id": "semantic180-run-mode-contract",
+        "title": "Semantic 180 — Run-mode selection and structure-preservation contract",
+        "category": "Epistemic methodology and runtime governance",
+        "epistemic_status": "USER_DIRECTED_OPERATIONAL_CONTRACT_REQUIRES_RUNTIME_ENFORCEMENT_TEST"
       }
     ],
     "scope_note": "Snapshot of terms present in the wiki catalog at this revision. It is not a claim that all AI architectures worldwide have been exhaustively enumerated."
