@@ -39,7 +39,7 @@
 
 ## 1. Master architecture — one connected map, distinct layers
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
   subgraph REALITY["360° reality and place field"]
     R360["REALITY_FIELD_360<br/>All encountered views and contexts"]
@@ -117,7 +117,7 @@ flowchart TB
   SPECIAL --> PUPIL
   BAT -. "observed behavior may be represented in the wiki" .-> MASTER
   JELLY -. "coordination layer; not an internal eye component" .-> MASTER
-\`\`\`
+```
 
 **Interpretation boundary:** this diagram connects the project's described components into one navigable architecture. It does not assert that the full system is already implemented, that the pupil autonomously discovers every focal point, or that the learning loop has been validated.
 
@@ -136,7 +136,7 @@ flowchart TB
 
 ### 2.2 Place graph
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
   R360["360° FIELD<br/>Intended scope of encountered realities"]
   TOTAL["TOTAL_PLACE<br/>Cumulative context across time"]
@@ -152,7 +152,7 @@ flowchart TB
   FOCUS -->|"focus input"| PUPIL
   RETINA --> PUPIL
   PUPIL --> PROCESS
-\`\`\`
+```
 
 ### 2.3 Explicit prohibitions
 
@@ -184,7 +184,7 @@ The existing Johnson catalog contains the IDs total-and-particular-place and 360
 
 ### 3.2 Three Bat Ayin diagrams recovered from the project PDF
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
   subgraph LEFT["BAT-AYIN-LOGIC"]
     N1["NANO-CORE 1"]
@@ -212,7 +212,7 @@ flowchart TB
 
   TERMS --> CROSS
   PROOF --> CROSS
-\`\`\`
+```
 
 **Source status:** the three diagram identifiers and their intended roles appear in the uploaded 2026-12-09 Google Search export. That PDF contains generated diagrams and assistant-generated explanatory text; it is a project artifact, not a verified primary-text edition. Therefore the specific RSG mappings and exact 175-term inventory remain provisional.
 
@@ -253,7 +253,7 @@ The PDF project artifact uses the following identifiers. They are preserved as p
 
 ### 4.2 RSG process diagram
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
   CLAIM["Claim / phenomenon / uncertain proposition"]
   R1["RSG-01<br/>Sense"]
@@ -278,7 +278,7 @@ flowchart TB
   R5 --> DECIDE
   DECIDE -->|"yes — subject to source verification"| R6
   DECIDE -->|"no"| OPEN
-\`\`\`
+```
 
 **Boundary:** this is a diagram of the RSG workflow as described in the project PDF, not a verified formalization of Saadia Gaon's original method. The labels and mapping require comparison with the exact primary text and a specified edition.
 
@@ -354,7 +354,7 @@ This crosswalk is PROVISIONAL_HYPOTHESIS. The exact 175-term source inventory an
 
 ### 5.2 Seven provisional introduction headings
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
   CORE["ARI_HAKDAMOT_CORE<br/>PROVISIONAL_CORE_KEY"]
   I1["INTRO-01<br/>Adam Partzuf and the five Partzufim"]
@@ -372,7 +372,7 @@ flowchart TB
   CORE --> I6
   CORE --> I7
   I6 -. "primary reading lens; still provisional" .-> CORE
-\`\`\`
+```
 
 Introduction 6 is designated the strongest reading lens because it requires the reader to identify the level and aspect being discussed before interpreting a passage: Adam Kadmon itself or emanated lights; ear, nose, mouth, eye and forehead lights; Akudim, Nekudim and rectified Atzilut; ABYA; the relevant Partzuf; Iggulim or Yosher; surrounding or inner light; essence or vessels; and the relevant temporal/state condition.
 
@@ -380,7 +380,7 @@ The list records headings and distinctions visible in the supplied Sha'ar HaHakd
 
 ### 5.3 Textual authority — scoped by author
 
-\`\`\`mermaid
+```mermaid
 flowchart TB
   ARI["ARI TEXTUAL LAYER"]
   SHAAR["SHA'AR HAHAKDAMOT"]
@@ -398,7 +398,7 @@ flowchart TB
   RASHASH_ETZ -. "possible controlling version for Rashash" .-> RASHRULE
   ARI -. "do not transfer one author's authority to another" .-> DIV
   RASHASH -. "compare independently" .-> DIV
-\`\`\`
+```
 
 **Binding project rule within Ari material:** in a textual uncertainty, contradiction or wording difference within Ari's writings, Sha'ar HaHakdamot controls.
 
@@ -414,7 +414,7 @@ flowchart TB
 
 The current neural_wikipedia/README.md describes three models — **Index**, **Encyclopedia**, and **Language Model** — each with channels and temporal state, coordinated by a central synchronizer.
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
   INDEX["INDEX<br/>model"]
   ENC["ENCYCLOPEDIA<br/>model"]
@@ -425,7 +425,7 @@ flowchart LR
   ENC --- SYNC
   LM --- SYNC
   GRAPH -. "indexed / represented / queried — exact contracts remain open" .-> SYNC
-\`\`\`
+```
 
 The README does not specify detailed interfaces or a formal mapping from these three models to the eye components. This file therefore does not invent such a mapping.
 
