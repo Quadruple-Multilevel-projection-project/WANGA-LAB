@@ -86,7 +86,9 @@ Generated output is written under `johnson_neural_system/output/` and is a deriv
 
 A live scan of the 15 prioritized GitHub entries is recorded in `config/github_source_scan_2026-12-12.json`. Fourteen repository trees were scanned and pinned to commits. The main neural-order repository's 14 chapter IDs, 175 unit IDs and 48-term initial concept index were imported as source snapshots. The Etz Chaim 306-row index was imported with its source SHA-256 and original empty definition/Johnson fields preserved.
 
-The deterministic source graph builder composes repository/file evidence, 306 source-index records, 48 candidate terms, 14 chapter placeholders and 175 unit placeholders. It writes the generated graph to `output/source_network.json` before the Wiki projection reads it. The Wiki builder projects those into source-index pages without treating them as verified semantic definitions. See [Source Extraction Report](docs/SOURCE_EXTRACTION_REPORT_2026-12-12.md).
+A separate project PDF supplied a table of all 175 global logic IDs, with gate, term name, input port, output port and boundary. The table was extracted into a source snapshot. Two gate-local count conflicts (G07 and G14) remain unresolved, and the MED/LOGIC and CH/gate crosswalks remain candidates only.
+
+The deterministic source graph builder composes **776 nodes and 1,362 edges** (742 source-structural; 620 candidate). The Wiki builder projects **765 pages**, including 175 individual logic-term pages and 14 gate pages. CI validated the graph and Wiki build; publication remains disabled. See [Source Extraction Report](docs/SOURCE_EXTRACTION_REPORT_2026-12-12.md).
 
 ## Immediate blockers
 
