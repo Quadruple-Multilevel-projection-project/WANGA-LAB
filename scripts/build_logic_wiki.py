@@ -43,8 +43,10 @@ def validate(root):
         if article.get("kind") != "ESTABLISHED_REFERENCE" and not article.get("scope_note"):
             errors.append("Non-reference article %s must declare scope_note." % article.get("id"))
     for source in sources:
-        if not source.get("uri") or not source.get("status"):
-            errors.append("Source %r missing URI or status." % source.get("id"))
+        # Private user excerpts have no public URI; preserve them as non-link provenance.
+        uri_required = source.get("type") != "USER_PROVIDED_TRUNCATED_SOURCE"
+        if (uri_required and not source.get("uri")) or not source.get("status"):
+            errors.append("Source %r missing required URI or status." % source.get("id"))
     if not articles:
         errors.append("No wiki articles configured.")
     if not agents.get("agents"):
@@ -119,7 +121,8 @@ def render(root, out):
         ]
         for ref in a.get("sources", []):
             s = sources[ref]
-            rows.append("- [%s](%s) — %s (%s)." % (s["title"], s["uri"], s["id"], s["status"]))
+            source_label = "[%s](%s)" % (s["title"], s["uri"]) if s.get("uri") else s["title"] + " (no public URI; user-provided excerpt)"
+            rows.append("- %s — %s (%s)." % (source_label, s["id"], s["status"]))
         rows += ["", "## Related entries", ""]
         for ref in a.get("relations", []):
             rows.append("- [%s](%s.md)" % (by_id[ref]["title"], ref))
@@ -143,11 +146,15 @@ def render(root, out):
         md.append("")
     md += ["## Research sources", ""]
     for s in catalog["sources"]:
-        md.append("- [%s](%s) — %s." % (s["title"], s["uri"], s["status"]))
+        label = "[%s](%s)" % (s["title"], s["uri"]) if s.get("uri") else s["title"] + " (no public URI; user-provided excerpt)"
+        md.append("- %s — %s." % (label, s["status"]))
     (out / "INDEX.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     cards = []
     for a in articles:
-        source_links = " ".join('<a href="%s">%s</a>' % (html.escape(sources[r]["uri"], quote=True), html.escape(sources[r]["title"])) for r in a["sources"])
+        source_links = " ".join(
+          ('<a href="%s">%s</a>' % (html.escape(sources[r]["uri"], quote=True), html.escape(sources[r]["title"])))
+          if sources[r].get("uri") else html.escape(sources[r]["title"] + " (no public URI; user-provided excerpt)")
+          for r in a["sources"])
         rel_links = " ".join('<a href="#%s">%s</a>' % (html.escape(r, quote=True), html.escape(by_id[r]["title"])) for r in a["relations"])
         cards.append('<article class="entry" id="%s" data-search="%s"><div class="meta">%s · %s</div><h2>%s</h2><p>%s</p><p class="scope"><b>Boundary:</b> %s</p><p><b>Sources:</b> %s</p><p><b>Related:</b> %s</p></article>' % (
           html.escape(a["id"], quote=True), html.escape((a["title"]+" "+a["category"]+" "+a["definition"]).casefold(), quote=True),
