@@ -1526,7 +1526,8 @@
         "multi-layer-cognitive-pipeline",
         "cognitive-execution-graph",
         "point-provenance-and-epistemic-state",
-        "principle-of-representational-completeness"
+        "principle-of-representational-completeness",
+        "vitruvian-man-as-multidimensional-representation-open-question"
       ]
     },
     {
@@ -1546,7 +1547,46 @@
         "total-and-particular-place",
         "semantic-superposition",
         "johnson-abstract-point",
-        "multi-layer-cognitive-pipeline"
+        "multi-layer-cognitive-pipeline",
+        "vitruvian-man-as-multidimensional-representation-open-question"
+      ]
+    },
+    {
+      "id": "vitruvian-man-as-multidimensional-representation-open-question",
+      "title": "האדם הוויטרובי של לאונרדו דה וינצ'י: דיאגרמה רב־ממדית, יחס הזהב ושאלת הפענוח",
+      "category": "היסטוריה של המדע / גאומטריה / קוגניציה / ארכיטקטורת ייצוג",
+      "kind": "OPEN_RESEARCH_QUESTION",
+      "status": "OPEN_UNRESOLVED_QUESTION",
+      "definition": "ערך מחקר פתוח הבוחן אם אפשר לקרוא את האדם הוויטרובי של לאונרדו דה וינצ'י לא רק כדיאגרמה של פרופורציות גוף בתוך מעגל וריבוע, אלא גם כמבנה ייצוגי רב־ממדי המקשר בין גוף, גאומטריה, כיוונים, מרכז, היקף ויחסים. השאלה נשארת פתוחה: האם דה וינצ'י זיהה ופענח עיקרון כולל הדומה לעקרון שלמות הייצוג הנחקר ב-Semantic 180, או שהדיאגרמה שלו מממשת בעיקר פתרון גאומטרי־אנטומי מקומי?",
+      "research_question": "האם האדם הוויטרובי הוא דיאגרמה רב־ממדית של שלמות ייצוג, והאם יש הצדקה לקשר את מבנהו ליחס הזהב — או שמא מדובר במערכת פרופורציות וגאומטריה שאינה מקודדת את העיקרון הסמנטי הכולל שאנו מפתחים?",
+      "subquestions": [
+        "מה בדיוק נלקח מ-De Architectura של ויטרוביוס, ומה דה וינצ'י שינה או הוסיף?",
+        "האם המעגל והריבוע הם שתי מסגרות גאומטריות בלבד, או שהם מייצגים יחד מערכות יחסים שונות של גוף, מרכז, היקף ומרחב?",
+        "האם ניתן להראות מתוך הטקסט של לאונרדו או ממבנה הדיאגרמה עצמה שימוש מכוון ביחס הזהב, או שהקישור אליו הוא השלכה מאוחרת?",
+        "האם דה וינצ'י הבין את הדיאגרמה כמערכת יחסים רב־ממדית, או שהקריאה הזאת היא הרחבה מודרנית שאינה מתועדת אצלו?",
+        "האם אפשר להעמיד את הדיאגרמה מול עקרון העיגול בכתבי האריז״ל בלי לטעון להשפעה היסטורית שלא הוכחה?"
+      ],
+      "source_boundary": "הקשר הישיר המתועד הוא בין דה וינצ'י לבין ויטרוביוס: הקטלוג של מכון מקס פלאנק מתאר את הציור כהמחשה לתיאור האדם הראוי בתוך עיגול וריבוע. מחקר על יחס הזהב מציין כי אין ראיה שדה וינצ'י השתמש ביחס הזהב בציורי פרופורציות האדם, וכי הטקסט שלו מציין יחסים של מספרים שלמים. מחקר גאומטרי אחר בוחן מבנים אפשריים ליחס בין המעגל לריבוע. לכן אין לקבוע כרגע שהציור מקודד יחס הזהב או עיקרון סמנטי רב־ממדי.",
+      "interpretation_boundary": "האפשרות לקרוא את הדיאגרמה כמבנה רב־ממדי היא שאלת המחקר של Semantic 180, ולא עובדה היסטורית מוכחת על כוונתו של דה וינצ'י. גם השאלה אם דה וינצ'י הושפע מכתבים יהודיים או ממסורת האריז״ל אינה מבוססת במקורות שנבדקו; אין לנסח השפעה כזאת כעובדה. יש לבדוק כרונולוגיה, ערוצי העברה, כתבי יד, תיעוד קריאה וקשרים היסטוריים לפני כל מסקנה.",
+      "research_protocol": [
+        "לנתח בנפרד את המקור הוויטרובי, את הערותיו של לאונרדו ואת הגאומטריה של הציור.",
+        "לבדוק את היחסים המספריים בפועל מול יחס הזהב, יחסים שלמים והצעות גאומטריות חלופיות.",
+        "להבחין בין דיאגרמה דו־ממדית, מודל גאומטרי רב־ממדי וייצוג סמנטי רב־ממדי.",
+        "לבדוק השפעה היסטורית רק באמצעות ראיות מתוארכות ומסלולי העברה מתועדים.",
+        "להשאיר את שאלת הפענוח ואת הקשר ל-Semantic 180 פתוחים עד להשלמת הבדיקה."
+      ],
+      "sources": [
+        "SRC-LEONARDO-VITRUVIAN-MPIWG-CATALOG",
+        "SRC-VITRUVIAN-GOLDEN-RATIO-REVIEW",
+        "SRC-MURTINHO-VITRUVIAN-GEOMETRY-2015",
+        "SRC-CAMBRIDGE-VITRUVIUS-RECEPTION-2024"
+      ],
+      "relations": [
+        "principle-of-representational-completeness",
+        "eye-derived-circularity-and-cognitive-orientation",
+        "360-degree-representation",
+        "total-and-particular-place",
+        "semantic-superposition"
       ]
     }
   ],
@@ -1869,6 +1909,38 @@
       "type": "USER_SUPPLIED_DIRECT_SOURCE_TRANSCRIPTION",
       "status": "DIRECT_TEXT_SUPPLIED_IN_CONVERSATION_LINK_NOT_INDEPENDENTLY_REOPENED",
       "note": "הציטוט הארוך שסופק ישירות בשיחה ביום 2026-12-12 נשמר כטקסט מקור שסופק בידי המשתמש, ולא כזיכרון או פרפרזה. הקישור המצורף נשמר כמזהה המקור; לא נטען שאומת עצמאית דרך פתיחת הקישור."
+    },
+    {
+      "id": "SRC-LEONARDO-VITRUVIAN-MPIWG-CATALOG",
+      "title": "Max Planck Institute for the History of Science — Leonardo, The Vitruvian Man (ca. 1490)",
+      "uri": "https://www.mpiwg-berlin.mpg.de/sites/default/files/2021-03/Leo_Catalogo_English_final.pdf",
+      "type": "INSTITUTIONAL_CATALOGUE",
+      "status": "WEB_RESEARCHED",
+      "note": "מתאר את הדף כהמחשה לתיאורו של ויטרוביוס על האדם בתוך עיגול וריבוע."
+    },
+    {
+      "id": "SRC-VITRUVIAN-GOLDEN-RATIO-REVIEW",
+      "title": "The golden ratio—dispelling the myth",
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10792139/",
+      "type": "PEER_REVIEWED_ARTICLE",
+      "status": "WEB_RESEARCHED",
+      "note": "המאמר טוען שאין בסיס לייחס לדה וינצ'י שימוש ביחס הזהב בציורי פרופורציות האדם, ומדגיש שהיחסים הכתובים בציור הוויטרובי הם יחסי מספרים שלמים."
+    },
+    {
+      "id": "SRC-MURTINHO-VITRUVIAN-GEOMETRY-2015",
+      "title": "Leonardo’s Vitruvian Man Drawing: A New Interpretation Looking at Leonardo’s Geometric Constructions",
+      "uri": "https://doi.org/10.1007/s00004-015-0247-7",
+      "type": "SCHOLARLY_ARTICLE",
+      "status": "WEB_RESEARCHED",
+      "note": "מחקר גאומטרי הבוחן הצעות שונות לבניית היחס בין המעגל לריבוע ומציין את הקשר ההיסטורי בין דה וינצ'י ללוקה פאצ'ולי."
+    },
+    {
+      "id": "SRC-CAMBRIDGE-VITRUVIUS-RECEPTION-2024",
+      "title": "Perfection in Rule or a License to Innovate? Early Modern Architects Read Vitruvius Book 3.1",
+      "uri": "https://www.cambridge.org/core/journals/ramus/article/perfection-in-rule-or-a-license-to-innovate-early-modern-architects-read-vitruvius-book-31/5245C5EA389C7DC9492BA9A6A48A0361",
+      "type": "SCHOLARLY_ARTICLE",
+      "status": "WEB_RESEARCHED",
+      "note": "דן בקבלה של ויטרוביוס בתקופה המודרנית המוקדמת ובהבדלים בין הדימוי של דה וינצ'י לבין פרופורציות ויטרוביוס."
     }
   ]
 }
