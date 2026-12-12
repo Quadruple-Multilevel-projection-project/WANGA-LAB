@@ -1,0 +1,34 @@
+name: Johnson Neural Wikipedia
+
+on:
+  pull_request:
+    paths:
+      - 'johnson_neural_system/**'
+      - 'neural_johnson_repository_graph/**'
+      - 'logic_wiki/data/articles.json'
+      - '.github/workflows/johnson-neural-wiki.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'johnson_neural_system/**'
+      - 'neural_johnson_repository_graph/**'
+      - 'logic_wiki/data/articles.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test unified Johnson architecture
+        run: python3 -m unittest discover -s johnson_neural_system/tests -v
+      - name: Build source-led Wiki export
+        run: python3 johnson_neural_system/scripts/build_wiki.py --root .
+      - name: Validate JSON outputs
+        run: python3 -m json.tool johnson_neural_system/output/wiki_catalog.json > /dev/null
