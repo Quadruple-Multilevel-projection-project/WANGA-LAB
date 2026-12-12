@@ -1,7 +1,7 @@
 # NCD-006 — מניעה, שחזור ו־Rollback
 
 **מזהה:** NCD-006 · **סטטוס:** דרישות הנדסיות מוצעות; יישום דורש בדיקות  
-**ניווט:** [דף הבית](NEURAL_WIKIPEDIA_INDEX.md) · [NCD-001](NCD-001_CUMULATIVE_REPRESENTATIONAL_DEGRADATION.md) · [NCD-005](NCD-005_NDI_MEASUREMENT_PROTOCOL.md)
+**ניווט:** [דף הבית](NEURAL_WIKIPEDIA_INDEX.md) · [שתי מערכות הקוגניציה — שימור עצמי והתפתחות](COGNITIVE_SYSTEMS_SELF_PRESERVATION_AND_DEVELOPMENT.md) · [NCD-001](NCD-001_CUMULATIVE_REPRESENTATIONAL_DEGRADATION.md) · [NCD-005](NCD-005_NDI_MEASUREMENT_PROTOCOL.md)
 
 ## עיקרון
 אין לחכות עד שהגרף יהיה גדול כדי לגלות שהמקור אבד. כל ייצוג נגזר חייב להיות מבוקר בעת יצירתו. המקור נשמר, הטרנספורמציה מתועדת, והאישור ניתן רק להיקף שנבדק.
