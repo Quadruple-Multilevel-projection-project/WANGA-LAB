@@ -65,7 +65,7 @@ def main():
                   "source_frame":"SOURCE","point_address_status":"PENDING_SOURCE_BOUNDARY_AND_COORDINATE_MAPPING",
                   "truth_status":"INTERPRETATION","operational_state":"ABSTAIN","status":"PRIMARY_SOURCE_VALIDATION_REQUIRED"})
         add_edge(edges,nid,"file:local:meduzot-48-index","LISTED_IN",source_ref="johnson_neural_system/source_indexes/meduzot_concept_index_48.snapshot.json",purpose="Exact membership in the imported 48-term index; semantic candidate remains unverified.")
-    chapter_ids=sorted(set(re.findall(r"CH-\\d{2}",chapters_text)))
+    chapter_ids=sorted(set(re.findall(r"CH-\d{2}",chapters_text)))
     for cid in chapter_ids:
         nid="source:meduzot:"+cid
         add_node({"node_id":nid,"node_type":"CHAPTER_PLACEHOLDER","title":cid,"source_frame":"SOURCE","point_address_status":"PENDING",
