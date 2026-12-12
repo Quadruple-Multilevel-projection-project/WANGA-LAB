@@ -1,7 +1,7 @@
 {
   "schema_version": "johnson-axiom-wiki/1.0",
   "catalog_status": "DYNAMIC_RESEARCH_CATALOG_WITH_LITERATURE_SEEDED_TERMS",
-  "generated_from": "Semantic 180 / Johnson Axiom Graph discussion, 2026-12-12",
+  "generated_from": "Semantic 180 / Johnson Axiom Graph discussion, 2026-12-12; Cycle 003",
   "articles": [
     {
       "id": "johnson-axiom-wiki",
@@ -29,12 +29,12 @@
         "cycle-configuration"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -82,9 +82,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -93,6 +95,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -119,12 +128,12 @@
         "source-layer"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -172,9 +181,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -183,6 +194,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -201,12 +219,12 @@
         "study-order"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -254,9 +272,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -265,6 +285,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -292,12 +319,12 @@
         "backward-evidence-reconstruction"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -345,9 +372,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -356,6 +385,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -375,12 +411,12 @@
         "editorial-layer"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -428,9 +464,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -439,6 +477,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -466,12 +511,12 @@
         "axiom-lineage"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -519,9 +564,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -530,6 +577,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -548,12 +602,12 @@
         "cycle-configuration"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -601,9 +655,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -612,6 +668,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -630,12 +693,12 @@
         "axiom-lineage"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -683,9 +746,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -694,6 +759,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -712,12 +784,12 @@
         "cycle-configuration"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -765,9 +837,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -776,6 +850,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -803,12 +884,12 @@
         "axiom-reconstruction"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -856,9 +937,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -867,6 +950,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -886,12 +976,12 @@
         "axiom-lineage"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -939,9 +1029,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -950,6 +1042,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -968,12 +1067,12 @@
         "backward-evidence-reconstruction"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1021,9 +1120,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1032,6 +1133,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1050,12 +1158,12 @@
         "axiom-lineage"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1103,9 +1211,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1114,6 +1224,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1140,12 +1257,12 @@
         "axiom-reconstruction"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1193,9 +1310,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1204,6 +1323,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1231,12 +1357,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1284,9 +1410,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1295,6 +1423,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1322,12 +1457,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1375,9 +1510,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1386,6 +1523,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1413,12 +1557,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1466,9 +1610,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1477,6 +1623,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1504,12 +1657,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1557,9 +1710,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1568,6 +1723,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1595,12 +1757,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1648,9 +1810,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1659,6 +1823,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1686,12 +1857,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1739,9 +1910,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1750,6 +1923,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1778,12 +1958,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1831,9 +2011,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1842,6 +2024,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1869,12 +2058,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -1922,9 +2111,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -1933,6 +2124,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -1960,12 +2158,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2013,9 +2211,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2024,6 +2224,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2052,12 +2259,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2105,9 +2312,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2116,6 +2325,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2143,12 +2359,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2196,9 +2412,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2207,6 +2425,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2234,12 +2459,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2287,9 +2512,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2298,6 +2525,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2325,12 +2559,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2378,9 +2612,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2389,6 +2625,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2416,12 +2659,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2469,9 +2712,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2480,6 +2725,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2507,12 +2759,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2560,9 +2812,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2571,6 +2825,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2598,12 +2859,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2651,9 +2912,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2662,6 +2925,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2690,12 +2960,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2743,9 +3013,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2754,6 +3026,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2781,12 +3060,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2834,9 +3113,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2845,6 +3126,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2872,12 +3160,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -2925,9 +3213,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -2936,6 +3226,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -2964,12 +3261,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3017,9 +3314,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3028,6 +3327,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3055,12 +3361,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3108,9 +3414,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3119,6 +3427,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3146,12 +3461,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3199,9 +3514,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3210,6 +3527,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3237,12 +3561,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3290,9 +3614,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3301,6 +3627,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3329,12 +3662,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3382,9 +3715,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3393,6 +3728,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3421,12 +3763,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3474,9 +3816,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3485,6 +3829,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3513,12 +3864,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3566,9 +3917,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3577,6 +3930,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3605,12 +3965,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3658,9 +4018,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3669,6 +4031,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3696,12 +4065,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3749,9 +4118,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3760,6 +4131,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3787,12 +4165,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3840,9 +4218,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3851,6 +4231,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3878,12 +4265,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -3931,9 +4318,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -3942,6 +4331,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -3970,12 +4366,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4023,9 +4419,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -4034,6 +4432,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -4061,12 +4466,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4114,9 +4519,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -4125,6 +4532,13 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
         }
       ]
     },
@@ -4152,12 +4566,12 @@
         "Which chip/platform generation changes the feasible configuration?"
       ],
       "page_metadata": {
-        "last_updated_at_utc": "2026-12-12T08:59:20Z",
-        "last_updated_at_local": "2026-12-12 10:59:20 Asia/Jerusalem",
-        "cycle_id": "JAW-CYCLE-002",
-        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-105920-IL",
-        "catalog_version": "1.1.0",
-        "terms_extracted_to_date": 47,
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
         "term_snapshot": [
           "johnson-axiom-wiki",
           "source-immersion",
@@ -4205,9 +4619,11 @@
           "knowledge-representation",
           "meta-cognition",
           "distillation-quantization",
-          "neural-architecture-search"
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
         ],
-        "instruction": "Every page revision must carry the timestamp, cycle, and cumulative catalog snapshot. The page's own claims remain separately source-scoped."
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
       },
       "revision_history": [
         {
@@ -4216,6 +4632,244 @@
           "cycle_id": "JAW-CYCLE-002",
           "change": "Added/updated cumulative term snapshot and dynamic AI architecture catalog.",
           "status": "LITERATURE_SEEDED_OR_PROJECT_METHOD; NOT ALL ITEMS VERIFIED"
+        },
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Cycle 003: added source-scoped Kabbalistic cosmology axioms and neural-wiki graph mapping.",
+          "status": "TEXTUAL_SOURCE_CLAIMS_SEPARATED_FROM_MODERN_ARCHITECTURAL_INTERPRETATION"
+        }
+      ]
+    },
+    {
+      "id": "infinite-worlds-multiverse",
+      "title": "Infinite worlds and Adam Kadmon as an encompassing structure",
+      "category": "Kabbalistic cosmology / source-derived axiom",
+      "record_kind": "SOURCE_DERIVED_AXIOM_CANDIDATE",
+      "epistemic_status": "TEXTUALLY_EXPLICIT_IN_USER_SUPPLIED_EXCERPT; EDITION_AND_PAGINATION_UNVERIFIED",
+      "definition": "The Etz Chaim passage describes many thousands and myriads of kinds of worlds, and then isolates one first light/structure, whose collective form is called Adam Kadmon, as encompassing the whole חלל and from which the worlds spread. The passage also states that many worlds without end preceded the ten sefirot of Atzilut.",
+      "scope_note": "The term 'multiverse' is a modern comparative label used here to describe the textual multiplicity of worlds. It is not a claim that the passage proves the existence of a physical multiverse in contemporary cosmology.",
+      "source_excerpt": {
+        "work": "Etz Chaim (עץ חיים), Ari/Chaim Vital tradition",
+        "location": "Opening introduction / branch on the order of worlds within the חלל; exact edition, page and folio not supplied in the conversation",
+        "quoted_spans": [
+          "כמה אלפים ורבבות מיני עולמות",
+          "פרט א' אשר הוא כולל את כל החלל הזה אשר ממנו מתפשטים כל העולמות",
+          "כמה וכמה עולמות לאין קץ קדמו אליהם"
+        ],
+        "source_status": "USER_SUPPLIED_PRIMARY_TEXT_EXCERPT; BIBLIOGRAPHIC_WITNESS_AND_EXACT_PAGINATION_NOT_YET_VERIFIED"
+      },
+      "claims": [
+        {
+          "claim": "The passage explicitly states that the lights and emanations in the חלל comprise many thousands and myriads of kinds of worlds.",
+          "evidence_status": "DIRECT_QUOTATION_FROM_USER_SUPPLIED_PRIMARY_TEXT",
+          "source_refs": [
+            "SRC-ETZ-CHAIM-INTRO-USER-EXCERPT"
+          ]
+        },
+        {
+          "claim": "The passage identifies a particular encompassing aspect that includes the whole חלל and from which all the aforementioned worlds spread; it names the collective ten sefirot of the first light Adam Kadmon.",
+          "evidence_status": "DIRECT_QUOTATION_FROM_USER_SUPPLIED_PRIMARY_TEXT",
+          "source_refs": [
+            "SRC-ETZ-CHAIM-INTRO-USER-EXCERPT"
+          ]
+        },
+        {
+          "claim": "The passage says that many worlds without end preceded the ten sefirot called Atzilut.",
+          "evidence_status": "DIRECT_QUOTATION_FROM_USER_SUPPLIED_PRIMARY_TEXT",
+          "source_refs": [
+            "SRC-ETZ-CHAIM-INTRO-USER-EXCERPT"
+          ]
+        }
+      ],
+      "relations": [
+        "dual-representation-of-multiversal-structure",
+        "adam-kadmon",
+        "infinite-worlds"
+      ],
+      "open_questions": [
+        "Verify the exact edition, gate/branch heading, page/folio and textual variants against a specified witness.",
+        "Compare the wording with the cited Tikkunim passages and Zohar references in the source."
+      ],
+      "page_metadata": {
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
+        "term_snapshot": [
+          "johnson-axiom-wiki",
+          "source-immersion",
+          "system-mastery",
+          "axiom-reconstruction",
+          "axiom-lineage",
+          "backward-evidence-reconstruction",
+          "bottleneck-record",
+          "decisive-version",
+          "decisive-understanding",
+          "four-orderings",
+          "editorial-layer",
+          "edition-witness",
+          "source-layer",
+          "cycle-configuration",
+          "dense-transformer",
+          "mixture-of-experts",
+          "state-space-models",
+          "linear-attention",
+          "rag",
+          "graph-memory",
+          "agentic-systems",
+          "symbolic-planning",
+          "neural-generative-agents",
+          "multi-agent-systems",
+          "test-time-compute",
+          "verifier-models",
+          "world-models-jepa",
+          "neuro-symbolic-ai",
+          "continual-learning",
+          "liquid-neural-networks",
+          "gpu-accelerators",
+          "tpu-accelerators",
+          "npu-accelerators",
+          "asic-accelerators",
+          "fpga-accelerators",
+          "chiplet-architecture",
+          "network-on-chip",
+          "photonic-computing",
+          "neuromorphic-computing",
+          "analog-in-memory-computing",
+          "memory-centric-computing",
+          "hardware-software-co-design",
+          "edge-cloud-routing",
+          "knowledge-representation",
+          "meta-cognition",
+          "distillation-quantization",
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
+        ],
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
+      },
+      "revision_history": [
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Initial source-derived axiom record created from the user-provided Etz Chaim excerpt.",
+          "status": "PRIMARY_TEXT_EXCERPT_RECORDED; BIBLIOGRAPHIC_VERIFICATION_PENDING"
+        }
+      ]
+    },
+    {
+      "id": "dual-representation-of-multiversal-structure",
+      "title": "Dual representation: world-graph and encompassing point",
+      "category": "Neural encyclopedia architecture / source-to-model mapping",
+      "record_kind": "ARCHITECTURAL_AXIOM_CANDIDATE",
+      "epistemic_status": "PROJECT_ARCHITECTURAL_INTERPRETATION_GROUNDED_IN_SOURCE_EXCERPT; NOT_A_HISTORICAL_CLAIM_ABOUT_THE_TEXT",
+      "definition": "The neural encyclopedia is to represent the same total structure in two coordinated ways: (1) as a graph of many worlds, levels, manifestations and relations, and (2) as an encompassing structural point that represents the whole domain from which the graph's worlds and ordered levels unfold. Neither representation may replace or be reduced to the other.",
+      "scope_note": "The source text supplies the cosmological distinction between multiplicity and an encompassing Adam Kadmon aspect. Mapping that distinction to a neural encyclopedia graph and a whole-structure node is a modern Semantic 180 design axiom, not terminology attributed to the Kabbalistic source.",
+      "claims": [
+        {
+          "claim": "The source distinguishes many worlds from an encompassing aspect that includes the whole חלל and from which those worlds spread.",
+          "evidence_status": "SOURCE_GROUNDED_INTERPRETATION",
+          "source_refs": [
+            "SRC-ETZ-CHAIM-INTRO-USER-EXCERPT"
+          ]
+        },
+        {
+          "claim": "Semantic 180's neural encyclopedia must preserve both the distributed graph of worlds/levels and a distinct encompassing representation of the whole structure.",
+          "evidence_status": "USER_DIRECTED_ARCHITECTURAL_AXIOM",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        },
+        {
+          "claim": "Relations of inclusion, emanation, manifestation and ordering must be typed separately; a graph edge must not be mistaken for the encompassing whole, and the encompassing node must not be mistaken for the sum of graph nodes.",
+          "evidence_status": "USER_DIRECTED_ARCHITECTURAL_AXIOM",
+          "source_refs": [
+            "SRC-USER-DISCUSSION-2026-12-12"
+          ]
+        }
+      ],
+      "relations": [
+        "infinite-worlds-multiverse",
+        "adam-kadmon",
+        "knowledge-representation",
+        "graph-memory"
+      ],
+      "open_questions": [
+        "Define typed edges for containment, emanation, manifestation, precedence and clothing/embodiment without conflating them.",
+        "Specify how the encompassing representation indexes or governs graph regions without flattening local structures."
+      ],
+      "page_metadata": {
+        "last_updated_at_utc": "2026-12-12T11:38:00Z",
+        "last_updated_at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+        "cycle_id": "JAW-CYCLE-003",
+        "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+        "catalog_version": "1.2.0",
+        "terms_extracted_to_date": 49,
+        "term_snapshot": [
+          "johnson-axiom-wiki",
+          "source-immersion",
+          "system-mastery",
+          "axiom-reconstruction",
+          "axiom-lineage",
+          "backward-evidence-reconstruction",
+          "bottleneck-record",
+          "decisive-version",
+          "decisive-understanding",
+          "four-orderings",
+          "editorial-layer",
+          "edition-witness",
+          "source-layer",
+          "cycle-configuration",
+          "dense-transformer",
+          "mixture-of-experts",
+          "state-space-models",
+          "linear-attention",
+          "rag",
+          "graph-memory",
+          "agentic-systems",
+          "symbolic-planning",
+          "neural-generative-agents",
+          "multi-agent-systems",
+          "test-time-compute",
+          "verifier-models",
+          "world-models-jepa",
+          "neuro-symbolic-ai",
+          "continual-learning",
+          "liquid-neural-networks",
+          "gpu-accelerators",
+          "tpu-accelerators",
+          "npu-accelerators",
+          "asic-accelerators",
+          "fpga-accelerators",
+          "chiplet-architecture",
+          "network-on-chip",
+          "photonic-computing",
+          "neuromorphic-computing",
+          "analog-in-memory-computing",
+          "memory-centric-computing",
+          "hardware-software-co-design",
+          "edge-cloud-routing",
+          "knowledge-representation",
+          "meta-cognition",
+          "distillation-quantization",
+          "neural-architecture-search",
+          "infinite-worlds-multiverse",
+          "dual-representation-of-multiversal-structure"
+        ],
+        "instruction": "Every page revision carries the same cumulative snapshot metadata; each claim remains separately source-scoped."
+      },
+      "revision_history": [
+        {
+          "at_utc": "2026-12-12T11:38:00Z",
+          "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+          "cycle_id": "JAW-CYCLE-003",
+          "change": "Initial dual-representation axiom created: multiversal graph plus distinct encompassing whole-structure representation.",
+          "status": "PROJECT_ARCHITECTURAL_AXIOM_REQUIRES_SCHEMA_AND_VALIDATION"
         }
       ]
     }
@@ -4596,5 +5250,13 @@
       }
     ],
     "scope_note": "Snapshot of terms present in the wiki catalog at this revision. It is not a claim that all AI architectures worldwide have been exhaustively enumerated."
+  },
+  "catalog_version": "1.2.0",
+  "cycle": {
+    "cycle_id": "JAW-CYCLE-003",
+    "snapshot_id": "JAW-SNAPSHOT-2026-12-12-133800-IL",
+    "at_utc": "2026-12-12T11:38:00Z",
+    "at_local": "2026-12-12 13:38:00 Asia/Jerusalem",
+    "terms_extracted_to_date": 49
   }
 }
