@@ -1,0 +1,49 @@
+{
+  "schema_version": "semantic180-abstract-point-field/0.1",
+  "field_id": "semantic180:field:360",
+  "title": "360-degree abstract point field",
+  "status": "STRUCTURAL_SEED_ONLY",
+  "coordinate_contract": {
+    "angular_domain": {"min": 0, "max_exclusive": 360, "unit": "degree"},
+    "radial_domain": {"min": 0, "max_inclusive": 1, "unit": "normalized"},
+    "continuous_addressing": true,
+    "finite_sector_count_is_not_the_field": true,
+    "lazy_refinement": true
+  },
+  "anchors": [
+    {
+      "anchor_id": "semantic180:field:360",
+      "kind": "field",
+      "label": "360-degree field",
+      "address": null,
+      "status": "ARCHITECTURAL_FRAME"
+    },
+    {
+      "anchor_id": "semantic180:field:360:center",
+      "kind": "center",
+      "label": "Center anchor",
+      "address": {"theta_deg": 0, "rho": 0, "depth": 0},
+      "status": "STRUCTURAL_ANCHOR_NOT_AUTHORITY"
+    },
+    {
+      "anchor_id": "semantic180:field:360:boundary",
+      "kind": "boundary",
+      "label": "Circular boundary",
+      "address": {"theta_deg": 0, "rho": 1, "depth": 0},
+      "status": "STRUCTURAL_ANCHOR_NOT_EXCLUSION"
+    }
+  ],
+  "domain_frames": [
+    {"frame_id": "semantic", "status": "TO_BE_DEFINED_FROM_APPROVED_SOURCE"},
+    {"frame_id": "logical", "status": "TO_BE_DEFINED_FROM_APPROVED_SOURCE"},
+    {"frame_id": "epistemic", "status": "TO_BE_DEFINED_FROM_APPROVED_SOURCE"},
+    {"frame_id": "temporal", "status": "TO_BE_DEFINED_FROM_APPROVED_SOURCE"},
+    {"frame_id": "source", "status": "TO_BE_DEFINED_FROM_APPROVED_SOURCE"}
+  ],
+  "rules": [
+    "Do not interpret angle, radius, center or boundary as truth, authority or ontology.",
+    "Do not invent domain coordinates; each frame requires an approved mapping rule.",
+    "Unknown remains explicit and is not converted to falsehood.",
+    "Neural Johnson graph links carry type, scope, direction and provenance."
+  ]
+}
