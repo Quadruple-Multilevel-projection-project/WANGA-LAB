@@ -34,6 +34,14 @@ jobs:
         run: python3 johnson_neural_system/scripts/build_source_graph.py --root .
       - name: Build source-led Wiki export
         run: python3 johnson_neural_system/scripts/build_wiki.py --root .
+      - name: Upload generated source graph and Wiki catalog
+        uses: actions/upload-artifact@v4
+        with:
+          name: johnson-neural-wiki-${{ github.sha }}
+          path: |
+            johnson_neural_system/output/source_network.json
+            johnson_neural_system/output/wiki_catalog.json
+          if-no-files-found: error
       - name: Validate JSON outputs
         run: |
           python3 -m json.tool johnson_neural_system/output/source_network.json > /dev/null
