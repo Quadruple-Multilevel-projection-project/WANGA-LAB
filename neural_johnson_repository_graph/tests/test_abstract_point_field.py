@@ -1,10 +1,12 @@
 import importlib.util
+import sys
 from pathlib import Path
 import unittest
 
 MODULE = Path(__file__).resolve().parents[1] / "geometry" / "abstract_point_field.py"
 spec = importlib.util.spec_from_file_location("abstract_point_field", MODULE)
 mod = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = mod
 spec.loader.exec_module(mod)
 
 
