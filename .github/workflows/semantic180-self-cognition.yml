@@ -23,3 +23,5 @@ jobs:
         run: python -m unittest discover -s tests -p "test_self_cognition.py" -v
       - name: Test reflection provider adapter
         run: python -m unittest discover -s tests -p "test_reflection_provider.py" -v
+      - name: Test crash detection and recovery envelopes
+        run: python -m unittest discover -s tests -p "test_crash_recovery.py" -v
