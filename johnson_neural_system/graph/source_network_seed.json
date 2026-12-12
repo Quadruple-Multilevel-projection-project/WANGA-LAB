@@ -1,0 +1,997 @@
+{
+  "schema_version": "johnson-source-network/0.1.0",
+  "status": "PARTIAL_LIVE_SOURCE_GRAPH",
+  "generated_at": "2026-12-12",
+  "nodes": [
+    {
+      "node_id": "repo:AmbassadorOv/SEMANTIC_AXIOM.md",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "AmbassadorOv/SEMANTIC_AXIOM.md",
+      "branch": "master",
+      "commit": "8dc21944c491882ce69e2800170b05a6616635fb",
+      "tree": "709737b1838e1cd8db77ab4ecd0a421e43448132",
+      "tree_count": 398,
+      "visibility": "private",
+      "status": "NAME_CONTENT_MISMATCH",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "branch": "main",
+      "commit": "ff46223e0e9fe4bff14fe8b6877553dc7d675b3b",
+      "tree": "3a2965f7c0a5e858429e26995bbc9a8b7aeafe3d",
+      "tree_count": 76,
+      "visibility": "public",
+      "status": "CONTENT_REVIEWED_PARTIAL",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:AmbassadorOv/Project-AI231-Miorna",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "AmbassadorOv/Project-AI231-Miorna",
+      "branch": "main",
+      "commit": "a9af87ac6f583d5be23310c51743a20ff42d9427",
+      "tree": "98d44e3a9c1fe488bb68b70509185e9ff8cff129",
+      "tree_count": 1,
+      "visibility": "private",
+      "status": "README_ONLY_REVIEWED",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "branch": "master",
+      "commit": "2a658768ba0112f74e70956588b0f8e6d958f971",
+      "tree": "7d9adce78184a4a164406f98727c93f2bd5514f7",
+      "tree_count": 6,
+      "visibility": "public",
+      "status": "NAME_CONTENT_MISMATCH",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:tribal-archery/MAM-parsed",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "tribal-archery/MAM-parsed",
+      "branch": "main",
+      "commit": "d07ad9704386dc564a1c214852ca2b544cc973bf",
+      "tree": "9b56178fc51b9e6c6868740b5d5ae59d4304bd77",
+      "tree_count": 59,
+      "visibility": "public",
+      "status": "SOURCE_CORPUS_AND_TOPOLOGY_REVIEWED",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:AmbassadorOv/Qualia",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "AmbassadorOv/Qualia",
+      "branch": "main",
+      "commit": "54e24e9d097a5b3a8d69e71bc52a913d169ec30e",
+      "tree": "430f29a5e82a5bf636ecb586859bfef33bf3e73b",
+      "tree_count": 6,
+      "visibility": "public",
+      "status": "CONTENT_REVIEWED_PARTIAL",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:AmbassadorOv/WANGA-LAB.-01",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "AmbassadorOv/WANGA-LAB.-01",
+      "branch": "main",
+      "commit": "335e55b9db43f359282c19c8a1e30e34e74c6a01",
+      "tree": "5126f3ad9cd9a2a1635fa2d381b096ba7fcd60e6",
+      "tree_count": 4216,
+      "visibility": "public",
+      "status": "ARCHITECTURE_AND_SUBSYSTEMS_REVIEWED_PARTIAL",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:AmbassadorOv/Nanomathematics",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "AmbassadorOv/Nanomathematics",
+      "branch": "master",
+      "commit": "6eba57c8e4b4c434a2bde5df9df1c61f8f370d74",
+      "tree": "4801304f0024fd5760743a6fa7c072e8a84f4211",
+      "tree_count": 7,
+      "visibility": "public",
+      "status": "MINIMAL_REPOSITORY_REVIEWED",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "branch": "main",
+      "commit": "5a1515f2e641482cf4584b922d52c9cef52df423",
+      "tree": "29a737fc14476fcf681ad6895ba3cfeab711d739",
+      "tree_count": 50,
+      "visibility": "public",
+      "status": "CONTENT_REVIEWED_PARTIAL",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "branch": "main",
+      "commit": "b0a1b2633409604c534bfc88664e02f457dbeb5c",
+      "tree": "f3dc0f4d2d89cc378dfe79d6383c51f0293372e6",
+      "tree_count": 4,
+      "visibility": "public",
+      "status": "README_ONLY_REVIEWED",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "branch": "main",
+      "commit": "82789778e916b61c84eeef060cc8d7fbf0d85d03",
+      "tree": "9688262be8d737e1c21cceafaee93c88b6870e5d",
+      "tree_count": 4197,
+      "visibility": "public",
+      "status": "CANONICAL_INTEGRATION_HOST",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:Quadruple-Multilevel-projection-project/Qualia",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "Quadruple-Multilevel-projection-project/Qualia",
+      "branch": "main",
+      "commit": "95de58aa795a5ccfe1adcb20a3c24b8dc2e079e8",
+      "tree": "da29e8e10ac1103507e487a047cccde522619aa7",
+      "tree_count": 6,
+      "visibility": "public",
+      "status": "CONTENT_REVIEWED_PARTIAL",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:tribal-archery/MAM-parse",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "tribal-archery/MAM-parse",
+      "branch": "main",
+      "commit": "dcc925ff3034d202f96e9b507d03148adc207698",
+      "tree": "035f789879e74d96de3e12b9388ae77198cd5378",
+      "tree_count": 1,
+      "visibility": "private",
+      "status": "README_ONLY_REVIEWED",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:tribal-archery/-logicl-neural-order",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "tribal-archery/-logicl-neural-order",
+      "branch": "master",
+      "commit": "6e286c1639b158a7b7b135f0408a0b4d823f2a2e",
+      "tree": "963e4037cb9f2d870fa92a6819edc464c4bf204b",
+      "tree_count": 167,
+      "visibility": "public",
+      "status": "PRIMARY_NEURAL_ORDER_SOURCE_REVIEWED_PARTIAL",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    },
+    {
+      "node_id": "repo:tribal-archery/AI231.meta.io",
+      "node_type": "GITHUB_REPOSITORY",
+      "repository": "tribal-archery/AI231.meta.io",
+      "branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+      "tree": null,
+      "tree_count": null,
+      "visibility": "private",
+      "status": "ROOT_CONTENTS_ONLY_BRANCH_NAME_NONSTANDARD",
+      "source_scan": "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "contains:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS:README.md",
+      "source_id": "repo:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "target_id": "file:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS:masorah_system/ARCHITECTURE_CONFIG.yaml",
+      "source_id": "repo:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "target_id": "file:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS:masorah_system/ARCHITECTURE_CONFIG.yaml",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS/blob/main/masorah_system/ARCHITECTURE_CONFIG.yaml"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS:research/logic_book/schema.json",
+      "source_id": "repo:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "target_id": "file:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS:research/logic_book/schema.json",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS/blob/main/research/logic_book/schema.json"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/Project-AI231-Miorna:README.md",
+      "source_id": "repo:AmbassadorOv/Project-AI231-Miorna",
+      "target_id": "file:AmbassadorOv/Project-AI231-Miorna:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/Project-AI231-Miorna",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/Project-AI231-Miorna/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/MAM-parsed:README.md",
+      "source_id": "repo:tribal-archery/MAM-parsed",
+      "target_id": "file:tribal-archery/MAM-parsed:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/MAM-parsed",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/MAM-parsed/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/MAM-parsed:ARCHITECTURE/MASORAH_REPOSITORY_TOPOLOGY.md",
+      "source_id": "repo:tribal-archery/MAM-parsed",
+      "target_id": "file:tribal-archery/MAM-parsed:ARCHITECTURE/MASORAH_REPOSITORY_TOPOLOGY.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/MAM-parsed",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/MAM-parsed/blob/main/ARCHITECTURE/MASORAH_REPOSITORY_TOPOLOGY.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/Qualia:README.md",
+      "source_id": "repo:AmbassadorOv/Qualia",
+      "target_id": "file:AmbassadorOv/Qualia:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/Qualia",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/Qualia/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/Qualia:research/logical-economy/LOGICAL_CURRENCY_BLUEPRINT_v0.1.md",
+      "source_id": "repo:AmbassadorOv/Qualia",
+      "target_id": "file:AmbassadorOv/Qualia:research/logical-economy/LOGICAL_CURRENCY_BLUEPRINT_v0.1.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/Qualia",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/Qualia/blob/main/research/logical-economy/LOGICAL_CURRENCY_BLUEPRINT_v0.1.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/WANGA-LAB.-01:README.md",
+      "source_id": "repo:AmbassadorOv/WANGA-LAB.-01",
+      "target_id": "file:AmbassadorOv/WANGA-LAB.-01:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/WANGA-LAB.-01",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/WANGA-LAB.-01/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/WANGA-LAB.-01:ARCHITECTURE_REGISTRY.json",
+      "source_id": "repo:AmbassadorOv/WANGA-LAB.-01",
+      "target_id": "file:AmbassadorOv/WANGA-LAB.-01:ARCHITECTURE_REGISTRY.json",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/WANGA-LAB.-01",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/WANGA-LAB.-01/blob/main/ARCHITECTURE_REGISTRY.json"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/WANGA-LAB.-01:ai-drift-forensics/global-drift-network/README.md",
+      "source_id": "repo:AmbassadorOv/WANGA-LAB.-01",
+      "target_id": "file:AmbassadorOv/WANGA-LAB.-01:ai-drift-forensics/global-drift-network/README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/WANGA-LAB.-01",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/WANGA-LAB.-01/blob/main/ai-drift-forensics/global-drift-network/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:AmbassadorOv/WANGA-LAB.-01:ai-drift-forensics/global-drift-network/neural-network-research-core/README.md",
+      "source_id": "repo:AmbassadorOv/WANGA-LAB.-01",
+      "target_id": "file:AmbassadorOv/WANGA-LAB.-01:ai-drift-forensics/global-drift-network/neural-network-research-core/README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "AmbassadorOv/WANGA-LAB.-01",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/AmbassadorOv/WANGA-LAB.-01/blob/main/ai-drift-forensics/global-drift-network/neural-network-research-core/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:Quadruple-Multilevel-projection-project/AI231.meta.io:README.md",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "target_id": "file:Quadruple-Multilevel-projection-project/AI231.meta.io:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/Quadruple-Multilevel-projection-project/AI231.meta.io/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:Quadruple-Multilevel-projection-project/AI231.meta.io:datasets/embeddings/neural_graph.json",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "target_id": "file:Quadruple-Multilevel-projection-project/AI231.meta.io:datasets/embeddings/neural_graph.json",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/Quadruple-Multilevel-projection-project/AI231.meta.io/blob/main/datasets/embeddings/neural_graph.json"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT:README.md",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "target_id": "file:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT/blob/main/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT:docs/AI231_T15_500S_GOVERNANCE_OVERSIGHT.md",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "target_id": "file:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT:docs/AI231_T15_500S_GOVERNANCE_OVERSIGHT.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "branch": "main"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT/blob/main/docs/AI231_T15_500S_GOVERNANCE_OVERSIGHT.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:README.md",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:MEDUZOT/NEURAL_MEDUSA_NETWORK_SPEC_V1.md",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:MEDUZOT/NEURAL_MEDUSA_NETWORK_SPEC_V1.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/NEURAL_MEDUSA_NETWORK_SPEC_V1.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:MEDUZOT/14_CHAPTER_MEDUSOT_REGISTRY.md",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:MEDUZOT/14_CHAPTER_MEDUSOT_REGISTRY.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/14_CHAPTER_MEDUSOT_REGISTRY.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:MEDUZOT/175_UNIT_REGISTRY_TEMPLATE.csv",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:MEDUZOT/175_UNIT_REGISTRY_TEMPLATE.csv",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/175_UNIT_REGISTRY_TEMPLATE.csv"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:MEDUZOT/index.json",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:MEDUZOT/index.json",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/index.json"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:MEDUZOT/engine/README.md",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:MEDUZOT/engine/README.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/MEDUZOT/engine/README.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:docs/SEMANTIC180_BAT_AYIN_GRAPH_ARCHITECTURE_ADDENDUM.md",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:docs/SEMANTIC180_BAT_AYIN_GRAPH_ARCHITECTURE_ADDENDUM.md",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/docs/SEMANTIC180_BAT_AYIN_GRAPH_ARCHITECTURE_ADDENDUM.md"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "contains:tribal-archery/-logicl-neural-order:NEURAL_ORCHESTRATION/schemas/task_envelope.schema.json",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "file:tribal-archery/-logicl-neural-order:NEURAL_ORCHESTRATION/schemas/task_envelope.schema.json",
+      "relation_type": "SOURCE_CONTAINS",
+      "direction": "DIRECTED",
+      "purpose": "Exact file presence in scanned repository tree/content review",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order",
+        "branch": "master"
+      },
+      "provenance": {
+        "source_refs": [
+          "https://github.com/tribal-archery/-logicl-neural-order/blob/master/NEURAL_ORCHESTRATION/schemas/task_envelope.schema.json"
+        ],
+        "creation_method": "observed_github_file_read_or_tree_presence"
+      },
+      "truth_status": "SEMANTICS",
+      "operational_state": "PASS",
+      "candidate_only": false
+    },
+    {
+      "edge_id": "candidate-integration:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "source_id": "repo:AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "target_id": "component:ORCHESTRATION_AND_PROVENANCE_ADAPTER_CANDIDATE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:AmbassadorOv/Project-AI231-Miorna",
+      "source_id": "repo:AmbassadorOv/Project-AI231-Miorna",
+      "target_id": "component:AI231_GOVERNANCE_RESEARCH_REFERENCE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "AmbassadorOv/Project-AI231-Miorna"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:tribal-archery/MAM-parsed",
+      "source_id": "repo:tribal-archery/MAM-parsed",
+      "target_id": "component:SOURCE_CORPUS_ADAPTER_CANDIDATE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "tribal-archery/MAM-parsed"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:AmbassadorOv/Qualia",
+      "source_id": "repo:AmbassadorOv/Qualia",
+      "target_id": "component:RESEARCH_PROPOSAL_ONLY",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "AmbassadorOv/Qualia"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:AmbassadorOv/WANGA-LAB.-01",
+      "source_id": "repo:AmbassadorOv/WANGA-LAB.-01",
+      "target_id": "component:EVIDENCE_DRIFT_AND_RESEARCH_SUBSYSTEM_CANDIDATE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "AmbassadorOv/WANGA-LAB.-01"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:AmbassadorOv/Nanomathematics",
+      "source_id": "repo:AmbassadorOv/Nanomathematics",
+      "target_id": "component:UNCLASSIFIED_AUXILIARY",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "AmbassadorOv/Nanomathematics"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "target_id": "component:AI231_GRAPH_REFERENCE_CANDIDATE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/AI231.meta.io"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "target_id": "component:GOVERNANCE_REFERENCE_PENDING_DEEP_REVIEW",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "target_id": "component:CANONICAL_INTEGRATION_HOST",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:Quadruple-Multilevel-projection-project/Qualia",
+      "source_id": "repo:Quadruple-Multilevel-projection-project/Qualia",
+      "target_id": "component:RESEARCH_PROPOSAL_CANDIDATE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "Quadruple-Multilevel-projection-project/Qualia"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:tribal-archery/MAM-parse",
+      "source_id": "repo:tribal-archery/MAM-parse",
+      "target_id": "component:PARSER_REFERENCE_PENDING_DEEP_REVIEW",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "tribal-archery/MAM-parse"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:tribal-archery/-logicl-neural-order",
+      "source_id": "repo:tribal-archery/-logicl-neural-order",
+      "target_id": "component:PRIMARY_MEDUSA_AND_NEURAL_ORCHESTRATION_SOURCE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "tribal-archery/-logicl-neural-order"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    },
+    {
+      "edge_id": "candidate-integration:tribal-archery/AI231.meta.io",
+      "source_id": "repo:tribal-archery/AI231.meta.io",
+      "target_id": "component:UNVERIFIED_PRIVATE_AI231_CANDIDATE",
+      "relation_type": "INTEGRATION_CANDIDATE",
+      "direction": "DIRECTED",
+      "purpose": "Architectural candidate classification based on repository metadata and inspected files",
+      "scope": {
+        "repository": "tribal-archery/AI231.meta.io"
+      },
+      "provenance": {
+        "source_refs": [
+          "johnson_neural_system/config/github_source_scan_2026-12-12.json"
+        ],
+        "creation_method": "human-authored inventory classification"
+      },
+      "truth_status": "INTERPRETATION",
+      "operational_state": "ABSTAIN",
+      "candidate_only": true,
+      "limits": [
+        "Candidate only; no runtime import/call or end-to-end integration verified."
+      ]
+    }
+  ],
+  "integrity_rules": [
+    "SOURCE_CONTAINS means exact source artifact was observed in the recorded repository tree or fetched file.",
+    "INTEGRATION_CANDIDATE is interpretation and cannot be promoted to a verified runtime edge.",
+    "Repository name similarity is not repository equivalence.",
+    "No source repository is modified by this graph."
+  ]
+}
