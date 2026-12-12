@@ -192,7 +192,7 @@ class MedusaCellTests(unittest.TestCase):
         self.assertEqual(result["reason"], "BOTH_PREMISES_NEGATIVE")
 
     def test_wblk06_vetoes_two_particular_premises(self):
-        engine = load_module("medusa_cell", PACKAGE / "johnson_neural_system/engine/medusa_cell.py")
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
         config = engine.load_config(ROOT)
         result = engine.evaluate("W-BLK-06", {
             "cell_id":"test-cell-016","source_refs":["test-source:row-16"],
