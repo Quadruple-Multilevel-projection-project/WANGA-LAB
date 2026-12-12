@@ -1,0 +1,52 @@
+name: Johnson Neural Wikipedia
+
+on:
+  pull_request:
+    paths:
+      - 'johnson_neural_system/**'
+      - 'neural_johnson_repository_graph/**'
+      - 'logic_wiki/data/articles.json'
+      - '.github/workflows/johnson-neural-wiki.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'johnson_neural_system/**'
+      - 'neural_johnson_repository_graph/**'
+      - 'logic_wiki/data/articles.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test unified Johnson architecture
+        run: python3 -m unittest discover -s johnson_neural_system/tests -v
+      - name: Validate imported source indexes
+        run: python3 johnson_neural_system/scripts/validate_source_indexes.py --root .
+      - name: Validate 175-term mapping extraction
+        run: python3 johnson_neural_system/scripts/load_logic_175_registry.py --root .
+      - name: Validate 14 weight blocks and VETO contracts
+        run: python3 johnson_neural_system/scripts/validate_weight_blocks.py --root .
+      - name: Build integrated source graph
+        run: python3 johnson_neural_system/scripts/build_source_graph.py --root .
+      - name: Build source-led Wiki export
+        run: python3 johnson_neural_system/scripts/build_wiki.py --root .
+      - name: Upload generated source graph and Wiki catalog
+        uses: actions/upload-artifact@v4
+        with:
+          name: johnson-neural-wiki-${{ github.sha }}
+          path: |
+            johnson_neural_system/output/source_network.json
+            johnson_neural_system/output/wiki_catalog.json
+          if-no-files-found: error
+      - name: Validate JSON outputs
+        run: |
+          python3 -m json.tool johnson_neural_system/output/source_network.json > /dev/null
+          python3 -m json.tool johnson_neural_system/output/wiki_catalog.json > /dev/null
