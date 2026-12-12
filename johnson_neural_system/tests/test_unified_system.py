@@ -18,7 +18,7 @@ class UnifiedSystemTests(unittest.TestCase):
 
     def test_unknowns_and_blockers_are_not_promoted(self):
         manifest = json.loads((PACKAGE / "config/system_manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["extraction_gates"]["receptors_175"], "BLOCKED_PRIMARY_SOURCE_EXTRACTION")
+        self.assertEqual(manifest["extraction_gates"]["receptors_175"], "175_IDS_IMPORTED_TERM_NAMES_AND_SOURCE_LOCATORS_PENDING")
         self.assertEqual(manifest["johnson"]["language"]["status"], "GRAMMAR_PENDING")
         self.assertIn("UNKNOWN", manifest["epistemic_contract"]["truth_status"])
         self.assertIn("ABSTAIN", manifest["epistemic_contract"]["operational_state"])
@@ -45,7 +45,7 @@ class UnifiedSystemTests(unittest.TestCase):
             subprocess.run([sys.executable, str(root / "johnson_neural_system/scripts/validate_source_indexes.py"),
                             "--root", str(root)], check=True, capture_output=True, text=True)
             subprocess.run([sys.executable, str(root / "johnson_neural_system/scripts/build_source_graph.py"),
-                            "--root", str(root)], check=True, capture_output=True, text=True)
+                            "--root", str(root)], check=True)
             subprocess.run([sys.executable, str(root / "johnson_neural_system/scripts/build_wiki.py"),
                             "--root", str(root)], check=True, capture_output=True, text=True)
             result = json.loads((root / "johnson_neural_system/output/wiki_catalog.json").read_text(encoding="utf-8"))
