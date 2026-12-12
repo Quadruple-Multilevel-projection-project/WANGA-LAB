@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the provenance-first heterogeneous source graph for Johnson Neural System."""
 from __future__ import annotations
-import argparse, csv, gzip, json, re, io
+import argparse, csv, gzip, json, re, io, importlib.util
 from pathlib import Path
 
 def add_edge(edges, source, target, relation, truth="SEMANTICS", state="PASS", candidate=False, source_ref=None, purpose=""):
@@ -31,6 +31,10 @@ def main():
     concepts = json.loads((base / "source_indexes/meduzot_concept_index_48.snapshot.json").read_text(encoding="utf-8"))
     chapters_text = (base / "source_indexes/meduzot_14_chapter_registry.snapshot.md").read_text(encoding="utf-8")
     units_text = (base / "source_indexes/med_175_unit_registry_template.snapshot.csv").read_text(encoding="utf-8")
+    loader_spec = importlib.util.spec_from_file_location("load_logic_175_registry", base / "scripts/load_logic_175_registry.py")
+    loader = importlib.util.module_from_spec(loader_spec)
+    loader_spec.loader.exec_module(loader)
+    logic_payload, logic_records, logic_report = loader.load_registry(root)
     nodes = list(seed["nodes"])
     edges = list(seed["edges"])
     node_ids = {n["node_id"] for n in nodes}
@@ -56,7 +60,8 @@ def main():
         ("file:local:etz-index", "Etz Chaim 306-row source index", "johnson_neural_system/source_indexes/etz_chaim_index_v0.1.json.gz"),
         ("file:local:meduzot-48-index", "Meduzot 48-term candidate index", "johnson_neural_system/source_indexes/meduzot_concept_index_48.snapshot.json"),
         ("file:local:meduzot-14-registry", "14 chapter placeholder registry", "johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md"),
-        ("file:local:med-175-template", "175 unit placeholder template", "johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv")
+        ("file:local:med-175-template", "175 unit placeholder template", "johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv"),
+        ("file:local:logic-175-map", "175 logical terms and ports extracted from project mapping PDF", "johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz")
     ]
     for node_id, title, path in artifacts:
         add_node({"node_id":node_id,"node_type":"IMPORTED_SOURCE_ARTIFACT","title":title,"path":path,"source_frame":"SOURCE","point_address_status":"PENDING_APPROVED_SOURCE_COORDINATE_MAPPING","truth_status":"SEMANTICS","operational_state":"PASS"})
@@ -87,7 +92,7 @@ def main():
         add_node({"node_id":nid,"node_type":"TERM_UNIT_PLACEHOLDER","title":uid,"source_frame":"SOURCE","point_address_status":"PENDING",
                   "truth_status":"UNKNOWN","operational_state":"ABSTAIN","status":"AWAITING_SOURCE_VERIFIED_TERM"})
         add_edge(edges,nid,"file:local:med-175-template","RESERVED_IN",source_ref="johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv",purpose="Reserved unit ID only; term and source fields remain blank.")
-    if len(etz["records"]) != 306 or len(concepts.get("nodes",[])) != 48 or len(chapter_ids) != 14 or len(units) != 175:
+    if len(etz["records"]) != 306 or len(concepts.get("nodes",[])) != 48 or len(chapter_ids) != 14 or len(units) != 175 or len(logic_records) != 175:
         raise ValueError("Source registry counts do not match expected source snapshot.")
     if len(node_ids) != len(nodes) or len({e["edge_id"] for e in edges}) != len(edges):
         raise ValueError("Graph IDs are not unique.")
@@ -97,7 +102,7 @@ def main():
         "node_count":len(nodes),"edge_count":len(edges),
         "verified_structural_edge_count":sum(1 for e in edges if not e.get("candidate_only")),
         "candidate_integration_edge_count":sum(1 for e in edges if e.get("candidate_only")),
-        "counts":{"repositories":len(scan["repositories"]),"etz_source_records":len(etz["records"]),"meduzot_term_candidates":len(concepts.get("nodes",[])),"chapter_placeholders":len(chapter_ids),"unit_placeholders":len(units)},
+        "counts":{"repositories":len(scan["repositories"]),"etz_source_records":len(etz["records"]),"meduzot_term_candidates":len(concepts.get("nodes",[])),"chapter_placeholders":len(chapter_ids),"unit_placeholders":len(units),"logic_terms":len(logic_records),"logic_gates":len(logic_report["gate_record_counts"]),"logic_port_reference_candidates":logic_report["total_port_reference_candidates"],"med_registry_crosswalk_candidates":len(logic_records),"chapter_gate_crosswalk_candidates":len(logic_report["gate_record_counts"])},
         "nodes":nodes,"edges":edges,
         "invariants":["Source-index membership is not semantic meaning.","Term candidates remain INTERPRETATION/ABSTAIN until primary-source review.","Chapter and 175-unit placeholders retain blank fields.","No coordinates are invented; SOURCE-frame addresses remain pending.","Candidate integration edges are not runtime connections."]
     }
