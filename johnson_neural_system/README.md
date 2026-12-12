@@ -103,3 +103,16 @@ The deterministic source graph builder composes **819 nodes and 1,604 edges** (9
 ## Status discipline
 
 This package is a working architecture seed with code and tests. It is not a claim that the entire semantic network, language runtime, ontology, Wix network or AGI system is complete or deployed.
+
+
+## Registry boundaries — do not conflate
+
+The following are separate registries and must not be treated as interchangeable:
+
+- **14 Medusot / chapter registry:** CH-01…CH-14 are reserved placeholders. Source titles, boundaries and term assignments remain pending the authoritative chapter map.
+- **14 Weight Blocks:** W-BLK-01…W-BLK-14 are execution-configuration blocks extracted from the project configuration PDF. They are not the 14 Medusot. Their execution review remains pending.
+- **175 MED units / receptors:** MED-001…MED-175 are reserved placeholders; term names, chapter IDs and source locators remain pending.
+- **175 LOGIC terms:** the 175-row mapping is imported from a project PDF, but the original workbooks and primary-book verification are still pending.
+- **48 Medusot concept candidates:** imported from a user/project summary and require primary-source validation.
+
+No automatic 14×175 matrix or one-to-one MED/LOGIC/CHAPTER/GATE crosswalk is authorized. G07 and G14 local counts remain unresolved. W-BLK-01–06 have narrow tested execution slices; W-BLK-07–14 remain ABSTAIN.
