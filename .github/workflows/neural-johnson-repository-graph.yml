@@ -1,0 +1,73 @@
+name: Neural Johnson Repository Graph
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'neural_johnson_repository_graph/**'
+      - 'johnson_neural_system/**'
+      - 'logic_wiki/data/articles.json'
+      - '.github/workflows/neural-johnson-repository-graph.yml'
+  pull_request:
+    paths:
+      - 'neural_johnson_repository_graph/**'
+      - 'logic_wiki/data/articles.json'
+      - '.github/workflows/neural-johnson-repository-graph.yml'
+  schedule:
+    # GitHub cron is UTC. Run at both seasonal UTC offsets; the local-time guard
+    # below permits exactly the 12:00 Asia/Jerusalem execution.
+    - cron: '0 9 * * *'
+    - cron: '0 10 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: neural-johnson-repository-graph-daily
+  cancel-in-progress: false
+
+jobs:
+  build-read-only-graph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enforce noon Jerusalem schedule
+        if: github.event_name == 'schedule'
+        id: localtime
+        shell: bash
+        run: |
+          HOUR="$(TZ=Asia/Jerusalem date +%H)"
+          echo "hour=$HOUR" >> "$GITHUB_OUTPUT"
+          if [ "$HOUR" != "12" ]; then
+            echo "This UTC slot is not 12:00 in Asia/Jerusalem; skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Run seed builder tests
+        if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
+        run: python3 -m unittest discover -s neural_johnson_repository_graph/tests -v
+      - name: Build repository graph and Wiki bridge
+        if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 neural_johnson_repository_graph/scripts/build_graph.py --root .
+      - name: Test and build Johnson Neural Wikipedia when present
+        if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
+        shell: bash
+        run: |
+          if [ -d johnson_neural_system ]; then
+            python3 -m unittest discover -s johnson_neural_system/tests -v
+            python3 johnson_neural_system/scripts/build_wiki.py --root .
+            python3 -m json.tool johnson_neural_system/output/wiki_catalog.json > /dev/null
+          else
+            echo "Johnson Neural Wikipedia package is not part of this source revision; skipping."
+          fi
+      - name: Upload graph snapshot
+        if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: neural-johnson-repository-graph-${{ github.run_number }}
+          path: neural_johnson_repository_graph/output/
+          retention-days: 30

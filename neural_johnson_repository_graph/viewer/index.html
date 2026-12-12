@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neural Johnson Repository Graph</title>
+<style>
+body{font:15px system-ui,sans-serif;margin:0;background:#f6f7f9;color:#18212b}header,main{max-width:1100px;margin:auto;padding:22px}header{padding-bottom:8px}h1{margin:0 0 8px}small,.muted{color:#5e6a76}.panel{background:white;border:1px solid #dce2e8;border-radius:12px;padding:16px;margin:14px 0}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}input,select{padding:10px;border:1px solid #b9c4cf;border-radius:8px;max-width:100%}input[type=file]{background:white}.stat{font-size:24px;font-weight:650}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.item{padding:10px;border:1px solid #e0e5ea;border-radius:8px;background:#fff;overflow-wrap:anywhere}.tag{font-size:12px;color:#526171}.list{display:grid;gap:8px;max-height:480px;overflow:auto}.hidden{display:none}a{color:#1459a6}
+</style>
+</head>
+<body>
+<header><h1>Neural Johnson Repository Graph</h1><div class="muted">Read-only graph viewer · load generated JSON snapshots from a pipeline run.</div></header>
+<main>
+<section class="panel">
+<div class="row"><label>Graph JSON <input id="graphFile" type="file" accept=".json,application/json"></label><label>Wiki bridge JSON <input id="bridgeFile" type="file" accept=".json,application/json"></label></div>
+<p id="status" class="muted">No snapshot loaded. Select repository-graph.json and optionally logic-wiki-bridge.json.</p>
+</section>
+<section class="grid">
+<div class="panel"><div class="stat" id="nodes">—</div><div class="muted">Nodes</div></div>
+<div class="panel"><div class="stat" id="edges">—</div><div class="muted">Edges</div></div>
+<div class="panel"><div class="stat" id="comps">—</div><div class="muted">Compositions</div></div>
+<div class="panel"><div class="stat" id="articles">—</div><div class="muted">Wiki articles</div></div>
+</section>
+<section class="panel">
+<h2>Composition profiles</h2><div id="profiles" class="grid"></div>
+</section>
+<section class="panel">
+<h2>Graph inventory</h2><div class="row"><input id="q" placeholder="Search node label, ID, URL or group"><select id="kind"><option value="">All node kinds</option><option>repository</option><option>repository_file</option><option>wix_site</option><option>wiki_article</option><option>source_reference</option><option>topic_pack</option></select></div>
+<div id="inventory" class="list" style="margin-top:12px"></div>
+</section>
+<section class="panel"><h2>Logic Wiki bridge</h2><div id="wikiList" class="list"><span class="muted">Optional bridge file not loaded.</span></div></section>
+</main>
+<script>
+let graph=null,bridge=null;
+const $=id=>document.getElementById(id);
+async function load(file){return JSON.parse(await file.text())}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){
+ if(!graph)return;
+ $("nodes").textContent=graph.nodes?.length??0;$("edges").textContent=graph.edges?.length??0;
+ $("comps").textContent=graph.compositions?.length??0;$("articles").textContent=bridge?.articles?.length??"—";
+ $("status").textContent="Loaded "+(graph.generated_at||"snapshot")+" · source observations: "+(graph.observations?.length??0);
+ $("profiles").innerHTML=(graph.compositions||[]).map(c=>'<div class="item"><b>'+esc(c.profile)+'</b><div class="tag">'+(c.members?.length??0)+' members</div><div>'+esc((c.topics||[]).join(" · "))+'</div></div>').join("");
+ filter();
+ if(bridge)$("wikiList").innerHTML=(bridge.articles||[]).map(a=>'<div class="item"><b>'+esc(a.title||a.article_id)+'</b><div class="tag">'+esc(a.article_id)+' · '+(a.source_refs?.length??0)+' source refs · '+(a.relation_ids?.length??0)+' relations</div></div>').join("");
+}
+function filter(){
+ if(!graph)return;
+ const q=$("q").value.toLowerCase(),kind=$("kind").value;
+ const rows=(graph.nodes||[]).filter(n=>(!kind||n.kind===kind)&&(!q||JSON.stringify(n).toLowerCase().includes(q))).slice(0,1000);
+ $("inventory").innerHTML=rows.map(n=>'<div class="item"><b>'+esc(n.label)+'</b><div class="tag">'+esc(n.kind)+' · '+esc(n.group||"ungrouped")+' · '+esc(n.source_status)+'</div>'+(n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">Open source</a>':"")+'</div>').join("")||'<span class="muted">No matching nodes.</span>';
+}
+$("graphFile").addEventListener("change",async e=>{try{graph=await load(e.target.files[0]);render()}catch(err){$("status").textContent="Graph load failed: "+err}});
+$("bridgeFile").addEventListener("change",async e=>{try{bridge=await load(e.target.files[0]);render()}catch(err){$("status").textContent="Bridge load failed: "+err}});
+$("q").addEventListener("input",filter);$("kind").addEventListener("change",filter);
+</script>
+</body></html>
