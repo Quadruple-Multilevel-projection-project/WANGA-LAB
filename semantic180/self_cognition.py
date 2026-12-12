@@ -257,6 +257,8 @@ def run_self_cognition(context: dict[str, Any], gate: dict[str, Any],
         }
     limit = max(1, min(int(max_cycles), MAX_COGNITION_CYCLES))
     history, previous, final = [], prior, None
+    previous_signature = None
+    terminal_no_progress = False
     for cycle in range(1, limit + 1):
         request = _reflection_contract(context, gate, source, previous, cycle)
         response = reflection_engine(copy.deepcopy(request))
@@ -264,12 +266,26 @@ def run_self_cognition(context: dict[str, Any], gate: dict[str, Any],
             raise ValueError("source material changed during reflection; refusing to persist")
         _validate_response(response, source)
         final = copy.deepcopy(response)
+        signature = _sha256({
+            "observations": response["observations"],
+            "gaps": response["gaps"],
+            "distinctions_to_preserve": response["distinctions_to_preserve"],
+            "logical_analytic_relations": response["logical_analytic_relations"],
+            "abstract_understanding": response["abstract_understanding"],
+            "completion_status": response["completion_status"],
+        })
+        no_progress = previous_signature == signature
         history.append({
             "cycle": cycle,
             "completion_status": response["completion_status"],
             "relations_status": response["relations_status"],
             "gap_count": len(response["gaps"]),
+            "response_signature": signature,
+            "no_progress": no_progress,
         })
+        if no_progress and cycle == limit and response["completion_status"] == "PARTIAL":
+            terminal_no_progress = True
+        previous_signature = signature
         if response["completion_status"] in ("DEPTH_REACHED", "COMPLETE_FOR_CURRENT_SCOPE"):
             break
         previous = {
@@ -301,6 +317,7 @@ def run_self_cognition(context: dict[str, Any], gate: dict[str, Any],
         "next_questions": copy.deepcopy(final["next_questions"]),
         "learning_delta": copy.deepcopy(final["learning_delta"]),
         "completion_status": final["completion_status"],
+        "terminal_no_progress": terminal_no_progress,
         "unknowns": copy.deepcopy(context.get("unknowns", [])),
         "prior_checkpoint_id": prior.get("checkpoint_id") if prior else None,
         "append_only": True,
@@ -310,20 +327,51 @@ def run_self_cognition(context: dict[str, Any], gate: dict[str, Any],
         "status": "SELF_COGNITION_COMPLETED",
         "envelope": "SELF_COGNITION_LEARNING_ENVELOPE",
         "topic_id": topic_id, "cycles_used": len(history),
+        "terminal_no_progress": terminal_no_progress,
         "checkpoint": checkpoint, "persisted": True,
     }
 
 
 def process_turn(context: dict[str, Any], signals: dict[str, Any],
                  store: AppendOnlyCheckpointStore,
-                 reflection_engine: Callable[[dict[str, Any]], dict[str, Any]] | None = None) -> dict[str, Any]:
-    """Envelope 1 decides; Envelope 2 activates automatically on escalation."""
+                 reflection_engine: Callable[[dict[str, Any]], dict[str, Any]] | None = None,
+                 recovery_envelope: Any | None = None,
+                 crash_signals: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Envelope 1 decides; Envelope 2 escalates; Envelope 3 restores on crash."""
     if not context.get("topic_id"):
         raise ValueError("context.topic_id is required for stable topic continuity")
+    if recovery_envelope is not None:
+        recovery_envelope.capture_before_investigation(context)
     gate = assess_envelope_sufficiency(signals)
     if not gate["activate"]:
+        if recovery_envelope is not None and crash_signals:
+            recovery = recovery_envelope.recover(context, crash_signals)
+            if recovery["status"] == "RECOVERED_TO_PRE_INVESTIGATION_STATE":
+                return {"status": "AUTO_RECOVERED", "gate": gate, "recovery": recovery}
         return {"status": "CURRENT_ENVELOPE_SUFFICIENT", "gate": gate, "self_cognition": None}
+    try:
+        cognition = run_self_cognition(context, gate, store, reflection_engine)
+    except Exception as exc:
+        if recovery_envelope is None:
+            raise
+        recovery = recovery_envelope.recover(context, {
+            "unrecoverable_provider_error": True,
+            "failure_type": type(exc).__name__,
+        })
+        return {
+            "status": "AUTO_RECOVERED" if recovery["status"] == "RECOVERED_TO_PRE_INVESTIGATION_STATE" else "COGNITION_FAILED_RECOVERY_BLOCKED",
+            "gate": gate, "failure": {"type": type(exc).__name__, "message": str(exc)},
+            "recovery": recovery,
+        }
+    recovery = None
+    effective_crash_signals = copy.deepcopy(crash_signals or {})
+    if cognition.get("terminal_no_progress"):
+        effective_crash_signals["terminal_envelope_failure"] = True
+    if recovery_envelope is not None and effective_crash_signals:
+        recovery = recovery_envelope.recover(context, effective_crash_signals)
+    if recovery and recovery["status"] == "RECOVERED_TO_PRE_INVESTIGATION_STATE":
+        return {"status": "AUTO_RECOVERED", "gate": gate, "self_cognition": cognition, "recovery": recovery}
     return {
         "status": "AUTO_ESCALATED", "gate": gate,
-        "self_cognition": run_self_cognition(context, gate, store, reflection_engine),
+        "self_cognition": cognition, "recovery": recovery,
     }
