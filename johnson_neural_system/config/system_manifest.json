@@ -307,10 +307,18 @@
     "validation": "PRIORITY_LIST_NOT_FULL_LIVE_VERIFICATION"
   },
   "source_graph_status": {
-    "nodes": 15,
-    "edges": 37,
-    "source_contains_edges": 24,
-    "integration_candidate_edges": 13,
-    "verified_runtime_integrations": 0
+    "nodes": 586,
+    "edges": 580,
+    "verified_structural_edges": 567,
+    "candidate_integration_edges": 13,
+    "status": "CI_VALIDATED_2026-12-12"
+  },
+  "wiki_build_status": {
+    "page_count": 576,
+    "publication_status": "NOT_PUBLISHED",
+    "status": "CI_VALIDATED",
+    "workflow_run_id": 48906957643,
+    "artifact_id": 16586442938,
+    "artifact_sha256": "7a2adcaae16fe8eea8da6bd662b8e7e424d751bbb1a155e0c9de41d5678ecf34"
   }
 }
