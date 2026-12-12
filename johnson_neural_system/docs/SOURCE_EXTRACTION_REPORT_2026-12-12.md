@@ -68,10 +68,11 @@ A first deterministic runtime slice exists in `engine/medusa_cell.py`:
 - W-BLK-03 classifies verb predicates as two-term and nominal predicates as three-term when an explicit copula/time is supplied. It abstains rather than inventing a copula.
 - W-BLK-04 checks explicitly supplied opposition classes and enforces XOR for contradictory pairs, with VETO for invalid truth combinations.
 - W-BLK-05 applies proposition conversion limits: universal affirmative converts only to particular affirmative; particular negative is vetoed.
-- All five blocks preserve truth status UNKNOWN; PASS is structural only.
-- W-BLK-06 through W-BLK-14 return ABSTAIN pending implementation and tests.
+- W-BLK-06 eliminates the shared middle term and assembles a conclusion from minor subject and major predicate; negative/particular inheritance and figure-one VETOs are tested.
+- All six blocks preserve truth status UNKNOWN; PASS is structural only.
+- W-BLK-07 through W-BLK-14 return ABSTAIN pending implementation and tests.
 
-The configuration validator checks all 14 blocks and complete coverage of global term IDs 001–175. CI tests W-BLK-01 through W-BLK-05, including PASS/LOCK/ABSTAIN behavior, no-invented-copula, XOR and conversion boundaries.
+The configuration validator checks all 14 blocks and complete coverage of global term IDs 001–175. CI tests W-BLK-01 through W-BLK-06, including PASS/LOCK/ABSTAIN behavior, no-invented-copula, XOR, conversion and middle-term boundaries.
 
 ### 6. Integrated graph and Wiki projection
 The deterministic graph builder composes:
@@ -105,7 +106,7 @@ The Wiki generator projects:
 - 14 Weight Block pages;
 - 1 Medusa Cell engine page.
 
-CI-validated total: **782 Wiki pages**. CI passed **18 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
+CI-validated total: **782 Wiki pages**. CI passed **23 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
 
 These are source-index, registry and configuration pages, not 782 verified semantic definitions. All unimplemented runtime paths remain ABSTAIN.
 
