@@ -289,6 +289,59 @@
         "Do not assume the 14 medusot are identical to 14 gates.",
         "Do not auto-generate 4,900 receptor-medusot edges."
       ]
+    },
+    {
+      "id": "priority-source-inventory",
+      "title": "Semantic 180 Wix and GitHub Priority Inventory",
+      "kind": "SOURCE_INVENTORY",
+      "status": "INITIAL_RANKING_NOT_FULL_VERIFICATION",
+      "definition": "A source workbook records 39 Wix site rows and 15 relevant GitHub repository candidates, with an execution order and per-record verification notes. The 400-site figure is a target catalog count, not a count of 400 verified sites.",
+      "source_refs": [
+        "Semantic_180_Wix_GitHub_Priority.xlsx",
+        "johnson_neural_system/config/priority_inventory.json"
+      ],
+      "point_frame_refs": [
+        "SOURCE"
+      ],
+      "graph_refs": [
+        "SOURCE_REPOSITORY_NETWORK",
+        "WIX_PUBLICATION_NETWORK"
+      ],
+      "relations": [
+        "source-repository-network",
+        "wix-publication-network"
+      ],
+      "limits": [
+        "Some Wix rows have no URL or verified identity.",
+        "Repository candidates require content review and duplicate/equivalence checks.",
+        "Priority ranking does not prove implementation or authority."
+      ]
+    },
+    {
+      "id": "etz-chaim-johnson-source-index",
+      "title": "Etz Chaim Johnson Source Index",
+      "kind": "SOURCE_CORPUS_INDEX",
+      "status": "306_SOURCE_UNITS_INDEXED_DEFINITIONS_PENDING",
+      "definition": "The Etz Chaim Johnson lexicon workbook reports 306 source units indexed by their original hierarchy. Its definition, relation and Johnson expression fields remain blank or pending; the workbook is a source index, not a completed semantic dictionary or canonical Johnson grammar.",
+      "source_refs": [
+        "Johnson_Etz_Chaim_Lexicon_v0.1.xlsx"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "LOGICAL"
+      ],
+      "graph_refs": [
+        "ETZ_CHAIM_SOURCE_INDEX"
+      ],
+      "relations": [
+        "johnson-language",
+        "neural-johnson-graph"
+      ],
+      "limits": [
+        "The source hierarchy must be read unit by unit before definitions are entered.",
+        "Johnson mappings remain pending until a canonical grammar and axioms are approved.",
+        "Edition and numbering differences are explicitly noted in the source workbook."
+      ]
     }
   ]
 }
