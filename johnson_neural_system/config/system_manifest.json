@@ -1,0 +1,251 @@
+{
+  "schema_version": "johnson-neural-system/0.1.0",
+  "system_id": "JOHNSON_NEURAL_SYSTEM",
+  "status": "IMPLEMENTATION_SEED_SOURCE_REVIEW_REQUIRED",
+  "canonical_repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+  "source_registry_ref": "neural_johnson_repository_graph/config/source_registry.json",
+  "existing_point_field_ref": "neural_johnson_repository_graph/geometry/point_field_seed.json",
+  "existing_point_schema_ref": "neural_johnson_repository_graph/geometry/point_record.schema.json",
+  "wiki_catalog_output": "johnson_neural_system/output/wiki_catalog.json",
+  "architecture": {
+    "three_motifs": [
+      {
+        "id": "ABSTRACT_360_POINT_FIELD",
+        "role": "address_space_and_resolution",
+        "owns": [
+          "point_id",
+          "coordinate_frames",
+          "resolution",
+          "state_snapshots"
+        ],
+        "status": "SEED_IMPLEMENTED",
+        "interface": "POINT_FIELD_TO_GRAPH"
+      },
+      {
+        "id": "NEURAL_JOHNSON_GRAPH",
+        "role": "topology_and_relations",
+        "owns": [
+          "graph_node_id",
+          "edge_id",
+          "relation_type",
+          "traversal",
+          "repository_compositions"
+        ],
+        "status": "SEED_IMPLEMENTED",
+        "interface": "GRAPH_TO_WIKI"
+      },
+      {
+        "id": "JOHNSON_NEURAL_WIKIPEDIA",
+        "role": "source_led_knowledge_projection",
+        "owns": [
+          "article_id",
+          "article_status",
+          "source_trace",
+          "review_state"
+        ],
+        "status": "INITIAL_GENERATOR_IMPLEMENTED",
+        "interface": "WIKI_TO_SOURCE"
+      }
+    ],
+    "interfaces": [
+      {
+        "id": "POINT_FIELD_TO_GRAPH",
+        "from": "ABSTRACT_360_POINT_FIELD",
+        "to": "NEURAL_JOHNSON_GRAPH",
+        "contract": "point_id, frame_id, resolution, state_ref, provenance; graph links never rewrite point source"
+      },
+      {
+        "id": "GRAPH_TO_WIKI",
+        "from": "NEURAL_JOHNSON_GRAPH",
+        "to": "JOHNSON_NEURAL_WIKIPEDIA",
+        "contract": "typed nodes and edges create candidate links; source-backed review required for article claims"
+      },
+      {
+        "id": "WIKI_TO_SOURCE",
+        "from": "JOHNSON_NEURAL_WIKIPEDIA",
+        "to": "SOURCE_REGISTRY",
+        "contract": "every article preserves source refs and extraction status"
+      },
+      {
+        "id": "JOHNSON_LANGUAGE_TO_PROCESSOR",
+        "from": "JOHNSON_LANGUAGE",
+        "to": "JOHNSON_PROCESSOR",
+        "contract": "versioned grammar, AST, diagnostics and compiled graph delta",
+        "status": "BLOCKED_GRAMMAR_PENDING"
+      },
+      {
+        "id": "EPISTEMIC_DECISION_GATE",
+        "from": "EPISTEMIC_BRIDGE",
+        "to": "RUNTIME",
+        "contract": "PASS/ABSTAIN/LOCK/FAIL; human authorization for sensitive external actions"
+      }
+    ]
+  },
+  "johnson": {
+    "language": {
+      "id": "JOHNSON_LANGUAGE",
+      "status": "GRAMMAR_PENDING",
+      "required": [
+        "lexical specification",
+        "grammar",
+        "type system",
+        "denotational/operational semantics",
+        "conformance tests"
+      ]
+    },
+    "processor": {
+      "id": "JOHNSON_PROCESSOR",
+      "status": "CONTRACT_PENDING",
+      "required": [
+        "parser",
+        "AST schema",
+        "validator",
+        "compiler",
+        "runtime boundary",
+        "error model",
+        "provenance trace"
+      ]
+    },
+    "graph": {
+      "id": "NEURAL_JOHNSON_GRAPH",
+      "status": "SEED_IMPLEMENTED",
+      "required": [
+        "typed edges",
+        "directionality",
+        "purpose",
+        "scope",
+        "provenance",
+        "versioned traversal"
+      ]
+    },
+    "persona": {
+      "id": "JOHNSON_PERSONA",
+      "status": "ARCHITECTURE_DEFINED_REGISTRY_PENDING",
+      "required": [
+        "stable persona_id",
+        "profile version",
+        "instance separation",
+        "authority scope",
+        "memory scope"
+      ]
+    }
+  },
+  "epistemic_contract": {
+    "truth_status": [
+      "SEMANTICS",
+      "INTERPRETATION",
+      "FALSEHOOD",
+      "UNKNOWN"
+    ],
+    "operational_state": [
+      "PASS",
+      "ABSTAIN",
+      "LOCK",
+      "FAIL"
+    ],
+    "decision_authority": "Bat Kol",
+    "semantic_authority": "Semantic 180",
+    "governance_and_routing": "XT 800",
+    "epistemic_bridge": [
+      "Retina R0-R8",
+      "Bat Ayin",
+      "Or Av",
+      "Or Sag",
+      "Nano-Core 1",
+      "Nano-Core 2"
+    ],
+    "invariants": [
+      "truth_status is never conflated with operational_state",
+      "UNKNOWN is preserved and is not silently converted to FALSEHOOD",
+      "graph proximity and similarity do not prove semantic relation",
+      "every relation has type, purpose, scope and provenance",
+      "no FEK mutation during runtime",
+      "no publishing, deployment or external authorization without human approval"
+    ]
+  },
+  "coordinate_frames": [
+    {
+      "frame_id": "SEMANTIC",
+      "status": "MAPPING_RULE_PENDING"
+    },
+    {
+      "frame_id": "LOGICAL",
+      "status": "MAPPING_RULE_PENDING"
+    },
+    {
+      "frame_id": "EPISTEMIC",
+      "status": "MAPPING_RULE_PENDING"
+    },
+    {
+      "frame_id": "SOURCE",
+      "status": "ADDRESS_CONTRACT_SEE_POINT_FIELD"
+    },
+    {
+      "frame_id": "TEMPORAL_STATE",
+      "status": "ADDRESS_CONTRACT_SEE_POINT_FIELD"
+    },
+    {
+      "frame_id": "MAQOM",
+      "status": "SOURCE_MAPPING_PENDING"
+    },
+    {
+      "frame_id": "OLAMOT",
+      "status": "SOURCE_MAPPING_PENDING"
+    },
+    {
+      "frame_id": "RESHIMU_I1_I4",
+      "status": "SOURCE_MAPPING_PENDING"
+    }
+  ],
+  "source_connectors": {
+    "github": {
+      "registry_ref": "neural_johnson_repository_graph/config/source_registry.json",
+      "seed_repository_count": 8,
+      "validation": "LIVE_TREE_AND_COMMIT_CHECK_REQUIRED"
+    },
+    "wix": {
+      "registry_ref": "neural_johnson_repository_graph/config/source_registry.json",
+      "site_inventory_source": "wix_sites",
+      "validation": "HTTP_REACHABILITY_NOT_CONTENT_VERIFICATION"
+    },
+    "logic_wiki": {
+      "catalog_ref": "logic_wiki/data/articles.json",
+      "mode": "READ_ONLY_BRIDGE"
+    },
+    "recall_cards": [
+      {
+        "card_id": "686dc2c9-a650-4e0b-b18e-b433e5800d61",
+        "title": "2. שש מישורי האחריות",
+        "role": "architecture_reference",
+        "status": "RECALL_EXCERPT_REVIEWED"
+      },
+      {
+        "card_id": "d8c9000d-be66-4127-a7b6-4e47022c2048",
+        "title": "Magma X: המוח השלישי (The Operational Mind)",
+        "role": "runtime_and_persona_reference",
+        "status": "RECALL_EXCERPT_REVIEWED"
+      }
+    ]
+  },
+  "repository_families": [
+    {
+      "family_id": "SEMANTIC_CORE_AND_LANGUAGE",
+      "purpose": "semantic authority, FEK/REL, language and processor"
+    },
+    {
+      "family_id": "NEURAL_GRAPH_AND_WIKI",
+      "purpose": "point graph, typed relations, neural wiki and repository integration"
+    },
+    {
+      "family_id": "GOVERNANCE_AND_RESEARCH",
+      "purpose": "XT 800, oversight, source corpora, audit and research adapters"
+    }
+  ],
+  "extraction_gates": {
+    "receptors_175": "BLOCKED_PRIMARY_SOURCE_EXTRACTION",
+    "medusot_14": "BLOCKED_CANONICAL_IDENTITY_AND_SOURCE_CHECK",
+    "receptor_medusot_relations": "BLOCKED_NO_AUTOMATIC_4900_EDGE_GENERATION",
+    "johnson_grammar": "BLOCKED_CANONICAL_GRAMMAR_REQUIRED",
+    "wix_400_site_network": "PARTIAL_INVENTORY_LIVE_VALIDATION_REQUIRED"
+  }
+}
