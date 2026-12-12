@@ -74,6 +74,8 @@ It does not manufacture definitions for the Johnson grammar, the 175 receptors, 
 ## Run tests and build the initial Wiki export
 
 ```bash
+python3 johnson_neural_system/scripts/build_source_graph.py --root .
+python3 johnson_neural_system/scripts/build_neural_processing_network.py --root .
 python3 -m unittest discover -s johnson_neural_system/tests -v
 python3 johnson_neural_system/scripts/validate_source_indexes.py --root .
 python3 johnson_neural_system/scripts/build_source_graph.py --root .
@@ -84,7 +86,7 @@ Generated output is written under `johnson_neural_system/output/` and is a deriv
 
 ## Config-derived neural processing network
 
-The runtime topology and scheduler are documented in [Neural Processing Network v0.1](docs/NEURAL_PROCESSING_NETWORK_V0_1.md) and implemented in:
+The runtime topology is built as a projection of the existing source graph: the 14 Medusa Cells link to canonical `block:` and `gate:` records, and their trigger terms link to canonical `logic:` nodes. Missing source endpoints fail closed. The scheduler and topology are documented in [Neural Processing Network v0.1](docs/NEURAL_PROCESSING_NETWORK_V0_1.md) and implemented in:
 - `engine/neural_processing_network.py`
 - `tests/test_neural_processing_network.py`
 
