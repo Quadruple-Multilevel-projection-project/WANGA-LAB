@@ -7,6 +7,7 @@ on:
     paths:
       - 'neural_johnson_repository_graph/**'
       - 'logic_wiki/data/articles.json'
+      - 'logic_wiki/data/fractal_taxonomy.json'
       - '.github/workflows/neural-johnson-repository-graph.yml'
   pull_request:
     paths:
@@ -47,6 +48,9 @@ jobs:
       - name: Run seed builder tests
         if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
         run: python3 -m unittest discover -s neural_johnson_repository_graph/tests -v
+      - name: Build Semantic 180 Wikipedia bridge network
+        if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
+        run: python3 neural_johnson_repository_graph/scripts/build_semantic180_wikipedia_bridge_network.py --root .
       - name: Build repository graph and Wiki bridge
         if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
         env:
