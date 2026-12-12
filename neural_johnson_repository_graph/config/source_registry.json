@@ -1,0 +1,290 @@
+{
+  "schema_version": "neural-johnson-source-registry/0.1",
+  "status": "SEED_REQUIRES_LIVE_REVALIDATION",
+  "canonical_repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+  "repository_groups": {
+    "SEMANTIC_CORE": [
+      "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "AmbassadorOv/WANGA-LAB.-01"
+    ],
+    "NEURAL_LOGIC": [
+      "Quadruple-Multilevel-projection-project/-logicl-neural-order"
+    ],
+    "GOVERNANCE_KERNEL": [
+      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT"
+    ],
+    "RESEARCH_CORPORA": [
+      "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "AmbassadorOv/Qualia",
+      "Quadruple-Multilevel-projection-project/MNM"
+    ]
+  },
+  "repositories": [
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "group": "SEMANTIC_CORE",
+      "role": "canonical research and engineering repository",
+      "default_branch": "main",
+      "equivalence": "CANONICAL"
+    },
+    {
+      "full_name": "AmbassadorOv/WANGA-LAB.-01",
+      "group": "SEMANTIC_CORE",
+      "role": "mirror candidate",
+      "default_branch": "main",
+      "equivalence": "UNVERIFIED_MIRROR"
+    },
+    {
+      "full_name": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "group": "RESEARCH_CORPORA",
+      "role": "logical orders research corpus",
+      "default_branch": "main",
+      "equivalence": "INDEPENDENT_REPOSITORY"
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "group": "RESEARCH_CORPORA",
+      "role": "AI231 research corpus",
+      "default_branch": "main",
+      "equivalence": "INDEPENDENT_REPOSITORY"
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "group": "NEURAL_LOGIC",
+      "role": "neural logic order",
+      "default_branch": "master",
+      "equivalence": "INDEPENDENT_REPOSITORY"
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "group": "GOVERNANCE_KERNEL",
+      "role": "kernel oversight and governance",
+      "default_branch": "main",
+      "equivalence": "INDEPENDENT_REPOSITORY"
+    },
+    {
+      "full_name": "AmbassadorOv/Qualia",
+      "group": "RESEARCH_CORPORA",
+      "role": "qualia research corpus",
+      "default_branch": "main",
+      "equivalence": "INDEPENDENT_REPOSITORY"
+    },
+    {
+      "full_name": "Quadruple-Multilevel-projection-project/MNM",
+      "group": "RESEARCH_CORPORA",
+      "role": "MNM research corpus",
+      "default_branch": "master",
+      "equivalence": "INDEPENDENT_REPOSITORY"
+    }
+  ],
+  "wix_sites": [
+    {
+      "url": "https://headless-wwvgmupspak-artsemcontract-140e.wix-site-host.com/",
+      "role": "presentation / architecture candidate",
+      "group": "SEMANTIC_CORE"
+    },
+    {
+      "url": "https://headless-wwvgmupspak-artsemcontract-140e.wix-site-host.com/presentation.html",
+      "role": "presentation page",
+      "group": "SEMANTIC_CORE"
+    },
+    {
+      "url": "https://headless-garuwvtbsql-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "SEMANTIC_CORE"
+    },
+    {
+      "url": "https://headless-tbuxqkrcxte-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "NEURAL_LOGIC"
+    },
+    {
+      "url": "https://headless-bhtcxlfkzib-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "NEURAL_LOGIC"
+    },
+    {
+      "url": "https://headless-snpudymtfqg-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "NEURAL_LOGIC"
+    },
+    {
+      "url": "https://headless-ajtyvfwjlpy-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "NEURAL_LOGIC"
+    },
+    {
+      "url": "https://headless-lstmiiqzxvl-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "NEURAL_LOGIC"
+    },
+    {
+      "url": "https://headless-dxbskxwqmwy-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "GOVERNANCE_KERNEL"
+    },
+    {
+      "url": "https://headless-vzkkwciqzzi-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "GOVERNANCE_KERNEL"
+    },
+    {
+      "url": "https://headless-sxtprtmdkpq-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "RESEARCH_CORPORA"
+    },
+    {
+      "url": "https://headless-qlfcarfhohh-artsemcontract-140e.wix-site-host.com/",
+      "role": "Wix publication candidate",
+      "group": "RESEARCH_CORPORA"
+    },
+    {
+      "url": "https://headless-ohvtpjwkreb-artsemcontract-140e.wix-site-host.com/epistemic-layer.html",
+      "role": "epistemic layer page",
+      "group": "SEMANTIC_CORE"
+    },
+    {
+      "url": "https://headless-jhbcjnxnldu-beywolf5-1408.wix-site-host.com/logic-wiki.html",
+      "role": "existing Logic Wiki publication surface",
+      "group": "NEURAL_LOGIC"
+    }
+  ],
+  "external_references": [
+    {
+      "url": "https://chatgpt.com/share/6b1be055-bf70-83ed-80ac-e5a2d998fc8f",
+      "role": "conversation reference; manual review required",
+      "retrieval": "NOT_AUTOMATED"
+    }
+  ],
+  "wiki_catalog": {
+    "path": "logic_wiki/data/articles.json",
+    "schema_version": "logic-wiki/1.0",
+    "bridge_mode": "READ_ONLY"
+  },
+  "topic_packs": {
+    "ABULAFIA_COMBINATION": [
+      "Abulafia",
+      "letter combination",
+      "permutation",
+      "vocalization",
+      "gematria"
+    ],
+    "SEFER_YETZIRAH": [
+      "Sefer Yetzirah",
+      "Hebrew letters",
+      "231 gates"
+    ],
+    "ETZ_CHAIM_LURIANIC": [
+      "Etz Chaim",
+      "sefirot",
+      "partzufim",
+      "tzimtzum",
+      "reshimu"
+    ],
+    "MOREH_NEVUKHIM": [
+      "Guide for the Perplexed",
+      "maqom",
+      "place",
+      "levels of being"
+    ],
+    "RAMCHAL": [
+      "Ramchal",
+      "logical units",
+      "source passages"
+    ],
+    "RASHASH": [
+      "Rashash",
+      "structural patterns",
+      "resolution levels"
+    ],
+    "MILOT_HAHIGAYON": [
+      "Milot ha-Higayon",
+      "definition",
+      "predication",
+      "contradiction",
+      "syllogism"
+    ],
+    "ASTRONOMY_CALENDAR": [
+      "seven planets",
+      "zodiac",
+      "ecliptic",
+      "calendar cycles",
+      "intercalation"
+    ]
+  },
+  "composition_profiles": {
+    "SEMANTIC_CORE": {
+      "groups": [
+        "SEMANTIC_CORE"
+      ],
+      "topics": [
+        "source provenance",
+        "FEK",
+        "REL",
+        "epistemic states"
+      ]
+    },
+    "NEURAL_LOGIC": {
+      "groups": [
+        "NEURAL_LOGIC"
+      ],
+      "topics": [
+        "Johnson graph",
+        "Logic Wiki",
+        "typed relations",
+        "neural receptors"
+      ]
+    },
+    "GOVERNANCE_KERNEL": {
+      "groups": [
+        "GOVERNANCE_KERNEL"
+      ],
+      "topics": [
+        "oversight",
+        "decision gate",
+        "audit",
+        "authorization"
+      ]
+    },
+    "RESEARCH_CORPORA": {
+      "groups": [
+        "RESEARCH_CORPORA"
+      ],
+      "topics": [
+        "source extraction",
+        "corpus comparison",
+        "research evidence"
+      ]
+    },
+    "WIX_PUBLICATION_NETWORK": {
+      "groups": [
+        "SEMANTIC_CORE",
+        "NEURAL_LOGIC",
+        "GOVERNANCE_KERNEL",
+        "RESEARCH_CORPORA"
+      ],
+      "include_wix": true,
+      "topics": [
+        "publication surfaces",
+        "site-to-repository mapping"
+      ]
+    },
+    "KABBALAH_SOURCE_RESEARCH": {
+      "groups": [
+        "SEMANTIC_CORE",
+        "RESEARCH_CORPORA"
+      ],
+      "topic_packs": [
+        "ABULAFIA_COMBINATION",
+        "SEFER_YETZIRAH",
+        "ETZ_CHAIM_LURIANIC",
+        "MOREH_NEVUKHIM",
+        "RAMCHAL",
+        "RASHASH",
+        "MILOT_HAHIGAYON",
+        "ASTRONOMY_CALENDAR"
+      ]
+    }
+  }
+}
