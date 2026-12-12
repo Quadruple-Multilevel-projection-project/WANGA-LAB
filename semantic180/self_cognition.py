@@ -336,12 +336,15 @@ def process_turn(context: dict[str, Any], signals: dict[str, Any],
                  store: AppendOnlyCheckpointStore,
                  reflection_engine: Callable[[dict[str, Any]], dict[str, Any]] | None = None,
                  recovery_envelope: Any | None = None,
-                 crash_signals: dict[str, Any] | None = None) -> dict[str, Any]:
+                 crash_signals: dict[str, Any] | None = None,
+                 recovery_baseline_context: dict[str, Any] | None = None) -> dict[str, Any]:
     """Envelope 1 decides; Envelope 2 escalates; Envelope 3 restores on crash."""
     if not context.get("topic_id"):
         raise ValueError("context.topic_id is required for stable topic continuity")
     if recovery_envelope is not None:
-        recovery_envelope.capture_before_investigation(context)
+        recovery_envelope.capture_before_investigation(
+            recovery_baseline_context if recovery_baseline_context is not None else context
+        )
     gate = assess_envelope_sufficiency(signals)
     if not gate["activate"]:
         if recovery_envelope is not None and crash_signals:
