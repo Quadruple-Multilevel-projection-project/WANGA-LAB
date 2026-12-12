@@ -64,11 +64,12 @@ The graph now connects each block to its gate, 175 trigger terms, VETO rule, wei
 
 A first deterministic runtime slice exists in `engine/medusa_cell.py`:
 - W-BLK-01 assembles an assertive proposition from LOGIC-001 (subject) and LOGIC-002 (predicate), emitting LOGIC-003 and LOGIC-004.
-- Missing subject/predicate or a non-assertive input triggers LOCK.
-- The engine returns truth status UNKNOWN; PASS means only that the proposition form was assembled.
-- W-BLK-02 through W-BLK-14 return ABSTAIN because their execution rules have not yet been implemented and tested.
+- W-BLK-02 classifies quantity/quality and reduces unspecified scope to particular; universalizing unspecified scope triggers LOCK.
+- W-BLK-03 classifies verb predicates as two-term and nominal predicates as three-term when an explicit copula/time is supplied. It abstains rather than inventing a copula.
+- All three blocks preserve truth status UNKNOWN; PASS is structural only.
+- W-BLK-04 through W-BLK-14 return ABSTAIN pending implementation and tests.
 
-The configuration validator checks all 14 blocks and complete coverage of global term IDs 001–175. CI also tests W-BLK-01's PASS/LOCK behavior and verifies that unimplemented blocks abstain.
+The configuration validator checks all 14 blocks and complete coverage of global term IDs 001–175. CI tests W-BLK-01 through W-BLK-03, including PASS/LOCK/ABSTAIN behavior and the no-invented-copula boundary.
 
 ### 6. Integrated graph and Wiki projection
 The deterministic graph builder composes:
