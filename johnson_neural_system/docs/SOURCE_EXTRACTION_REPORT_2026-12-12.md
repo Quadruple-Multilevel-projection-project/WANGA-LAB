@@ -39,7 +39,24 @@ Imported the 306-row `אינדקס מילון` sheet from `Johnson_Etz_Chaim_Lex
 
 The imported records preserve source titles, hierarchical placement, unit type/number, edition and source notes. They do not constitute extraction of the underlying Etz Chaim primary text.
 
-### 4. Integrated graph and Wiki projection
+### 4. Full 175-term source mapping import
+
+A second source file in the project Library contains the complete individual table for global terms 001–175. The extracted rows preserve each term name, source gate, input port, output port, boundary and PDF page locator.
+
+- Source PDF SHA-256: `c10a05027836d004824f8e7b171539196e1e7142a13321e34338b860ebc1ca66`
+- 175 unique global IDs, all present.
+- 14 gate labels and 418 candidate input/output port references.
+- The four original XLSX files named in the PDF were not found in the current Library or scanned repository trees, so the mapping is extracted from the project PDF and remains pending direct workbook/primary-book verification.
+
+Gate counts from the table are: G01=4, G02=14, G03=5, G04=13, G05=4, G06=11, G07=12, G08=16, G09=10, G10=18, G11=16, G12=9, G13=17, G14=26.
+
+Two explicit source inconsistencies remain:
+- The narrative names G07-T001…G07-T011, but table rows 052–063 contain 12 terms.
+- The narrative names G14-T001…G14-T027, but table rows 150–175 contain 26 terms.
+
+Global IDs 001–175 are retained. Gate-local IDs are derived candidates only. The `MED-001…MED-175` and `CH-01…CH-14` mappings to the logic IDs/gates are also candidate edges only; no equivalence is assumed.
+
+### 5. Integrated graph and Wiki projection
 The deterministic graph builder composes:
 - scanned GitHub repository nodes and exact file-presence edges;
 - 306 Etz Chaim source-index records;
@@ -62,7 +79,7 @@ The Wiki generator projects:
 - 14 chapter placeholder pages;
 - 175 unit placeholder pages.
 
-CI-validated total: 576 Wiki pages. The run passed all four unit tests, source-index validation, graph build, Wiki build and JSON validation.
+CI-validated total: 576 Wiki pages. The run passed all five unit tests, source-index validation, graph build, Wiki build, artifact upload and JSON validation.
 
 These are source-index and registry pages, not 576 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
 
