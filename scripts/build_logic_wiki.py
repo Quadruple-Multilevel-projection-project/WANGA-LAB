@@ -46,9 +46,16 @@ def validate(root):
         # User-supplied excerpts may have no public URI. Preserve them as incomplete
         # provenance records; do not fabricate a URL. All other source records need a URI.
         uri_missing_allowed = (
-            source.get("type") == "USER_PROVIDED_TRUNCATED_SOURCE"
-            and source.get("status") == "SOURCE_INCOMPLETE_NOT_FULLY_REPRODUCIBLE"
-            and bool(source.get("note"))
+            (
+                source.get("type") == "USER_PROVIDED_TRUNCATED_SOURCE"
+                and source.get("status") == "SOURCE_INCOMPLETE_NOT_FULLY_REPRODUCIBLE"
+                and bool(source.get("note"))
+            )
+            or (
+                source.get("type") == "USER_SUPPLIED_DIRECT_SOURCE_TRANSCRIPTION"
+                and source.get("status") == "DIRECT_TEXT_SUPPLIED_IN_CONVERSATION; BIBLIOGRAPHIC_LOCATION_NOT_YET_VERIFIED"
+                and bool(source.get("note"))
+            )
         )
         if (not source.get("uri") and not uri_missing_allowed) or not source.get("status"):
             errors.append("Source %r missing URI or status." % source.get("id"))
