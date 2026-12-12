@@ -6,11 +6,11 @@
 
 ## Purpose
 
-Convert the existing source-derived network and its 14 Weight Block configuration into a runnable, typed processing topology. This is an additive runtime layer; it does not replace the source graph, the 175-term registry, the 14-gate registry, the Wiki, or the epistemic authority layer.
+Project the existing 819-node source-derived graph and its 14 Weight Block configuration into a runnable, typed processing topology. The builder links each cell to the canonical source-graph block and gate nodes, and each trigger to the corresponding source-graph LOGIC term node. Missing source endpoints fail the build. This is an additive runtime layer; it does not replace the source graph, the 175-term registry, the 14-gate registry, the Wiki, or the epistemic authority layer.
 
 ## What is connected
 
-The topology is built from the canonical Weight Block configuration:
+The topology is built from the canonical source graph plus the Weight Block configuration:
 
 - 14 Medusa Cell nodes: W-BLK-01 through W-BLK-14.
 - Logic-term reference nodes created from the configured trigger IDs.
@@ -19,7 +19,7 @@ The topology is built from the canonical Weight Block configuration:
 - A separate rule-priority node and hard-veto node for each configured block.
 - Caller-selected ingress and a system output boundary.
 
-The graph builder checks duplicate IDs and missing route endpoints. It does not infer edges from similarity, co-occurrence, ordinal alignment or proximity.
+The graph builder checks duplicate IDs, missing route endpoints and missing source-graph term/block/gate references. It does not infer edges from similarity, co-occurrence, ordinal alignment or proximity.
 
 ## Runtime behavior
 
@@ -48,6 +48,8 @@ The 175 LOGIC IDs remain source-mapped term references. The MED-175 and 14 Medus
 From the repository root:
 
 ```bash
+python3 johnson_neural_system/scripts/build_source_graph.py --root .
+python3 johnson_neural_system/scripts/build_neural_processing_network.py --root .
 python3 -m unittest discover -s johnson_neural_system/tests -v
 ```
 
