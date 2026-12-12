@@ -63,7 +63,7 @@ The deterministic graph builder composes:
 - 48 Medusot term candidates;
 - 14 chapter placeholders;
 - 175 unit placeholders;
-- 13 proposed repository-to-component integration edges.
+- 13 proposed repository-to-component integration edges;\n- 175 individual LOGIC term nodes and 14 gate nodes;\n- 418 candidate input/output port-reference edges;\n- 175 candidate MED-to-LOGIC crosswalk edges and 14 candidate chapter-to-gate crosswalk edges.
 
 CI-validated deterministic graph size from these source snapshots (run 48906900805):
 - 586 nodes;
@@ -81,7 +81,7 @@ The Wiki generator projects:
 
 CI-validated total: 576 Wiki pages. The run passed all five unit tests, source-index validation, graph build, Wiki build, artifact upload and JSON validation.
 
-These are source-index and registry pages, not 576 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
+These are source-index and registry pages, not 765 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
 
 ## Relation and coordinate discipline
 
@@ -95,11 +95,11 @@ These are source-index and registry pages, not 576 verified semantic definitions
 ## Next extraction work
 
 1. Obtain primary source text for each Etz Chaim unit and extract literal definitions with exact edition/page/section locators.
-2. Retrieve the authoritative source workbook for the 175 terms, 14 chapter boundaries, Weight Blocks, Gate-13 and Relations/Unifying Hub.
-3. Validate the 48 candidate nodes against Moreh Nevukhim primary text before promoting any semantic text or relation.
-4. Inspect the remaining files of the 15 repositories, prioritizing ARTIFICAL-LOGICAL-ORDERS, WANGA-LAB.-01, AI231.meta.io and ARK.
-5. Resolve private repository identity/branch anomalies and Wix URLs before claiming full coverage.
-6. Add point coordinates only after frame-specific mapping rules are source-approved.
+2. Obtain the four named original XLSX workbooks and reconcile the G07/G14 local-ID count conflicts.\n3. Approve or reject the provisional MED-001…175 ↔ LOGIC-001…175 and CH-01…14 ↔ G01…G14 crosswalks.\n4. Retrieve authoritative source data for Weight Blocks, Gate-13 and Relations/Unifying Hub.
+5. Validate the 48 candidate nodes against Moreh Nevukhim primary text before promoting any semantic text or relation.
+6. Inspect the remaining files of the 15 repositories, prioritizing ARTIFICAL-LOGICAL-ORDERS, WANGA-LAB.-01, AI231.meta.io and ARK.
+7. Resolve private repository identity/branch anomalies and Wix URLs before claiming full coverage.
+8. Add point coordinates only after frame-specific mapping rules are source-approved.
 
 ## Authorization boundary
 
