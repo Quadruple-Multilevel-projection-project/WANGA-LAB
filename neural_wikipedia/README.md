@@ -30,3 +30,36 @@
 המודל הקוגניטיבי קודם לייצוגי המידע. מקורות, דיאגרמות, ניצוצות Johnson וגרפי ידע מתחברים למארג פעיל שמתעדכן תוך כדי החילוץ. שינוי במצב הפעיל אינו מוחק גרסאות קודמות; כל שינוי חייב לשמר מקור, סיבה והיסטוריה.
 
 **מצב:** מסמכי הארכיטקטורה והניווט פורסמו ב-Git. פרסום מסמך אינו הוכחה שמנגנון האינטגרציה או יכולות הקוגניציה כבר מומשו ונבדקו בזמן ריצה.
+
+
+## Blueprint research
+
+- [Johnson Neural Blueprints — Emergent Properties V0.1](blueprints/JOHNSON_NEURAL_BLUEPRINTS_EMERGENT_PROPERTIES_V0_1.md): architecture candidates, candidate emergent properties and proposed measurement sequence. These are not measured or deployed capabilities.
+
+
+## Source-grounded architecture pages
+
+These pages summarize the available Recall Magma X architecture cards and existing Johnson graph/catalog files. They are documentation projections, not independent primary-source editions or proof of deployment.
+
+1. [Semantic 180 — Source and Record Boundaries](pages/01-semantic180-source-and-record-boundaries-v1.md)
+2. [Retina R0–R8 — Processing Pipeline](pages/02-retina-r0-r8-pipeline-v1.md)
+3. [Receptors, Gates and the Johnson Graph](pages/03-receptors-gates-and-johnson-graph-v1.md)
+4. [Bat Ayin and Bat Kol — Focus, Channels and Decision Contract](pages/04-bat-ayin-bat-kol-contract-v1.md)
+5. [Authority, Execution and Audit — Role Boundaries](pages/05-authority-execution-audit-v1.md)
+
+
+## Neural Johnson system implementation seed
+
+- [Johnson Neural System package](../johnson_neural_system/README.md): point-field, graph and wiki interfaces; implementation-seed status and explicit blockers.
+- [Neural Johnson Repository Graph](../neural_johnson_repository_graph/README.md): read-only repository graph scaffold and source registry.
+
+## Additional canonical boundaries
+
+- Recall remains a read-only source; GitHub is the writable artifact surface in this workflow.
+- The 175 logical receptors, 175 indexed terms, 14 gates and 14 medusot remain distinct registries.
+- The one-eye / two-eye architecture discrepancy remains open.
+- No 14×175 relation matrix or one-to-one MED/LOGIC/CHAPTER/GATE mapping is generated without source-backed approval.
+- Operational state (PASS / ABSTAIN / LOCK / FAIL) remains separate from epistemic status.
+- The Johnson language grammar and processor contract remain pending.
+- The 14 Weight Blocks are execution-configuration blocks from the project PDF; they are not identified as the 14 medusot.
+- The Medusa Cell runtime has executable slices for W-BLK-01–06; W-BLK-07–14 remain ABSTAIN pending implementation and tests.
