@@ -88,7 +88,7 @@ The deterministic graph builder composes:
 - 13 proposed repository-to-component integration edges;
 - 175 block-to-term membership edges and 25 next-route edges.
 
-CI-validated deterministic graph size from run 48909126750:
+CI-validated deterministic graph size from run 48909357399:
 - **819 nodes**
 - **1,604 edges**
 - **984 source-structural edges**
@@ -106,7 +106,7 @@ The Wiki generator projects:
 - 14 Weight Block pages;
 - 1 Medusa Cell engine page.
 
-CI-validated total: **782 Wiki pages**. CI passed **23 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
+CI-validated total: **782 Wiki pages**. CI passed **25 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
 
 These are source-index, registry and configuration pages, not 782 verified semantic definitions. All unimplemented runtime paths remain ABSTAIN.
 
