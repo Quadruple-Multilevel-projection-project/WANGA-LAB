@@ -56,23 +56,39 @@ Two explicit source inconsistencies remain:
 
 Global IDs 001–175 are retained. Gate-local IDs are derived candidates only. The `MED-001…MED-175` and `CH-01…CH-14` mappings to the logic IDs/gates are also candidate edges only; no equivalence is assumed.
 
-### 5. Integrated graph and Wiki projection
+### 5. Weight Blocks and Medusa Cell runtime
+
+The same project PDF supplies 14 declarative Weight Blocks (W-BLK-01…W-BLK-14), each with a gate, trigger-term range, execution rule, weight priority, hard-block VETO and next-route declaration. All 14 configurations were imported into `config/weight_blocks_14.json`.
+
+The graph now connects each block to its gate, 175 trigger terms, VETO rule, weight-priority rule and declared next routes. There are 25 declared route edges.
+
+A first deterministic runtime slice exists in `engine/medusa_cell.py`:
+- W-BLK-01 assembles an assertive proposition from LOGIC-001 (subject) and LOGIC-002 (predicate), emitting LOGIC-003 and LOGIC-004.
+- Missing subject/predicate or a non-assertive input triggers LOCK.
+- The engine returns truth status UNKNOWN; PASS means only that the proposition form was assembled.
+- W-BLK-02 through W-BLK-14 return ABSTAIN because their execution rules have not yet been implemented and tested.
+
+The configuration validator checks all 14 blocks and complete coverage of global term IDs 001–175. CI also tests W-BLK-01's PASS/LOCK behavior and verifies that unimplemented blocks abstain.
+
+### 6. Integrated graph and Wiki projection
 The deterministic graph builder composes:
-- scanned GitHub repository nodes and exact file-presence edges;
+- 15 GitHub repository nodes and exact file-presence evidence;
 - 306 Etz Chaim source-index records;
 - 48 Medusot term candidates;
-- 14 chapter placeholders and 175 unit placeholders;
+- 14 chapter placeholders and 175 MED unit placeholders;
 - 175 individual LOGIC term nodes and 14 gate nodes;
+- 14 Weight Block nodes, 14 VETO nodes, 14 weight-priority nodes and the system output gate;
 - 418 candidate input/output port-reference edges;
 - 175 candidate MED-to-LOGIC crosswalk edges;
 - 14 candidate chapter-to-gate crosswalk edges;
-- 13 proposed repository-to-component integration edges.
+- 13 proposed repository-to-component integration edges;
+- 175 block-to-term membership edges and 25 next-route edges.
 
-CI-validated deterministic graph size from run 48908130428:
-- **776 nodes**
-- **1,362 edges**
-- **742 source-structural edges**
-- **620 candidate edges**, including port references and provisional crosswalks.
+CI-validated deterministic graph size from run 48908648501:
+- **819 nodes**
+- **1,604 edges**
+- **984 source-structural edges**
+- **620 candidate edges**, including port references, provisional crosswalks and repository integration candidates.
 
 The Wiki generator projects:
 - 20 architecture/source catalog articles;
@@ -82,19 +98,21 @@ The Wiki generator projects:
 - 14 chapter placeholder pages;
 - 175 unit placeholder pages;
 - 14 gate pages;
-- 175 individual logic-term pages.
+- 175 individual logic-term pages;
+- 14 Weight Block pages;
+- 1 Medusa Cell engine page.
 
-CI-validated total: **767 Wiki pages**. The run passed all five unit tests, source-index validation, 175-term mapping validation, graph build, Wiki build, artifact upload and JSON validation.
+CI-validated total: **782 Wiki pages**. CI passed **9 unit tests**, source-index validation, 175-term mapping validation, 14-block configuration validation, graph build, Wiki build, artifact upload and JSON validation.
 
-These are source-index and registry pages, not 765 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
+These are source-index, registry and configuration pages, not 782 verified semantic definitions. All unimplemented runtime paths remain ABSTAIN.
 
 ## Relation and coordinate discipline
 
 - Exact file containment and index membership are structural facts.
 - Repository-to-component relations are candidates, marked INTERPRETATION / ABSTAIN.
 - No geometric coordinates are assigned to source records without an approved mapping.
-- No 14×175 relation matrix is generated.
-- No Johnson syntax, expression, or processor semantics are invented.
+- No 14×175 semantic relation matrix is generated; the graph records block membership separately from candidate port/crosswalk relations.
+- No Johnson syntax, expression, or full processor semantics are invented. Only the W-BLK-01 proposition-assembly slice is executable.
 - The source graph is not a trained neural network and does not imply end-to-end runtime integration.
 
 ## Next extraction work
