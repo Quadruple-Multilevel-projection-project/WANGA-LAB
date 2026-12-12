@@ -230,15 +230,38 @@
   "repository_families": [
     {
       "family_id": "SEMANTIC_CORE_AND_LANGUAGE",
-      "purpose": "semantic authority, FEK/REL, language and processor"
+      "members": [
+        "AmbassadorOv/SEMANTIC_AXIOM.md",
+        "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "Quadruple-Multilevel-projection-project/WANGA-LAB",
+        "AmbassadorOv/WANGA-LAB.-01"
+      ],
+      "purpose": "semantic axioms, FEK/REL, language and logic runtime",
+      "status": "MIXED_VERIFICATION"
     },
     {
       "family_id": "NEURAL_GRAPH_AND_WIKI",
-      "purpose": "point graph, typed relations, neural wiki and repository integration"
+      "members": [
+        "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+        "tribal-archery/-logicl-neural-order",
+        "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "Quadruple-Multilevel-projection-project/Project-AI231-Miorna"
+      ],
+      "purpose": "neural graph, Wiki, AI231 and cross-repository adapters",
+      "status": "CANDIDATE_MEMBERSHIP"
     },
     {
       "family_id": "GOVERNANCE_AND_RESEARCH",
-      "purpose": "XT 800, oversight, source corpora, audit and research adapters"
+      "members": [
+        "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "tribal-archery/MAM-parsed",
+        "tribal-archery/MAM-parse",
+        "AmbassadorOv/Qualia",
+        "Quadruple-Multilevel-projection-project/Qualia",
+        "AmbassadorOv/Nanomathematics"
+      ],
+      "purpose": "governance, oversight, source corpora and research",
+      "status": "CANDIDATE_MEMBERSHIP"
     }
   ],
   "extraction_gates": {
@@ -247,5 +270,12 @@
     "receptor_medusot_relations": "BLOCKED_NO_AUTOMATIC_4900_EDGE_GENERATION",
     "johnson_grammar": "BLOCKED_CANONICAL_GRAMMAR_REQUIRED",
     "wix_400_site_network": "PARTIAL_INVENTORY_LIVE_VALIDATION_REQUIRED"
+  },
+  "priority_inventory_ref": "johnson_neural_system/config/priority_inventory.json",
+  "source_inventory_counts": {
+    "github_repositories_listed": 15,
+    "wix_sites_listed": 39,
+    "wix_target_catalog_count": 400,
+    "validation": "PRIORITY_LIST_NOT_FULL_LIVE_VERIFICATION"
   }
 }
