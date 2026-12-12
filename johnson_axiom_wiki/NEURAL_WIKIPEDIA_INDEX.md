@@ -76,6 +76,13 @@
 
 **הבחנה מבנית:** קובצי `articles.json` ו-`relations.json` הם כרגע מאגרי נתונים מובנים של 49 רשומות ויחסי גרף. הם אינם 49 דפי Markdown נפרדים. דפי הנושא המפורטים מקושרים לעיל; יצירת דף עצמאי לכל רשומת קטלוג היא שכבת פרסום נוספת, ולא נטען שכבר הושלמה.
 
+
+### 7. שלמות קוגניטיבית, התכנסות ודגרדציה
+- [Johnson Cognitive Integrity — Merging Property, דריסת מצב ודגרדציה לא־ליניארית](JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md)
+- [מאגר המודול והמדדים — cognitive_integrity_module.json](data/cognitive_integrity_module.json)
+
+הדף מגדיר הצעת ארכיטקטורה לשימור מקור, גבול, זהות, provenance ויכולת שחזור בעת מיזוג. המונחים Merging Property ו-Nonlinear Degradation מסומנים כהגדרות/השערות של הפרויקט עד לאימות אמפירי. אין לראות בהוספת הדף הוכחה שהמנגנונים כבר מומשו או שהוויקיפדיה היא רשת נוירונית מאומנת.
+
 ## מפת זרימת הידע
 
 ```text
