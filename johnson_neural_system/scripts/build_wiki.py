@@ -16,6 +16,10 @@ def main():
     source_registry = json.loads(source_registry_path.read_text(encoding="utf-8"))
     priority_inventory = json.loads((base / "config" / "priority_inventory.json").read_text(encoding="utf-8"))
     source_scan = json.loads((base / "config" / "github_source_scan_2026-12-12.json").read_text(encoding="utf-8"))
+    source_graph = json.loads((base / "graph" / "source_network_seed.json").read_text(encoding="utf-8"))
+    concept_index = json.loads((base / "source_indexes" / "meduzot_concept_index_48.snapshot.json").read_text(encoding="utf-8"))
+    chapter_registry = (base / "source_indexes" / "meduzot_14_chapter_registry.snapshot.md").read_text(encoding="utf-8")
+    unit_registry = (base / "source_indexes" / "med_175_unit_registry_template.snapshot.csv").read_text(encoding="utf-8")
     index_path = base / "source_indexes" / "etz_chaim_index_v0.1.json.gz"
     etz_index = json.loads(gzip.decompress(index_path.read_bytes()).decode("utf-8"))
     point_seed_path = root / manifest["existing_point_field_ref"]
@@ -76,6 +80,60 @@ def main():
             "integration_candidate": source.get("integration"),
             "limits": [source.get("observed", "No additional content observation recorded."), "Repository is indexed, not copied or modified."]
         })
+    # Import the 48 initial Meduzot term records as candidates, not verified definitions.
+    for term in concept_index.get("nodes", []):
+        graph.append({
+            "node_id": "wiki:meduzot:" + term["slug"],
+            "node_type": "MEDUZOT_TERM_CANDIDATE_PAGE",
+            "title": term["term_he"],
+            "status": "USER_SUMMARY_DERIVED_SOURCE_VALIDATION_REQUIRED",
+            "source_refs": ["johnson_neural_system/source_indexes/meduzot_concept_index_48.snapshot.json",
+                            "https://github.com/tribal-archery/-logicl-neural-order/blob/6e286c1639b158a7b7b135f0408a0b4d823f2a2e/" + term["path"]],
+            "source_record_id": term["slug"],
+            "point_frame_refs": ["SOURCE", "SEMANTIC"],
+            "point_address_status": "PENDING_SOURCE_BOUNDARY_AND_COORDINATE_MAPPING",
+            "graph_refs": ["MEDUZOT_CONCEPT_INDEX", term["slug"]],
+            "relations": [],
+            "truth_status": "INTERPRETATION",
+            "operational_state": "ABSTAIN",
+            "limits": ["Index membership is verified; node content states it awaits word-for-word validation against the primary source.",
+                       "Candidate relations and semantic text must not be promoted without source review."]
+        })
+    # The 14 chapter IDs are reserved, but titles and boundaries are explicitly blank.
+    import re, csv, io
+    chapter_ids = re.findall(r"CH-\\d{2}", chapter_registry)
+    for chapter_id in sorted(set(chapter_ids)):
+        graph.append({
+            "node_id": "wiki:medusot:" + chapter_id,
+            "node_type": "MEDUSOT_CHAPTER_PLACEHOLDER",
+            "title": chapter_id,
+            "status": "AWAITING_AUTHORITATIVE_CHAPTER_MAP",
+            "source_refs": ["johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md"],
+            "point_frame_refs": ["SOURCE"],
+            "point_address_status": "PENDING",
+            "graph_refs": [chapter_id],
+            "relations": [],
+            "truth_status": "UNKNOWN",
+            "operational_state": "ABSTAIN",
+            "limits": ["Source title, boundary and term assignment are blank in the source registry."]
+        })
+    unit_rows = list(csv.DictReader(io.StringIO(unit_registry)))
+    for unit in unit_rows:
+        unit_id = unit["unit_id"]
+        graph.append({
+            "node_id": "wiki:meduzot:" + unit_id,
+            "node_type": "MEDUSA_UNIT_PLACEHOLDER",
+            "title": unit_id,
+            "status": "AWAITING_SOURCE_VERIFIED_TERM",
+            "source_refs": ["johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv"],
+            "point_frame_refs": ["SOURCE"],
+            "point_address_status": "PENDING",
+            "graph_refs": [unit_id],
+            "relations": [],
+            "truth_status": "UNKNOWN",
+            "operational_state": "ABSTAIN",
+            "limits": ["Term name, chapter, principal medusa, source ID and locator are blank in source template."]
+        })
     output = {
         "schema_version": "johnson-neural-wikipedia-export/0.1.0",
         "publication_status": "NOT_PUBLISHED",
@@ -84,6 +142,12 @@ def main():
         "etz_source_index_count": len(etz_index["records"]),
         "etz_source_index_sha256": etz_index.get("source_sha256"),
         "github_live_scan_count": len(source_scan["repositories"]),
+        "source_graph_node_count": len(source_graph["nodes"]),
+        "source_graph_edge_count": len(source_graph["edges"]),
+        "source_graph_candidate_edge_count": sum(1 for e in source_graph["edges"] if e.get("candidate_only")),
+        "meduzot_concept_candidate_count": len(concept_index.get("nodes", [])),
+        "meduzot_chapter_placeholder_count": len(set(chapter_ids)),
+        "medusa_unit_placeholder_count": len(unit_rows),
         "github_tree_scanned_count": sum(1 for s in source_scan["repositories"] if s.get("tree")),
         "source_registry_status": source_registry.get("status", "UNKNOWN"),
         "source_repository_count": len(source_registry.get("repositories", [])),
@@ -100,6 +164,9 @@ def main():
             "Repository membership and integration candidates preserve observed identity conflicts.",
             "SOURCE frame references do not assign geometric coordinates or semantic meaning.",
             "No candidate relation is promoted to SEMANTICS by generation.",
+            "The 48 Meduzot terms are provisional source-review candidates, not verified definitions.",
+            "The 14 chapter and 175 unit records are placeholders; blank source assignments remain blank.",
+            "Source graph candidate edges remain INTERPRETATION/ABSTAIN.",
             "Source status and article status are preserved as declared.",
             "No Wix publication, FEK/REL mutation or repository write is performed."
         ]
@@ -110,6 +177,10 @@ def main():
     print(json.dumps({"status": "BUILT_NOT_PUBLISHED", "article_count": len(graph),
                       "etz_source_index_count": output["etz_source_index_count"],
                       "github_live_scan_count": output["github_live_scan_count"],
+                      "source_graph_edge_count": output["source_graph_edge_count"],
+                      "meduzot_concept_candidate_count": output["meduzot_concept_candidate_count"],
+                      "meduzot_chapter_placeholder_count": output["meduzot_chapter_placeholder_count"],
+                      "medusa_unit_placeholder_count": output["medusa_unit_placeholder_count"],
                       "repository_count": output["source_repository_count"],
                       "priority_repository_count": output["priority_github_repository_count"],
                       "priority_wix_site_count": output["priority_wix_site_count"],
