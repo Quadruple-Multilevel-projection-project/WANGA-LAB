@@ -103,6 +103,56 @@ class MedusaCellTests(unittest.TestCase):
         self.assertEqual(result["verdict"], "ABSTAIN")
         self.assertEqual(result["reason"], "COPULA_TIME_REQUIRED_FOR_NOMINAL_PREDICATE")
 
+    def test_wblk04_classifies_contradictories_and_preserves_unknown_truth(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-04", {
+            "cell_id":"test-cell-009","source_refs":["test-source:row-9"],
+            "relation_kind":"CONTRADICTORY","contradiction_kind":"FIRST",
+            "propositions":[
+                {"subject":"S","predicate":"P","truth_value":True},
+                {"subject":"S","predicate":"P","truth_value":False}
+            ]
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["term_id"], "LOGIC-030")
+        self.assertEqual(result["truth_status"], "UNKNOWN")
+
+    def test_wblk04_vetoes_both_true_contradictories(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-04", {
+            "cell_id":"test-cell-010","source_refs":["test-source:row-10"],
+            "relation_kind":"CONTRADICTORY","contradiction_kind":"SECOND",
+            "propositions":[
+                {"subject":"S","predicate":"P","truth_value":True},
+                {"subject":"S","predicate":"P","truth_value":True}
+            ]
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "CONTRADICTORIES_MUST_SATISFY_XOR")
+
+    def test_wblk05_universal_affirmative_converts_only_to_particular(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-05", {
+            "cell_id":"test-cell-011","source_refs":["test-source:row-11"],
+            "proposition_type":"LOGIC-007","subject":"S","predicate":"P"
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["term_id"], "LOGIC-008")
+        self.assertEqual(result["output_terms"][0]["value"]["subject"], "P")
+
+    def test_wblk05_vetoes_particular_negative_conversion(self):
+        engine = load_module("test_medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-05", {
+            "cell_id":"test-cell-012","source_refs":["test-source:row-12"],
+            "proposition_type":"LOGIC-010","subject":"S","predicate":"P"
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "PARTICULAR_NEGATIVE_IS_NOT_CONVERTIBLE")
+
     def test_unimplemented_blocks_abstain_instead_of_passing(self):
         engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
         config = engine.load_config(ROOT)
