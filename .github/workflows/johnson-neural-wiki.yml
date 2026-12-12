@@ -30,7 +30,11 @@ jobs:
         run: python3 -m unittest discover -s johnson_neural_system/tests -v
       - name: Validate imported source indexes
         run: python3 johnson_neural_system/scripts/validate_source_indexes.py --root .
+      - name: Build integrated source graph
+        run: python3 johnson_neural_system/scripts/build_source_graph.py --root .
       - name: Build source-led Wiki export
         run: python3 johnson_neural_system/scripts/build_wiki.py --root .
       - name: Validate JSON outputs
-        run: python3 -m json.tool johnson_neural_system/output/wiki_catalog.json > /dev/null
+        run: |
+          python3 -m json.tool johnson_neural_system/output/source_network.json > /dev/null
+          python3 -m json.tool johnson_neural_system/output/wiki_catalog.json > /dev/null
