@@ -42,6 +42,7 @@
 ## מפת הניווט — כל דפי הוויקיפדיה
 
 ### 1. ארכיטקטורת Johnson והגרף הנוירוני
+- [אקסיומות היסוד של Johnson — אקסיומות עבודה, אקסיומות למידה ופרוטוקול ההוכחה](JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md)
 - [Johnson 360° — הארכיטקטורה](JOHNSON_360_ARCHITECTURE.md)
 - [מפרט שדה המקום 360°](JOHNSON_360_PLACE_FIELD_SPEC.md)
 - [סכמת הגרף הנוירוני של Johnson](JOHNSON_NEURAL_GRAPH_SCHEMA.md)
@@ -63,6 +64,7 @@
 - [שבירת הכלים והניצוצות](SHEVIRAT_HAKELIM_SPARKS.md)
 
 ### 4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר
+- [אקסיומות היסוד של Johnson — אקסיומות עבודה, אקסיומות למידה ופרוטוקול ההוכחה](JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md)
 - [מקורות אפיסטמיים והוכחה](EPISTEMIC_SOURCES_AND_PROOF.md)
 - [רישום מקורות וגרסאות](SOURCE_REGISTER_AND_SNAPSHOTS.md)
 - [פרוטוקול מחזור ארכיטקטורה דינמי](DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md)
