@@ -48,7 +48,7 @@ def main():
     }
     out_dir = base / "output"
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "wiki_catalog.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (out_dir / "wiki_catalog.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"status": "BUILT_NOT_PUBLISHED", "article_count": len(graph),
                       "repository_count": output["source_repository_count"],
                       "wix_surface_count": output["wix_surface_count"],
