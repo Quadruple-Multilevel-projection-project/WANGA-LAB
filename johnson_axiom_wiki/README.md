@@ -237,3 +237,8 @@ The standalone engineering plan is maintained at [SEMANTIC180_DEVELOPMENT_PLAN_V
 ## Neural Wikipedia web entry point
 
 The current RTL navigation page is [logic_wiki/neural-wikipedia.html](../logic_wiki/neural-wikipedia.html). It reads the existing `logic_wiki/data/articles.json` catalog without rewriting it. The 360 SP addresses remain unresolved navigation addresses, not semantic definitions or physical angles.
+
+
+## Five axioms and dynamic cognition
+
+The working specification is [FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md](../semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md). It defines a versioned, dynamic representation approach. It remains a working architecture specification, not proof that automatic graph updates or runtime cognition are deployed.
