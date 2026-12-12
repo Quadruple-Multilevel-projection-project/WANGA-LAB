@@ -215,6 +215,30 @@ class MedusaCellTests(unittest.TestCase):
         self.assertEqual(result["verdict"], "ABSTAIN")
         self.assertEqual(result["reason"], "MIDDLE_TERM_NOT_COMMON_TO_BOTH_PREMISES")
 
+    def test_wblk06_vetoes_negative_minor_premise_in_first_figure(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-018","source_refs":["test-source:row-18"],
+            "major_term":"P","minor_term":"S","middle_term":"M","figure":"FIRST",
+            "major_premise":{"subject":"M","predicate":"P","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"UNIVERSAL","quality":"NEGATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "FIRST_FIGURE_PREMISE_RESTRICTION_VIOLATED")
+
+    def test_wblk06_vetoes_middle_term_in_conclusion_extremes(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-019","source_refs":["test-source:row-19"],
+            "major_term":"M","minor_term":"S","middle_term":"M","figure":"SECOND",
+            "major_premise":{"subject":"M","predicate":"P","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "MIDDLE_TERM_CANNOT_APPEAR_IN_CONCLUSION")
+
     def test_unimplemented_blocks_abstain_instead_of_passing(self):
         engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
         config = engine.load_config(ROOT)
