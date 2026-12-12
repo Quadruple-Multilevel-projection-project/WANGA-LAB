@@ -364,15 +364,15 @@
     "nodes": 776,
     "edges": 1362,
     "verified_structural_edges": 742,
-    "candidate_integration_edges": 620,
+    "candidate_edges": 620,
     "status": "CI_VALIDATED_2026-12-12"
   },
   "wiki_build_status": {
-    "page_count": 765,
+    "page_count": 767,
     "publication_status": "NOT_PUBLISHED",
     "status": "CI_VALIDATED",
-    "workflow_run_id": 48907951413,
-    "artifact_id": 16587098088,
-    "artifact_sha256": "05dc10fbe14acbaa938afe5c004dc721882530a66e2dece80a9f0da05ce18c25"
+    "workflow_run_id": 48908130428,
+    "artifact_id": 16587720512,
+    "artifact_sha256": "06cf22338f321ccc718af2f15cce79f8d8fe30c4982613920bd006bb16512e54"
   }
 }
