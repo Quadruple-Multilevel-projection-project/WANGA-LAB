@@ -202,3 +202,10 @@ Two new axiom records were added to `data/articles.json`:
 The source-derived claims and the modern architecture mapping are stored as separate epistemic layers. New typed relations are recorded in `data/relations.json`. The Kabbalistic source is not described as a neural network; the wiki's graph model is a contemporary project interpretation.
 
 **Cycle 003 snapshot:** `JAW-SNAPSHOT-2026-12-12-133800-IL` · `2026-12-12 13:38:00 Asia/Jerusalem` · 49 catalog terms. Bibliographic verification of the precise *Etz Chaim* witness/page remains open.
+
+
+## Cognitive integrity and nonlinear degradation
+
+The project proposal for merge validation, source/boundary preservation, recursive contamination controls, independent auditability, and nonlinear degradation measurement is documented in [JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md](JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md). Its machine-readable proposal records and metrics are in [data/cognitive_integrity_module.json](data/cognitive_integrity_module.json).
+
+This is a project architecture proposal, not a claim of an implemented neural network or a scientifically established Merging Property. Implementation and empirical validation remain required.
