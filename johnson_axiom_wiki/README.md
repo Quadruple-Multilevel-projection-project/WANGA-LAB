@@ -3,6 +3,52 @@
 **Status:** INITIAL RESEARCH CATALOG · PROVISIONAL · SOURCE REVIEW REQUIRED  
 **Purpose:** A source-first, versioned encyclopedia and graph for reconstructing the lineage, configuration, and transformation of axioms across systems and editions. This is a project research wiki, not an official Wikipedia project and not a claim that the proposed graph is already a trained neural network.
 
+## Opening thesis — recurring representational drift in the diagrams of the source corpus
+
+The initial study of the diagrams accompanying *Otzrot Chaim* and the related *Etz Chaim* material has exposed a recurring representational pattern. The finding is not that every diagram or every page has been individually audited. The finding is that the examples already examined exhibit repeated forms of distortion which, taken together, reveal a systematic risk in how the written teaching is converted into visual maps.
+
+**The central diagnosis:** a multi-stage account of emergence, differentiation, failure and repair can be flattened into a single static picture of a later, repaired configuration. When this happens, the diagram does not merely simplify the text. It can change the reader's model of what exists at each stage, what causes the next stage, and which conditions make a transition possible.
+
+### The recurring error pattern
+
+1. **Temporal collapse / anachronistic insertion.** Later configurations, faces, worlds or repaired arrangements are drawn inside an earlier stage before the text has introduced them. The result is that emergence and repair appear to have existed from the beginning.
+2. **Topological and boundary distortion.** Spatial constraints in the text—equal surrounding distance, limits of extension, non-contact, separation and residual gaps—are treated as decorative details. Yet these constraints can determine whether components connect, remain separate, or form vessels.
+3. **Causal reversal and process flattening.** A dynamic sequence (extension, withdrawal, residue, impact, breakage and repair) is represented as one simultaneous state. This removes the conditions and dependencies that explain why the next state occurs.
+4. **Entity and state conflation.** Distinct degrees of damage, distinct classes of components, or distinct endpoints are merged under one label. In the breakage analysis, for example, the distinctions among a limited flaw, a fall that remains within Atzilut, and actual breakage/death with descent to BYA must not be erased.
+5. **Cross-layer contamination.** Diagrams belonging to a later operational or devotional practice can be inserted into a cosmological account of how the worlds emerge. The source layer, editorial layer, commentary layer and later practice layer must remain distinguishable.
+6. **Loss of component identity after breakage.** The analysis must preserve separate paths for the principal light, sparks, vessels and refuse/dross (סיגים), rather than compressing them into a generic light-versus-vessel pair.
+7. **Collapse of multiplicity into a single hierarchy.** The source's plurality of worlds and levels must be preserved alongside the encompassing aspect from which the worlds extend. The world-graph and the encompassing representation are complementary and must not be substituted for one another.
+
+### Why the repeated pattern is evidence
+
+The evidential claim is a pattern-level claim. When independently located examples recur across different diagrams and stages—early-stage insertion of later structures, erased boundaries, static rendering of dynamic sequences, merged component classes and cross-layer borrowing—the recurrence is evidence of a systematic representational problem, not merely an isolated drawing error.
+
+This does **not** establish that every diagram in the book is wrong, nor does it replace source interpretation with a blanket verdict about an editor or illustrator. It establishes a repeatable diagnostic hypothesis, grounded in the examples examined, that can guide reconstruction of the whole diagram set. Further examples may strengthen, refine or qualify the pattern. The project therefore records both the recurring diagnosis and the evidence boundary.
+
+### What this wiki does in response
+
+The wiki does not simply redraw the illustrations. It reconstructs the source's architecture as a versioned, typed, source-bounded graph, organized by the ten extraction stages:
+
+1. **Circles and upright configuration (עיגולים ויושר):** space, symmetry, the line, extension limits and the encompassing configuration.
+2. **Ear, nose and mouth / TaNTA (אח״פ / טנת״א):** channels, outputs, right/left distinction, endpoints, gaps and the conditions under which vessels do or do not form.
+3. **Akudim (עקודים):** lights and vessels, preserving the distinction between ten sefirot and the single vessel configuration described at this stage.
+4. **Mati ve-lo mati (מטי ולא מטי):** the dynamic cycle of arrival, withdrawal, residue and impact—not a static snapshot.
+5. **Nekudim (נקודים):** the emergence and differentiated condition of the points before repair.
+6. **Breakage of the vessels (שבירת הכלים):** separate damage states and distinct outcomes; do not label every level as having undergone the same breakage.
+7. **Repair / Berudim (תיקון / ברודים):** preserve the transition conditions and the emergence of the repaired configuration.
+8. **The kings (המלכים):** distinguish the kings' roles, fates and relations to breakage and repair rather than treating them as one undifferentiated list.
+9. **288 sparks (רפ״ח ניצוצין):** distinguish source cosmology from later prayer/intentional arrangements, and preserve the difference between the root count and its unfolding.
+10. **Lights, sparks and vessels (אנ״ך):** keep the principal light, sparks, vessels and dross as distinct entities with distinct paths.
+
+For each diagram, the reconstruction separates: **(a)** what the text says, **(b)** what the existing diagram depicts, **(c)** the recurring distortion or omission, **(d)** the corrected source-bounded representation, and **(e)** the confidence and evidence status. The graph must preserve temporal order, typed relations, boundary conditions, source provenance, and unresolved alternatives.
+
+### Epistemic boundary
+
+The recurring pattern is treated as a demonstrated research finding from the examined examples, while claims about unexamined diagrams remain provisional. A diagram is not promoted to an authoritative graph relation merely because it appears in a printed edition. Textual statements, editorial drawings, commentary, later ritual applications and modern architectural interpretations are stored as separate layers. The modern graph vocabulary is an analytical representation; it is not attributed to the historical author as terminology.
+
+**Project objective:** recover the architecture conveyed by the source rather than reproduce the distortions introduced by a flattened visual map. The result is a source-grounded neural encyclopedia in which a node cannot silently migrate to an earlier stage, a boundary cannot disappear without a recorded decision, and a later interpretation cannot masquerade as the source text.
+
+
 ## Relationship to the existing Logic Wiki
 
 This is a dedicated Johnson research layer, not a replacement for `logic_wiki/`. The existing Logic Wiki catalogs general logical concepts, relations, and fractal-composition research. The Johnson Axiom Wiki focuses on:
