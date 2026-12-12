@@ -34,6 +34,15 @@ def main():
     nodes = list(seed["nodes"])
     edges = list(seed["edges"])
     node_ids = {n["node_id"] for n in nodes}
+    # Materialize every file endpoint referenced by the live source-containment edges.
+    for edge in edges:
+        for endpoint in (edge["source_id"], edge["target_id"]):
+            if endpoint.startswith("file:") and endpoint not in node_ids:
+                _, repository_name, file_path = endpoint.split(":", 2)
+                nodes.append({"node_id":endpoint,"node_type":"SOURCE_FILE","repository":repository_name,
+                              "path":file_path,"status":"FILE_PRESENCE_OBSERVED","source_frame":"SOURCE",
+                              "point_address_status":"PENDING_APPROVED_SOURCE_COORDINATE_MAPPING"})
+                node_ids.add(endpoint)
     edge_ids = {e["edge_id"] for e in edges}
 
     def add_node(node):
