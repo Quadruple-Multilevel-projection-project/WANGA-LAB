@@ -1,11 +1,31 @@
 # Neural Wikipedia
 
-Three models: Index, Encyclopedia, Language Model.
-Each has channels and temporal state.
-Central synchronizer coordinates them.
+שלוש שכבות עבודה ומרחבי ידע מתואמים בתוך מארג קוגניטיבי מתפתח. שער זה מרכז את ארבע הוויקיפדיות הנוירוניות, את מסמכי הארכיטקטורה ואת גרפי המחקר. התפקידים מובחנים; העדכון והאינטגרציה מתרחשים יחד.
 
-## Research graphs
+## דף ראשי
 
-- [Johnson Neural Graph — Research Scaffold v0.1](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md): source-linked working map of the existing Johnson point catalog, reduction proposal, execution proposal, and open Atzilut / three-world / Rashash research targets. Dashed relations are unresolved, not established facts.
-- [Dynamic Extraction Hub V1](NEURAL_WIKIPEDIA_DYNAMIC_EXTRACTION_HUB_V1.md): active evolving workspace; indexes all 81 canonical Logic Wiki catalog entries, 39 source records, and 74 relation references found in the catalog. Relation references remain navigational until source-verified.
-- [Machine-readable extraction inventory](data/extraction_inventory_v1.json): complete catalog snapshot with article IDs, source references and relation references.
+- [Semantic 180 — המארג הקוגניטיבי הנוירוני](SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md): דף ראשי המתאר את המודל הקוגניטיבי, ארבע הוויקיפדיות, ניצוצות Johnson, מרחב 360 ומחזור ההתפתחות.
+
+## ארבע הוויקיפדיות
+
+1. [ויקיפדיה 1 — מקורות, חילוץ וגרף ידע מתפתח](NEURAL_WIKIPEDIA_DYNAMIC_EXTRACTION_HUB_V1.md): שער החילוץ הפעיל, קטלוג הערכים, המקורות והפניות היחסים.
+2. [ויקיפדיה 2 — עולמות, עיגולים ואוסף דיאגרמות נפרדות](worlds_circles/WORLDS_AND_CIRCLES_DIAGRAM_WIKI_V1.md): קליטת דיאגרמות בנפרד, חילוץ מבניהן וחיבורן לגרף המתפתח.
+3. [ויקיפדיה 3 — ניצוצות Johnson](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md) · [קטלוג נקודות Johnson](../research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md): ספריית הייצוגים והמיפויים המתפתחים.
+4. [ויקיפדיה 4 — המארג הקוגניטיבי המאחד](SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md): אינטגרציה ותיאום בין שלושת מרחבי העבודה.
+
+## ארכיטקטורה ופרוטוקולים
+
+- [מודל קוגניציה מתפתחת — מפה דינמית ואקסיומות הנוצרות בסוף התהליך](architecture/COGNITIVE_DYNAMICS_AXIOM_EMERGENCE_V0_1.md).
+- [פרוטוקול שחזור דיאגרמות מתוך המקור](research/SOURCE_FIRST_DIAGRAM_RECONSTRUCTION_PROTOCOL_V0_1.md).
+- [מפת הארכיטקטורה הדינמית וארבע הוויקיפדיות](../docs/semantic-180/dynamic-cognition-and-evolving-graph.md).
+
+## נתוני חילוץ
+
+- [Machine-readable extraction inventory](data/extraction_inventory_v1.json).
+- [Johnson Neural Graph — Research Scaffold v0.1](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md): שלד מחקרי מקושר למקורות; יחסים לא מוכרעים נשארים מסומנים ככאלה.
+
+## עקרון עבודה
+
+המודל הקוגניטיבי קודם לייצוגי המידע. מקורות, דיאגרמות, ניצוצות Johnson וגרפי ידע מתחברים למארג פעיל שמתעדכן תוך כדי החילוץ. שינוי במצב הפעיל אינו מוחק גרסאות קודמות; כל שינוי חייב לשמר מקור, סיבה והיסטוריה.
+
+**מצב:** מסמכי הארכיטקטורה והניווט פורסמו ב-Git. פרסום מסמך אינו הוכחה שמנגנון האינטגרציה או יכולות הקוגניציה כבר מומשו ונבדקו בזמן ריצה.
