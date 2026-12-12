@@ -153,6 +153,68 @@ class MedusaCellTests(unittest.TestCase):
         self.assertEqual(result["verdict"], "LOCK")
         self.assertEqual(result["reason"], "PARTICULAR_NEGATIVE_IS_NOT_CONVERTIBLE")
 
+    def test_wblk06_assembles_conclusion_after_middle_term_elimination(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-013","source_refs":["test-source:row-13"],
+            "major_term":"P","minor_term":"S","middle_term":"M","figure":"FIRST",
+            "major_premise":{"subject":"M","predicate":"P","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["term_id"], "LOGIC-043")
+        self.assertEqual(result["output_terms"][0]["value"]["subject"], "S")
+        self.assertEqual(result["output_terms"][0]["value"]["predicate"], "P")
+
+    def test_wblk06_conclusion_inherits_negative_quality(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-014","source_refs":["test-source:row-14"],
+            "major_term":"P","minor_term":"S","middle_term":"M","figure":"SECOND",
+            "major_premise":{"subject":"M","predicate":"P","quantity":"UNIVERSAL","quality":"NEGATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["output_terms"][0]["value"]["quality"], "NEGATIVE")
+
+    def test_wblk06_vetoes_two_negative_premises(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-015","source_refs":["test-source:row-15"],
+            "major_term":"P","minor_term":"S","middle_term":"M","figure":"SECOND",
+            "major_premise":{"subject":"M","predicate":"P","quantity":"UNIVERSAL","quality":"NEGATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"UNIVERSAL","quality":"NEGATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "BOTH_PREMISES_NEGATIVE")
+
+    def test_wblk06_vetoes_two_particular_premises(self):
+        engine = load_module("medusa_cell", PACKAGE / "johnson_neural_system/engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-016","source_refs":["test-source:row-16"],
+            "major_term":"P","minor_term":"S","middle_term":"M","figure":"SECOND",
+            "major_premise":{"subject":"M","predicate":"P","quantity":"PARTICULAR","quality":"AFFIRMATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"PARTICULAR","quality":"AFFIRMATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "LOCK")
+        self.assertEqual(result["reason"], "BOTH_PREMISES_PARTICULAR")
+
+    def test_wblk06_abstains_when_middle_term_is_not_shared(self):
+        engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
+        config = engine.load_config(ROOT)
+        result = engine.evaluate("W-BLK-06", {
+            "cell_id":"test-cell-017","source_refs":["test-source:row-17"],
+            "major_term":"P","minor_term":"S","middle_term":"M","figure":"SECOND",
+            "major_premise":{"subject":"X","predicate":"P","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"},
+            "minor_premise":{"subject":"S","predicate":"M","quantity":"UNIVERSAL","quality":"AFFIRMATIVE"}
+        }, config)
+        self.assertEqual(result["verdict"], "ABSTAIN")
+        self.assertEqual(result["reason"], "MIDDLE_TERM_NOT_COMMON_TO_BOTH_PREMISES")
+
     def test_unimplemented_blocks_abstain_instead_of_passing(self):
         engine = load_module("medusa_cell", PACKAGE / "engine/medusa_cell.py")
         config = engine.load_config(ROOT)
