@@ -18,8 +18,8 @@ IMPLEMENTED_BLOCKS = {
 }
 
 
-def build_topology(config: dict[str, Any]) -> dict[str, Any]:
-    """Project Weight Block configuration into a typed processing topology."""
+def build_topology(config: dict[str, Any], source_graph: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Project Weight Block configuration and optionally link its source graph nodes."""
     blocks = config.get("blocks")
     if not isinstance(blocks, list) or len(blocks) != 14:
         raise ValueError("EXPECTED_14_WEIGHT_BLOCKS")
@@ -28,6 +28,7 @@ def build_topology(config: dict[str, Any]) -> dict[str, Any]:
     edges: list[dict[str, Any]] = []
     node_ids: set[str] = set()
     edge_ids: set[str] = set()
+    source_node_ids = {n.get("node_id") for n in (source_graph or {}).get("nodes", [])}
 
     def add_node(node_id: str, kind: str, **fields: Any) -> None:
         if node_id in node_ids:
@@ -65,6 +66,18 @@ def build_topology(config: dict[str, Any]) -> dict[str, Any]:
             execution_rule=block.get("execution_rule"),
             source_locator=block.get("source_locator"),
         )
+        if source_graph is not None:
+            for source_id, source_kind in (
+                ("block:" + block_id, "SOURCE_WEIGHT_BLOCK"),
+                ("gate:" + str(block.get("gate_id")), "SOURCE_LOGIC_GATE"),
+            ):
+                if source_id not in source_node_ids:
+                    raise ValueError("SOURCE_GRAPH_NODE_MISSING:" + source_id)
+                ref_id = "source-ref:" + source_id
+                if ref_id not in node_ids:
+                    add_node(ref_id, "SOURCE_GRAPH_NODE_REF",
+                             source_graph_node_id=source_id, source_kind=source_kind)
+                add_edge("cell:" + block_id, ref_id, "DERIVED_FROM_SOURCE_GRAPH_NODE", "SOURCE_NODE_PRESENT")
         veto = block.get("hard_block_veto", {})
         if veto.get("code"):
             veto_id = "veto:" + veto["code"]
@@ -78,11 +91,18 @@ def build_topology(config: dict[str, Any]) -> dict[str, Any]:
 
         for term_id in block.get("trigger_term_ids", []):
             term_ids.add(term_id)
-            term_node = "term:" + term_id
-            if term_node not in node_ids:
-                add_node(term_node, "LOGIC_TERM_REFERENCE",
-                         term_id=term_id, definition_status="SOURCE_MAPPING_ONLY")
-            add_edge(term_node, "cell:" + block_id, "TRIGGERS", "CONFIGURED")
+            source_term_id = "logic:" + term_id
+            if source_graph is not None and source_term_id in source_node_ids:
+                term_node = "source-ref:" + source_term_id
+                if term_node not in node_ids:
+                    add_node(term_node, "SOURCE_GRAPH_NODE_REF",
+                             source_graph_node_id=source_term_id, source_kind="SOURCE_LOGIC_TERM")
+            else:
+                term_node = "term:" + term_id
+                if term_node not in node_ids:
+                    add_node(term_node, "LOGIC_TERM_REFERENCE",
+                             term_id=term_id, definition_status="SOURCE_MAPPING_ONLY")
+            add_edge(term_node, "cell:" + block_id, "TRIGGERS", "SOURCE_GRAPH_LINKED" if source_graph is not None else "CONFIGURED")
 
     for block in blocks:
         source = "cell:" + block["block_id"]
@@ -102,7 +122,8 @@ def build_topology(config: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "schema_version": SCHEMA_VERSION,
-        "status": "CONFIG_DERIVED_EXECUTION_TOPOLOGY",
+        "status": "SOURCE_GRAPH_LINKED_CONFIG_DERIVED_TOPOLOGY" if source_graph is not None else "CONFIG_DERIVED_EXECUTION_TOPOLOGY",
+        "source_graph_node_count": len(source_node_ids),
         "weight_semantics": "RULE_PRIORITY_NOT_TRAINED_SYNAPTIC_WEIGHT",
         "truth_assignment": "NOT_PERFORMED",
         "block_count": len(blocks),
