@@ -68,14 +68,14 @@ The deterministic graph builder composes:
 - 14 candidate chapter-to-gate crosswalk edges;
 - 13 proposed repository-to-component integration edges.
 
-CI-validated deterministic graph size from run 48907951413:
+CI-validated deterministic graph size from run 48908130428:
 - **776 nodes**
 - **1,362 edges**
 - **742 source-structural edges**
 - **620 candidate edges**, including port references and provisional crosswalks.
 
 The Wiki generator projects:
-- 18 architecture/source catalog articles;
+- 20 architecture/source catalog articles;
 - 306 Etz Chaim index pages;
 - 15 repository pages;
 - 48 candidate term pages;
@@ -84,7 +84,7 @@ The Wiki generator projects:
 - 14 gate pages;
 - 175 individual logic-term pages.
 
-CI-validated total: **765 Wiki pages**. The run passed all five unit tests, source-index validation, graph build, Wiki build, artifact upload and JSON validation.
+CI-validated total: **767 Wiki pages**. The run passed all five unit tests, source-index validation, 175-term mapping validation, graph build, Wiki build, artifact upload and JSON validation.
 
 These are source-index and registry pages, not 765 verified semantic definitions. Every candidate term, blank registry item and unverified integration remains labelled accordingly.
 
