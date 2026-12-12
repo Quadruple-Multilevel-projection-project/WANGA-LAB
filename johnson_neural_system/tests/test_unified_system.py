@@ -87,7 +87,7 @@ class UnifiedSystemTests(unittest.TestCase):
             self.assertEqual(result["logic_chapter_gate_crosswalk_candidate_count"], 14)
             self.assertEqual(result["weight_block_count"], 14)
             self.assertEqual(result["weight_block_route_count"], 25)
-            self.assertEqual(result["medusa_cell_runtime_implemented_blocks"], ["W-BLK-01","W-BLK-02","W-BLK-03","W-BLK-04","W-BLK-05"])
+            self.assertEqual(result["medusa_cell_runtime_implemented_blocks"], ["W-BLK-01","W-BLK-02","W-BLK-03","W-BLK-04","W-BLK-05","W-BLK-06"])
             self.assertEqual(len(result["source_graph"]["edges"]), 1604)
             self.assertEqual(result["article_count"], 782)
             self.assertGreaterEqual(result["wix_surface_count"], 1)
