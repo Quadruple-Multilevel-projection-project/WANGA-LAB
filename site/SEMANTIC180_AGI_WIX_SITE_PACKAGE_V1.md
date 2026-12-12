@@ -332,3 +332,8 @@ Use four distinct labels on all sites: SPECIFIED, IMPLEMENTED, TESTED, INDEPENDE
 ## Funding rationale
 
 The architecture cannot build itself. Funding and infrastructure are requested to enable engineering implementation, integration, experiments, measurement and independent review. The absence of completed validation is a defined development task, not a claim that validation has already been achieved and not a reason to postpone the work required to produce evidence.
+
+
+## Five-axiom dynamic cognition specification
+
+Canonical file: `semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md` on the current Semantic 180 integration branch. This working specification defines dynamic, versioned knowledge-graph projections. It must be presented as a specification until executable update logic, regression tests and measured runs exist.
