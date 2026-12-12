@@ -36,6 +36,9 @@ class UnifiedSystemTests(unittest.TestCase):
             self.assertEqual(result["publication_status"], "NOT_PUBLISHED")
             self.assertGreaterEqual(result["article_count"], 10)
             self.assertEqual(result["source_repository_count"], 8)
+            self.assertEqual(result["priority_github_repository_count"], 15)
+            self.assertEqual(result["priority_wix_site_count"], 39)
+            self.assertEqual(result["wix_target_catalog_count"], 400)
             self.assertGreaterEqual(result["wix_surface_count"], 1)
 
 if __name__ == "__main__":
