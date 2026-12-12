@@ -29,6 +29,7 @@ def main():
     seed = json.loads((base / "graph/source_network_seed.json").read_text(encoding="utf-8"))
     etz = json.loads(gzip.decompress((base / "source_indexes/etz_chaim_index_v0.1.json.gz").read_bytes()).decode("utf-8"))
     concepts = json.loads((base / "source_indexes/meduzot_concept_index_48.snapshot.json").read_text(encoding="utf-8"))
+    weight_config = json.loads((base / "config/weight_blocks_14.json").read_text(encoding="utf-8"))
     chapters_text = (base / "source_indexes/meduzot_14_chapter_registry.snapshot.md").read_text(encoding="utf-8")
     units_text = (base / "source_indexes/med_175_unit_registry_template.snapshot.csv").read_text(encoding="utf-8")
     loader_spec = importlib.util.spec_from_file_location("load_logic_175_registry", base / "scripts/load_logic_175_registry.py")
@@ -127,6 +128,48 @@ def main():
                  truth="INTERPRETATION",state="ABSTAIN",candidate=True,
                  source_ref="johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md",
                  purpose="Provisional ordinal alignment between chapter placeholder and gate; not approved.")
+    # Integrate the 14 declarative weight blocks, their VETO/weight rules and routes.
+    add_node({"node_id":"system:SYSTEM_VERIFIED_OUTPUT","node_type":"SYSTEM_OUTPUT","title":"SYSTEM_VERIFIED_OUTPUT",
+              "status":"OUTPUT_GATE_DECLARED_RUNTIME_NOT_IMPLEMENTED","source_frame":"SOURCE",
+              "truth_status":"UNKNOWN","operational_state":"ABSTAIN"})
+    route_edge_count = 0
+    for block in weight_config["blocks"]:
+        bid = block["block_id"]
+        block_node = "block:" + bid
+        veto_node = "veto:" + block["hard_block_veto"]["code"]
+        weight_node = "weight:" + bid
+        add_node({"node_id":block_node,"node_type":"WEIGHT_BLOCK","title":bid+" — "+block["title_he"],
+                  "gate_id":block["gate_id"],"term_range":block["term_range"],
+                  "execution_rule":block["execution_rule"],"weight_priority":block["weight_priority"],
+                  "veto_code":block["hard_block_veto"]["code"],"next_route":block["next_route"],
+                  "source_locator":block["source_locator"],"source_frame":"SOURCE",
+                  "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+                  "status":"PROJECT_CONFIGURATION_EXTRACTED_EXECUTION_REVIEW_PENDING"})
+        add_node({"node_id":veto_node,"node_type":"HARD_VETO_RULE","title":block["hard_block_veto"]["code"],
+                  "conditions":block["hard_block_veto"]["conditions"],"action":block["hard_block_veto"]["action"],
+                  "source_locator":block["source_locator"],"truth_status":"SEMANTICS","operational_state":"ABSTAIN"})
+        add_node({"node_id":weight_node,"node_type":"WEIGHT_PRIORITY_RULE","title":bid+" WEIGHT_PRIORITY",
+                  "rule":block["weight_priority"],"source_locator":block["source_locator"],
+                  "truth_status":"SEMANTICS","operational_state":"ABSTAIN"})
+        add_edge(edges,block_node,"gate:"+block["gate_id"],"GOVERNS_GATE",
+                 source_ref="johnson_neural_system/config/weight_blocks_14.json",
+                 purpose="Explicit block-to-gate mapping in project configuration.")
+        add_edge(edges,block_node,veto_node,"HAS_HARD_VETO",
+                 source_ref="johnson_neural_system/config/weight_blocks_14.json",
+                 purpose="Block declares this hard-veto rule.")
+        add_edge(edges,block_node,weight_node,"HAS_WEIGHT_PRIORITY",
+                 source_ref="johnson_neural_system/config/weight_blocks_14.json",
+                 purpose="Block declares this priority rule.")
+        for term_id in block["trigger_term_ids"]:
+            add_edge(edges,block_node,"logic:"+term_id.replace("LOGIC-",""),"BLOCK_CONTAINS_TERM",
+                     source_ref="johnson_neural_system/config/weight_blocks_14.json",
+                     purpose="Term lies within the source-declared trigger range for this block.")
+        for target in block["next_route"]:
+            target_id = "system:SYSTEM_VERIFIED_OUTPUT" if target=="SYSTEM_VERIFIED_OUTPUT" else "block:"+target
+            add_edge(edges,block_node,target_id,"NEXT_ROUTE",
+                     source_ref="johnson_neural_system/config/weight_blocks_14.json",
+                     purpose="Next-route declaration from the source project configuration.")
+            route_edge_count += 1
     units=list(csv.DictReader(io.StringIO(units_text)))
     for unit in units:
         uid=unit["unit_id"]
@@ -134,7 +177,7 @@ def main():
         add_node({"node_id":nid,"node_type":"TERM_UNIT_PLACEHOLDER","title":uid,"source_frame":"SOURCE","point_address_status":"PENDING",
                   "truth_status":"UNKNOWN","operational_state":"ABSTAIN","status":"AWAITING_SOURCE_VERIFIED_TERM"})
         add_edge(edges,nid,"file:local:med-175-template","RESERVED_IN",source_ref="johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv",purpose="Reserved unit ID only; term and source fields remain blank.")
-    if len(etz["records"]) != 306 or len(concepts.get("nodes",[])) != 48 or len(chapter_ids) != 14 or len(units) != 175 or len(logic_records) != 175:
+    if len(etz["records"]) != 306 or len(concepts.get("nodes",[])) != 48 or len(chapter_ids) != 14 or len(units) != 175 or len(logic_records) != 175 or len(weight_config.get("blocks",[])) != 14:
         raise ValueError("Source registry counts do not match expected source snapshot.")
     if len(node_ids) != len(nodes) or len({e["edge_id"] for e in edges}) != len(edges):
         raise ValueError("Graph IDs are not unique.")
@@ -144,9 +187,9 @@ def main():
         "node_count":len(nodes),"edge_count":len(edges),
         "verified_structural_edge_count":sum(1 for e in edges if not e.get("candidate_only")),
         "candidate_integration_edge_count":sum(1 for e in edges if e.get("candidate_only")),
-        "counts":{"repositories":len(scan["repositories"]),"etz_source_records":len(etz["records"]),"meduzot_term_candidates":len(concepts.get("nodes",[])),"chapter_placeholders":len(chapter_ids),"unit_placeholders":len(units),"logic_terms":len(logic_records),"logic_gates":len(logic_report["gate_record_counts"]),"logic_port_reference_candidates":logic_report["total_port_reference_candidates"],"med_registry_crosswalk_candidates":len(logic_records),"chapter_gate_crosswalk_candidates":len(logic_report["gate_record_counts"])},
+        "counts":{"repositories":len(scan["repositories"]),"etz_source_records":len(etz["records"]),"meduzot_term_candidates":len(concepts.get("nodes",[])),"chapter_placeholders":len(chapter_ids),"unit_placeholders":len(units),"logic_terms":len(logic_records),"logic_gates":len(logic_report["gate_record_counts"]),"logic_port_reference_candidates":logic_report["total_port_reference_candidates"],"med_registry_crosswalk_candidates":len(logic_records),"chapter_gate_crosswalk_candidates":len(logic_report["gate_record_counts"]),"weight_blocks":len(weight_config["blocks"]),"veto_rules":len(weight_config["blocks"]),"weight_priority_rules":len(weight_config["blocks"]),"block_route_edges":route_edge_count},
         "nodes":nodes,"edges":edges,
-        "invariants":["Source-index membership is not semantic meaning.","Term candidates remain INTERPRETATION/ABSTAIN until primary-source review.","Chapter and 175-unit placeholders retain blank fields.","No coordinates are invented; SOURCE-frame addresses remain pending.","Candidate integration edges are not runtime connections.","LOGIC-### to MED-### and CH-## to G## mappings remain candidate crosswalks.","Gate-local numbering inconsistencies are preserved and not normalized."]
+        "invariants":["Source-index membership is not semantic meaning.","Term candidates remain INTERPRETATION/ABSTAIN until primary-source review.","Chapter and 175-unit placeholders retain blank fields.","No coordinates are invented; SOURCE-frame addresses remain pending.","Candidate integration edges are not runtime connections.","LOGIC-### to MED-### and CH-## to G## mappings remain candidate crosswalks.","Gate-local numbering inconsistencies are preserved and not normalized.","Weight-block rules are imported configuration; runtime behavior remains ABSTAIN unless implemented and tested."]
     }
     out=base/"output";out.mkdir(parents=True,exist_ok=True)
     target=out/"source_network.json"
