@@ -81,6 +81,7 @@
 
 ### 7. שלמות קוגניטיבית, התכנסות ודגרדציה
 - [Johnson Cognitive Integrity — Merging Property, דריסת מצב ודגרדציה לא־ליניארית](JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md)
+- [מחקר מקיף — דגרדציה קוגניטיבית לא־ליניארית](NCD-002_NONLINEAR_COGNITIVE_DEGRADATION.md)
 - [מאגר המודול והמדדים — cognitive_integrity_module.json](data/cognitive_integrity_module.json)
 
 הדף מגדיר הצעת ארכיטקטורה לשימור מקור, גבול, זהות, provenance ויכולת שחזור בעת מיזוג. המונחים Merging Property ו-Nonlinear Degradation מסומנים כהגדרות/השערות של הפרויקט עד לאימות אמפירי. אין לראות בהוספת הדף הוכחה שהמנגנונים כבר מומשו או שהוויקיפדיה היא רשת נוירונית מאומנת.
