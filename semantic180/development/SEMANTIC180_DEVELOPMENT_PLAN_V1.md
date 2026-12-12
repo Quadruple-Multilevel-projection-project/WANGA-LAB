@@ -296,6 +296,7 @@ H. **Validation & Control** — בדיקות, ביקורת, החלטות שער,
 ## 15. קבצי יסוד וקישורים
 
 ### ארכיטקטורה
+- [Five Axioms and Dynamic Cognition](../architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md)
 - [Neurocognitive Architecture and Comparative Positioning](../architecture/NEUROCOGNITIVE_ARCHITECTURE_AND_COMPARISON_v1.md)
 - [Global and Local Epistemic Architecture](../architecture/GLOBAL_AND_LOCAL_EPISTEMIC_ARCHITECTURE_v1.md)
 - [Semantic 180 AGI Wix Site Package](../../site/SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md)
