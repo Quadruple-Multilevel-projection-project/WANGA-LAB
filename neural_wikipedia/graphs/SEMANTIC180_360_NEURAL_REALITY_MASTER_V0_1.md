@@ -266,21 +266,21 @@ flowchart TB
   R6["RSG-06<br/>Verified evidence / proof"]
   OPEN["Remain UNKNOWN / unresolved<br/>do not force certainty"]
 
-  CLAIM --> R1
-  CLAIM --> R2
-  CLAIM --> R3
-  CLAIM --> R4
+  CLAIM -.-> R1
+  CLAIM -.-> R2
+  CLAIM -.-> R3
+  CLAIM -.-> R4
   R1 -. "candidate source" .-> VETO
   R2 -. "candidate source" .-> VETO
   R3 -. "candidate inference" .-> VETO
   R4 -. "candidate testimony" .-> VETO
   VETO -. "accepted candidates only" .-> R5
-  R5 --> DECIDE
-  DECIDE -->|"yes — subject to source verification"| R6
-  DECIDE -->|"no"| OPEN
+  R5 -.-> DECIDE
+  DECIDE -.->|"yes — subject to source verification"| R6
+  DECIDE -.->|"no"| OPEN
 ```
 
-**Boundary:** this is a diagram of the RSG workflow as described in the project PDF, not a verified formalization of Saadia Gaon's original method. The labels and mapping require comparison with the exact primary text and a specified edition.
+**Boundary:** this is a diagram of the RSG workflow as described in the project PDF, not a verified formalization of Saadia Gaon's original method. All links in this process diagram are dashed because the workflow is a project-derived draft. The labels and mapping require comparison with the exact primary text and a specified edition.
 
 ### 4.3 Four proposed eye views and four diagrams
 
@@ -303,6 +303,81 @@ It also names the following diagram families:
 - RSG-CRYSTAL-NETWORK — propagation into the ten-article structure.
 
 These names are retained as diagram identifiers. They are not treated as proof that the described mechanisms are implemented.
+
+### 4.3.1 Outer eye, focus lens and inner Bat Ayin
+
+```mermaid
+flowchart LR
+  INPUT["Light / encounter input<br/>claim, sensible view or testimony"]
+  OUTER["OUTER EYE<br/>initial intake"]
+  LENS["LENS / FOCUS<br/>attention, suspension of hasty judgment,<br/>noise and bias filtering"]
+  LOGIC["NANO-CORE 1<br/>175-term logical language"]
+  EPI["NANO-CORE 2<br/>RSG epistemic path"]
+  CHIASM["REFLECTION / OPTIC CHIASM<br/>cross-check; keep source channels distinct"]
+  INNER["INNER BAT AYIN<br/>second mind / observer"]
+  SELF["SELF-REPRESENTATION<br/>semantic view of process"]
+
+  INPUT -.-> OUTER
+  OUTER -.-> LENS
+  LENS -.-> LOGIC
+  LENS -.-> EPI
+  LOGIC -.-> CHIASM
+  EPI -.-> CHIASM
+  CHIASM -.-> INNER
+  INNER -.-> SELF
+```
+
+**Status:** this is the technical layout proposed in the PDF project artifact. Dashed links intentionally mark it as an unverified design diagram, not a tested optical or software implementation.
+
+### 4.3.2 Four RSG eye views
+
+```mermaid
+flowchart TB
+  CORE["RSG METHOD DRAFT"]
+  E1["EYE-RSG-01<br/>FAITH-AND-DOUBT"]
+  E2["EYE-RSG-02<br/>SOURCES-OF-KNOWLEDGE"]
+  E3["EYE-RSG-03<br/>METHODS-OF-INQUIRY"]
+  E4["EYE-RSG-04<br/>SAFEGUARDS-AND-VETOES"]
+  CORE -.-> E1
+  CORE -.-> E2
+  CORE -.-> E3
+  CORE -.-> E4
+```
+
+These are four project-defined views of the RSG material, not four independently verified historical systems.
+
+### 4.3.3 RSG crystal network — ten Ma'amarot
+
+```mermaid
+flowchart TB
+  CORE["RSG INTRODUCTION<br/>knowledge roots + inquiry path"]
+  VERIFY["RSG-06<br/>proposed verified-knowledge state"]
+  CLUSTER["TEN MA'AMAROT<br/>book content cluster"]
+  M1["01 — Creation of the world"]
+  M2["02 — Unity of the Creator"]
+  M3["03 — Command and warning"]
+  M4["04 — Service, rebellion and choice"]
+  M5["05 — Rights and obligations"]
+  M6["06 — Nature of the soul"]
+  M7["07 — Resurrection"]
+  M8["08 — Redemption"]
+  M9["09 — Reward and punishment"]
+  M10["10 — Human conduct"]
+  CORE -.-> VERIFY
+  VERIFY -. "proposed knowledge-channel relation" .-> CLUSTER
+  CLUSTER -.-> M1
+  CLUSTER -.-> M2
+  CLUSTER -.-> M3
+  CLUSTER -.-> M4
+  CLUSTER -.-> M5
+  CLUSTER -.-> M6
+  CLUSTER -.-> M7
+  CLUSTER -.-> M8
+  CLUSTER -.-> M9
+  CLUSTER -.-> M10
+```
+
+The PDF presents this as the introduction's central core feeding the book's ten Ma'amarot through channels of certainty. The relation remains provisional pending comparison with the primary edition.
 
 ### 4.4 The ten Ma'amarot listed in the PDF artifact
 
@@ -394,7 +469,7 @@ flowchart TB
   ARI --> SHAAR
   ARI --> ETZ
   SHAAR --> ARIRULE
-  RASHASH --> RASHASH_ETZ
+  RASHASH -. "project hypothesis; verify edition history" .-> RASHASH_ETZ
   RASHASH_ETZ -. "possible controlling version for Rashash" .-> RASHRULE
   ARI -. "do not transfer one author's authority to another" .-> DIV
   RASHASH -. "compare independently" .-> DIV
@@ -467,7 +542,7 @@ No formal map between these layers has been established. Existing Johnson nodes 
 | RASHASH_METHOD | Text | Separate Rashash authorial/method layer | SOURCE_DERIVED extraction scope; full method open |
 | RSG_METHOD_DRAFT | Epistemic source | Six RSG identifiers and related diagrams | PROVISIONAL_HYPOTHESIS |
 | NEURAL_WIKIPEDIA_SYNC | Knowledge infrastructure | Index / Encyclopedia / Language Model coordination | SOURCE_DERIVED; interface mapping open |
-| JOHNSON_GRAPH_V0_1 | Research map | Existing frozen research scaffold | SOURCE_STATEMENT |
+| JOHNSON_GRAPH_V0_1 | Research map | Existing frozen research scaffold | SOURCE_DERIVED |
 
 ### 7.2 Relation types
 
