@@ -1,0 +1,200 @@
+{
+  "schema_version": "johnson-cognitive-integrity/1.0",
+  "module_id": "JAW-CI-001",
+  "status": "ARCHITECTURAL_PROPOSAL_REQUIRES_IMPLEMENTATION_AND_EMPIRICAL_VALIDATION",
+  "title": "Johnson Cognitive Integrity",
+  "description": "Project module for source fidelity, boundary preservation, merge validation, state/version integrity, recursive audit, and nonlinear degradation measurement.",
+  "epistemic_rules": {
+    "project_terms": [
+      "Merging Property",
+      "Nonlinear Degradation",
+      "Recursive Contamination",
+      "State Overwrite"
+    ],
+    "note": "These are project-defined or project-operational terms unless an external source is explicitly attached. They are not presented as established scientific laws.",
+    "statuses": [
+      "SOURCE_SUPPORTED",
+      "PROJECT_DECISION",
+      "ARCHITECTURAL_HYPOTHESIS",
+      "LITERATURE_SUPPORTED",
+      "EMPIRICALLY_TESTED",
+      "NOT_VERIFIED",
+      "UNKNOWN",
+      "REJECTED"
+    ]
+  },
+  "records": [
+    {
+      "id": "semantic-convergence",
+      "kind": "Term",
+      "title": "Semantic Convergence",
+      "status": "PROJECT_DEFINITION",
+      "definition": "Integration of representations while preserving source-bounded distinctions, relations, temporal order and unresolved alternatives."
+    },
+    {
+      "id": "representational-compression",
+      "kind": "Term",
+      "title": "Representational Compression",
+      "status": "PROJECT_DEFINITION",
+      "definition": "Reduction in representation size; preservation of semantic information must be evaluated separately."
+    },
+    {
+      "id": "state-overwrite",
+      "kind": "FailureMode",
+      "title": "State Overwrite",
+      "status": "PROJECT_FAILURE_MODE",
+      "definition": "A later representation replaces or obscures an earlier state without preserving its provenance, transition conditions or recoverability."
+    },
+    {
+      "id": "recursive-contamination",
+      "kind": "FailureMode",
+      "title": "Recursive Contamination",
+      "status": "ARCHITECTURAL_HYPOTHESIS",
+      "definition": "A source error propagates through derived representations which are later reused as if they were independent evidence."
+    },
+    {
+      "id": "nonlinear-degradation",
+      "kind": "DegradationHypothesis",
+      "title": "Nonlinear Degradation",
+      "status": "ARCHITECTURAL_HYPOTHESIS",
+      "definition": "Audit burden or error propagation may grow faster than visible item count because of dependencies, versions, layers and reuse. Growth rate must be measured; exponential growth is not assumed."
+    },
+    {
+      "id": "merging-property",
+      "kind": "AxiomCandidate",
+      "title": "Merging Property",
+      "status": "PROJECT_ARCHITECTURE_PROPOSAL",
+      "definition": "A merge is accepted only when identities, boundaries, provenance and reconstructability are preserved or losses are explicitly reported."
+    },
+    {
+      "id": "independent-auditability",
+      "kind": "ControlRequirement",
+      "title": "Independent Auditability",
+      "status": "PROJECT_DECISION",
+      "definition": "Claims must be checkable against source evidence not solely against the derived representation being audited."
+    },
+    {
+      "id": "cognitive-integrity-metrics",
+      "kind": "MeasurementSet",
+      "title": "Cognitive Integrity Metrics",
+      "status": "PROPOSED_MEASUREMENT_SCHEMA",
+      "metrics": [
+        "source_fidelity",
+        "boundary_preservation",
+        "relation_validity",
+        "provenance_coverage",
+        "merge_reconstruction",
+        "contradiction_detection",
+        "unknown_preservation",
+        "audit_independence",
+        "graph_growth",
+        "audit_cost"
+      ]
+    }
+  ],
+  "relation_types": [
+    {
+      "type": "MERGED_FROM",
+      "meaning": "A representation was constructed from specified earlier representations."
+    },
+    {
+      "type": "PRESERVES_BOUNDARY",
+      "meaning": "A merge preserves a source-defined boundary or constraint."
+    },
+    {
+      "type": "LOSES_DISTINCTION",
+      "meaning": "A merge removes or conflates a previously distinct concept or state."
+    },
+    {
+      "type": "DERIVED_FROM",
+      "meaning": "A claim or representation derives from a specified source/version."
+    },
+    {
+      "type": "AUDITED_AGAINST",
+      "meaning": "A claim or representation was checked against an independent source or test set."
+    },
+    {
+      "type": "RECONSTRUCTS",
+      "meaning": "A representation can reconstruct a prior state or its distinctions."
+    },
+    {
+      "type": "CONTRADICTS_SOURCE",
+      "meaning": "A claim conflicts with its cited source."
+    },
+    {
+      "type": "REQUIRES_INDEPENDENT_REVIEW",
+      "meaning": "A claim or merge requires review outside its own derivation chain."
+    },
+    {
+      "type": "INCREASES_AUDIT_BURDEN",
+      "meaning": "Measured audit burden increased; requires measurement evidence."
+    }
+  ],
+  "acceptance_tests": [
+    "Each claim has source/version/provenance or an explicit project-hypothesis status.",
+    "Each merge records preserved, merged, omitted and unresolved distinctions.",
+    "Each merge is reconstructable or marked MERGE_NOT_VERIFIED.",
+    "No derived summary is the sole validator of its own source.",
+    "Snapshots are immutable and rollback is possible.",
+    "The same regression set is used across compared cycles.",
+    "UNKNOWN is preserved when evidence is insufficient.",
+    "No exponential-growth claim is made without an adequate measured series."
+  ],
+  "external_research": [
+    {
+      "id": "richmond-taylor-2025",
+      "topic": "cognitive-offloading",
+      "url": "https://www.nature.com/articles/s44159-025-00432-2",
+      "supports": "Benefits and potential costs of offloading retrospective memory tasks."
+    },
+    {
+      "id": "skulmowski-2023",
+      "topic": "digital-externalization",
+      "url": "https://link.springer.com/article/10.1007/s10648-023-09818-1",
+      "supports": "Review of cognitive externalization and learning/memory effects."
+    },
+    {
+      "id": "xue-zou-2023",
+      "topic": "knowledge-graph-quality",
+      "url": "https://doi.org/10.1109/TKDE.2022.3150080",
+      "supports": "Knowledge graph quality dimensions, assessment, error detection and correction."
+    },
+    {
+      "id": "knowledge-graph-construction-2024",
+      "topic": "knowledge-graph-quality",
+      "url": "https://www.mdpi.com/2078-2489/15/8/509",
+      "supports": "Quality assurance throughout graph construction and integration."
+    },
+    {
+      "id": "luo-jho-2026",
+      "topic": "llm-metacognition",
+      "url": "https://www.nature.com/articles/s41598-026-54840-2",
+      "supports": "Specific proposed self-monitoring and confidence calibration framework; not universal proof."
+    },
+    {
+      "id": "yax-palminteri-ouyeder-2026",
+      "topic": "llm-metacognitive-calibration",
+      "url": "https://arxiv.org/abs/2609.33886",
+      "supports": "Study of accuracy prediction and output-consistency signals."
+    },
+    {
+      "id": "han-yang-li-2026",
+      "topic": "llm-metacognitive-monitoring",
+      "url": "https://arxiv.org/abs/2609.34864",
+      "supports": "Limits of confidence discrimination and self-review."
+    },
+    {
+      "id": "menendez-2026",
+      "topic": "diagrams-and-learning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42419770/",
+      "supports": "Visualization effectiveness depends on representation, learner and context."
+    }
+  ],
+  "metadata": {
+    "generated_at_local": "2026-12-12 16:11 Asia/Jerusalem",
+    "generated_at_utc": "2026-12-12T14:11:00Z",
+    "cycle_id": "JAW-CYCLE-004",
+    "snapshot_id": "JAW-CI-PROPOSAL-2026-12-12",
+    "note": "Proposal artifact only; no implementation or CI execution is claimed."
+  }
+}
