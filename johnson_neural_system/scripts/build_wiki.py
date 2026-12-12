@@ -18,6 +18,7 @@ def main():
     source_scan = json.loads((base / "config" / "github_source_scan_2026-12-12.json").read_text(encoding="utf-8"))
     source_graph = json.loads((base / "output" / "source_network.json").read_text(encoding="utf-8"))
     concept_index = json.loads((base / "source_indexes" / "meduzot_concept_index_48.snapshot.json").read_text(encoding="utf-8"))
+    weight_config = json.loads((base / "config" / "weight_blocks_14.json").read_text(encoding="utf-8"))
     chapter_registry = (base / "source_indexes" / "meduzot_14_chapter_registry.snapshot.md").read_text(encoding="utf-8")
     unit_registry = (base / "source_indexes" / "med_175_unit_registry_template.snapshot.csv").read_text(encoding="utf-8")
     logic_spec = importlib.util.spec_from_file_location("load_logic_175_registry", base / "scripts/load_logic_175_registry.py")
@@ -174,6 +175,36 @@ def main():
             "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
             "limits":["This row is extracted from the project mapping PDF, not independently verified against the named original books.","Input/output reference edges are candidates until port-by-port review.","MED-### crosswalk remains unapproved."]
         })
+    # Project the 14 weight blocks and their declared VETO/weight/route contracts.
+    for block in weight_config["blocks"]:
+        graph.append({
+            "node_id":"wiki:block:"+block["block_id"],"node_type":"WEIGHT_BLOCK_ARTICLE",
+            "title":block["block_id"]+" — "+block["title_he"],
+            "status":"CONFIGURATION_EXTRACTED_RUNTIME_REVIEW_PENDING",
+            "source_refs":["johnson_neural_system/config/weight_blocks_14.json"],
+            "gate_id":block["gate_id"],"term_range":block["term_range"],
+            "trigger_term_ids":block["trigger_term_ids"],
+            "execution_rule":block["execution_rule"],
+            "weight_priority":block["weight_priority"],
+            "hard_block_veto":block["hard_block_veto"],
+            "next_route":block["next_route"],
+            "point_frame_refs":["SOURCE","LOGICAL","EPISTEMIC"],
+            "point_address_status":"PENDING_APPROVED_SEMANTIC_COORDINATE_MAPPING",
+            "graph_refs":["block:"+block["block_id"],"gate:"+block["gate_id"]],
+            "relations":["block-contains-terms","has-veto","has-weight-priority","next-route"],
+            "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+            "limits":["Project configuration is imported; runtime behavior is not implied.","Source workbook and primary text validation remain pending."]
+        })
+    graph.append({
+        "node_id":"wiki:medusa-cell-engine","node_type":"ENGINE_ARTICLE","title":"Johnson Neural Medusa Cell Engine",
+        "status":"PARTIAL_RUNTIME_WBLK01_ONLY",
+        "source_refs":["johnson_neural_system/engine/medusa_cell.py","johnson_neural_system/config/weight_blocks_14.json"],
+        "point_frame_refs":["SOURCE","LOGICAL","EPISTEMIC"],
+        "graph_refs":["MEDUSA_CELL_ENGINE","NEURAL_JOHNSON_GRAPH"],
+        "relations":["weight-blocks-14","johnson-processor"],
+        "truth_status":"SEMANTICS","operational_state":"ABSTAIN",
+        "limits":["W-BLK-01 proposition assembly is the only executable rule in this version.","W-BLK-02 through W-BLK-14 return ABSTAIN pending atomic rule implementation and tests.","PASS means proposition form assembled, not proposition truth."]
+    })
     output = {
         "schema_version": "johnson-neural-wikipedia-export/0.1.0",
         "publication_status": "NOT_PUBLISHED",
@@ -215,6 +246,8 @@ def main():
             "The 14 chapter and 175 unit records are placeholders; blank source assignments remain blank.",
             "175 logic terms are mapped from a project PDF; the named original workbooks were not available for direct verification.",
             "Gate-local count inconsistencies and MED/LOGIC crosswalks remain unresolved/candidate.",
+            "All 14 weight blocks are declarative; only W-BLK-01 has a minimal executable rule.",
+            "Unimplemented Medusa Cell blocks return ABSTAIN; they do not silently PASS.",
             "Source graph candidate edges remain INTERPRETATION/ABSTAIN.",
             "Source status and article status are preserved as declared.",
             "No Wix publication, FEK/REL mutation or repository write is performed."
@@ -233,6 +266,8 @@ def main():
                       "logic_175_term_count": output["logic_175_term_count"],
                       "logic_gate_count": output["logic_gate_count"],
                       "logic_port_reference_candidate_count": output["logic_port_reference_candidate_count"],
+                      "weight_block_count": output["weight_block_count"],
+                      "weight_block_route_count": output["weight_block_route_count"],
                       "repository_count": output["source_repository_count"],
                       "priority_repository_count": output["priority_github_repository_count"],
                       "priority_wix_site_count": output["priority_wix_site_count"],
