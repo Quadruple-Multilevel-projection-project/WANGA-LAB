@@ -280,3 +280,28 @@ This site describes a proposed architecture and an evaluation plan. Features sho
 Semantic 180 · Research prototype · Version 1.0  
 Architecture descriptions are research proposals, not claims of achieved AGI or independently validated superiority.  
 Canonical specifications and change history: WANGA-LAB repository.
+
+
+---
+
+# ARCHITECTURE ADDENDUM — Cognitive Integrity and Nonlinear Degradation
+
+**Status:** Proposed governance requirement; implementation and empirical validation required.
+
+Semantic 180 must not treat graph size, number of generated representations, or internal consistency as sufficient evidence of semantic progress. Derived representations must preserve source provenance, critical distinctions, temporal and causal boundaries, unresolved alternatives, and recoverability.
+
+## Required controls
+
+- Preserve original sources and immutable versioned snapshots.
+- Record every semantic transformation and distinctions preserved, merged, omitted, added, or left UNKNOWN.
+- Do not allow a derived representation to serve as the sole validator of its own source.
+- Measure source fidelity, boundary preservation, relation validity, provenance coverage, false validation, reconstruction, and audit cost separately.
+- Treat nonlinear or exponential degradation as a hypothesis until a controlled series of measurements supports it.
+- Use PASS, ABSTAIN, LOCK, and FAIL as scoped gate outcomes; missing evidence must not be converted into approval.
+- Preserve rollback and block publication when required integrity tests fail.
+
+The detailed research specification and six linked pages are maintained in the [Johnson Neural Wiki cognitive-integrity section](../johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md): NCD-001 through NCD-006. The terms **Merging Property**, **Nonlinear Degradation**, and **NDI** are project-defined proposals, not established scientific laws or proof of achieved AGI, consciousness, or a newly emerged cognitive faculty.
+
+## Evaluation gate
+
+Before describing these controls as implemented or validated, publish the schema, executable regression tests, benchmark corpus, baseline comparison, measured results, failure cases, and reproducible run artifacts. Until then, label the controls **specified / proposed**, not **implemented / validated**.
