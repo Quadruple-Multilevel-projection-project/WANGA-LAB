@@ -6,6 +6,7 @@ from pathlib import Path
 from semantic180.crash_recovery import (
     CrashRecoveryEnvelope, CrashRecoveryStore, detect_crash,
 )
+from semantic180.self_cognition import AppendOnlyCheckpointStore, process_turn
 
 
 class CrashRecoveryTests(unittest.TestCase):
@@ -64,6 +65,37 @@ class CrashRecoveryTests(unittest.TestCase):
             path.write_text(json.dumps(record) + "\n")
             with self.assertRaisesRegex(ValueError, "integrity failure"):
                 store.records()
+
+    def test_runtime_auto_recovers_after_three_identical_partial_cycles(self):
+        def incomplete(request):
+            source_id = request["source_envelope"]["source_ids"][0]
+            return {
+                "source_observations": [{"statement": "same", "source_ids": [source_id], "status": "SOURCE_SUPPORTED"}],
+                "representation": {"kind": "diagram"},
+                "logical_analytic_relations": [{"relation_id": "r1", "from": "a", "relation": "related", "to": "b", "basis_source_ids": [source_id], "status": "CANDIDATE"}],
+                "relations_status": "PARTIAL",
+                "abstract_understanding": [{"structure": "same", "relation_ids": ["r1"]}],
+                "ontology_layer": {"status": "DEFERRED", "candidates": [], "basis_relation_ids": []},
+                "observations": ["no progress"],
+                "gaps": ["same unresolved gap"],
+                "distinctions_to_preserve": ["same distinction"],
+                "relations_and_boundaries": ["same boundary"],
+                "next_questions": ["same question"],
+                "learning_delta": ["none"],
+                "completion_status": "PARTIAL",
+            }
+        with tempfile.TemporaryDirectory() as tmp:
+            recovery_store = CrashRecoveryStore(Path(tmp) / "recovery.jsonl")
+            controller = CrashRecoveryEnvelope(recovery_store)
+            active = dict(self.context, active_stage="DEEP_INVESTIGATION")
+            result = process_turn(
+                active, {"semantic_boundary_unresolved": True},
+                AppendOnlyCheckpointStore(Path(tmp) / "cognition.jsonl"),
+                incomplete, recovery_envelope=controller,
+            )
+            self.assertEqual(result["status"], "AUTO_RECOVERED")
+            self.assertEqual(result["recovery"]["restored_context"]["active_stage"], "SOURCE_REVIEW_COMPLETE")
+            self.assertTrue(result["recovery"]["failed_state_preserved"])
 
     def test_baseline_is_not_overwritten_by_recovery(self):
         with tempfile.TemporaryDirectory() as tmp:
