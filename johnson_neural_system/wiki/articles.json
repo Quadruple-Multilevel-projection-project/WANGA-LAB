@@ -377,7 +377,7 @@
       "title": "14 Medusot Chapter Registry",
       "kind": "STRUCTURAL_REGISTRY",
       "status": "14_IDS_RESERVED_TITLES_BOUNDARIES_PENDING",
-      "definition": "The source repository reserves chapter IDs CH-01 through CH-14, but the authoritative chapter titles, boundaries and term assignments are explicitly pending. The integration imports these IDs as placeholders only.",
+      "definition": "The source repository reserves chapter IDs CH-01 through CH-14 with titles, boundaries and term assignments pending. Separately, the project mapping PDF lists 14 logic gates G01–G14. A sequential CH-## to G## mapping is a candidate only; it is not a verified identity.",
       "source_refs": [
         "johnson_neural_system/source_indexes/meduzot_14_chapter_registry.snapshot.md",
         "https://github.com/tribal-archery/-logicl-neural-order/blob/6e286c1639b158a7b7b135f0408a0b4d823f2a2e/MEDUZOT/14_CHAPTER_MEDUSOT_REGISTRY.md"
@@ -401,7 +401,7 @@
       "title": "175 Medusot Unit Registry",
       "kind": "STRUCTURAL_REGISTRY",
       "status": "175_IDS_RESERVED_TERM_AND_SOURCE_LOCATORS_PENDING",
-      "definition": "The source repository provides 175 reserved IDs MED-001 through MED-175 with empty term name, chapter, principal medusa, source ID and source locator fields. The integration preserves the empty fields as placeholders.",
+      "definition": "The source repository provides 175 reserved IDs MED-001 through MED-175 with empty term name, chapter, principal medusa, source ID and source locator fields. Separately, a project mapping PDF provides 175 global logic rows 001–175. A one-to-one MED-### to LOGIC-### alignment is a candidate only and is not approved.",
       "source_refs": [
         "johnson_neural_system/source_indexes/med_175_unit_registry_template.snapshot.csv",
         "https://github.com/tribal-archery/-logicl-neural-order/blob/6e286c1639b158a7b7b135f0408a0b4d823f2a2e/MEDUZOT/175_UNIT_REGISTRY_TEMPLATE.csv"
@@ -417,7 +417,8 @@
         "meduzot-14-chapter-registry"
       ],
       "limits": [
-        "A reserved ID is not a verified term.",
+        "A reserved MED ID is not itself a verified term.",
+        "The PDF's LOGIC global IDs are a separate source identity until crosswalk approval.",
         "No chapter membership or semantic relation is inferred."
       ]
     },
@@ -472,6 +473,61 @@
         "No complete content extraction across all 15 repositories.",
         "One private AI231 repository received root-only inspection because of its unusual default branch.",
         "No runtime integration is claimed."
+      ]
+    },
+    {
+      "id": "logic-175-source-map",
+      "title": "175 Logic Terms — Source Mapping Table",
+      "kind": "SOURCE_MAPPED_LOGIC_REGISTRY",
+      "status": "175_ROWS_EXTRACTED_PRIMARY_BOOK_VALIDATION_PENDING",
+      "definition": "A project mapping PDF supplies 175 global term IDs 001–175. Each row preserves the gate label, Hebrew term name, input port, output port, boundary statement and PDF page locator. The 175 rows are imported as individual graph nodes and Wiki pages. The named original XLSX workbooks were not available for direct verification.",
+      "source_refs": [
+        "johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz",
+        "johnson_neural_system/scripts/load_logic_175_registry.py"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "LOGICAL",
+        "EPISTEMIC"
+      ],
+      "graph_refs": [
+        "LOGIC_175_REGISTRY",
+        "NEURAL_JOHNSON_GRAPH"
+      ],
+      "relations": [
+        "meduzot-175-unit-registry",
+        "meduzot-14-chapter-registry"
+      ],
+      "limits": [
+        "Gate-local numbering conflicts remain unresolved: G07 has 12 table rows against an 11-ID narrative claim; G14 has 26 rows against a 27-ID narrative claim.",
+        "MED-001…175 crosswalk remains unapproved.",
+        "Input/output port edges remain candidate relations until row-by-row review.",
+        "The table is not independent verification against the primary books."
+      ]
+    },
+    {
+      "id": "logic-14-gate-map",
+      "title": "14 Logic Gates — Source Map",
+      "kind": "LOGIC_GATE_REGISTRY",
+      "status": "14_GATE_LABELS_EXTRACTED_LOCAL_ID_CONFLICTS_PENDING",
+      "definition": "The project mapping PDF maps 175 global terms across 14 gate labels. The extracted table counts are G01=4, G02=14, G03=5, G04=13, G05=4, G06=11, G07=12, G08=16, G09=10, G10=18, G11=16, G12=9, G13=17 and G14=26. The narrative's G07 and G14 local-ID ranges conflict with those table counts.",
+      "source_refs": [
+        "johnson_neural_system/source_indexes/logic_175_mapping_v0.1.json.gz"
+      ],
+      "point_frame_refs": [
+        "SOURCE",
+        "LOGICAL"
+      ],
+      "graph_refs": [
+        "LOGIC_GATE_REGISTRY"
+      ],
+      "relations": [
+        "logic-175-source-map",
+        "meduzot-14-chapter-registry"
+      ],
+      "limits": [
+        "The source does not establish that gate IDs and CH-01…CH-14 medusot IDs are identical.",
+        "Do not normalize the G07/G14 discrepancy without original workbook review."
       ]
     }
   ]
