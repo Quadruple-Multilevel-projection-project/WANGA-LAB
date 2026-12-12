@@ -8,6 +8,11 @@ on:
       - 'neural_johnson_repository_graph/**'
       - 'logic_wiki/data/articles.json'
       - '.github/workflows/neural-johnson-repository-graph.yml'
+  pull_request:
+    paths:
+      - 'neural_johnson_repository_graph/**'
+      - 'logic_wiki/data/articles.json'
+      - '.github/workflows/neural-johnson-repository-graph.yml'
   schedule:
     # GitHub cron is UTC. Run at both seasonal UTC offsets; the local-time guard
     # below permits exactly the 12:00 Asia/Jerusalem execution.
@@ -39,6 +44,9 @@ jobs:
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Run seed builder tests
+        if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
+        run: python3 -m unittest discover -s neural_johnson_repository_graph/tests -v
       - name: Build repository graph and Wiki bridge
         if: github.event_name != 'schedule' || steps.localtime.outputs.run == 'true'
         env:
