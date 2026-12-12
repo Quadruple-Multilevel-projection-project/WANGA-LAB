@@ -123,6 +123,34 @@ def main():
                           "type":"HAS_SOURCE_REFERENCE","status":"UNRESOLVED_UNTIL_SOURCE_MATCH",
                           "provenance":{"catalog_path":cfg["wiki_catalog"]["path"]}})
 
+    # 360-degree field structural anchors. Domain-specific points are not invented here.
+    point_seed_path = root / "neural_johnson_repository_graph/geometry/point_field_seed.json"
+    point_field = json.loads(point_seed_path.read_text(encoding="utf-8")) if point_seed_path.exists() else None
+    if point_field:
+        field_id = point_field["field_id"]
+        add_node({"id":field_id,"kind":"abstract_point_field","label":point_field["title"],
+                  "source_status":"ARCHITECTURAL_FRAME",
+                  "metadata":{"schema_version":point_field["schema_version"],
+                              "status":point_field["status"],
+                              "coordinate_contract":point_field["coordinate_contract"]}})
+        for anchor in point_field.get("anchors", []):
+            aid = anchor["anchor_id"]
+            add_node({"id":aid,"kind":"abstract_point_anchor","label":anchor["label"],
+                      "source_status":anchor["status"],
+                      "metadata":{"kind":anchor["kind"],"address":anchor.get("address")}})
+            edges.append({"id":stable_id("edge",field_id+"|HAS_POINT_ANCHOR|"+aid),
+                          "source":field_id,"target":aid,"type":"HAS_POINT_ANCHOR",
+                          "status":"STRUCTURAL_SEED",
+                          "provenance":{"registry":"neural_johnson_repository_graph/geometry/point_field_seed.json"}})
+        for frame in point_field.get("domain_frames", []):
+            frame_id = "semantic180:frame:" + frame["frame_id"]
+            add_node({"id":frame_id,"kind":"coordinate_frame","label":frame["frame_id"],
+                      "source_status":frame["status"],"metadata":{"frame_id":frame["frame_id"]}})
+            edges.append({"id":stable_id("edge",field_id+"|DECLARES_FRAME|"+frame_id),
+                          "source":field_id,"target":frame_id,"type":"DECLARES_COORDINATE_FRAME",
+                          "status":"FRAME_UNDEFINED_PENDING_SOURCE",
+                          "provenance":{"registry":"neural_johnson_repository_graph/geometry/point_field_seed.json"}})
+
     # Topic-pack nodes are routing labels only, never semantic equivalence claims.
     for pack, terms in cfg.get("topic_packs",{}).items():
         tid = stable_id("topic-pack", pack)
