@@ -232,3 +232,8 @@ They are project research specifications, not evidence that a neural network has
 The standalone engineering plan is maintained at [SEMANTIC180_DEVELOPMENT_PLAN_V1.md](../semantic180/development/SEMANTIC180_DEVELOPMENT_PLAN_V1.md). It connects the architecture, GES/LES, the Johnson Neural Wiki, NCD research pages, implementation work packages, acceptance criteria, infrastructure requirements, milestones and the Innovation Authority development rationale.
 
 **Status boundary:** the plan is a development specification. It does not claim that all runtime components are implemented or independently validated. PR merges integrate repository artifacts; they do not establish runtime completion.
+
+
+## Neural Wikipedia web entry point
+
+The current RTL navigation page is [logic_wiki/neural-wikipedia.html](../logic_wiki/neural-wikipedia.html). It reads the existing `logic_wiki/data/articles.json` catalog without rewriting it. The 360 SP addresses remain unresolved navigation addresses, not semantic definitions or physical angles.
