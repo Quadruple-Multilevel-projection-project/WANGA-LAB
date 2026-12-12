@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wanga-lab.example/schemas/semantic180/abstract-point-0.1.0.json",
+  "title": "Semantic 180 Abstract 360 Point",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["point_id", "frame_id", "kind", "address", "resolution", "truth_status", "operational_state", "provenance", "limits"],
+  "properties": {
+    "point_id": {"type": "string", "minLength": 1},
+    "frame_id": {"type": "string", "minLength": 1},
+    "parent_point_id": {"type": ["string", "null"]},
+    "kind": {"enum": ["field", "center", "boundary", "region", "point", "coordinate_frame", "state"]},
+    "label": {"type": "string"},
+    "description": {"type": "string"},
+    "address": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["theta_deg", "rho"],
+      "properties": {
+        "theta_deg": {"type": "number", "minimum": 0, "exclusiveMaximum": 360},
+        "rho": {"type": "number", "minimum": 0, "maximum": 1},
+        "depth": {"type": "integer", "minimum": 0},
+        "coordinates": {"type": "object", "additionalProperties": {"type": ["number", "string", "boolean", "null"]}},
+        "coordinate_frame": {"type": "string"}
+      }
+    },
+    "resolution": {
+      "type": "object",
+      "required": ["level"],
+      "properties": {
+        "level": {"type": "string"},
+        "precision": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "subdivision_depth": {"type": ["integer", "null"], "minimum": 0}
+      }
+    },
+    "state_ref": {"type": ["string", "null"]},
+    "descriptors": {"type": "array", "items": {"type": "object"}},
+    "graph_node_refs": {"type": "array", "items": {"type": "string"}},
+    "relation_refs": {"type": "array", "items": {"type": "string"}},
+    "source_refs": {"type": "array", "items": {"type": "string"}},
+    "truth_status": {"enum": ["SEMANTICS", "INTERPRETATION", "FALSEHOOD", "UNKNOWN"]},
+    "operational_state": {"enum": ["PASS", "ABSTAIN", "LOCK", "FAIL"]},
+    "provenance": {
+      "type": "object",
+      "required": ["source_refs", "creation_method"],
+      "properties": {
+        "source_refs": {"type": "array", "items": {"type": "string"}},
+        "creation_method": {"type": "string"},
+        "created_at": {"type": ["string", "null"], "format": "date-time"},
+        "version": {"type": "string"}
+      }
+    },
+    "limits": {"type": "array", "items": {"type": "string"}},
+    "unknowns": {"type": "array", "items": {"type": "string"}}
+  }
+}
