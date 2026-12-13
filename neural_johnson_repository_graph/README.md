@@ -75,3 +75,11 @@ The bridge exposes stable `article_id`, `source_refs`, `relation_ids` and articl
 - The 12 noon schedule is implemented in GitHub Actions with a local-time guard; ChatGPT recurring automation cannot promise an exact recurring time.
 - The previously reported 8-repository list is a seed inventory, not proof that it is complete.
 - Kabbalah source content must be ingested from the actual primary texts / verified scans before definitions or relations are promoted.
+
+
+## Cross-repository ecosystem index
+
+- [Hebrew repository/application integration catalog](../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md)
+- [English repository/application integration catalog](../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md)
+
+The catalog is a navigation bridge only. Repository membership, links, tags, and similarity do not establish semantic identity, ownership, entailment, or completed integration. Proposed connections require typed provenance edges and owner review.
