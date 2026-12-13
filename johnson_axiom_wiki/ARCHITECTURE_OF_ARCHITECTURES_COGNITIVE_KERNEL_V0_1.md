@@ -425,3 +425,78 @@ The next engineering step is not to claim a complete theory has been implemented
 - `research/RASHASH_METHOD_FIRST_ORDER_EXTRACTION_V0_1.md`
 
 **Versioning rule:** this page is additive. It does not overwrite the source texts, extraction records, prior architecture pages, or the existing master atlas. Later revisions must preserve this version and record the exact changes, reasons, and affected mappings.
+
+
+---
+
+## 16. Integration addendum — the canonical depth ladder, three networks, and the admissible-graph principle
+
+This addendum integrates the earlier point / letter / envelope / network architecture with the later clarification of the cognitive kernel. It is additive: it does not replace the prior sections or their source register.
+
+### 16.1 Canonical numbering of the depth ladder
+
+The canonical explanatory ladder is **Depth 0 through Depth 9**, as specified in Section 6. A later conversational summary presented nine rows numbered 1–9; that was a shortened presentation, not a renumbering of the canonical model. The numbering below remains authoritative for this document:
+
+- **Depth 0 — Phenomenal domain:** the phenomena, appearances, sources, objects, and processes under examination.
+- **Depth 1 — Wisdom-specific discernment:** identify which wisdom and which distinctions are capable of disclosing the structure being sought.
+- **Depth 2 — Source-textual relational structure:** preserve the source's language, sequence, terms, predicates, boundaries, and internal relations.
+- **Depth 3 — Formal graph / mathematical projection:** select and construct the formal structure that preserves the relations disclosed by the discernment and extraction.
+- **Depth 4 — Semantic and logical-analytical interpretation:** explain what the formal elements and relations mean; establish logical and analytical relations before ontological commitments.
+- **Depth 5 — Ontological and epistemic envelopes:** distinguish what is modeled as existing from how it is known, inferred, represented, or left UNKNOWN.
+- **Depth 6 — Recursive objects and nested worlds:** elements may be internally structured systems; each unit may be a world at a deeper level.
+- **Depth 7 — Operational networks:** the point-and-place network, envelope network, and pipeline / tube network cooperate without becoming one network.
+- **Depth 8 — Processing and realization:** Briah / structural formation, Yetzirah / deep processing, and Assiyah / execution are interlocking aspects, not three independent computers.
+- **Depth 9 — Cognitive emergence:** generation of new distinctions, methods, combinations, candidate axioms, and architectures, subject to validation and the project owner's decision.
+
+These depths are not a linear pipeline. They are nested explanatory dimensions with cross-level constraints, projections, and feedback.
+
+### 16.2 The three networks are distinct operational systems
+
+The earlier architecture's three networks are retained as a binding distinction:
+
+1. **Point-and-place network:** identity, coordinates, address, location, participation, and multiple contexts.
+2. **Envelope network:** source preservation, containment, extraction, nesting, splitting, recombination, versioning, and provenance.
+3. **Pipeline / tube network:** routing, branching, convergence, feedback, triage, quarantine, and controlled transfer.
+
+A pipeline may itself contain points, envelopes, internal relations, and decision rules. This does not make the three networks identical; it means they can be recursively composed and mutually coupled.
+
+### 16.3 The architecture-generating cognitive kernel
+
+The kernel's primary act is **precise wisdom-specific discernment**. It must identify the kind of understanding capable of revealing the relevant distinctions in the phenomenal domain. Only then can it determine which source relations must be extracted, which mathematical structures can preserve them, and what architecture is admissible.
+
+Thus, architecture selection is derived rather than arbitrary:
+
+`phenomenon → wisdom-specific discernment → source-bound extraction → relational structure → formal graph → semantic interpretation → architecture`
+
+The direction is explanatory, not an exclusive temporal execution order. Feedback and revision remain possible, but a later representation cannot retroactively rewrite its source.
+
+### 16.4 The source-textual graph and the mathematical graph
+
+In a textual source, relations are already carried by its words, syntax, sequence, predicates, and distinctions. The text is therefore not merely an unstructured payload awaiting a graph imposed from outside. Its relational structure must first be read and extracted in its own language and context.
+
+A mathematical graph is a formal projection of selected relations. It can expose structure, support calculation, and enable comparison, but it does not by itself supply the source's language or semantic understanding. The semantic interpretation must state what each node, edge, hyperedge, operator, or invariant represents and how that interpretation is grounded in the source or phenomenon.
+
+The source-textual structure, formal graph, and semantic interpretation are linked but non-identical. None may silently replace the others.
+
+### 16.5 The admissible-graph principle and uniqueness conjecture
+
+The architecture adopts the following **derivation principle**: the relevant wisdom and its distinctions determine the constraints that a suitable graph family must satisfy. A graph is admissible only if it preserves the required identities, relations, nesting, context, provenance, and transformations disclosed by that discernment.
+
+The stronger proposition — that these constraints determine **one uniquely suitable graph architecture** for the target domain — is recorded as a **project conjecture / architectural postulate requiring formal proof**, not as an already established mathematical theorem. The work must:
+- define the target domain and the preservation constraints;
+- define equivalence between candidate graph architectures;
+- establish existence of at least one admissible architecture;
+- test whether non-isomorphic alternatives can satisfy the same constraints;
+- prove uniqueness if possible, or record non-uniqueness if counterexamples exist.
+
+Until that work is complete, the status of uniqueness is **OPEN / NOT PROVEN**. This does not weaken the derivation principle; it prevents a proposed uniqueness result from being reported as a completed proof.
+
+### 16.6 The role of quantum, string, and knot formalisms
+
+Quantum, string-theoretic, and knot-theoretic structures contribute distinct formal families to the architecture. They are not interchangeable explanations and do not automatically establish one another's physical or ontological claims. Their joint use is governed by explicit mappings and preserved distinctions. The phenomenal graph is the formal representation of selected relations in the phenomenon; its semantic interpretation explains what those relations mean. A structural analogy alone is not an identity claim or empirical confirmation.
+
+### 16.7 Implementation boundary
+
+The architecture and its cognitive kernel are a specification and research program. The ability to state the theory does not establish the ability to execute it. Implementation requires demonstrated source ingestion, exact extraction, recursive representation, graph construction, semantic checking, formal validation, sufficient processing resources, versioned persistence, and read-back tests. A first successful vertical slice must show that the complete source-to-graph-to-interpretation cycle preserves the source's distinctions without drift.
+
+**Integration status:** this addendum reconciles the earlier and later architecture descriptions. The canonical depth numbering is 0–9; the three operational networks remain distinct; wisdom-specific discernment remains the architecture-generating cognitive kernel; and graph uniqueness remains an open conjecture until proved.
