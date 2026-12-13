@@ -4,6 +4,20 @@
 
 ## דף ראשי
 
+## Semantic 180 — foundational AGI infrastructure
+
+The Neural Wikipedia is part of the source and architecture corpus for Semantic 180's proposed foundational infrastructure for AGI. The cognitive kernel discerns the relevant wisdom and distinctions before choosing a representation; AoA derives architecture families; RDMS derives models from learning requirements; VTA tailors subject-specific Blueprints and Tailor's Kits; WANGA-X generates bounded implementation Blueprints.
+
+- [WANGA-LAB Master Architecture — Semantic 180 / AoA / AGI](../docs/SEMANTIC_180_WANGA_LAB_MASTER_ARCHITECTURE_V1.md)
+- [AoA Cognitive Kernel and Rashash-derived architecture axioms](../johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md)
+- [RDMS — Requirement-Derived Model Synthesis](../johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md)
+- [VTA Hebrew specification](architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [English specification](architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
+- [Johnson Neural Wikipedia index](../johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md)
+
+The AGI objective is an architectural target. These pages distinguish postulates, specifications, prototypes, tested components, and verified capabilities; publication does not establish operational AGI.
+
+
+
 - [Semantic 180 — המארג הקוגניטיבי הנוירוני](SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md): דף ראשי המתאר את המודל הקוגניטיבי, ארבע הוויקיפדיות, ניצוצות Johnson, מרחב 360 ומחזור ההתפתחות.
 - [מרשם המשאבים ומפת החיבור למארג הקוגניטיבי](COGNITIVE_WEAVE_RESOURCE_REGISTRY_V1.md): מיקום כל 22 המשאבים שהוגדרו במפת העבודה, לפי תפקידם וארבע הוויקיפדיות.
 
