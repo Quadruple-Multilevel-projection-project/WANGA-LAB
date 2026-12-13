@@ -245,3 +245,73 @@ At document creation:
 - [Recursive Cognitive Envelopes](SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md)
 
 **Summary principle:** Do not fit the subject into a ready-made architecture. Understand it through its sources, derive a Blueprint, and generate the toolset required by that specific pattern — preserving distinctions, sources, and unknowns.
+
+
+
+## 18. Architectural placement correction — AoA, Cognitive Kernel, and RDMS
+
+This section clarifies VTA's relationship to the repository's existing foundational architecture documents. It supersedes any wording that could imply that VTA is the entire meta-architecture of Semantic 180.
+
+**VTA is a specialized sub-architecture within the Architecture of Architectures (AoA), not a replacement for AoA.** It operationalizes architectural tailoring: deriving a pattern/Blueprint and generating a dedicated tool kit from a particular subject.
+
+Hierarchy and responsibility:
+
+1. **AoA — Architecture of Architectures:** the meta-framework for discerning, deriving, representing, relating, testing, and implementing multiple architectures while preserving distinctions between source domains.
+2. **Cognitive Kernel:** the operation that precedes graph construction: identify the object, the wisdom/discipline authoritative for the question, the distinctions made by the source, what is explicit, what can be derived, what remains UNKNOWN, and which representation can preserve the structure.
+3. **RDMS — Requirement-Derived Model Synthesizer:** diagnoses the learning requirement, intended intelligible, distinctions, relations, learning operation, evidence regime, and success conditions; it derives model requirements and candidate architectures.
+4. **VTA — Vitruvian Tailors Architecture:** receives the understanding envelope and model requirements, performs controlled derivation through Johnson Scissors, generates an architectural pattern, and produces the dedicated Tailor's Kit.
+5. **WANGA-X:** receives structured requirements/capabilities and emits Blueprint IR through the existing derivation engine. VTA must not duplicate that engine.
+6. **Vitruvius Orchestrator:** manages lineage context, architecture families, compatibility history, and model selection before the Rational Logic layer. It is neither the Cognitive Kernel nor the Tailor's Kit Generator.
+
+Connections between these modules are explicit contracts. VTA may return alternatives, gaps, and fit metrics to AoA and RDMS; it cannot self-authorize or rewrite its source of authority.
+
+### 18.1 Decision order before derivation
+
+Corrected sequence:
+
+- **Source Envelope:** preserve exact source, wording, location, context, edition, and status. A derived model may not rewrite its source.
+- **Cognitive Kernel:** select the wisdom relevant to the question and establish its source authority. Do not choose a graph or formalism before this discernment.
+- **Manifest / Phenomenal Description:** describe manifestations and relations stated in words or in the phenomenon's model, according to the domain.
+- **Internal / Semantic Mechanism Description:** separately describe the internal mechanism or structure to the extent supported by the relevant source. Do not turn it into an alternative graph that overwrites the manifestation description.
+- **Typed Bridge:** explicit relations between descriptions, with source, relation type, direction, status, assumptions, and gaps.
+- **RDMS Diagnosis:** determine learning requirements, model capabilities, and success conditions.
+- **Johnson Scissors / VTA:** derive units, boundaries, pattern, and tool kit.
+- **WANGA-X Blueprint:** generate Blueprint IR.
+- **Validation / Human Acceptance:** check fit, evidence, counterexamples, permissions, and approval.
+
+### 18.2 Distinguishing graph and representation families
+
+Do not impose one generic graph on every subject. The AoA foundation distinguishes the source's linguistic-textual structure, a mathematical graph/formalism, and the semantic interpretation that connects the formalism to what it represents.
+
+For VTA:
+- Manifest Graph is a source- and domain-bounded description of manifestations and stated relations.
+- Internal Mechanism Description need not be a graph; it may be text, a sequence, constraints, a nested structure, or another suitable model.
+- Mathematical / Phenomenal Graph is a possible formalization only when the domain requirements justify it.
+- Semantic Interpretation / Typed Bridge explains what nodes and relations represent and the limits of the mapping.
+
+A graph is a representation, not the phenomenon itself. Graph adjacency does not establish truth, causality, identity, analogy, or entailment. Distinguish a proof-carrying formal derivation from a plausible pattern match.
+
+### 18.3 Recursive inclusion and operational networks
+
+Where the source warrants it, a component may be complete at its own level while containing internal structure. Nesting depth is not fixed in advance. Every projection to a higher level must retain a traceable path to the internal structure from which it was derived.
+
+Keep the three AoA work-network families distinct:
+- Point-and-Place Network — identity, address, place, and participation in multiple contexts.
+- Envelope Network — containment, source preservation, extraction, nesting, splitting, recombination, and versions.
+- Pipeline / Tube Network — routing, branching, convergence, feedback, quarantine, and controlled transfer.
+
+Do not collapse them into one network without a contract proving which relations are preserved.
+
+### 18.4 Source-domain boundary
+
+The Rashash is the principal derivation source for recursive inclusion and internal composition in the relevant Kabbalistic research track; it is not a default source for every domain. The Ari's writings, Sefer Yetzirah, Abulafian methods, logic, mathematics, and physics remain distinct source domains. Cross-domain connections require explicit mappings; analogy is not identity.
+
+### 18.5 Canonical sources for the hierarchy
+
+- [AoA Cognitive Kernel and Rashash Derivation](../../johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md)
+- [Requirement-Derived Model Synthesis](../../johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md)
+- [Vitruvius Orchestrator Architecture](../../docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md)
+- [Global Architecture Registry](../../GLOBAL_ARCHITECTURE_REGISTRY.md)
+- [WANGA-X Blueprint Engine](../../wanga_x_v1/README.md)
+
+**Corrected summary:** AoA is the meta-architecture; the Cognitive Kernel discerns the relevant wisdom and distinctions; RDMS derives the learning requirement and model candidates; VTA performs the tailoring and generates the Tailor's Kit; WANGA-X emits Blueprint IR; Vitruvius Orchestrator manages lineage context and compatibility. These roles are connected but not identical.
