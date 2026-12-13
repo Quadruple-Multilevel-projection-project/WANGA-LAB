@@ -80,3 +80,10 @@ Semantic 180 / AoA is the initial architecture for constructing the infrastructu
 - [RDMS as a model-generation subsystem](../../johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md#13-rdms-as-a-necessary-model-generation-subsystem-of-the-agi-infrastructure)
 - [VTA — Hebrew specification, section 20](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md#20-vta-בתוך-התשתית-הראשונית-לבניית-agi)
 - [VTA — English specification, section 20](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md#20-vta-within-the-foundational-infrastructure-for-building-agi)
+
+
+## Semantic 180 — AGI architecture master overview
+
+- [תשתית־העל הראשונית לבניית AGI — AoA, Cognitive Kernel, RDMS, VTA, גרפים פנומנליים והוויקיפדיה הנוירונית](../../docs/SEMANTIC_180_AGI_ARCHITECTURE_MASTER_OVERVIEW_V1_HE.md)
+
+This master overview connects the architecture specifications without replacing them. It preserves the distinction between the AGI objective, source-derived architectural postulates, specified components, prototypes, and verified implementation.
