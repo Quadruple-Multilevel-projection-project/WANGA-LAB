@@ -62,3 +62,13 @@ The VTA architecture index also connects to the cross-repository ecosystem map. 
 - [Global Architecture Registry](../../GLOBAL_ARCHITECTURE_REGISTRY.md)
 
 **Integration status rule:** repository relationships are classified as proposed, reviewed, draft-PR, integrated, or verified. A repository link or draft pull request is not proof of a working adapter. Each connection requires owner review, an explicit interface contract, permission checks, provenance, and acceptance tests.
+
+
+## Foundational AGI infrastructure principle
+
+Semantic 180 / AoA is the initial architecture for constructing the infrastructure intended to support general AGI. Its defining prerequisite is the Cognitive Kernel: wisdom-specific discernment must determine what is to be learned and which distinctions and relations matter before RDMS derives model requirements and VTA tailors a subject-specific Blueprint and Tailor's Kit. This is a project-level architectural axiom and engineering target, not a claim that operational AGI has been demonstrated.
+
+- [AoA Cognitive Kernel and foundational AGI-infrastructure axiom](../../johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md#10-foundational-role-in-constructing-a-general-intelligence-infrastructure)
+- [RDMS as a model-generation subsystem](../../johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md#13-rdms-as-a-necessary-model-generation-subsystem-of-the-agi-infrastructure)
+- [VTA — Hebrew specification, section 20](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md#20-vta-בתוך-התשתית-הראשונית-לבניית-agi)
+- [VTA — English specification, section 20](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md#20-vta-within-the-foundational-infrastructure-for-building-agi)
