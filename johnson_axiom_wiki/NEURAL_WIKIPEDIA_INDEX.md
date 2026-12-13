@@ -159,6 +159,9 @@
 
 - [Vitruvian Tailors Architecture — Hebrew specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md): VTA's position within AoA/RDMS, Johnson Scissors, Blueprint derivation, and generated Tailor's Kit.
 - [The Vitruvian Tailors Architecture — English specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md).
+- [קטלוג פרויקטי הדגמה וקריאה לשיתוף פעולה — עברית](../neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md).
+- [Demonstration Architecture Catalog — English](../neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md).
+- [VTA Contribution Proposal — GitHub Issue Template](../.github/ISSUE_TEMPLATE/vta-contribution-proposal.md).
 - [Tailor Kit Manifest V1 — JSON Schema](../neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
 - [AoA Cognitive Kernel and source-bound derivation](ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md).
 - [Requirement-Derived Model Synthesis](REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md).
