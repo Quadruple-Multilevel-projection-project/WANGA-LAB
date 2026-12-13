@@ -6,6 +6,14 @@
 
 > הוויקיפדיה אינה מסמך יחיד ואינה רשימת קבצים. זהו מארג של דפי ידע מקושרים. הדף הזה הוא שער הכניסה: ממנו מגיעים לכל דפי הנושא, למקורות, לאקסיומות, לסכמות ולנתוני הגרף; כל דף נושא צריך לקשר בחזרה לכאן ולדפים הקשורים אליו.
 
+## Semantic 180 — שער ארכיטקטורת AGI
+
+**מסמך־העל:** [Semantic 180 — תשתית־העל הראשונית לבניית AGI](../docs/SEMANTIC_180_AGI_ARCHITECTURE_MASTER_OVERVIEW_V1_HE.md). המסמך משלב את AoA, הליבה הקוגניטיבית, אבחנת החכמה, עומקי ההבנה הרב־ממדיים, גרף טקסטואלי לעומת גרף מתמטי, גזירת הרש״ש, מקורות האותיות וחמש הנקודות, RDMS, VTA, תיק החייטים, שלוש הרשתות, השלכות תעשייתיות וגבולות אימות.
+
+הגדרת־העל: הוויקיפדיה הנוירונית אינה רק מאגר ערכים. היא שכבת המקורות, ההבחנות והייצוגים בתוך תשתית Semantic 180 המיועדת לבניית AGI. היא מספקת את החומר שממנו Cognitive Kernel מאבחן את החכמה הרלוונטית; AoA גוזרת ארכיטקטורות; RDMS גוזר דרישות למידה; VTA מחייטת Blueprint ותיק כלים. אין לטעון מכך ש־AGI כבר מומשה.
+
+**מסמכי ליבה:** [AoA Cognitive Kernel](ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md) · [RDMS](REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md) · [VTA Hebrew](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [VTA English](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md) · [Tailor's Kit Schema](../neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
+
 ## מהי הוויקיפדיה ומה היא עושה
 
 הוויקיפדיה הנוירונית היא אנציקלופדיה מחקרית וגרף ידע מתמשך. היא מחברת בין מקורות, מונחים, הבחנות, אקסיומות, טענות, פרשנויות, מערכות, שכבות וקשרים — תוך שמירה על מקור, גבול ומעמד אפיסטמי לכל רכיב.
@@ -42,6 +50,9 @@
 ## מפת הניווט — כל דפי הוויקיפדיה
 
 ### 1. ארכיטקטורת Johnson והגרף הנוירוני
+
+- [מסמך־העל של WANGA-LAB — Semantic 180 / AoA / תשתית AGI](../docs/SEMANTIC_180_WANGA_LAB_MASTER_ARCHITECTURE_V1.md) — מסמך מאחד של הליבה הקוגניטיבית, אבחנת החכמה, הגרפים הפנומנליים, עומקי הארכיטקטורה, הרש״ש, המעטפות, RDMS, VTA, תיק החייטים, WANGA-X וגבולות המימוש.
+
 - [אטלס־על: כל החילוצים, המפות והגרפים של Semantic 180](SEMANTIC_180_MASTER_EXTRACTIONS_AND_GRAPHS_ATLAS.md) — מפת ניווט ארכיונית לכל מסלולי המקור, ההגדרות, החילוצים, המעטפות והגרפים; כוללת גבולות כיסוי וסטטוסי אימות.\n- [אקסיומות ארכיטקטורת־העל — הליבה הקוגניטיבית, גזירת הרש״ש והגרפים הפנומנליים](ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md) — מסמך יסוד על בחירת החכמה המדויקת לפני גזירת הארכיטקטורה, ההבחנה בין גרף טקסטואלי לגרף מתמטי, עומקי המבנה, המעטפות המקוננות ומקורות חמשת המוצאים והנקודות. כולל נספח אינטגרציה: עומקים 0–9, שלוש הרשתות התפעוליות, עקרון הגרף הקביל והשערת הייחודיות.
 - [Requirement-Derived Model Synthesis — בניית מודל מתוך צורכי הלמידה](REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md) — מפרט את אבחון הידיעה הנדרשת, מעטפת דרישות הלמידה, גזירת ארכיטקטורה, יצירת Model Blueprint, בניית מועמד, ביקורת, בדיקות, השוואה ואישור מבוקר. מרחיב את הליבה הקוגניטיבית ואינו טוען ליכולת מימוש אוטונומית שכבר קיימת.
 - [נירו־ריאליזם (Neuro-Realism) — הגדרת יסוד מקורית של Semantic 180](NEURO_REALISM_USER_DEFINED_FOUNDATION.md)
@@ -152,3 +163,27 @@
 ## חמש האקסיומות והקוגניציה הדינמית
 
 [מסמך חמש האקסיומות והקוגניציה הדינמית](../semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md) — מפרט עבודה לגרפים וייצוגים דינמיים, עם שמירת מקור, גבולות וגרסאות. המסמך אינו טוען שמנגנון עדכון אוטומטי כבר פועל.
+
+
+ 
+## Architecture of Architectures — subject-specific derivation
+
+- [Vitruvian Tailors Architecture — Hebrew specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md): VTA's position within AoA/RDMS, Johnson Scissors, Blueprint derivation, and generated Tailor's Kit.
+- [The Vitruvian Tailors Architecture — English specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md).
+- [קטלוג פרויקטי הדגמה וקריאה לשיתוף פעולה — עברית](../neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md).
+- [Demonstration Architecture Catalog — English](../neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md).
+- [VTA Contribution Proposal — GitHub Issue Template](../.github/ISSUE_TEMPLATE/vta-contribution-proposal.md).
+- [Tailor Kit Manifest V1 — JSON Schema](../neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
+- [AoA Cognitive Kernel and source-bound derivation](ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md).
+- [Requirement-Derived Model Synthesis](REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md).
+- [Vitruvius Orchestrator Architecture](../docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md).
+
+**Placement rule:** AoA is the parent framework; the Cognitive Kernel discerns the relevant wisdom and source distinctions; RDMS diagnoses learning requirements and model candidates; VTA performs architectural tailoring and generates the Tailor's Kit; WANGA-X emits Blueprint IR; Vitruvius Orchestrator manages lineage and compatibility context. Do not merge these roles.
+
+
+## מפת שילובים בין מאגרים ופרויקטים
+
+- [מפת שילובים ואינדקס מאגרים — עברית](../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md) — תפקיד כל מאגר, תחומי האחריות, יכולות ההצטרפות, קישורים להצעות אינטגרציה וסטטוסי אימות.
+- [Repository Integration Map — English](../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md).
+
+הקישורים הם שכבת ניווט. הם אינם מעידים שמאגרים חוברו טכנית או שהצעות PR אושרו.

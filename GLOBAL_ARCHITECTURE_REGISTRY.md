@@ -244,3 +244,23 @@ The first UI prototype for the Vitruvius meta-architecture is located at:
 `apps/vitruvius-architect/`
 
 It presents lineage trees, architecture families, WANGA Politeia, model selection, the Rational Logic boundary, architecture components, and provenance state. It is a PROTOTYPED artifact and is not yet runtime-verified.
+
+
+ 
+## Semantic 180 / AoA extension — Vitruvian Tailors Architecture
+
+**Placement:** Semantic 180 → Architecture of Architectures (AoA) → Requirement-Derived Model Synthesis (RDMS) → specialized derivation and tool-generation method.
+
+| Architecture / subsystem | Canonical specification | Status | Parent / relationship |
+|---|---|---|---|
+| Vitruvian Tailors Architecture (VTA) | `neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md` and `..._EN.md` | SPECIFIED | AoA / RDMS; uses Johnson Scissors and generates a Blueprint-specific Tailor's Kit |
+| Tailor's Kit Manifest | `neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json` | PROPOSED SCHEMA | Generated artifact contract for VTA |
+| VTA Demonstration Architecture Catalog | `neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md` and `..._EN.md` | OPEN PROPOSALS | Ten independently scoped contribution tracks |
+| VTA Contribution Intake | `.github/ISSUE_TEMPLATE/vta-contribution-proposal.md` | AVAILABLE TEMPLATE | Structured proposal channel for contributors |
+
+**Boundary:** AoA remains the parent meta-architecture and its Cognitive Kernel remains the prior discernment function. RDMS diagnoses the learning requirement and derives model requirements/candidates. VTA performs the subject-specific architectural tailoring and creates the dedicated tool-kit manifest. WANGA-X remains the existing Blueprint engine. Vitruvius Orchestrator remains a separate lineage/compatibility/model-selection orchestration layer. No component is reported as implemented merely because its specification exists.
+
+
+## Cross-repository architecture and application coordination
+
+The bilingual source-reviewed repository map is maintained in [Hebrew](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md) and [English](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md). It assigns each topic to its best-evidenced repository, distinguishes core/research/oversight/infrastructure/example/unresolved repositories, and records candidate interfaces and contribution routes. Repository links do not imply integration or shared ownership.

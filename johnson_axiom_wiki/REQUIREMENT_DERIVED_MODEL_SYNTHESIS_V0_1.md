@@ -220,3 +220,28 @@ This is the proposed transition from selecting models to deriving models from le
 - [Dynamic Architecture Cycle Protocol](DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md)
 - [Logic-Native Language and Model Builder V1](../docs/LOGIC_NATIVE_LANGUAGE_MODEL_BUILDER_V1.md)
 - [Neural Wikipedia Index](NEURAL_WIKIPEDIA_INDEX.md)
+
+
+---
+
+## 13. RDMS as a necessary model-generation subsystem of the AGI infrastructure
+
+RDMS is not a stand-alone model picker and is not itself the general intelligence. It is a necessary subsystem in the Semantic 180 design because the intended infrastructure must be able to derive models from what needs to be learned rather than force every new subject into a fixed model family.
+
+The dependency is explicit:
+
+`AoA Cognitive Kernel → Learning Requirement Envelope → RDMS → candidate model architecture → VTA tailoring / Tailor's Kit → Blueprint and realization → validation`
+
+RDMS receives the result of wisdom-specific discernment. It must not independently decide that a convenient model, graph, or dataset defines the subject. It translates the diagnosed learning need into requirements for representation, memory, processing, learning signals, inference, evaluation, and resources.
+
+**Project-level axiom:** within Semantic 180, the capacity to derive and construct models according to newly diagnosed learning requirements is a foundational condition for the intended general-intelligence infrastructure. Without this model-generation capability, the system remains dependent on a preselected catalogue of models and does not meet the project's definition of architecture-generating general intelligence.
+
+RDMS therefore must support:
+- derivation of a model requirement where no existing model is adequate;
+- comparison of multiple candidate architectures without presuming uniqueness;
+- specification of learning methods and evaluation regimes, not only component selection;
+- explicit identification of gaps that require new components, tools, data, or compute;
+- feedback to the Cognitive Kernel when a candidate exposes a missing distinction or an incomplete diagnosis;
+- preservation of rejected candidates, reasons, evidence, and prior accepted versions.
+
+RDMS does not prove AGI by producing a Blueprint. Its outputs remain candidates until implemented, tested on new domains, and evaluated for transfer, robustness, and the acquisition of the intended intelligibles. This section strengthens the role of RDMS in the overall AGI infrastructure without changing its implementation status.
