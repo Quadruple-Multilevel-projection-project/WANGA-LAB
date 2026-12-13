@@ -11,6 +11,56 @@ The repository has two connected research directions:
 
 The second direction does **not** claim to predict or control future outcomes. The future is treated as a field in which new meanings, requirements, constraints, and engineering problems emerge. The research objective is therefore **future-readiness, not future invention**.
 
+
+
+## Semantic 180 — AGI infrastructure and Architecture of Architectures
+
+**This repository explicitly documents Semantic 180 as a foundational architecture for building an Artificial General Intelligence (AGI) infrastructure.** This is the intended architectural direction and research program; it is not a claim that AGI has already been built or demonstrated.
+
+The central shift is from selecting a fixed model for a task to diagnosing what must be learned, discerning the wisdom and distinctions needed to understand it, deriving a suitable architecture, and constructing the model and toolset required by that learning problem.
+
+**Canonical deep overview:** [Semantic 180 — AGI Architecture Master Overview (Hebrew)](docs/SEMANTIC_180_AGI_ARCHITECTURE_MASTER_OVERVIEW_V1_HE.md). It integrates the cognitive kernel, AoA, Rashash-derived recursive inclusion, source-textual and mathematical graphs, semantic interpretation, multidimensional depth, the three operational networks, the five points / MNTzPach / five mouth articulations / Pituchei Chotam source map, RDMS, VTA, Tailor's Kit, industry implications, and verification boundaries.
+
+### Architecture chain
+
+**Semantic 180 Cognitive Core → AoA / Cognitive Kernel → Wisdom Discernment → Source & Distinction Extraction → RDMS → VTA / Johnson Scissors → Tailor's Kit Generator → WANGA-X Blueprint → Model / Tool Assembly → Learning, Testing & Verification → Evidence-Based Integration**
+
+- **AoA — Architecture of Architectures:** parent framework for deriving and coordinating multiple non-identical architectures.
+- **Cognitive Kernel:** identifies the relevant wisdom, what must be known, which distinctions matter, and what remains UNKNOWN before selecting a graph or model.
+- **RDMS:** translates the diagnosis into a learning-requirement envelope and candidate model architectures.
+- **VTA:** tailors a domain-specific architecture and produces a Blueprint-specific Tailor's Kit specification.
+- **WANGA-X:** generates Blueprint IR from structured requirements; it does not itself train neural weights or demonstrate AGI.
+- **Vitruvius Orchestrator:** manages architecture lineage, compatibility and model-family context; it is not the cognitive kernel.
+
+### Multidimensional architecture
+
+The project distinguishes phenomenal reality/source; wisdom-specific discernment; the source's own textual-relational structure; mathematical or graph projection; semantic/logical interpretation; ontological and epistemic envelopes; recursively nested objects; operational networks; processing and execution; and the emergence of new candidate architectures.
+
+Three networks must remain distinct: **Point-and-Place Network** (identity, address, place and participation), **Envelope Network** (source preservation, nesting, extraction, splitting, recombination and versioning), and **Pipeline / Tube Network** (routing, branching, convergence, feedback, quarantine and transfer).
+
+### Source-textual graph and mathematical graph
+
+A source text already carries a linguistic-relational organization through its terms, predicates, sequence, conditions, contrasts and context. A mathematical graph formalizes selected relations but does not, by itself, determine their domain meaning. Semantic interpretation and an explicit typed bridge connect the formal graph to what it represents. A graph is a representation, not the source or the phenomenon.
+
+The Rashash's *Nahar Shalom* is the principal source for the project's recursive-inclusion and multi-level unfolding derivation. Other wisdom systems are not interchangeable sources: the Ari's writings, Sefer Yetzirah, Abulafia, philosophical logic, quantum mechanics, string theory and knot theory each contribute only within their own source-domain. Cross-domain mappings must be explicit; analogy is not identity.
+
+### Neural Wikipedia navigation
+
+- [Johnson Neural Wikipedia — main index](johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md)
+- [AoA Cognitive Kernel and Rashash derivation](johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md)
+- [RDMS — requirement-derived model synthesis](johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md)
+- [Neural Wikipedia architecture index](neural_wikipedia/architecture/README.md)
+- [VTA Hebrew specification](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [VTA English specification](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
+- [VTA demonstration catalog — Hebrew](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md) · [English](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md)
+- [Tailor's Kit Manifest Schema](neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
+- [Repository integration map — Hebrew](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md) · [English](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md)
+
+### Status discipline
+
+The AGI objective is a foundational design direction, not a demonstrated capability. AoA/Cognitive Kernel and RDMS are specified research architectures; VTA and the Tailor's Kit Generator are specified, with key generators not yet verified as implemented; WANGA-X has an executable Blueprint prototype but does not train neural weights. Each component retains its own BUILT / SPECIFIED / PROTOTYPED / TESTED / VERIFIED / PLANNED status. UNKNOWN remains UNKNOWN; source, extraction, interpretation, hypothesis, proof and implementation are not interchangeable.
+
+---
+
 ## Semantic 180 — foundational infrastructure direction for AGI
 
 WANGA-LAB also documents the Semantic 180 research direction: developing a **foundational architecture for building an Artificial General Intelligence (AGI) infrastructure**. This is a proposed architecture and research program, not a claim that AGI has already been implemented or demonstrated.
