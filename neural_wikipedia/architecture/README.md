@@ -31,3 +31,15 @@ The Johnson Scissors Unit is the controlled semantic cutting/derivation unit. It
 ## Status discipline
 
 The VTA documents are specifications. They do not establish that the Scissors Unit, Tailor's Kit Generator, API endpoints, automatic code generation, or neural materialization have been implemented. See the status and acceptance criteria in the Hebrew and English specifications.
+
+
+## Parent architecture and neighboring systems
+
+VTA is a specialized derivation-and-tool-generation sub-architecture within Semantic 180's **Architecture of Architectures (AoA)**. It is not the whole AoA and does not replace its Cognitive Kernel or the Requirement-Derived Model Synthesizer (RDMS).
+
+- [AoA Cognitive Kernel, Rashash Derivation, Phenomenal Graphs, and Semantic Interpretation](../../johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md)
+- [Requirement-Derived Model Synthesis (RDMS)](../../johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md)
+- [Vitruvius Orchestrator](../../docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md)
+- [Canonical Global Architecture Registry](../../GLOBAL_ARCHITECTURE_REGISTRY.md)
+
+The Cognitive Kernel selects the relevant wisdom/source and distinctions; RDMS diagnoses the learning requirement and candidate model forms; VTA performs the subject-specific cut, pattern derivation, and Tailor's Kit generation; WANGA-X produces Blueprint IR; Vitruvius Orchestrator maintains lineage and compatibility context. These roles are connected but not interchangeable.
