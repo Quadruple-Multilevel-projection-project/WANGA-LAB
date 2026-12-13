@@ -362,6 +362,10 @@ The canonical cross-model rules for source lineage, epistemic status, typed rela
 
 The master index is a navigation view. Mermaid edges and GitDiagram relationships do not establish live runtime/API integration; consult the linked specifications, code and tests for verification status.
 
+## Vitruvian Tailors Architecture — demonstration and collaboration
+
+The VTA specifications and open demonstration work packages are indexed in the [Neural Wikipedia architecture catalog](neural_wikipedia/architecture/README.md). See the [Hebrew demonstration catalog](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md), the [English catalog](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md), and the [GitHub contribution proposal template](.github/ISSUE_TEMPLATE/vta-contribution-proposal.md). The catalog defines proposed work packages and acceptance criteria; it does not claim those components are implemented.
+
 ## Semantic 180 — logic-book and Place-term update (2026-12-10)
 
 [Logic-book, three source-depths, and Place case — session update](docs/SEMANTIC_180_LOGIC_BOOK_AND_PLACE_TERM_UPDATE_2026-12-10.md) — records the role of *Milaot ha-Higayon*, the separate *Moreh Nevukhim* and Abulafian source-depths, the source-bounded Place test case, epistemic/retinal architecture boundaries, and unverified properties. Documentation only; no runtime or FEK change.
