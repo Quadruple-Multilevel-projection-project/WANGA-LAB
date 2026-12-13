@@ -202,3 +202,11 @@
 ## התצורה הארכיטקטונית המאורגנת — Organized Architectural Blueprint
 
 - [Semantic 180 — התצורה הארכיטקטונית המאורגנת (HE/EN)](../research/SEMANTIC_180_ORGANIZED_ARCHITECTURAL_BLUEPRINT_HE_EN_V0_2.md) — סידור האקסיומות, שני הגרפים, שלוש הרשתות התפעוליות, מעטפות ורשות הדואר, המשקולות הדינמיות, תנועת שורשים וענפים, ההתכנסות היחסית של הגרפים והצמתים שהתגלו בזמן ובמקום מסוימים, התהוות אותיות וקימפול לשפה. מסמך מסדר ותוספתי; אינו מחליף מפרטים קיימים ואינו טוען למימוש.
+
+
+## Tribal Archery organization publication mirror
+
+- [Tribal Archery — Semantic 180 organized architectural blueprint (HE/EN)](https://github.com/tribal-archery/-logicl-neural-order/blob/master/research/SEMANTIC_180_ORGANIZED_ARCHITECTURAL_BLUEPRINT_HE_EN_V0_2.md) — public organization-side publication.
+- [Tribal Archery — Semantic 180 component register v0.1](https://github.com/tribal-archery/-logicl-neural-order/blob/master/components/SEMANTIC_180_COMPONENT_REGISTER_V0_1.md) — twenty architectural responsibility domains and their unresolved engineering boundaries.
+
+This is a publication mirror in an existing public repository. It does not imply that twenty separate repositories were created, that private repositories were made public, or that the architecture has been implemented or empirically validated.
