@@ -11,6 +11,29 @@ The repository has two connected research directions:
 
 The second direction does **not** claim to predict or control future outcomes. The future is treated as a field in which new meanings, requirements, constraints, and engineering problems emerge. The research objective is therefore **future-readiness, not future invention**.
 
+## Semantic 180 — foundational infrastructure direction for AGI
+
+WANGA-LAB also documents the Semantic 180 research direction: developing a **foundational architecture for building an Artificial General Intelligence (AGI) infrastructure**. This is a proposed architecture and research program, not a claim that AGI has already been implemented or demonstrated.
+
+The central proposition is that a general intelligence infrastructure should not be limited to choosing among fixed models and predefined architectures. It should first diagnose what a domain requires to be known: its distinctions, relations, forms of positive knowledge, evidence standards, and learning demands. From that diagnosis it should derive candidate representations and architectures, configure or construct domain models and tools, test them, and integrate supported results while preserving source identity and provenance.
+
+**Cognitive Discernment → Requirement Diagnosis → Architecture Derivation → Model / Tool Construction → Learning and Testing → Evidence-Based Integration**
+
+Within this proposed architecture:
+- **Cognitive Kernel / AoA (Architecture of Architectures)** diagnoses cognitive requirements and derives suitable representational and architectural structures.
+- **RDMS (Requirement-Derived Model Synthesis)** translates those requirements into learning specifications, model candidates, and configurations.
+- **VTA (Vitruvian Tailors Architecture)** tailors domain architecture patterns and specifies the required Tailor's Kit.
+- **Tailor's Kit Generator** determines which tools should be reused, adapted, built, or blocked.
+- **WANGA-X** produces bounded implementation Blueprints; a Blueprint is not itself a trained model or deployed runtime.
+- **Vitruvius Orchestrator** maintains lineage, compatibility, and coordination across architecture families.
+
+The cognitive discernment step precedes architecture selection: the system must identify what kind of intelligence and representation a domain requires before deciding which model to use or build. Nested semantic structures, source-bearing envelopes, and distinct point/place, envelope, and pipeline networks are part of the proposed architecture. Mathematical formalisms can represent selected structures, but must not be conflated with the source's own language-bearing meaning or with physical reality without an explicit, validated mapping.
+
+The evidence boundary remains strict: source, extraction, understanding, interpretation, hypothesis, formal derivation, proof, and implementation are distinct. UNKNOWN remains UNKNOWN; new representations do not overwrite source material. The program distinguishes **BUILT · SPECIFIED · PROTOTYPED · TESTED · VERIFIED · PLANNED · HYPOTHETICAL**. The AGI objective is the intended direction of this infrastructure, not a statement that AGI capability has been achieved.
+
+**Canonical architecture overview:** [Semantic 180 — Foundational AGI Infrastructure](docs/SEMANTIC_180_FOUNDATIONAL_AGI_INFRASTRUCTURE.md).
+
+
 **Current productization record (2026-10-09):** [Business pivot & first logic demo](docs/PRODUCTIZATION_AND_FIRST_LOGIC_DEMO_2026-10-09.md) — the AI Logic Auditor is a prototype; its findings are NOT_YET_VERIFIED.
 
 **Daily integration map (2026-10-13):** [Logic architecture ↔ three Logic Boxes ↔ Wix catalog](docs/DAILY_INTEGRATION_MAP_2026-10-13.md) — canonical index of architecture sources, product status, public links, and remaining integration tests.
