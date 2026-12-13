@@ -369,3 +369,11 @@ The VTA specifications and open demonstration work packages are indexed in the [
 ## Semantic 180 — logic-book and Place-term update (2026-12-10)
 
 [Logic-book, three source-depths, and Place case — session update](docs/SEMANTIC_180_LOGIC_BOOK_AND_PLACE_TERM_UPDATE_2026-12-10.md) — records the role of *Milaot ha-Higayon*, the separate *Moreh Nevukhim* and Abulafian source-depths, the source-bounded Place test case, epistemic/retinal architecture boundaries, and unverified properties. Documentation only; no runtime or FEK change.
+
+
+## Repository ecosystem and collaboration map
+
+- [מפת שילובים ואינדקס מאגרים — עברית](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md)
+- [Repository Integration Map — English](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md)
+
+These indexes map AoA, RDMS, VTA, WANGA-X, Qualia, AI231, ARK oversight, and infrastructure candidates to their repository owners, contribution paths, and evidence/status boundaries. Proposed integration PRs are not merged integrations.
