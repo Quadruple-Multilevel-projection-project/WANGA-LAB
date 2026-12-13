@@ -4,6 +4,14 @@ This directory contains architecture-level specifications for the Semantic 180 /
 
 ## Meta-architecture
 
+## Canonical master architecture and AGI foundation
+
+- [Semantic 180 — WANGA-LAB Master Architecture](../../docs/SEMANTIC_180_WANGA_LAB_MASTER_ARCHITECTURE_V1.md): consolidated explanation of the AGI-infrastructure objective, Cognitive Kernel, phenomenon-generated graphs, source-textual semantics, mathematical projections, depth ladder, Rashash derivation, fivefold source distinctions, recursive envelopes, RDMS, VTA, Tailor's Kit, WANGA-X, and implementation boundaries.
+- [Neural Wikipedia main portal](../README.md)
+- [Johnson Neural Wikipedia main index](../../johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md)
+
+
+
 - [ארכיטקטורת החייטים הוויטרובית — Hebrew specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md)
 - [The Vitruvian Tailors Architecture — English specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
 - [קטלוג פרויקטי הדגמה וקריאה לשיתוף פעולה — עברית](ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md)
