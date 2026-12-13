@@ -6,6 +6,9 @@ This directory contains architecture-level specifications for the Semantic 180 /
 
 - [ארכיטקטורת החייטים הוויטרובית — Hebrew specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md)
 - [The Vitruvian Tailors Architecture — English specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
+- [קטלוג פרויקטי הדגמה וקריאה לשיתוף פעולה — עברית](ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md)
+- [Demonstration Architecture Catalog & Open Collaboration — English](ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md)
+- [VTA Contribution Proposal — GitHub Issue Template](../../.github/ISSUE_TEMPLATE/vta-contribution-proposal.md)
 - [Tailor Kit Manifest V1 — JSON Schema](TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
 
 ## Integration boundary
