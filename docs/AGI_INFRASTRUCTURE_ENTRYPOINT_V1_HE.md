@@ -128,3 +128,13 @@ Semantic 180 היא תוכנית מחקר והנדסה של **תשתית־על �
 **[Semantic 180 — מרשם הפערים ההנדסיים ופקודת העבודה לחייטים](SEMANTIC_180_ENGINEERING_GAP_REGISTER_AND_TAILORS_WORK_ORDER_V1_HE.md)**
 
 המרשם אינו משנה את מסמכי AoA, RDMS, VTA או WANGA-X; הוא שכבת ניהול ביצוע המקשרת ביניהם. הוא מבחין בין חסמי מקור, חסמי הגדרה, רכיבים שלא מומשו, אינטגרציה שלא הוכחה, בדיקות חסרות ומוכנות ייצור. סגירת חתך אנכי אינה שקולה להוכחת AGI ואינה קובעת זכאות לחלוקת דיבידנדים.
+
+## 10. הקונסורציום הכלכלי של Semantic 180
+
+המסמכים הבאים מגדירים את מסגרת ההשתתפות, ההכרה בתרומות, הממשל הכלכלי והחוזים החכמים. הם מפרטים ארכיטקטורה מוצעת בלבד ואינם מהווים הקמה משפטית של חברה, קרן או קונסורציום.
+
+- [Collaborative Economic Architecture — English](economic/SEMANTIC_180_COLLABORATIVE_ECONOMIC_ARCHITECTURE_V1_EN.md)
+- [Economic Consortium Blueprint — English](economic/SEMANTIC_180_ECONOMIC_CONSORTIUM_BLUEPRINT_V0_1_EN.md)
+- [Consortium Smart-Contract System Specification — English](economic/SEMANTIC_180_CONSORTIUM_SMART_CONTRACT_SPEC_V0_1_EN.md)
+
+הקונסורציום המוצע הוא רב־ישויות: מועצת קונסורציום, גוף תפעולי, גוף שמירת קניין רוחני אם יידרש, קרן מחקר נפרדת אם תוקם, כלי השקעה נפרד אם יאושר, וספקי תשלום/נאמנות מוסדרים. אין לערבב תרומות, הון השקעה, הכנסות מסחריות ודיבידנדים.
