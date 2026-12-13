@@ -52,6 +52,7 @@
 - [Johnson 360° — הארכיטקטורה](JOHNSON_360_ARCHITECTURE.md)
 - [מפרט שדה המקום 360°](JOHNSON_360_PLACE_FIELD_SPEC.md)
 - [ענן נקודות המקום — תאי דואר, מעטפות, Pipeline ו־Quarantine](SEMANTIC_180_PLACE_CLOUD_MAILBOX_QUARANTINE_PIPELINE_V0_1.md)
+- [ענן הנקודות הרב־צורני והגרף האפיסטמי 360°](SEMANTIC_180_EPISTEMIC_POINT_CLOUD_AND_MULTIFORM_GRAPH_V0_1.md)
 - [סכמת הגרף הנוירוני של Johnson](JOHNSON_NEURAL_GRAPH_SCHEMA.md)
 - [אקסיומה 001 — השדה המאוחד של Johnson 360°](AXIOM_POSTULATE_001_JOHNSON_360_UNIFIED_FIELD.md)
 - [דף הוויקיפדיה הרב־ממדי — מקום, 360 נקודות, יושר ועולמות](NEURAL_WIKIPEDIA_PLACE_360_MULTIDIMENSIONAL.md)
