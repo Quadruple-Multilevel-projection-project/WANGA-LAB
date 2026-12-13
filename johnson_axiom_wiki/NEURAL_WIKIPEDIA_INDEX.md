@@ -168,3 +168,11 @@
 - [Vitruvius Orchestrator Architecture](../docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md).
 
 **Placement rule:** AoA is the parent framework; the Cognitive Kernel discerns the relevant wisdom and source distinctions; RDMS diagnoses learning requirements and model candidates; VTA performs architectural tailoring and generates the Tailor's Kit; WANGA-X emits Blueprint IR; Vitruvius Orchestrator manages lineage and compatibility context. Do not merge these roles.
+
+
+## מפת שילובים בין מאגרים ופרויקטים
+
+- [מפת שילובים ואינדקס מאגרים — עברית](../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md) — תפקיד כל מאגר, תחומי האחריות, יכולות ההצטרפות, קישורים להצעות אינטגרציה וסטטוסי אימות.
+- [Repository Integration Map — English](../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md).
+
+הקישורים הם שכבת ניווט. הם אינם מעידים שמאגרים חוברו טכנית או שהצעות PR אושרו.
