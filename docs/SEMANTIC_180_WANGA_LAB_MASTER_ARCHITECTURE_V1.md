@@ -464,6 +464,8 @@ A component may move from SPECIFIED to BUILT, TESTED, or VERIFIED only when its 
 
 ### 19.2 Core architecture specifications
 
+- [Hebrew companion — תשתית־העל הראשונית לבניית AGI](./SEMANTIC_180_AGI_ARCHITECTURE_MASTER_OVERVIEW_V1_HE.md)
+
 - [AoA Cognitive Kernel — foundational axioms](../johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md)
 - [RDMS — Requirement-Derived Model Synthesis](../johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md)
 - [VTA — Hebrew specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md)
