@@ -1,5 +1,7 @@
 # Neural Wikipedia — Architecture Index
 
+**Navigation tags:** `AGI Infrastructure` · `AoA` · `Cognitive Kernel` · `Wisdom Discernment` · `RDMS` · `VTA` · `Tailor's Kit` · `WANGA-X` · `Source Provenance` · `Recursive Envelopes`
+
 This directory contains architecture-level specifications for the Semantic 180 / Neural Wikipedia workstream.
 
 ## Meta-architecture
@@ -22,6 +24,18 @@ This directory contains architecture-level specifications for the Semantic 180 /
 ## AGI infrastructure and model generation
 
 Semantic 180 is specified as infrastructure intended to support general AGI through domain discernment and requirement-derived model generation. VTA is a specialized tailoring layer within AoA—not the AGI itself and not the parent meta-architecture. See section 19 in the [Hebrew VTA specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md#19-מיקום-vta-בתוך-תשתית-agi-כללית--יצירת-מודלים-לפי-צורכי-הלמידה) and [English VTA specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md#19-vta-within-a-general-agi-infrastructure--building-models-around-learning-requirements). The AGI objective is specified; operational AGI is not claimed as demonstrated.
+
+## Tailor's Kit architecture — dedicated subsystem
+
+The Tailor's Kit is a first-class output of VTA, not an appendix and not a preselected toolbox. It is derived separately for each subject-specific Blueprint and version, from the operations and capabilities required by the diagnosed learning problem.
+
+**Derivation path:** Cognitive Kernel / wisdom discernment → source-grounded understanding envelope → Johnson Scissors / controlled extraction → RDMS requirements → VTA Blueprint derivation → Tailor's Kit Generator → manifest, adapters, validators, connectors, test packs, runbooks and policy/capability declarations → approved assembly and verification.
+
+Every proposed Kit item must carry its rationale, source/requirement trace, interface contract, version compatibility, licensing/security assessment, and status. The generator must choose one of four explicit outcomes: `REUSE`, `ADAPT`, `BUILD`, or `BLOCK`. A specification is not an executable artifact; a generated artifact is not verified until tests actually pass.
+
+Canonical details: [VTA English specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md#6-tailors-kit-generator) · [VTA Hebrew specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [Tailor Kit Manifest JSON Schema](TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
+
+**Status:** SPECIFIED. The Tailor's Kit Generator and Johnson Scissors Unit are not claimed as implemented and verified.
 
 ## Integration boundary
 
