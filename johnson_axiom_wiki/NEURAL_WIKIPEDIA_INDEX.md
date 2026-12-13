@@ -152,3 +152,16 @@
 ## חמש האקסיומות והקוגניציה הדינמית
 
 [מסמך חמש האקסיומות והקוגניציה הדינמית](../semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md) — מפרט עבודה לגרפים וייצוגים דינמיים, עם שמירת מקור, גבולות וגרסאות. המסמך אינו טוען שמנגנון עדכון אוטומטי כבר פועל.
+
+
+ 
+## Architecture of Architectures — subject-specific derivation
+
+- [Vitruvian Tailors Architecture — Hebrew specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md): VTA's position within AoA/RDMS, Johnson Scissors, Blueprint derivation, and generated Tailor's Kit.
+- [The Vitruvian Tailors Architecture — English specification](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md).
+- [Tailor Kit Manifest V1 — JSON Schema](../neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
+- [AoA Cognitive Kernel and source-bound derivation](ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md).
+- [Requirement-Derived Model Synthesis](REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md).
+- [Vitruvius Orchestrator Architecture](../docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md).
+
+**Placement rule:** AoA is the parent framework; the Cognitive Kernel discerns the relevant wisdom and source distinctions; RDMS diagnoses learning requirements and model candidates; VTA performs architectural tailoring and generates the Tailor's Kit; WANGA-X emits Blueprint IR; Vitruvius Orchestrator manages lineage and compatibility context. Do not merge these roles.
