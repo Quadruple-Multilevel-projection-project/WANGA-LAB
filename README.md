@@ -101,6 +101,16 @@ The primary observation target is **similar patterns**, not similar agents and n
 ## Current primary focus: observing network self-impact
 
 The immediate priority is to prepare a source-grounded observation protocol for how network activity may affect the network itself. This is not a drift-measurement task. Copilot and the historical 28 working units are retained for later; do not spend the current workstream or token budget on them. The protocol separates observable activity, subsequent observed changes, raw capture, and causal explanation. Temporal sequence alone is not evidence of causation. See [the primary project specification](research/PRIMARY_PROJECT_MAKOM_SYMBOLIC_LANGUAGE_OBSERVATION.md).
+## Immediate research priority: network communication as a candidate cognitive architecture
+
+The next focused research step is to record how distinct network points communicate, how messages are routed between regions, and how communication relates to observable network state. The postal-system analogy is a starting model only; it does not establish that a communication network is a brain or that routing constitutes cognition.
+
+- [Network Communication as a Candidate Cognitive Architecture — Hebrew and English](research/NETWORK_COMMUNICATION_AS_CANDIDATE_COGNITIVE_ARCHITECTURE_V0_1_HE_EN.md)
+
+**First deliverable:** a bounded, source-preserving communication-event logger with stable node IDs, connection records, message envelopes, per-hop routing events, state snapshots where measurable, and a separate interpretation layer. The prototype must preserve UNKNOWN, reconstruct routes from raw events, and avoid inferring causality from chronology. This is a specified research proposal; a dedicated implementation and cognitive capability are NOT_YET_VERIFIED.
+
+Economic dividends and participant registration are explicitly outside this first technical slice and require a separate specification.
+
 ## Primary research project: Makom — symbolic-language observation
 
 The main research project on the observation and description of how deep networks present and circulate the meaning of “place” is documented here: [PRIMARY_PROJECT_MAKOM_SYMBOLIC_LANGUAGE_OBSERVATION.md](research/PRIMARY_PROJECT_MAKOM_SYMBOLIC_LANGUAGE_OBSERVATION.md).
