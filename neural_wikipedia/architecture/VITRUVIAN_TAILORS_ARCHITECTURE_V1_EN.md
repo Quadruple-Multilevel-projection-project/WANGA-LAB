@@ -371,3 +371,25 @@ Defining Semantic 180 as infrastructure intended for AGI is an architectural obj
 A Blueprint or Tailor's Kit specification does not prove that a model was built, trained, or operated. UNKNOWN remains UNKNOWN; do not promote status without an artifact and test results.
 
 **Concise definition:** VTA is the tailoring and tool-specification mechanism within AoA that allows the Semantic 180 infrastructure—intended for general AGI—to derive architectures and models according to the learning requirements of different domains, after wisdom discernment and before implementation and validation.
+
+
+---
+
+## 20. VTA within the foundational infrastructure for building AGI
+
+VTA must be understood as one component within Semantic 180's meta-infrastructure, not as an independent solution to AGI. **AoA is the initial architecture for building the general-intelligence infrastructure; VTA is one of the derivation and realization layers governed by it.**
+
+The governing principle is that a system must not begin by selecting an existing AI model and forcing every domain into it. It must first discern the wisdom required and the intelligible to be acquired; then derive the learning requirements and the appropriate cognitive and mathematical structure; only then should it build or adapt a model and its dedicated tool kit.
+
+Responsibility boundaries:
+
+1. **Semantic 180 / AoA:** the meta-infrastructure for identifying, deriving, coordinating, and testing distinct architectures. Within this project, this capacity is a foundational condition for building general AGI infrastructure.
+2. **Cognitive Kernel:** wisdom-specific discernment — what must be known, which discipline or wisdom is authoritative for the distinction, what distinctions apply, and what remains UNKNOWN.
+3. **RDMS:** derives learning and model requirements from that diagnosis.
+4. **VTA:** performs domain-specific architectural tailoring — deriving a Pattern/Blueprint and producing a dedicated Tailor's Kit specification.
+5. **Tailor's Kit Generator:** specifies REUSE / ADAPT / BUILD / BLOCK tools according to the derived pattern.
+6. **WANGA-X and realization layers:** produce Blueprint IR and assemble only within verified implementation, permission, and testing boundaries.
+
+VTA therefore contributes to the AGI infrastructure not by being "the AGI," but by turning a cognitive diagnosis and learning requirement into an architectural pattern and a tailored toolset. Without AoA and the cognitive kernel that precedes model selection, VTA tailoring would remain an engineering adaptation of existing solutions rather than a method derived from the wisdom required by the subject.
+
+**Claim boundary:** This is a Semantic 180 foundational principle and an engineering target. It does not claim that operational AGI has already been achieved or that every VTA/RDMS capability has been implemented and verified.
