@@ -2,10 +2,10 @@
 
 **מזהה:** S180-PLACE-CLOUD-MAILBOX-PIPELINE-001  
 **גרסה:** 0.1.0  
-**ענף:** \`feature/johnson-axiom-neural-wiki-v1\`  
+**ענף:** `feature/johnson-axiom-neural-wiki-v1`  
 **מיקום:** Johnson Axiom Neural Wiki / Architecture  
 **מעמד:** מפרט ארכיטקטוני תכנוני; אינו הוכחת מימוש או פריסה  
-**תלות יסוד:** \`JOHNSON_360_PLACE_FIELD_SPEC.md\`, \`NEURAL_WIKIPEDIA_PLACE_360_MULTIDIMENSIONAL.md\`, \`AXIOM_POSTULATE_001_JOHNSON_360_UNIFIED_FIELD.md\`
+**תלות יסוד:** `JOHNSON_360_PLACE_FIELD_SPEC.md`, `NEURAL_WIKIPEDIA_PLACE_360_MULTIDIMENSIONAL.md`, `AXIOM_POSTULATE_001_JOHNSON_360_UNIFIED_FIELD.md`
 
 ---
 
@@ -49,7 +49,7 @@
 - נשמרות בדיוק 360 כתובות זוויתיות בסיסיות.
 - מקום חדש אינו מחייב יצירת נקודה זוויתית בסיסית מספר 361.
 - כתובת חדשה נוצרת כתא דואר/מופע כתובת לפי צירוף הקואורדינטות והפרמטרים המוגדרים.
-- מופעי עומק ושכבות מקבלים מפתח מורכב, למשל \`(point_id, layer_id, place_instance_id)\`.
+- מופעי עומק ושכבות מקבלים מפתח מורכב, למשל `(point_id, layer_id, place_instance_id)`.
 - אין למזג שני מקומות רק משום שהם חולקים אותה זווית בסיסית.
 - אין להפריד מקום אחד למספר מקומות רק משום שנוצרו לו כמה היטלים.
 
@@ -60,25 +60,25 @@
 ### 2.1 כתובת בסיסית
 
 כל אחת מ־360 הנקודות הבסיסיות מזוהה באמצעות:
-- \`point_id\`: מזהה יציב P000–P359;
-- \`theta_index\`: אינדקס זוויתי 0–359;
-- \`theta\`: הזווית המחושבת;
-- \`coordinate_frame_id\`: מערכת הקואורדינטות והגרסה שלה.
+- `point_id`: מזהה יציב P000–P359;
+- `theta_index`: אינדקס זוויתי 0–359;
+- `theta`: הזווית המחושבת;
+- `coordinate_frame_id`: מערכת הקואורדינטות והגרסה שלה.
 
 ### 2.2 קואורדינטות מורחבות
 
 כתובת של מקום מסוים עשויה לכלול, לפי הצורך וההגדרה:
-- \`point_id\` — עוגן זוויתי בסיסי;
-- \`radius\` — קואורדינטת רדיוס/היטל, כאשר היא מוגדרת;
-- \`depth_layer_id\` — שכבת עומק;
-- \`domain_id\` — תחום ידע או מסגרת;
-- \`scope_id\` — תחום ההחלה;
-- \`source_frame_id\` — מסגרת המקור;
-- \`place_type\` — סוג המקום לפי הגדרה מאושרת;
-- \`local_context_id\` — הקשר מקומי;
-- \`coordinate_schema_version\` — גרסת הסכמה.
+- `point_id` — עוגן זוויתי בסיסי;
+- `radius` — קואורדינטת רדיוס/היטל, כאשר היא מוגדרת;
+- `depth_layer_id` — שכבת עומק;
+- `domain_id` — תחום ידע או מסגרת;
+- `scope_id` — תחום ההחלה;
+- `source_frame_id` — מסגרת המקור;
+- `place_type` — סוג המקום לפי הגדרה מאושרת;
+- `local_context_id` — הקשר מקומי;
+- `coordinate_schema_version` — גרסת הסכמה.
 
-לא כל שדה חל על כל מקום. שדה שאינו מוגדר אינו מקבל ערך אפס כברירת מחדל. יש להבחין בין \`UNKNOWN\`, \`NOT_APPLICABLE\`, \`NOT_MEASURED\` וערך שנמדד כאפס.
+לא כל שדה חל על כל מקום. שדה שאינו מוגדר אינו מקבל ערך אפס כברירת מחדל. יש להבחין בין `UNKNOWN`, `NOT_APPLICABLE`, `NOT_MEASURED` וערך שנמדד כאפס.
 
 ### 2.3 זהות כתובת וזהות מקום
 
@@ -102,22 +102,22 @@
 3. הוא בודק אם מדובר באותו מקום בהקשר חדש, במקום מיוחד בתוך מקום כולל, או במקום נפרד.
 4. אם קיימת התאמה מאומתת — מפנים לתא הקיים ומוסיפים מעטפה/קשר חדש בלי לדרוס את התוכן הקודם.
 5. אם אין התאמה, אך הקואורדינטות והפרמטרים מוגדרים — נפתח תא דואר חדש עם מזהה בלתי משתנה.
-6. אם המיקום עמום או שהפרמטרים חסרים — לא ממציאים כתובת. פותחים רשומת פתרון כתובת במצב \`ABSTAIN/UNKNOWN\`, ומעבירים לבדיקה.
+6. אם המיקום עמום או שהפרמטרים חסרים — לא ממציאים כתובת. פותחים רשומת פתרון כתובת במצב `ABSTAIN/UNKNOWN`, ומעבירים לבדיקה.
 
 ### 3.2 חוזה תא דואר
 
 כל תא דואר כולל לפחות:
-- \`mailbox_id\` — מזהה קבוע;
-- \`place_instance_id\` — מזהה המקום;
-- \`canonical_coordinate\` — הקואורדינטות והסכמה;
-- \`place_definition_ref\` — הפניה להגדרת המקום;
-- \`source_refs\` — מקורות שהתקבלו;
-- \`envelope_inbox\` — מעטפות נכנסות;
-- \`envelope_outbox\` — מעטפות יוצאות;
-- \`relation_refs\` — יחסים מפורשים;
-- \`status\` — מצב תפעולי;
-- \`version\` — גרסת התא;
-- \`audit_ref\` — עקבות ביקורת.
+- `mailbox_id` — מזהה קבוע;
+- `place_instance_id` — מזהה המקום;
+- `canonical_coordinate` — הקואורדינטות והסכמה;
+- `place_definition_ref` — הפניה להגדרת המקום;
+- `source_refs` — מקורות שהתקבלו;
+- `envelope_inbox` — מעטפות נכנסות;
+- `envelope_outbox` — מעטפות יוצאות;
+- `relation_refs` — יחסים מפורשים;
+- `status` — מצב תפעולי;
+- `version` — גרסת התא;
+- `audit_ref` — עקבות ביקורת.
 
 תא דואר אינו רשאי למחוק מעטפה קודמת או להחליף מקור. תיקון נעשה באמצעות גרסה חדשה, אירוע תיקון וקישור לגרסה הקודמת.
 
@@ -126,7 +126,7 @@
 אין לשלוח Ping על סמך דמיון בשם, קרבה סמנטית, Embedding או זווית בלבד. נדרש Resolver שמחזיר:
 - כתובת אחת שאומתה;
 - כמה כתובות מועמדות עם סטטוס עמימות;
-- או \`UNKNOWN/ABSTAIN\`.
+- או `UNKNOWN/ABSTAIN`.
 
 אם קיימות כמה כתובות מועמדות ואין כלל מקור שמכריע ביניהן, אין לבחור את הקרובה ביותר. הבקשה נשארת פתוחה או מועברת ל־Quarantine.
 
@@ -238,15 +238,15 @@ Triage אינו שיפוט ערכי של אדם או שיטה. הוא קובע �
 Ping הוא בקשת איתור/תקשורת, לא קשת סמנטית מאושרת.
 
 מבנה בקשה:
-- \`ping_id\`;
-- \`sender_mailbox_id\`;
-- \`recipient_query\`;
-- \`requested_relation_type\`;
-- \`scope\`;
-- \`source_refs\`;
-- \`purpose\`;
-- \`resolution_status\`;
-- \`reply_envelope_ref\`.
+- `ping_id`;
+- `sender_mailbox_id`;
+- `recipient_query`;
+- `requested_relation_type`;
+- `scope`;
+- `source_refs`;
+- `purpose`;
+- `resolution_status`;
+- `reply_envelope_ref`.
 
 מחזור Ping:
 1. השולח מנסח בקשה ומציין את מטרתה.
@@ -264,15 +264,15 @@ Ping הוא בקשת איתור/תקשורת, לא קשת סמנטית מאוש�
 
 יש לשמור שני צירים נפרדים:
 
-**סטטוס תוכן:** \`SOURCE_ESTABLISHED\`, \`INTERPRETATION\`, \`INFERENCE\`, \`CONTRADICTED\`, \`UNKNOWN\`.
+**סטטוס תוכן:** `SOURCE_ESTABLISHED`, `INTERPRETATION`, `INFERENCE`, `CONTRADICTED`, `UNKNOWN`.
 
-**מצב תפעולי:** \`DIRECT\`, \`REVIEW\`, \`QUARANTINE\`, \`ABSTAIN\`, \`LOCK\`, \`FAIL\`, \`PASS\`.
+**מצב תפעולי:** `DIRECT`, `REVIEW`, `QUARANTINE`, `ABSTAIN`, `LOCK`, `FAIL`, `PASS`.
 
 אין להסיק מ־QUARANTINE שהתוכן שקרי; אין להסיק מ־PASS שהתוכן אמת; אין להסיק מ־FAIL שהמקור סותר את עצמו. מצב תפעולי מתאר את מסלול הטיפול, לא את האמת של התוכן.
 
 ## 10. תרשים זרימה
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["קליטת חומר"] --> B["Source Envelope — שמירת המקור"]
     B --> C["Integrity + Segmentation"]
@@ -303,13 +303,13 @@ flowchart TD
     S -->|לא| Z
     Z --> U["בדיקה, תיקון, גרסה ואישור"]
     U --> F
-\`\`\`
+```
 
 ## 11. חוזי נתונים מינימליים
 
 ### 11.1 PlaceAddress
 
-\`\`\`json
+```json
 {
   "place_address_id": "immutable-id",
   "point_id": "J360-P000",
@@ -327,11 +327,11 @@ flowchart TD
   "status": "PROPOSED|RESOLVED|AMBIGUOUS|UNKNOWN",
   "schema_version": "0.1.0"
 }
-\`\`\`
+```
 
 ### 11.2 Mailbox
 
-\`\`\`json
+```json
 {
   "mailbox_id": "immutable-mailbox-id",
   "place_address_id": "place-address-id",
@@ -343,11 +343,11 @@ flowchart TD
   "version": 1,
   "audit_ref": "audit-stream-id"
 }
-\`\`\`
+```
 
 ### 11.3 Envelope
 
-\`\`\`json
+```json
 {
   "envelope_id": "immutable-envelope-id",
   "envelope_type": "SOURCE|PLACE|RELATION|TRANSFER|TRIAGE|QUARANTINE|DECISION|AUDIT",
@@ -363,9 +363,9 @@ flowchart TD
   "created_at": "timestamp",
   "version": 1
 }
-\`\`\`
+```
 
-הסכמות לעיל הן חוזי תכנון ראשוניים בלבד. הן אינן קטלוג קנוני של כל סוגי המקומות ואינן קובעות את תוכן 175 הקולטנים או 14 המדודות. שדות שטרם הוגדרו במקורות נשארים \`UNKNOWN\`.
+הסכמות לעיל הן חוזי תכנון ראשוניים בלבד. הן אינן קטלוג קנוני של כל סוגי המקומות ואינן קובעות את תוכן 175 הקולטנים או 14 המדודות. שדות שטרם הוגדרו במקורות נשארים `UNKNOWN`.
 
 ## 12. כללי אי־דריסה, גרסאות ו־Audit
 
@@ -414,9 +414,9 @@ flowchart TD
 
 ## 15. יחסי המסמכים
 
-- \`JOHNSON_360_PLACE_FIELD_SPEC.md\` מגדיר את שדה 360°, את הכתובות הבסיסיות, את ציר העומק ואת העדשות.
-- \`NEURAL_WIKIPEDIA_PLACE_360_MULTIDIMENSIONAL.md\` משמר את אשכולות המקור וההבחנות בין מקום מיוחד, מקום כולל והייצוג הטכני.
-- \`AXIOM_POSTULATE_001_JOHNSON_360_UNIFIED_FIELD.md\` מגדיר את השדה המאוחד במסגרת הפוסטולטית של הפרויקט.
+- `JOHNSON_360_PLACE_FIELD_SPEC.md` מגדיר את שדה 360°, את הכתובות הבסיסיות, את ציר העומק ואת העדשות.
+- `NEURAL_WIKIPEDIA_PLACE_360_MULTIDIMENSIONAL.md` משמר את אשכולות המקור וההבחנות בין מקום מיוחד, מקום כולל והייצוג הטכני.
+- `AXIOM_POSTULATE_001_JOHNSON_360_UNIFIED_FIELD.md` מגדיר את השדה המאוחד במסגרת הפוסטולטית של הפרויקט.
 - מסמך זה מוסיף את שכבת הכתובות התפעולית: Mailbox, Envelope, Resolver, Pipeline, Triage ו־Quarantine.
 
 המסמכים משלימים זה את זה ואינם מחליפים זה את זה. כל אחד שומר את תפקידו ואת גבולותיו.
