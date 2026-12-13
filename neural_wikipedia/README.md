@@ -5,41 +5,43 @@
 ## דף ראשי
 
 - [Semantic 180 — המארג הקוגניטיבי הנוירוני](SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md): דף ראשי המתאר את המודל הקוגניטיבי, ארבע הוויקיפדיות, ניצוצות Johnson, מרחב 360 ומחזור ההתפתחות.
-- [מרשם המשאבים ומפת החיבור למארג הקוגניטיבי](COGNITIVE_WEAVE_RESOURCE_REGISTRY_V1.md): מיקום כל 22 המשאבים שהוגדרו במפת העבודה, לפי תפקידם וארבע הוויקיפדיות.
+- [מרשם המשאבים ומפת החיבור למארג הקוגניטיבי](COGNITIVE_WEAVE_RESOURCE_REGISTRY_V1.md): מיקום המשאבים לפי תפקידם וארבע הוויקיפדיות.
 
 ## ארבע הוויקיפדיות
 
-1. [ויקיפדיה 1 — מקורות, חילוץ וגרף ידע מתפתח](NEURAL_WIKIPEDIA_DYNAMIC_EXTRACTION_HUB_V1.md): שער החילוץ הפעיל, קטלוג הערכים, המקורות והפניות היחסים.
-2. [ויקיפדיה 2 — עולמות, עיגולים ואוסף דיאגרמות נפרדות](worlds_circles/WORLDS_AND_CIRCLES_DIAGRAM_WIKI_V1.md): קליטת דיאגרמות בנפרד, חילוץ מבניהן וחיבורן לגרף המתפתח.
-3. [ויקיפדיה 3 — ניצוצות Johnson](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md) · [קטלוג נקודות Johnson](../research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md): ספריית הייצוגים והמיפויים המתפתחים.
-4. [ויקיפדיה 4 — המארג הקוגניטיבי המאחד](SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md): אינטגרציה ותיאום בין שלושת מרחבי העבודה.
+1. [ויקיפדיה 1 — מקורות, חילוץ וגרף ידע מתפתח](NEURAL_WIKIPEDIA_DYNAMIC_EXTRACTION_HUB_V1.md).
+2. [ויקיפדיה 2 — עולמות, עיגולים ואוסף דיאגרמות נפרדות](worlds_circles/WORLDS_AND_CIRCLES_DIAGRAM_WIKI_V1.md).
+3. [ויקיפדיה 3 — ניצוצות Johnson](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md) · [קטלוג נקודות Johnson](../research/JOHNSON_ABSTRACT_POINTS_CATALOG_V1.md).
+4. [ויקיפדיה 4 — המארג הקוגניטיבי המאחד](SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md).
 
 ## ארכיטקטורה ופרוטוקולים
 
-- [יסודות ראשוניים של הארכיטקטורה — נקודות, קווים, טנת״א, אותיות ושבירה רב־ממדית](architecture/PRIMARY_ARCHITECTURE_ELEMENTS_POINTS_LINES_TANTA_LETTERS_SHEVIRAH_V1.md): סטים של נקודות, צירוף אותיות, מעטפות אותיות ומבנה הנפילה הרב־ממדית.
-- [מנגנון קוגניציה עצמית והפשטה רקורסיבית — מעטפות קוגניטיביות V0.1](architecture/SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md): הבחנה בין מקור, ייצוג, יחסים לוגיים־אנליטיים, השגה מופשטת ואונטולוגיה; הפרדה בין מנגנון הקוגניציה למנגנון הבקרה והתיקון.
-- [מודל קוגניציה מתפתחת — מפה דינמית ואקסיומות הנוצרות בסוף התהליך](architecture/COGNITIVE_DYNAMICS_AXIOM_EMERGENCE_V0_1.md).
+- [ארכיטקטורת החייטים הוויטרובית — עברית](architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md).
+- [The Vitruvian Tailors Architecture — English](architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md).
+- [סכמת Tailor Kit Manifest — JSON Schema](architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
+- [אינדקס הארכיטקטורות](architecture/README.md).
+- [יסודות ראשוניים — נקודות, קווים, טנת״א, אותיות ושבירה רב־ממדית](architecture/PRIMARY_ARCHITECTURE_ELEMENTS_POINTS_LINES_TANTA_LETTERS_SHEVIRAH_V1.md).
+- [מעטפות קוגניטיביות רקורסיביות V0.1](architecture/SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md).
+- [מודל קוגניציה מתפתחת](architecture/COGNITIVE_DYNAMICS_AXIOM_EMERGENCE_V0_1.md).
 - [פרוטוקול שחזור דיאגרמות מתוך המקור](research/SOURCE_FIRST_DIAGRAM_RECONSTRUCTION_PROTOCOL_V0_1.md).
 - [מפת הארכיטקטורה הדינמית וארבע הוויקיפדיות](../docs/semantic-180/dynamic-cognition-and-evolving-graph.md).
 
-## נתוני חילוץ
+## נתוני חילוץ וגרפים
 
 - [Machine-readable extraction inventory](data/extraction_inventory_v1.json).
 - [Johnson Neural Graph — Research Scaffold v0.1](graphs/JOHNSON_NEURAL_GRAPH_V0_1.md): שלד מחקרי מקושר למקורות; יחסים לא מוכרעים נשארים מסומנים ככאלה.
 
 ## עקרון עבודה
 
-המודל הקוגניטיבי קודם לייצוגי המידע. מקורות, דיאגרמות, ניצוצות Johnson וגרפי ידע מתחברים למארג פעיל שמתעדכן תוך כדי החילוץ. שינוי במצב הפעיל אינו מוחק גרסאות קודמות; כל שינוי חייב לשמר מקור, סיבה והיסטוריה.
+המודל הקוגניטיבי קודם לייצוגי המידע. מקורות, דיאגרמות, ניצוצות Johnson וגרפי ידע מתחברים למארג פעיל. שינוי במצב הפעיל אינו מוחק גרסאות קודמות; כל שינוי חייב לשמר מקור, סיבה והיסטוריה.
 
-**מצב:** מסמכי הארכיטקטורה והניווט פורסמו ב-Git. פרסום מסמך אינו הוכחה שמנגנון האינטגרציה או יכולות הקוגניציה כבר מומשו ונבדקו בזמן ריצה.
+**מצב:** מסמכי הארכיטקטורה והניווט פורסמו ב-Git. פרסום מסמך אינו הוכחה שמנגנון האינטגרציה או יכולות הקוגניציה מומשו ונבדקו בזמן ריצה.
 
 ## Blueprint research
 
-- [Johnson Neural Blueprints — Emergent Properties V0.1](blueprints/JOHNSON_NEURAL_BLUEPRINTS_EMERGENT_PROPERTIES_V0_1.md): architecture candidates, candidate emergent properties and proposed measurement sequence. These are not measured or deployed capabilities.
+- [Johnson Neural Blueprints — Emergent Properties V0.1](blueprints/JOHNSON_NEURAL_BLUEPRINTS_EMERGENT_PROPERTIES_V0_1.md).
 
 ## Source-grounded architecture pages
-
-These pages summarize the available Recall Magma X architecture cards and existing Johnson graph/catalog files. They are documentation projections, not independent primary-source editions or proof of deployment.
 
 1. [Semantic 180 — Source and Record Boundaries](pages/01-semantic180-source-and-record-boundaries-v1.md)
 2. [Retina R0–R8 — Processing Pipeline](pages/02-retina-r0-r8-pipeline-v1.md)
@@ -49,8 +51,8 @@ These pages summarize the available Recall Magma X architecture cards and existi
 
 ## Neural Johnson system implementation seed
 
-- [Johnson Neural System package](../johnson_neural_system/README.md): point-field, graph and wiki interfaces; implementation-seed status and explicit blockers.
-- [Neural Johnson Repository Graph](../neural_johnson_repository_graph/README.md): read-only repository graph scaffold and source registry.
+- [Johnson Neural System package](../johnson_neural_system/README.md).
+- [Neural Johnson Repository Graph](../neural_johnson_repository_graph/README.md).
 
 ## Additional canonical boundaries
 
