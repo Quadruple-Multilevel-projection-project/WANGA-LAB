@@ -1,0 +1,33 @@
+# Neural Wikipedia — Architecture Index
+
+This directory contains architecture-level specifications for the Semantic 180 / Neural Wikipedia workstream.
+
+## Meta-architecture
+
+- [ארכיטקטורת החייטים הוויטרובית — Hebrew specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md)
+- [The Vitruvian Tailors Architecture — English specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
+- [Tailor Kit Manifest V1 — JSON Schema](TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
+
+## Integration boundary
+
+The Vitruvian Tailors Architecture (VTA) is a proposed semantic/domain derivation layer above the existing WANGA-X requirement-driven Blueprint engine. It is not a replacement or fork of WANGA-X.
+
+VTA is specified to produce two linked outputs for each subject-specific derivation:
+1. an Architecture Blueprint / IR, delegated to the existing WANGA-X engine through a future adapter; and
+2. a Blueprint-specific Generated Tailor's Kit manifest describing the tools to reuse, adapt, build, or block.
+
+The Johnson Scissors Unit is the controlled semantic cutting/derivation unit. It preserves source spans, context, relations, distinctions, uncertainty, and reversible lineage. The Tailor's Kit is a generated artifact, not a fixed toolbox.
+
+## Existing related architecture
+
+- [WANGA-X Blueprint Engine](../../wanga_x_v1/README.md) — experimental Blueprint generator.
+- [WANGA-X executable prototype status](../../docs/WANGA_X_EXECUTABLE_BLUEPRINT_ENGINE_V1.md) — implementation boundaries.
+- [WANGA-X research foundations](../../docs/WANGA_X_RESEARCH_FOUNDATIONS.md).
+- [WANGA-X reversible architecture](../../docs/WANGA_X_REVERSIBLE_ARCHITECTURE.md).
+- [Semantic 180 cognitive weave](../SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md).
+- [Cognitive weave resource registry](../COGNITIVE_WEAVE_RESOURCE_REGISTRY_V1.md).
+- [Johnson Neural Graph scaffold](../graphs/JOHNSON_NEURAL_GRAPH_V0_1.md).
+
+## Status discipline
+
+The VTA documents are specifications. They do not establish that the Scissors Unit, Tailor's Kit Generator, API endpoints, automatic code generation, or neural materialization have been implemented. See the status and acceptance criteria in the Hebrew and English specifications.
