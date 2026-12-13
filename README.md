@@ -1,5 +1,7 @@
 # WANGA-LAB — Evidence, Logic Mining, Drift Forensics & Verification
 
+**Architecture tags:** `AGI Infrastructure` · `Architecture of Architectures (AoA)` · `Cognitive Kernel` · `RDMS` · `Vitruvian Tailors Architecture (VTA)` · `Tailor's Kit` · `Neural Wikipedia` · `Evidence & Provenance`
+
 **AI231 Global Neural Governance — T15 / 500-second integration:** [Architecture and service specification](docs/GLOBAL_NEURAL_GOVERNANCE_T15_500S_INTEGRATION.md) — links WANGA evidence and logic services to the 15-second accountability workflow, 500-second sovereignty simulation, citizen services, review, and appeal. This is a development proposal; deployment and legal authority are not claimed.
 
 WANGA-LAB is the canonical research and engineering repository for **AI evidence integrity, drift forensics, provenance reconstruction, verification, and continuous logic mining**.
@@ -43,6 +45,26 @@ Three networks must remain distinct: **Point-and-Place Network** (identity, addr
 A source text already carries a linguistic-relational organization through its terms, predicates, sequence, conditions, contrasts and context. A mathematical graph formalizes selected relations but does not, by itself, determine their domain meaning. Semantic interpretation and an explicit typed bridge connect the formal graph to what it represents. A graph is a representation, not the source or the phenomenon.
 
 The Rashash's *Nahar Shalom* is the principal source for the project's recursive-inclusion and multi-level unfolding derivation. Other wisdom systems are not interchangeable sources: the Ari's writings, Sefer Yetzirah, Abulafia, philosophical logic, quantum mechanics, string theory and knot theory each contribute only within their own source-domain. Cross-domain mappings must be explicit; analogy is not identity.
+
+### Architecture of Architectures — primary navigation and component hierarchy
+
+**Semantic 180 → AoA → Cognitive Kernel / Wisdom Discernment → Source & Distinction Extraction → RDMS → VTA → Blueprint + Blueprint-specific Tailor's Kit → WANGA-X / Assembly → Validation & Evidence.**
+
+This is the repository's primary route into the proposed foundational AGI infrastructure. AoA is the parent architecture; the Cognitive Kernel performs wisdom-specific discernment before model or graph selection; RDMS derives learning requirements and model candidates; VTA performs domain-specific architectural tailoring; the Tailor's Kit Generator specifies the tools required by that Blueprint; WANGA-X generates bounded Blueprint IR. These responsibilities must not be collapsed into one component.
+
+#### Vitruvian Tailors Architecture — dedicated tailoring subsystem
+
+VTA is not merely a diagram or a fixed collection of tools. It is the subject-specific derivation subsystem that turns a source-grounded understanding envelope into two linked outputs: (1) a domain-specific Architecture Blueprint / IR and (2) a generated Tailor's Kit manifest for that Blueprint and version.
+
+The Tailor's Kit is generated from the diagnosed requirements. Each capability receives an explicit disposition: **REUSE** an existing tool, **ADAPT** a suitable tool, **BUILD** a newly specified tool, or **BLOCK** when a source, permission, requirement, backend, or test is missing. The Johnson Scissors Unit performs controlled semantic cutting while preserving source spans, context, relations, distinctions, uncertainty, and reversible lineage.
+
+- [VTA — Hebrew specification](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md)
+- [VTA — English specification](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
+- [Tailor's Kit Manifest Schema](neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
+- [Architecture index and integration boundaries](neural_wikipedia/architecture/README.md)
+- [Architecture demonstration catalog — Hebrew](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md) · [English](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md)
+
+**Status boundary:** VTA and Tailor's Kit generation are specified architectural components. Do not present the generator, Scissors Unit, automatic code generation, or neural materialization as implemented and verified unless corresponding code and test evidence exists.
 
 ### Neural Wikipedia navigation
 
