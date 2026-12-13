@@ -244,3 +244,17 @@ The first UI prototype for the Vitruvius meta-architecture is located at:
 `apps/vitruvius-architect/`
 
 It presents lineage trees, architecture families, WANGA Politeia, model selection, the Rational Logic boundary, architecture components, and provenance state. It is a PROTOTYPED artifact and is not yet runtime-verified.
+
+
+ 
+## Semantic 180 / AoA extension — Vitruvian Tailors Architecture
+
+**Placement:** Semantic 180 → Architecture of Architectures (AoA) → Requirement-Derived Model Synthesis (RDMS) → specialized derivation and tool-generation method.
+
+| Architecture / subsystem | Canonical specification | Status | Parent / relationship |
+|---|---|---|---|
+| Vitruvian Tailors Architecture (VTA) | `neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md` and `..._EN.md` | SPECIFIED | AoA / RDMS; uses Johnson Scissors and generates a Blueprint-specific Tailor's Kit |
+| Tailor's Kit Manifest | `neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json` | PROPOSED SCHEMA | Generated artifact contract for VTA |
+| Johnson Scissors Unit | VTA specification, Section 5 | DESIGN CONCEPT / NOT VERIFIED | Controlled source-grounded cutting operator within VTA |
+
+**Boundary:** AoA remains the parent meta-architecture and its Cognitive Kernel remains the prior discernment function. RDMS diagnoses the learning requirement and derives model requirements/candidates. VTA performs the subject-specific architectural tailoring and creates the dedicated tool-kit manifest. WANGA-X remains the existing Blueprint engine. Vitruvius Orchestrator remains a separate lineage/compatibility/model-selection orchestration layer. No component is reported as implemented merely because its specification exists.
