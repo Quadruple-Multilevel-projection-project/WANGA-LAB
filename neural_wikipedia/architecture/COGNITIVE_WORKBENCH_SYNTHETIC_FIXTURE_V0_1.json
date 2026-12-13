@@ -1,0 +1,111 @@
+{
+  "fixture_id": "S180-CW-SYNTHETIC-001",
+  "purpose": "Software-contract fixture only. No source-domain or Kabbalistic claim.",
+  "source_refs": [
+    {
+      "source_id": "synthetic-source-001",
+      "locator": "fixture://synthetic-source-001/paragraph/1",
+      "source_version": "1.0",
+      "quote_or_excerpt": "Synthetic statement: point P1 is connected to point P2 by relation R1. A second relation R2 is unresolved."
+    }
+  ],
+  "structure": {
+    "id": "structure-synthetic-001",
+    "type": "SYNTHETIC_FIXTURE",
+    "version": "1.0",
+    "epistemic_status": "EXTRACTION",
+    "source_refs": [
+      {
+        "source_id": "synthetic-source-001",
+        "locator": "fixture://synthetic-source-001/paragraph/1",
+        "source_version": "1.0"
+      }
+    ],
+    "elements": [
+      {
+        "id": "P1",
+        "kind": "POINT",
+        "label": "Point one",
+        "attributes": {
+          "synthetic": true
+        }
+      },
+      {
+        "id": "P2",
+        "kind": "POINT",
+        "label": "Point two",
+        "attributes": {
+          "synthetic": true
+        }
+      },
+      {
+        "id": "P3",
+        "kind": "POINT",
+        "label": "Point three",
+        "attributes": {
+          "synthetic": true
+        }
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "type": "CONNECTED_TO",
+        "source_endpoints": [
+          "P1"
+        ],
+        "target_endpoints": [
+          "P2"
+        ],
+        "direction": "UNDIRECTED",
+        "arity": 2,
+        "conditions": [],
+        "scope": "synthetic fixture only",
+        "evidence_refs": [
+          {
+            "source_id": "synthetic-source-001",
+            "locator": "fixture://synthetic-source-001/paragraph/1",
+            "source_version": "1.0"
+          }
+        ],
+        "status": "EXTRACTION",
+        "version": "1.0"
+      },
+      {
+        "id": "R2",
+        "type": "POSSIBLY_ALIGNED_WITH",
+        "source_endpoints": [
+          "P2"
+        ],
+        "target_endpoints": [
+          "P3"
+        ],
+        "direction": "UNKNOWN",
+        "arity": 2,
+        "conditions": [],
+        "scope": "synthetic fixture only",
+        "evidence_refs": [],
+        "status": "UNKNOWN",
+        "version": "1.0"
+      }
+    ],
+    "regions": [
+      {
+        "id": "REGION-A",
+        "member_ids": [
+          "P1",
+          "P2"
+        ]
+      }
+    ],
+    "parent_refs": [],
+    "created_by_operation": null
+  },
+  "test_expectations": {
+    "source_is_immutable": true,
+    "R1_and_R2_are_not_equivalent": true,
+    "R2_remains_unknown": true,
+    "projection_views_share_parent": "structure-synthetic-001",
+    "restore_preserves_intermediate_history": true
+  }
+}
