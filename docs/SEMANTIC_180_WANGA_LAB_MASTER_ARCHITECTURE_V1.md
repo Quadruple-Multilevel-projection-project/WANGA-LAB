@@ -278,6 +278,30 @@ At minimum, the following fivefold structures must not be identified automatical
 
 Their relations may be recorded where the cited sources establish them, but shared number alone does not establish identity, equivalence, or one-to-one mapping.
 
+### 10.7 Detailed correspondence register supplied for Etz Chaim, Gate 25
+
+The following detail is preserved as a source-register transcription from the project material supplied for this work. It is **not yet independently collated here against a critical edition**. The five correspondences must remain distinct and their numerical explanations must not be normalized or reordered without source review.
+
+| Mouth articulation | Letter | Supplied numerical / textual correspondence | Supplied aspect |
+|---|---|---|---|
+| Throat — אחע״ה | ץ׳ | ץ׳ = 90; the stated form י״ן = 60; with the kolel, 151, corresponding to אהי״ה דההי״ן. אחע״ה = 84 = 21 × the four letters of אהי״ה. | Gevurat HaHod (Imma) |
+| Palate — גיכ״ק | ן׳ | גיכ״ק and ח״ך = 161, corresponding to אהי״ה דיודי״ן. | Gevurat HaNetzach (Abba) |
+| Tongue — דטלנ״ת | ך׳ | The gematria of דטלנ״ת is stated as צת״ג, corresponding to אהי״ה דאלפי״ן, whose reverse is stated as 508. | Gevurat HaTiferet |
+| Teeth — זסשר״ץ | ם׳ | Closed ם׳ = 600 and open מ׳ = 56; together with the kolel, 657, corresponding to זסשר״ץ and to the name אלהים in Binah. | Gevurah |
+| Lips — בומ״ף | ף׳ | בומ״ף = 128; corresponding to the second name אלהים in Binah. | Chesed |
+
+The source's articulation order and the Gate 5 letter-group listing are both retained. They are not silently harmonized into one ordering.
+
+### 10.8 Additional correspondences recorded in the supplied source register
+
+- **Spread of מנצפ״ך across body parts (as attributed in the supplied material to Idra Zuta):** nose — closed ם׳; mouth — ף׳ (the filling of פה); arms — ן׳; hands — ך׳; fingers — ץ׳.
+- **Five ervot in a woman (as attributed in the supplied material to Idra Zuta):** voice, hair, thigh, foot, and hand; the last two are stated as corresponding to ם״ן.
+- **Two מנצפ״ך and two seals (the supplied Rule 4):** the first Dalet and first מנצפ״ך in Malchut of Nukva are described as Gevurot within Gevurot and the five impure bloods; the second Dalet and second מנצפ״ך in Yesod of Nukva are described as Chasadim within Gevurot and the five pure bloods.
+
+### 10.9 The supplied numerical description in Tikunei Zohar
+
+For the reference to *Tikkunei Zohar* 5b, the supplied material associates the five vowel forms of Aleph — אָ אֵ אִ אֹ אֻ — with a count of eight points (פ׳), together with the firmament line (ו׳), yielding פ״ו, the numerical value of the name אלהי״ם. This is retained as the stated source relation; the individual counting and textual context require direct collation before formal use.
+
 ## 11. Shevirah, separation, clarification, and reconstruction
 
 The Rashash source material makes recursive internal structure important when describing breaking and subsequent clarification. The architecture derives a computational research requirement: a system must be able to represent partial separation, loss of relations, distributed components, preserved identity, and controlled reconstruction.
