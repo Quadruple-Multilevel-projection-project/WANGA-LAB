@@ -6,6 +6,14 @@
 
 > הוויקיפדיה אינה מסמך יחיד ואינה רשימת קבצים. זהו מארג של דפי ידע מקושרים. הדף הזה הוא שער הכניסה: ממנו מגיעים לכל דפי הנושא, למקורות, לאקסיומות, לסכמות ולנתוני הגרף; כל דף נושא צריך לקשר בחזרה לכאן ולדפים הקשורים אליו.
 
+## Semantic 180 — שער ארכיטקטורת AGI
+
+**מסמך־העל:** [Semantic 180 — תשתית־העל הראשונית לבניית AGI](../docs/SEMANTIC_180_AGI_ARCHITECTURE_MASTER_OVERVIEW_V1_HE.md). המסמך משלב את AoA, הליבה הקוגניטיבית, אבחנת החכמה, עומקי ההבנה הרב־ממדיים, גרף טקסטואלי לעומת גרף מתמטי, גזירת הרש״ש, מקורות האותיות וחמש הנקודות, RDMS, VTA, תיק החייטים, שלוש הרשתות, השלכות תעשייתיות וגבולות אימות.
+
+הגדרת־העל: הוויקיפדיה הנוירונית אינה רק מאגר ערכים. היא שכבת המקורות, ההבחנות והייצוגים בתוך תשתית Semantic 180 המיועדת לבניית AGI. היא מספקת את החומר שממנו Cognitive Kernel מאבחן את החכמה הרלוונטית; AoA גוזרת ארכיטקטורות; RDMS גוזר דרישות למידה; VTA מחייטת Blueprint ותיק כלים. אין לטעון מכך ש־AGI כבר מומשה.
+
+**מסמכי ליבה:** [AoA Cognitive Kernel](ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md) · [RDMS](REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md) · [VTA Hebrew](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [VTA English](../neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md) · [Tailor's Kit Schema](../neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
+
 ## מהי הוויקיפדיה ומה היא עושה
 
 הוויקיפדיה הנוירונית היא אנציקלופדיה מחקרית וגרף ידע מתמשך. היא מחברת בין מקורות, מונחים, הבחנות, אקסיומות, טענות, פרשנויות, מערכות, שכבות וקשרים — תוך שמירה על מקור, גבול ומעמד אפיסטמי לכל רכיב.
