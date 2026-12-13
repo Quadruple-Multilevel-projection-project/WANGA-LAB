@@ -259,3 +259,8 @@ It presents lineage trees, architecture families, WANGA Politeia, model selectio
 | VTA Contribution Intake | `.github/ISSUE_TEMPLATE/vta-contribution-proposal.md` | AVAILABLE TEMPLATE | Structured proposal channel for contributors |
 
 **Boundary:** AoA remains the parent meta-architecture and its Cognitive Kernel remains the prior discernment function. RDMS diagnoses the learning requirement and derives model requirements/candidates. VTA performs the subject-specific architectural tailoring and creates the dedicated tool-kit manifest. WANGA-X remains the existing Blueprint engine. Vitruvius Orchestrator remains a separate lineage/compatibility/model-selection orchestration layer. No component is reported as implemented merely because its specification exists.
+
+
+## Cross-repository architecture and application coordination
+
+The bilingual source-reviewed repository map is maintained in [Hebrew](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md) and [English](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md). It assigns each topic to its best-evidenced repository, distinguishes core/research/oversight/infrastructure/example/unresolved repositories, and records candidate interfaces and contribution routes. Repository links do not imply integration or shared ownership.
