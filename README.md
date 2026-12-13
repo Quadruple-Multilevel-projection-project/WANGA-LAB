@@ -11,6 +11,102 @@ The repository has two connected research directions:
 
 The second direction does **not** claim to predict or control future outcomes. The future is treated as a field in which new meanings, requirements, constraints, and engineering problems emerge. The research objective is therefore **future-readiness, not future invention**.
 
+## Semantic 180 — foundational infrastructure direction for AGI
+
+WANGA-LAB also documents the Semantic 180 research direction: developing a **foundational architecture for building an Artificial General Intelligence (AGI) infrastructure**. This is a proposed architecture and research program, not a claim that AGI has already been implemented or demonstrated.
+
+The central proposition is that a general intelligence infrastructure should not be limited to choosing among fixed models and predefined architectures. It should first diagnose what a domain requires to be known: its distinctions, relations, forms of positive knowledge, evidence standards, and learning demands. From that diagnosis it should derive candidate representations and architectures, configure or construct domain models and tools, test them, and integrate supported results while preserving source identity and provenance.
+
+**Cognitive Discernment → Requirement Diagnosis → Architecture Derivation → Model / Tool Construction → Learning and Testing → Evidence-Based Integration**
+
+Within this proposed architecture:
+- **Cognitive Kernel / AoA (Architecture of Architectures)** diagnoses cognitive requirements and derives suitable representational and architectural structures.
+- **RDMS (Requirement-Derived Model Synthesis)** translates those requirements into learning specifications, model candidates, and configurations.
+- **VTA (Vitruvian Tailors Architecture)** tailors domain architecture patterns and specifies the required Tailor's Kit.
+- **Tailor's Kit Generator** determines which tools should be reused, adapted, built, or blocked.
+- **WANGA-X** produces bounded implementation Blueprints; a Blueprint is not itself a trained model or deployed runtime.
+- **Vitruvius Orchestrator** maintains lineage, compatibility, and coordination across architecture families.
+
+The cognitive discernment step precedes architecture selection: the system must identify what kind of intelligence and representation a domain requires before deciding which model to use or build. Nested semantic structures, source-bearing envelopes, and distinct point/place, envelope, and pipeline networks are part of the proposed architecture. Mathematical formalisms can represent selected structures, but must not be conflated with the source's own language-bearing meaning or with physical reality without an explicit, validated mapping.
+
+The evidence boundary remains strict: source, extraction, understanding, interpretation, hypothesis, formal derivation, proof, and implementation are distinct. UNKNOWN remains UNKNOWN; new representations do not overwrite source material. The program distinguishes **BUILT · SPECIFIED · PROTOTYPED · TESTED · VERIFIED · PLANNED · HYPOTHETICAL**. The AGI objective is the intended direction of this infrastructure, not a statement that AGI capability has been achieved.
+
+**Canonical architecture overview:** [Semantic 180 — Foundational AGI Infrastructure](docs/SEMANTIC_180_FOUNDATIONAL_AGI_INFRASTRUCTURE.md).
+
+## WANGA-LAB master architecture — Semantic 180 / AoA / AGI infrastructure
+
+**The central architectural direction:** WANGA-LAB documents the research and engineering program for the initial construction of an infrastructure intended to support Artificial General Intelligence (AGI). Semantic 180 is not presented as a finished AGI or as one fixed model. It is a proposed **Architecture of Architectures (AoA)**: a framework whose cognitive kernel discerns what a domain requires to be known, derives appropriate architectures, and supports the creation of models and tools for those learning requirements.
+
+**Read the consolidated architecture:** [Semantic 180 — WANGA-LAB Master Architecture](docs/SEMANTIC_180_WANGA_LAB_MASTER_ARCHITECTURE_V1.md). This is the long-form architecture page connecting the cognitive kernel, phenomenon-generated graphs, source-textual semantics, mathematical formalisms, recursive envelopes, Rashash-derived recursive inclusion, RDMS, VTA, Tailor's Kit generation, WANGA-X, implementation boundaries, and the Neural Wikipedias.
+
+### Architecture hierarchy
+
+| Layer | Responsibility | Canonical specification / implementation |
+|---|---|---|
+| **Semantic 180 / AoA** | Parent architecture of architectures; coordinates distinct but related architecture families | [AoA Cognitive Kernel](johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md) |
+| **Cognitive Kernel** | Wisdom-specific discernment; determines what is to be known and which distinctions must be preserved before representation or model selection | [Cognitive Kernel axioms](johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md) |
+| **RDMS** | Diagnoses learning requirements and derives model capabilities, candidate structures, evaluation conditions, and build specifications | [RDMS specification](johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md) |
+| **VTA** | Performs subject-specific architectural tailoring and derives a matching Tailor's Kit | [VTA Hebrew](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [VTA English](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md) |
+| **Tailor's Kit Generator** | Determines which tools/components to reuse, adapt, build, or block for a specific Blueprint | [Tailor Kit schema](neural_wikipedia/architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json) |
+| **WANGA-X** | Produces bounded implementation Blueprints / IR from requirements | [WANGA-X engine](wanga_x_v1/README.md) |
+| **Vitruvius Orchestrator** | Proposed coordination of architecture families, compatibility, lineage, and versions | [Orchestrator architecture](docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md) |
+| **Runtime / specialist agents** | Execute approved, bounded work under explicit interfaces, permissions, and evidence requirements | [AI231 Meta-Agent Factory](docs/AI231_META_AGENT_FACTORY_V1.md) |
+
+These responsibilities are connected but not interchangeable. VTA is a specialized subsystem within AoA; it is not the Cognitive Kernel, not the parent architecture, and not AGI itself. WANGA-X generates Blueprints; its current prototype does not train or instantiate neural weights.
+
+### The cognitive principle: discernment before architecture
+
+The architecture begins by asking what must be understood, which wisdom or discipline is authoritative for the specific question, what distinctions the source makes, what relations are explicit or derivable, and what remains UNKNOWN. Only after that diagnosis does it select or derive a representation, mathematical formalism, model family, learning method, or runtime. The central sequence is:
+
+**Cognitive Discernment → Learning-Requirement Diagnosis → Architecture Derivation → Model / Tool Construction → Learning and Evaluation → Evidence-Based Integration**
+
+### Phenomenon-generated graphs and source-language semantics
+
+Semantic 180 distinguishes the source-textual relational structure from a mathematical graph or formal projection. In some source domains, the text itself expresses the structure through its words, letters, order, syntax, and relations; its language carries an internal semantic interpretation. A mathematical graph can encode relations with precision, but mathematical notation alone does not supply the source's meaning. The architecture therefore relates the phenomenon, source wisdom, textual structure, formal projection, semantic interpretation, and tests without identifying them automatically.
+
+The Rashash's *Nahar Shalom*, *Hakdamat Rehovot HaNahar*, is the principal derivation source for the project's method of recursive inclusion and unfolding. Other wisdom systems are not interchangeable with this source. The Ari's writings supply separate source material for letter structures, מנצפ״ך, the five mouth articulations, and related fivefold configurations. Quantum mechanics, string-theoretic formalisms, knot theory, hypergraphs, operads, sheaf theory, topology, and tensor structures are potential formal resources selected according to the diagnosed subject; a mathematical analogy is not proof of physical identity or semantic equivalence.
+
+### Multidimensional depth and operational networks
+
+The AoA depth ladder distinguishes the phenomenal domain, wisdom-specific discernment, source-textual relations, mathematical projection, semantic/logical interpretation, ontological and epistemic envelopes, recursive nested objects, operational networks, processing/realization, and cognitive emergence. Multidimensionality is not simply more coordinates: it is the preservation of distinct dimensions of identity, participation, composition, meaning, formal structure, operation, and knowledge.
+
+Three operational networks must remain distinct:
+
+- **Point-and-Place Network:** points, places, special places, inclusive places, identity, participation, and contextual relations.
+- **Envelope Network:** source preservation, context, nested structures, extraction, splitting, recomposition, versions, and lineage.
+- **Pipeline / Tube Network:** routing, transfer, branching, convergence, feedback, quarantine, and handoff.
+
+A point is not an envelope; an envelope is not a place; a pipeline is not the content it transports. Their coordination does not make them one structure.
+
+### Source register: preserve distinct fivefold structures
+
+The source register includes the biblical phrase **פִּתּוּחֵי חוֹתָם**, the supplied *Tikkunei Zohar* references, *Etz Chaim* Gate 5 chapter 3, Gate 25 discourse 2, Gate 35 chapter 3, Gate 9 chapter 7, Gate 44 chapter 1, and *Pri Etz Chaim*, Shaar HaShofar chapter 2. The five points in the Rashash, the five mouth articulations, the five final letters מנצפ״ך, the five vowel forms associated with Aleph, and the five articulation groups of the twenty-two letters must not be identified merely because each is fivefold. Their exact source relations remain source-bound.
+
+### Neural Wikipedia and knowledge navigation
+
+- [Neural Wikipedia — main portal](neural_wikipedia/README.md)
+- [Semantic 180 — Cognitive Weave](neural_wikipedia/SEMANTIC_180_COGNITIVE_WEAVE_MAIN_V1.md)
+- [Cognitive Weave Resource Registry](neural_wikipedia/COGNITIVE_WEAVE_RESOURCE_REGISTRY_V1.md)
+- [Johnson Neural Wikipedia — main index](johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md)
+- [AoA Cognitive Kernel and Rashash derivation](johnson_axiom_wiki/ARCHITECTURE_OF_ARCHITECTURES_COGNITIVE_KERNEL_V0_1.md)
+- [RDMS — model synthesis from learning requirements](johnson_axiom_wiki/REQUIREMENT_DERIVED_MODEL_SYNTHESIS_V0_1.md)
+- [Vitruvian Tailors Architecture — Hebrew](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md) · [English](neural_wikipedia/architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md)
+- [Neural Wikipedia architecture index](neural_wikipedia/architecture/README.md)
+- [Primary architecture elements: points, lines, TANTA, letters, and multidimensional Shevirah](neural_wikipedia/architecture/PRIMARY_ARCHITECTURE_ELEMENTS_POINTS_LINES_TANTA_LETTERS_SHEVIRAH_V1.md)
+- [Recursive Cognitive Envelopes](neural_wikipedia/architecture/SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md)
+- [Logic Wiki catalog](logic_wiki/README.md) · [Published Wix Logic Wiki](https://headless-jhbcjnxnldu-beywolf5-1408.wix-site-host.com/logic-wiki.html)
+- [Repository Integration Map — Hebrew](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md) · [English](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md)
+
+### What this architecture could enable
+
+If implemented and validated, this infrastructure could support domain-specific learning systems for medicine, manufacturing, physics, engineering, economics, law, language, biology, education, and research. The proposed change is from selecting only among fixed models to diagnosing what must be learned and constructing or configuring the model and tools appropriate to that requirement. These are potential applications, not demonstrated capabilities.
+
+### Status boundary
+
+AoA and its Cognitive Kernel are documented as foundational postulates/specifications; RDMS is a proposed model-generation subsystem; VTA and Tailor's Kit generation are specifications; WANGA-X is an executable Blueprint prototype, not a neural-weight trainer. Other repository components have their own bounded statuses. **No operational AGI capability is claimed as demonstrated.** See the master architecture page for the detailed status table, research obligations, source boundaries, and implementation roadmap.
+
+
+
 **Current productization record (2026-10-09):** [Business pivot & first logic demo](docs/PRODUCTIZATION_AND_FIRST_LOGIC_DEMO_2026-10-09.md) — the AI Logic Auditor is a prototype; its findings are NOT_YET_VERIFIED.
 
 **Daily integration map (2026-10-13):** [Logic architecture ↔ three Logic Boxes ↔ Wix catalog](docs/DAILY_INTEGRATION_MAP_2026-10-13.md) — canonical index of architecture sources, product status, public links, and remaining integration tests.
@@ -362,18 +458,6 @@ The canonical cross-model rules for source lineage, epistemic status, typed rela
 
 The master index is a navigation view. Mermaid edges and GitDiagram relationships do not establish live runtime/API integration; consult the linked specifications, code and tests for verification status.
 
-## Vitruvian Tailors Architecture — demonstration and collaboration
-
-The VTA specifications and open demonstration work packages are indexed in the [Neural Wikipedia architecture catalog](neural_wikipedia/architecture/README.md). See the [Hebrew demonstration catalog](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md), the [English catalog](neural_wikipedia/architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md), and the [GitHub contribution proposal template](.github/ISSUE_TEMPLATE/vta-contribution-proposal.md). The catalog defines proposed work packages and acceptance criteria; it does not claim those components are implemented.
-
 ## Semantic 180 — logic-book and Place-term update (2026-12-10)
 
 [Logic-book, three source-depths, and Place case — session update](docs/SEMANTIC_180_LOGIC_BOOK_AND_PLACE_TERM_UPDATE_2026-12-10.md) — records the role of *Milaot ha-Higayon*, the separate *Moreh Nevukhim* and Abulafian source-depths, the source-bounded Place test case, epistemic/retinal architecture boundaries, and unverified properties. Documentation only; no runtime or FEK change.
-
-
-## Repository ecosystem and collaboration map
-
-- [מפת שילובים ואינדקס מאגרים — עברית](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md)
-- [Repository Integration Map — English](docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md)
-
-These indexes map AoA, RDMS, VTA, WANGA-X, Qualia, AI231, ARK oversight, and infrastructure candidates to their repository owners, contribution paths, and evidence/status boundaries. Proposed integration PRs are not merged integrations.
