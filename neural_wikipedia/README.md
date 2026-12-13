@@ -16,6 +16,7 @@
 
 ## ארכיטקטורה ופרוטוקולים
 
+- [יסודות ראשוניים של הארכיטקטורה — נקודות, קווים, טנת״א, אותיות ושבירה רב־ממדית](architecture/PRIMARY_ARCHITECTURE_ELEMENTS_POINTS_LINES_TANTA_LETTERS_SHEVIRAH_V1.md): סטים של נקודות, צירוף אותיות, מעטפות אותיות ומבנה הנפילה הרב־ממדית.
 - [מנגנון קוגניציה עצמית והפשטה רקורסיבית — מעטפות קוגניטיביות V0.1](architecture/SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md): הבחנה בין מקור, ייצוג, יחסים לוגיים־אנליטיים, השגה מופשטת ואונטולוגיה; הפרדה בין מנגנון הקוגניציה למנגנון הבקרה והתיקון.
 - [מודל קוגניציה מתפתחת — מפה דינמית ואקסיומות הנוצרות בסוף התהליך](architecture/COGNITIVE_DYNAMICS_AXIOM_EMERGENCE_V0_1.md).
 - [פרוטוקול שחזור דיאגרמות מתוך המקור](research/SOURCE_FIRST_DIAGRAM_RECONSTRUCTION_PROTOCOL_V0_1.md).
