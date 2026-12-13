@@ -11,7 +11,7 @@ This directory contains architecture-level specifications for the Semantic 180 /
 - [VTA Contribution Proposal — GitHub Issue Template](../../.github/ISSUE_TEMPLATE/vta-contribution-proposal.md)
 - [Tailor Kit Manifest V1 — JSON Schema](TAILOR_KIT_MANIFEST_SCHEMA_V1.json)
 
-## Integration boundary
+## AGI infrastructure and model generation\n\nSemantic 180 is specified as infrastructure intended to support general AGI through domain discernment and requirement-derived model generation. VTA is a specialized tailoring layer within AoA—not the AGI itself and not the parent meta-architecture. See section 19 in the [Hebrew VTA specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md#19-מיקום-vta-בתוך-תשתית-agi-כללית--יצירת-מודלים-לפי-צורכי-הלמידה) and [English VTA specification](VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md#19-vta-within-a-general-agi-infrastructure--building-models-around-learning-requirements). The AGI objective is specified; operational AGI is not claimed as demonstrated.\n\n## Integration boundary
 
 The Vitruvian Tailors Architecture (VTA) is a proposed semantic/domain derivation layer above the existing WANGA-X requirement-driven Blueprint engine. It is not a replacement or fork of WANGA-X.
 
