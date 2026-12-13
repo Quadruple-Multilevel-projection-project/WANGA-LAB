@@ -1,4 +1,4 @@
-# The Vitruvian Tailors Architecture — An Architecture of Architectures
+# Vitruvian Tailors Architecture (VTA) — Domain-Specific Tailoring Subsystem within AoA
 
 **ID:** VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN  
 **Version:** 1.0 — design specification  
@@ -7,7 +7,7 @@
 
 ## 1. Definition
 
-The Vitruvian Tailors Architecture (VTA) is a meta-architecture that derives a domain-specific architecture from a source-grounded, differentiated understanding of a particular subject. It is neither a universal template nor another graph engine that interprets one graph by overlaying a second graph.
+The Vitruvian Tailors Architecture (VTA) is a domain-specific architectural tailoring subsystem within Semantic 180's Architecture of Architectures (AoA), an infrastructure intended to support the development of advanced Artificial General Intelligence (AGI). VTA derives a subject-specific architecture from a source-grounded, differentiated understanding and from learning requirements diagnosed upstream by the Cognitive Kernel and RDMS. VTA is not AoA itself, is not the Cognitive Kernel, and is not a universal template or a graph engine that interprets one graph by overlaying a second graph.
 
 VTA begins with the subject and its sources. It builds a faithful description of manifestations described in words, extracts — only to the extent supported by sources — an account of the internal mechanism, connects the two without erasing their differences, and only then derives requirements, structure, components, and interfaces.
 
