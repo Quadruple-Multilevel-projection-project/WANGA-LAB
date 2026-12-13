@@ -18,7 +18,10 @@
 
 - [ארכיטקטורת החייטים הוויטרובית — עברית](architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_HE.md): ארכיטקטורת־על, יחידת המספריים של ג'ונסון, יצירת Blueprint ותיק חייטים ייעודי.
 - [The Vitruvian Tailors Architecture — English](architecture/VITRUVIAN_TAILORS_ARCHITECTURE_V1_EN.md).
-- [סכמת Tailor Kit Manifest — JSON Schema](architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
+- [קטלוג פרויקטי הדגמה וקריאה לשיתוף פעולה — עברית](architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_HE.md): עשרה מסלולי פיתוח מוגדרים, תוצרים, קריטריוני קבלה ודרך להצעת תרומה.
+- [Demonstration Architecture Catalog & Open Collaboration — English](architecture/ARCHITECTURE_DEMONSTRATION_CATALOG_V1_EN.md).
+- [טופס הצעת תרומה ב-GitHub](../.github/ISSUE_TEMPLATE/vta-contribution-proposal.md).
+ - [סכמת Tailor Kit Manifest — JSON Schema](architecture/TAILOR_KIT_MANIFEST_SCHEMA_V1.json).
 - [אינדקס הארכיטקטורות](architecture/README.md).
 - [יסודות ראשוניים של הארכיטקטורה — נקודות, קווים, טנת״א, אותיות ושבירה רב־ממדית](architecture/PRIMARY_ARCHITECTURE_ELEMENTS_POINTS_LINES_TANTA_LETTERS_SHEVIRAH_V1.md): סטים של נקודות, צירוף אותיות, מעטפות אותיות ומבנה הנפילה הרב־ממדית.
 - [מנגנון קוגניציה עצמית והפשטה רקורסיבית — מעטפות קוגניטיביות V0.1](architecture/SEMANTIC_180_RECURSIVE_COGNITIVE_ENVELOPES_V0_1.md): הבחנה בין מקור, ייצוג, יחסים לוגיים־אנליטיים, השגה מופשטת ואונטולוגיה; הפרדה בין מנגנון הקוגניציה למנגנון הבקרה והתיקון.
