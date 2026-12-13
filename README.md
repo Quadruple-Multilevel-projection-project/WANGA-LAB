@@ -2,6 +2,8 @@
 
 **Primary project classification:** `Advanced AGI Infrastructure` · `General Intelligence Architecture` · `Architecture of Architectures (AoA)` · `Cognitive Kernel` · `Wisdom Discernment` · `RDMS` · `Vitruvian Tailors Architecture (VTA)` · `Tailor's Kit Generator` · `Neural Wikipedia` · `Evidence & Provenance`
 
+**Start here (Hebrew):** [Semantic 180 — שער הכניסה לתשתית AGI מתקדמת](docs/AGI_INFRASTRUCTURE_ENTRYPOINT_V1_HE.md) — מטרת התשתית, היררכיית הרכיבים, מצב המימוש ומסלול ההנדסה הבא.
+
 **AI231 Global Neural Governance — T15 / 500-second integration:** [Architecture and service specification](docs/GLOBAL_NEURAL_GOVERNANCE_T15_500S_INTEGRATION.md) — links WANGA evidence and logic services to the 15-second accountability workflow, 500-second sovereignty simulation, citizen services, review, and appeal. This is a development proposal; deployment and legal authority are not claimed.
 
 WANGA-LAB is the canonical research and engineering repository for **Semantic 180's proposed advanced AGI infrastructure**: a cognitive and architectural substrate intended to diagnose what must be known, derive the architectures and models required by new learning domains, generate domain-specific tool systems, and preserve source-grounded knowledge and verification. Evidence integrity, drift forensics, provenance reconstruction, and continuous logic mining are supporting research and engineering capabilities within this broader AGI-infrastructure program.
