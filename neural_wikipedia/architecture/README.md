@@ -46,3 +46,15 @@ VTA is a specialized derivation-and-tool-generation sub-architecture within Sema
 - [Canonical Global Architecture Registry](../../GLOBAL_ARCHITECTURE_REGISTRY.md)
 
 The Cognitive Kernel selects the relevant wisdom/source and distinctions; RDMS diagnoses the learning requirement and candidate model forms; VTA performs the subject-specific cut, pattern derivation, and Tailor's Kit generation; WANGA-X produces Blueprint IR; Vitruvius Orchestrator maintains lineage and compatibility context. These roles are connected but not interchangeable.
+
+
+## Ecosystem and repository integration
+
+The VTA architecture index also connects to the cross-repository ecosystem map. This is the navigation layer for identifying which repositories and applications may contribute research, validation, oversight, agent orchestration, or infrastructure capabilities. It does not imply that those repositories are already technically integrated.
+
+- [מפת האינטגרציה בין מאגרים — עברית](../../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_HE.md)
+- [Repository Integration Map — English](../../docs/ecosystem/SEMANTIC180_REPOSITORY_INTEGRATION_CATALOG_V1_EN.md)
+- [Architecture Integration Index](../../docs/ARCHITECTURE_INTEGRATION_INDEX.md)
+- [Global Architecture Registry](../../GLOBAL_ARCHITECTURE_REGISTRY.md)
+
+**Integration status rule:** repository relationships are classified as proposed, reviewed, draft-PR, integrated, or verified. A repository link or draft pull request is not proof of a working adapter. Each connection requires owner review, an explicit interface contract, permission checks, provenance, and acceptance tests.
