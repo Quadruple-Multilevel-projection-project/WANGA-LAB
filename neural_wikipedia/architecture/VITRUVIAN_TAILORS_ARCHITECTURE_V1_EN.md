@@ -315,3 +315,59 @@ The Rashash is the principal derivation source for recursive inclusion and inter
 - [WANGA-X Blueprint Engine](../../wanga_x_v1/README.md)
 
 **Corrected summary:** AoA is the meta-architecture; the Cognitive Kernel discerns the relevant wisdom and distinctions; RDMS derives the learning requirement and model candidates; VTA performs the tailoring and generates the Tailor's Kit; WANGA-X emits Blueprint IR; Vitruvius Orchestrator manages lineage context and compatibility. These roles are connected but not identical.
+
+
+---
+
+## 19. VTA within a General AGI Infrastructure — Building Models Around Learning Requirements
+
+### 19.1 Governing principle
+
+Semantic 180 is specified here as an architectural infrastructure intended to support the development of **Artificial General Intelligence (AGI)**. It is not a single AI model, an improved chatbot, or merely a system that connects several existing models. It is a proposed general cognitive infrastructure intended to identify what must be learned, discern the kind of intelligence and knowledge required to understand a domain, derive suitable mathematical, semantic, and computational structures, and create or tailor the models and learning methods required.
+
+The intended generality does not assume that every domain can be forced into one neural network or one representation. It depends on a higher-level capability to diagnose new domains and derive suitable learning structures and architectures for them, while coordinating those architectures and preserving sources, distinctions, and history.
+
+### 19.2 Responsibility hierarchy
+
+- **Semantic 180 Cognitive Core:** the general cognitive infrastructure for preserving sources, distinctions, relations, epistemic status, and UNKNOWN.
+- **AoA — Architecture of Architectures:** the meta-framework for diagnosing, deriving, comparing, composing, validating, and coordinating distinct architectures.
+- **Cognitive Kernel / precise wisdom discernment:** identifies the object of learning, the wisdom or discipline authoritative for understanding it, the essential distinctions, and the required kind of knowledge. This discernment precedes the choice of formalism or model.
+- **RDMS — Requirement-Derived Model Synthesis:** translates the diagnosis into learning, representation, processing, memory, validation, and compute requirements; it derives model requirements and candidates.
+- **VTA — Vitruvian Tailors Architecture:** performs domain-specific architectural tailoring: deriving units and boundaries, producing a Pattern/Blueprint, and specifying a dedicated Tailor's Kit.
+- **WANGA-X:** an existing Blueprint engine in the repository to which VTA/RDMS are intended to pass structured requirements through an adapter; do not attribute neural-weight training or AGI creation to it.
+- **Tailor's Kit Generator:** produces a separate tool kit for each pattern, classifying tools for reuse, adaptation, construction, or blocking under explicit contracts, permissions, and tests.
+- **Vitruvius Orchestrator:** manages lineage, architecture families, compatibility, and model-selection context; it does not replace the cognitive core.
+
+### 19.3 Model-generation cycle
+
+The proposed cycle is:
+
+1. Receive a domain, problem, and sources.
+2. Discern the learning object and the relevant form of wisdom.
+3. Extract distinctions, intelligibles, relations, states, operations, and unknowns.
+4. Derive learning requirements: what the model must represent, learn, remember, infer, validate, and do.
+5. Select suitable formalisms and computational structures; do not assume one graph or neural network will suffice.
+6. Generate an architectural Pattern/Blueprint and a dedicated Tailor's Kit specification.
+7. Assemble a model/system from approved components, or design a new architecture where no suitable component exists.
+8. Specify learning data, algorithm, training regime, memory, tools, compute resources, and evaluation metrics.
+9. Test against counterexamples, requirements, sources, and baselines.
+10. Integrate results into the general system under controlled lineage, versioning, and distinction preservation.
+
+### 19.4 What VTA does—and does not do
+
+VTA is neither AGI itself nor the wisdom-discernment engine. It is a tailoring layer within AoA, operating after discernment and the derivation of learning requirements. Its role is to produce an architectural pattern and tool-kit specification suited to a particular subject. The Tailor's Kit is not a fixed toolbox: it is generated for a specific pattern and may classify items as REUSE, ADAPT, BUILD, or BLOCK.
+
+The system is intended to create different specialized models under one general cognitive infrastructure. A specialized model does not become the meta-system and has no authority to alter sources or axioms.
+
+### 19.5 Evidence boundary and implementation status
+
+Defining Semantic 180 as infrastructure intended for AGI is an architectural objective and specification, not a claim that operational AGI has been achieved. Keep separate:
+
+- **SPECIFIED:** the principle and architectural flow are documented.
+- **PROTOTYPED / BUILT:** a component exists in code, according to inspected evidence.
+- **TESTED / VERIFIED:** a capability has been tested against defined acceptance criteria.
+- **AGI demonstrated:** broad empirical evidence is required for general capability, learning in new domains, useful model generation, and transfer across domains.
+
+A Blueprint or Tailor's Kit specification does not prove that a model was built, trained, or operated. UNKNOWN remains UNKNOWN; do not promote status without an artifact and test results.
+
+**Concise definition:** VTA is the tailoring and tool-specification mechanism within AoA that allows the Semantic 180 infrastructure—intended for general AGI—to derive architectures and models according to the learning requirements of different domains, after wisdom discernment and before implementation and validation.
