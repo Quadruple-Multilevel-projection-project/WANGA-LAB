@@ -69,3 +69,10 @@ SOURCE, EXTRACTED, INTERPRETATION, PROPOSAL, HYPOTHESIS, VERIFIED, UNKNOWN. No g
 
 ## Verified Maimonides source spine
 The accessible Efros translation states 14 chapters and 175 terms. Chapter XIV distinguishes rational faculty, inner speech and external speech; it calls logic an instrument to science and lists four foundational mathematical branches: arithmetic, geometry, astronomy and music. These form a fourth independent index axis, not a replacement for the project's three methods or Calc/Geom/Sem channels. The chapter subtotals are recorded in methods/method_3/chapters01_14_term_inventory.md.
+
+
+## Five-repository topology — proposed, not yet instantiated
+See [FIVE_REPOSITORY_TOPOLOGY_V0_1.md](FIVE_REPOSITORY_TOPOLOGY_V0_1.md) and [diagram](../diagrams/five_repository_topology.md). The five are S180-MASTER (umbrella) plus L/Q/S/M (shared logic, quantum, string/topology, mathematical meaning). M1/M2/M3 are the historical method families inside M, not separate mathematical-language domains. The global index owns stable IDs and cross-repository maps; source text remains in its source-local repository.
+
+## Chapter X hierarchy: preserve all separate axes
+Five predicables (species, genus, difference, property, accident) are roles of predication and definition. Ten categories (substance, quantity, quality, relation, time, place, posture, possession, action, passion) are highest genera. Taxonomic depth is highest genus → subaltern genus/species → lowest species → individual. This is distinct from Chapter VI syllogistic major/middle/minor terms, Chapter IX causal ordering, Chapter XIV's four mathematical branches, Calc/Geom/Sem channels and the M1/M2/M3 method axis.
