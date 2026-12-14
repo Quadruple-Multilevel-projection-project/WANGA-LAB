@@ -75,3 +75,9 @@ PCE is a projection/engineering layer. Its 620 agent rows, six wheels, 48 conste
 Maimonides, Treatise on Logic, ed. Israel Efros (1938), Chapter X pp. 51–54 and XI–XIII pp. 54 onward: https://janos.cs.technion.ac.il/MAIMONIDES-TREATISE-ON-LOGIC.pdf#page=18
 Hebrew Millot ha-Higgayon, שער י: https://or-breslev.co.il/library/כתבי-הרמבם/מלות-ההגיון/שער-י/
 Secondbrain parent plan 1142; staging checkpoint 1143; new inclusive/detailed indexes 1144/1145.
+
+
+## Five-repository navigation and recursive placement
+The proposed topology is [S180-MASTER + L/Q/S/M](FIVE_REPOSITORY_TOPOLOGY_V0_1.md). Within M, the three historical methods M1/M2/M3 are recursively indexed and connected by a typed method-interaction graph; the master mirrors this graph for global navigation. Q/S/M cross-language edges are partial maps governed by L, not inferred from analogy.
+
+At every recursive level retain separate fields for: category root; genus/species depth; predicable role; definition/description constructor; source/provenance; and epistemic status. Do not flatten them into a single node class. The same recursive grammar may be reused, but this alone does not establish a mathematical fractal.
