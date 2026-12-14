@@ -26,6 +26,8 @@ A graph, equation, diagram, model, or implementation is a representation; none m
 - `governance/` — provenance, status, no-overwrite and proof-obligation policies.
 - `sources/PCE_WORKBOOK_INVENTORY.md` — inventory of the two uploaded PCE workbooks.
 - `sources/NEW_PDF_EXTRACTION_AUDIT.md` — provenance audit of the new mathematical-logic PDF.
+- `sources/NEW_PDF_CORE_MATHEMATICAL_DICTIONARY.md` — extracted proposed nodes, edges, formulas and open formalisms.
+- `diagrams/three_methods_recursive_integration.md` — method/channel/resolution and category diagrams.
 - `sources/PCE_31_LAYER_AUDIT.md` — extraction of the ten additional 31_* sheets.
 - `verification/231_gate_enumeration_audit.md` — open combinatorial reconciliation for the 231 gate list.
 - `methods/method_3/chapter10_five_universals_ten_categories.md` — five predicables vs ten categories.
