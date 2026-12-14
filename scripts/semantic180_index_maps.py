@@ -36,7 +36,7 @@ def parse_sections(text: str):
             current = {"title": line[4:].strip(), "items": []}
         elif current:
             for label, target in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", line):
-                if target.startswith(("http://", "https://", "#")):
+                if target.startswith(("http://", "https://", "#", "diagrams/", "registries/", "backup_archive/")):
                     continue
                 current["items"].append({"label": label.strip(), "target": target.strip()})
     if current: sections.append(current)
