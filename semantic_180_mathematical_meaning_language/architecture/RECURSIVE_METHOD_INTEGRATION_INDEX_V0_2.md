@@ -81,3 +81,7 @@ Secondbrain parent plan 1142; staging checkpoint 1143; new inclusive/detailed in
 The proposed topology is [S180-MASTER + L/Q/S/M](FIVE_REPOSITORY_TOPOLOGY_V0_1.md). Within M, the three historical methods M1/M2/M3 are recursively indexed and connected by a typed method-interaction graph; the master mirrors this graph for global navigation. Q/S/M cross-language edges are partial maps governed by L, not inferred from analogy.
 
 At every recursive level retain separate fields for: category root; genus/species depth; predicable role; definition/description constructor; source/provenance; and epistemic status. Do not flatten them into a single node class. The same recursive grammar may be reused, but this alone does not establish a mathematical fractal.
+
+
+## M1/M2/M3 method-interaction graph
+See [typed method-interaction graph](../diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
