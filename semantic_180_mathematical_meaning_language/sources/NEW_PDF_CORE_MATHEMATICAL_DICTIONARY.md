@@ -90,3 +90,9 @@ These levels describe resolution or processing depth, not a category ontology.
 
 ## 10. Source boundary
 All node/edge/formula lists above are extracted from the uploaded compilation and tagged PROPOSAL unless explicitly identified as standard mathematics. The independent Maimonides Chapter X cross-check is documented in chapter10_five_universals_ten_categories.md. No source axioms are modified by this extraction.
+
+
+## Verified source spine added after cross-check
+The Efros translation independently confirms 14 chapters and 175 terms. Chapter XIV gives three senses of logos (rational faculty, inner speech, external speech), calls logic an instrument to science, and lists four foundational mathematical branches: arithmetic, geometry, astronomy and music. The 14 chapter term subtotals are I–XIV = 4, 14, 5, 13, 4, 11, 12, 17, 10, 17, 16, 9, 18, 25; they sum to 175. See [the complete chapter inventory](../methods/method_3/chapters01_14_term_inventory.md).
+
+The count of 14 chapters is verified; a mapping from those chapters to 14 software gates is not. The count of 175 terms is verified; a one-to-one mapping to 175 PCE receptors is not.
