@@ -1,0 +1,4 @@
+mapping_id,source_lexicon,target_vector,functor_id,relation_type,preserved_structure,lost_structure,status,source_claim_id
+MAP-001,1-60,Vector-C,F1..F4,PROJECTION,UNKNOWN,UNKNOWN,PROPOSAL,UNKNOWN
+MAP-002,1-60,Vector-A,F1..F4,ANALOGY,UNKNOWN,UNKNOWN,ANALOGY_ONLY,UNKNOWN
+MAP-003,1-60,Vector-B,F1..F4,ANALOGY,UNKNOWN,UNKNOWN,ANALOGY_ONLY,UNKNOWN
