@@ -1,0 +1,500 @@
+{
+  "schema_version": "wanga-vitruvius-knowledge-graph/1.0",
+  "graph_id": "WANGA-VITRUVIUS-KG-V1",
+  "status": "INITIAL_CANDIDATE_GRAPH_NOT_ENTAILMENT_GRAPH",
+  "created_from_branch": "main",
+  "source_snapshot_commit": "e1244eebf6b3ea28c8c3acc92b2ed6d34e09465d",
+  "purpose": "Connect the existing Vitruvius meta-architecture, Semantic180 epistemic model, Logic Wiki, Johnson language research, and Neural Second Brain into a provenance-preserving candidate architecture graph.",
+  "rules": [
+    "A graph edge is not logical entailment unless its relation type and evidence explicitly establish entailment.",
+    "Similarity, analogy, shared vocabulary, lineage, and co-occurrence do not prove identity or compatibility.",
+    "Keep source statements, project interpretations, hypotheses, specifications, prototypes, and verified implementations distinct.",
+    "Unknown or unverified states must remain explicit.",
+    "Every node and edge must be traceable to a repository path, version, and where possible an exact source span.",
+    "Vitruvius preserves whole-architecture context and presents candidates to the rational-logic boundary; it is not itself the source of truth or the logic engine."
+  ],
+  "sources": [
+    {
+      "id": "SRC-VIT-DEEP-RESEARCH",
+      "path": "docs/RESEARCH/VITRUVIUS_DEEP_RESEARCH.md",
+      "sha": "dc4b07990187998d935c424cefd60db67061d225",
+      "source_kind": "PROJECT_ARCHITECTURAL_SYNTHESIS",
+      "status": "REVIEWED_FOR_INITIAL_GRAPH"
+    },
+    {
+      "id": "SRC-VIT-ORCHESTRATOR",
+      "path": "docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md",
+      "sha": "11b3d669f166cac996522712d8d0d0b59053eaea",
+      "source_kind": "PROJECT_SPECIFICATION",
+      "status": "SPECIFICATION_NOT_RUNTIME_PROOF"
+    },
+    {
+      "id": "SRC-VIT-LINK-MAP",
+      "path": "docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_LINK_MAP.md",
+      "sha": "bd0a0cb88f6a91da3e31d6ff3912ab8d2a6bc24e",
+      "source_kind": "PROJECT_LINK_REGISTRY",
+      "status": "PLACEHOLDERS_REQUIRE_VERIFIED_TARGETS"
+    },
+    {
+      "id": "SRC-LOGIC-WIKI",
+      "path": "logic_wiki/data/articles.json",
+      "sha": "15a912bfffc6914ec9de4995dd233432d68218e4",
+      "source_kind": "HUMAN_EDITED_CATALOG",
+      "status": "81_ARTICLES_39_SOURCE_RECORDS_AT_SNAPSHOT"
+    },
+    {
+      "id": "SRC-FRACTAL-TAXONOMY",
+      "path": "logic_wiki/data/fractal_taxonomy.json",
+      "sha": "355a9253cc5920d11b0b804e1561f38b51a4f2c3",
+      "source_kind": "CANDIDATE_CONCEPT_MAP",
+      "status": "CANDIDATE_MAP_NOT_ENTAILMENT_GRAPH"
+    },
+    {
+      "id": "SRC-JOHNSON-CATALOG",
+      "path": "research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md",
+      "sha": "5c992b1ec4c25ff33c367b647ef232ae5bf688ce",
+      "source_kind": "PROJECT_SOURCE_EXTRACTION",
+      "status": "EXTRACTION_NOT_EXHAUSTIVE_SOURCE_VERIFICATION"
+    },
+    {
+      "id": "SRC-SEMANTIC180-PACKAGE",
+      "path": "site/SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md",
+      "sha": "57a5a1b05f627142f890c813689033eda2cc9f09",
+      "source_kind": "PROJECT_ARCHITECTURE_PROPOSAL",
+      "status": "PROPOSAL_NOT_EMPIRICAL_VALIDATION"
+    },
+    {
+      "id": "SRC-THINKING-LANGUAGE-INTEGRATION",
+      "path": "docs/THINKING_LANGUAGE_KRAKEN_INTEGRATION_2026-11-25.md",
+      "sha": "691cd5ba799dca3f256825d8bb77eee2e8bee632",
+      "source_kind": "INTEGRATION_SPECIFICATION",
+      "status": "SPECIFICATION_WITH_OPEN_IMPLEMENTATION_GAPS"
+    },
+    {
+      "id": "SRC-READINESS-GATE",
+      "path": "logic_wiki/data/readiness_gate.json",
+      "sha": "3e782e63ab7ac50e6e7152e938a6d8af169800e4",
+      "source_kind": "RELEASE_POLICY",
+      "status": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED"
+    },
+    {
+      "id": "SRC-AGENT-REGISTRY",
+      "path": "logic_wiki/data/agent_registry.json",
+      "sha": "8f74d39b4c1a75b84df9ace1e1907a75f3fe0289",
+      "source_kind": "ROLE_REGISTRY",
+      "status": "REGISTRATION_NOT_EXECUTION_PROOF"
+    },
+    {
+      "id": "SRC-VIT-INDEX-SCHEMA",
+      "path": "vitruvius/VITRUVIUS_INDEX_SCHEMA_V1.json",
+      "sha": "0222df0455cbacbcef8cbba49d8e5fcd778dd828",
+      "source_kind": "MACHINE_READABLE_SCHEMA",
+      "status": "SCHEMA_EXISTS_RUNTIME_USE_NOT_PROVEN"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "VITRUVIUS",
+      "type": "ARCHITECTURAL_ORCHESTRATOR",
+      "label": "Vitruvius Orchestrator",
+      "epistemic_status": "PROJECT_SPECIFICATION",
+      "role": "Maintain whole-architecture context, lineage, compatibility and candidate-model selection context; do not replace rational logic.",
+      "source_ids": [
+        "SRC-VIT-DEEP-RESEARCH",
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "WANGA_LINEAGE",
+      "type": "LINEAGE_SYSTEM",
+      "label": "WANGA Lineage System",
+      "epistemic_status": "PROJECT_ARCHITECTURE",
+      "role": "Record origins, parentage, revisions, branches, merges, descendants, evidence and validation history.",
+      "source_ids": [
+        "SRC-VIT-DEEP-RESEARCH"
+      ]
+    },
+    {
+      "id": "WANGA_POLITEIA",
+      "type": "WHOLE_SYSTEM_GOVERNANCE_CONTEXT",
+      "label": "WANGA Politeia",
+      "epistemic_status": "PROJECT_ARCHITECTURAL_ANALOGY",
+      "role": "Provide whole-system governance and knowledge context upstream of Vitruvius.",
+      "source_ids": [
+        "SRC-VIT-DEEP-RESEARCH",
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "ARCHITECTURE_FAMILIES",
+      "type": "ARCHITECTURE_FAMILY_REGISTRY",
+      "label": "Architecture Families",
+      "epistemic_status": "PROJECT_ARCHITECTURE",
+      "role": "Group architectures with explicit genealogy and versioned descendants.",
+      "source_ids": [
+        "SRC-VIT-DEEP-RESEARCH"
+      ]
+    },
+    {
+      "id": "RATIONAL_LOGIC",
+      "type": "LOGIC_MODEL_LAYER",
+      "label": "Rational Logic Model Layer",
+      "epistemic_status": "SEPARATE_DOWNSTREAM_LAYER",
+      "role": "Receive documented candidate-selection context from Vitruvius; retain independent logic semantics and validation.",
+      "source_ids": [
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "SEMANTIC180",
+      "type": "EPISTEMIC_GOVERNANCE_ARCHITECTURE",
+      "label": "Semantic180",
+      "epistemic_status": "PROJECT_PROPOSAL",
+      "role": "Represent source-linked points, typed relations, alternatives, epistemic status and controlled decision gates.",
+      "source_ids": [
+        "SRC-SEMANTIC180-PACKAGE"
+      ]
+    },
+    {
+      "id": "LOGIC_WIKI",
+      "type": "KNOWLEDGE_CATALOG",
+      "label": "Logic Wiki articles catalog",
+      "epistemic_status": "EXISTING_CATALOG",
+      "metrics": {
+        "articles": 81,
+        "source_records": 39
+      },
+      "role": "Human-edited article catalog with source references and editorial cross-links.",
+      "source_ids": [
+        "SRC-LOGIC-WIKI"
+      ]
+    },
+    {
+      "id": "FRACTAL_TAXONOMY",
+      "type": "MULTISCALE_CONCEPT_MAP",
+      "label": "Logic Fractal Taxonomy",
+      "epistemic_status": "CANDIDATE_MAP_NOT_ENTAILMENT_GRAPH",
+      "role": "Represent candidate multi-scale concept relations; edges are not entailment by default.",
+      "source_ids": [
+        "SRC-FRACTAL-TAXONOMY"
+      ]
+    },
+    {
+      "id": "JOHNSON_LANGUAGE",
+      "type": "FORMAL_LANGUAGE_RESEARCH",
+      "label": "Johnson Abstract Points / Thinking Language",
+      "epistemic_status": "PROJECT_RESEARCH_EXTRACTION",
+      "role": "Candidate language and processor constructs; each concept must retain origin, definition, type, tests and epistemic status.",
+      "source_ids": [
+        "SRC-JOHNSON-CATALOG",
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "NEURAL_SECOND_BRAIN",
+      "type": "COGNITIVE_KNOWLEDGE_ARCHITECTURE",
+      "label": "WANGA Neural Second Brain",
+      "epistemic_status": "PARTIALLY_SPECIFIED",
+      "role": "Four knowledge maps: logic, Book of Logic, semantic/word relations, and letters/agents; implementation status differs by map.",
+      "source_ids": [
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "THOUGHT_SNAPSHOT",
+      "type": "TRACEABLE_STATE_RECORD",
+      "label": "Thought Snapshot",
+      "epistemic_status": "SPECIFIED_OPEN_IMPLEMENTATION",
+      "role": "Capture input, source, context, version and hash without silently rewriting it.",
+      "source_ids": [
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "TYPED_THINKING_GRAPH",
+      "type": "TYPED_GRAPH_AST",
+      "label": "Typed Thinking Language Graph",
+      "epistemic_status": "PROPOSED_INTEGRATION_CONTRACT",
+      "role": "Represent node types, directed scoped relations, source spans, transformations and epistemic states.",
+      "source_ids": [
+        "SRC-THINKING-LANGUAGE-INTEGRATION",
+        "SRC-SEMANTIC180-PACKAGE"
+      ]
+    },
+    {
+      "id": "EVIDENCE_GATE",
+      "type": "VALIDATION_AND_RELEASE_GATE",
+      "label": "Evidence / Readiness Gate",
+      "epistemic_status": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED",
+      "role": "Check provenance, dangling references, contradictions, tests, independent review and release criteria.",
+      "source_ids": [
+        "SRC-READINESS-GATE",
+        "SRC-SEMANTIC180-PACKAGE"
+      ]
+    },
+    {
+      "id": "AGENT_REGISTRY",
+      "type": "AGENT_ROLE_REGISTRY",
+      "label": "Logic Wiki Agent Registry",
+      "epistemic_status": "DECLARED_ROLES_NOT_EXECUTION_PROOF",
+      "role": "Declare bounded agent roles; require separate run evidence to claim execution.",
+      "source_ids": [
+        "SRC-AGENT-REGISTRY"
+      ]
+    },
+    {
+      "id": "VITRUVIUS_LINK_MAP",
+      "type": "LINK_TARGET_REGISTRY",
+      "label": "Vitruvius Link Map",
+      "epistemic_status": "PLACEHOLDER_REGISTRY",
+      "role": "Hold stable link targets; placeholders remain unresolved until targets are verified.",
+      "source_ids": [
+        "SRC-VIT-LINK-MAP"
+      ]
+    },
+    {
+      "id": "VITRUVIUS_INDEX_SCHEMA",
+      "type": "JSON_SCHEMA",
+      "label": "Vitruvius Index Schema V1",
+      "epistemic_status": "SCHEMA_EXISTS_RUNTIME_USE_NOT_PROVEN",
+      "role": "Machine-readable index contract for Vitruvius records.",
+      "source_ids": [
+        "SRC-VIT-INDEX-SCHEMA"
+      ]
+    },
+    {
+      "id": "VITRUVIUS_PRIMARY_CORPUS",
+      "type": "PRIMARY_SOURCE_CORPUS",
+      "label": "Vitruvius, De Architectura",
+      "epistemic_status": "SOURCE_AUDIT_REQUIRED",
+      "role": "Primary-source corpus to inventory by edition, book, chapter and exact span before architectural principles are accepted as source-derived.",
+      "source_ids": [
+        "SRC-VIT-DEEP-RESEARCH"
+      ]
+    },
+    {
+      "id": "ARCHITECTURAL_PRIMITIVES_CANDIDATE",
+      "type": "CANDIDATE_PRIMITIVE_SET",
+      "label": "Units, relations, order, arrangement, module, proportion, symmetry, composition",
+      "epistemic_status": "CANDIDATE_MODERN_LABELS_SOURCE_AUDIT_REQUIRED",
+      "role": "Initial candidate vocabulary for extracting reusable architectural structures; not yet attributed as an exact Vitruvius taxonomy.",
+      "source_ids": [
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E001",
+      "from": "WANGA_LINEAGE",
+      "to": "VITRUVIUS",
+      "type": "PROVIDES_LINEAGE_CONTEXT",
+      "status": "SPECIFIED",
+      "evidence": [
+        "SRC-VIT-DEEP-RESEARCH"
+      ]
+    },
+    {
+      "id": "E002",
+      "from": "ARCHITECTURE_FAMILIES",
+      "to": "WANGA_LINEAGE",
+      "type": "ORGANIZED_BY_LINEAGE",
+      "status": "SPECIFIED",
+      "evidence": [
+        "SRC-VIT-DEEP-RESEARCH"
+      ]
+    },
+    {
+      "id": "E003",
+      "from": "WANGA_POLITEIA",
+      "to": "VITRUVIUS",
+      "type": "PROVIDES_WHOLE_SYSTEM_CONTEXT",
+      "status": "SPECIFIED",
+      "evidence": [
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "E004",
+      "from": "VITRUVIUS",
+      "to": "RATIONAL_LOGIC",
+      "type": "DOCUMENTED_CANDIDATE_SELECTION_HANDOFF",
+      "status": "SPECIFIED_NOT_RUNTIME_VERIFIED",
+      "evidence": [
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "E005",
+      "from": "SEMANTIC180",
+      "to": "TYPED_THINKING_GRAPH",
+      "type": "PROPOSES_EPISTEMIC_RECORD_CONTRACT",
+      "status": "PROPOSED",
+      "evidence": [
+        "SRC-SEMANTIC180-PACKAGE"
+      ]
+    },
+    {
+      "id": "E006",
+      "from": "LOGIC_WIKI",
+      "to": "FRACTAL_TAXONOMY",
+      "type": "CATALOGUE_INPUT",
+      "status": "DECLARED_IN_SOURCE",
+      "evidence": [
+        "SRC-FRACTAL-TAXONOMY"
+      ]
+    },
+    {
+      "id": "E007",
+      "from": "JOHNSON_LANGUAGE",
+      "to": "TYPED_THINKING_GRAPH",
+      "type": "CANDIDATE_LANGUAGE_REPRESENTATION",
+      "status": "PROPOSED_NOT_SEMANTICALLY_VERIFIED",
+      "evidence": [
+        "SRC-JOHNSON-CATALOG",
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "E008",
+      "from": "NEURAL_SECOND_BRAIN",
+      "to": "TYPED_THINKING_GRAPH",
+      "type": "PROPOSED_COMMON_REPRESENTATION",
+      "status": "INTEGRATION_CANDIDATE",
+      "evidence": [
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "E009",
+      "from": "THOUGHT_SNAPSHOT",
+      "to": "TYPED_THINKING_GRAPH",
+      "type": "INPUT_TO_MAPPING",
+      "status": "SPECIFIED_OPEN_IMPLEMENTATION",
+      "evidence": [
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "E010",
+      "from": "TYPED_THINKING_GRAPH",
+      "to": "EVIDENCE_GATE",
+      "type": "VALIDATION_INPUT",
+      "status": "PROPOSED_CONTRACT",
+      "evidence": [
+        "SRC-SEMANTIC180-PACKAGE",
+        "SRC-THINKING-LANGUAGE-INTEGRATION"
+      ]
+    },
+    {
+      "id": "E011",
+      "from": "EVIDENCE_GATE",
+      "to": "VITRUVIUS",
+      "type": "RETURNS_VALIDATED_OR_UNRESOLVED_ARCHITECTURE_EVIDENCE",
+      "status": "TARGET_LOOP_SPECIFIED",
+      "evidence": [
+        "SRC-VIT-DEEP-RESEARCH",
+        "SRC-SEMANTIC180-PACKAGE"
+      ]
+    },
+    {
+      "id": "E012",
+      "from": "VITRUVIUS",
+      "to": "VITRUVIUS_LINK_MAP",
+      "type": "USES_LINK_TARGET_REGISTRY",
+      "status": "SPECIFIED_LINKS_UNRESOLVED",
+      "evidence": [
+        "SRC-VIT-LINK-MAP"
+      ]
+    },
+    {
+      "id": "E013",
+      "from": "VITRUVIUS",
+      "to": "VITRUVIUS_INDEX_SCHEMA",
+      "type": "INDEX_SCHEMA_CANDIDATE",
+      "status": "SCHEMA_EXISTS_RUNTIME_USE_NOT_PROVEN",
+      "evidence": [
+        "SRC-VIT-INDEX-SCHEMA"
+      ]
+    },
+    {
+      "id": "E014",
+      "from": "AGENT_REGISTRY",
+      "to": "LOGIC_WIKI",
+      "type": "DECLARES_BOUNDED_RESEARCH_ROLES_FOR",
+      "status": "DECLARED_NOT_EXECUTION_PROOF",
+      "evidence": [
+        "SRC-AGENT-REGISTRY"
+      ]
+    },
+    {
+      "id": "E015",
+      "from": "VITRUVIUS_PRIMARY_CORPUS",
+      "to": "ARCHITECTURAL_PRIMITIVES_CANDIDATE",
+      "type": "SOURCE_AUDIT_REQUIRED_BEFORE_ACCEPTANCE",
+      "status": "UNRESOLVED",
+      "evidence": [
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "E016",
+      "from": "ARCHITECTURAL_PRIMITIVES_CANDIDATE",
+      "to": "VITRUVIUS",
+      "type": "CANDIDATE_ARCHITECTURE_VOCABULARY",
+      "status": "CANDIDATE_NOT_SOURCE_VERIFIED",
+      "evidence": [
+        "SRC-VIT-ORCHESTRATOR"
+      ]
+    },
+    {
+      "id": "E017",
+      "from": "FRACTAL_TAXONOMY",
+      "to": "VITRUVIUS",
+      "type": "CANDIDATE_MULTISCALE_VIEW",
+      "status": "EDITORIAL_RELATIONS_NOT_ENTAILMENT",
+      "evidence": [
+        "SRC-FRACTAL-TAXONOMY"
+      ]
+    },
+    {
+      "id": "E018",
+      "from": "LOGIC_WIKI",
+      "to": "VITRUVIUS",
+      "type": "RESEARCH_KNOWLEDGE_INPUT",
+      "status": "DECLARED_INPUT_NOT_LIVE_INTEGRATION_PROOF",
+      "evidence": [
+        "SRC-VIT-DEEP-RESEARCH",
+        "SRC-LOGIC-WIKI"
+      ]
+    },
+    {
+      "id": "E019",
+      "from": "VITRUVIUS",
+      "to": "EVIDENCE_GATE",
+      "type": "ARCHITECTURE_CANDIDATE_REVIEW",
+      "status": "PROPOSED_LOOP",
+      "evidence": [
+        "SRC-VIT-DEEP-RESEARCH",
+        "SRC-READINESS-GATE"
+      ]
+    },
+    {
+      "id": "E020",
+      "from": "EVIDENCE_GATE",
+      "to": "WANGA_LINEAGE",
+      "type": "VALIDATED_RESULT_MAY_CREATE_LINEAGE_EVENT",
+      "status": "POLICY_PROPOSAL",
+      "evidence": [
+        "SRC-VIT-DEEP-RESEARCH"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Other repositories may exist in the user's GitHub account or organization but were not returned by the currently connected GitHub account listing; do not claim all repositories are connected.",
+    "The full primary-text audit of De Architectura by edition/book/chapter has not been completed.",
+    "The exact mapping between Vitruvius-derived architectural primitives and Johnson-language constructs is not yet validated.",
+    "No live runtime calls among Vitruvius, the graph, the logic layer and agents are established by these specifications alone.",
+    "External repository integrations mentioned in research require individual access and source verification."
+  ]
+}

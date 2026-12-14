@@ -1,0 +1,143 @@
+{
+  "version": "1.0.0",
+  "status": "INITIAL_INVENTORY",
+  "repository_scope": {
+    "accessible": [
+      "Quadruple-Multilevel-projection-project/WANGA-LAB"
+    ],
+    "inventory_count": 4192,
+    "tree_truncated": false,
+    "limitations": [
+      "Only one repository was returned by current linked GitHub account",
+      "No Rashash/Ramchal named paths were found in this repository tree",
+      "Prior uploads cited by the project extraction catalog are not currently available as repository files"
+    ]
+  },
+  "targets": [
+    {
+      "id": "RASHASH-METHODS",
+      "author": "Rashash",
+      "status": "SOURCE_NEEDED",
+      "required_fields": [
+        "exact passage",
+        "work and edition",
+        "page/section locator",
+        "commented passage",
+        "problem",
+        "resolution",
+        "cross-reference",
+        "assumptions",
+        "alternatives",
+        "epistemic status"
+      ]
+    },
+    {
+      "id": "RAMCHAL-METHODS",
+      "author": "Ramchal",
+      "status": "SOURCE_NEEDED",
+      "required_fields": [
+        "exact passage",
+        "work and edition",
+        "chapter/section locator",
+        "starting conditions",
+        "ordered stages",
+        "causal relations",
+        "transition conditions",
+        "purpose/outcome",
+        "exceptions",
+        "epistemic status"
+      ]
+    },
+    {
+      "id": "JOHNSON-ABSTRACT-POINTS",
+      "author": "WANGA project",
+      "status": "SOURCE_CATALOG_AVAILABLE",
+      "source_path": "research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md",
+      "candidate_methods": [
+        "Omega possibility space",
+        "reference center C",
+        "abstract point vector Pi",
+        "projection/reduction",
+        "invariant extraction",
+        "fixed-point convergence",
+        "CEG",
+        "Prospectron",
+        "Respectron",
+        "Cancellation"
+      ],
+      "caveats": [
+        "Definitions incomplete; several are hypotheses",
+        "Not evidence of quantum hardware or validated AGI"
+      ]
+    },
+    {
+      "id": "SOURCE-MOVEMENT-EXTRACTION",
+      "author": "WANGA project extraction summary",
+      "status": "PROJECT_NOTE_AVAILABLE",
+      "source_path": "SESSION_SOURCE_EXTRACTION_SUMMARY_2026-10-02.md",
+      "candidate_fields": [
+        "cause",
+        "operation/transition",
+        "relation",
+        "combination",
+        "outcome",
+        "path",
+        "convergence",
+        "center",
+        "purpose",
+        "revelation"
+      ],
+      "caveats": [
+        "Do not attribute to Ramchal/Rashash without primary-source audit"
+      ]
+    },
+    {
+      "id": "EPISTEMIC-RECTIFIER-METHOD",
+      "author": "Etz Chaim AI source audit",
+      "status": "SOURCE_AUDIT_DOCUMENT_AVAILABLE",
+      "source_path": "research/ETZ_CHAIM_RECTIFIER_SOURCE_AUDIT_V1.md",
+      "candidate_fields": [
+        "monitoring trigger",
+        "diagnosis/challenge",
+        "proposal/rectification",
+        "separate adversarial probes",
+        "human review",
+        "tests and rollback"
+      ],
+      "caveats": [
+        "Implementation audit pending per source document"
+      ]
+    }
+  ],
+  "method_record_schema": {
+    "method_id": "string",
+    "author_or_tradition": "string",
+    "work_title": "string",
+    "edition": "string",
+    "source_uri_or_path": "string",
+    "source_hash_or_commit": "string",
+    "locator": "string",
+    "exact_span": "string",
+    "operation_units": "array",
+    "inputs": "array",
+    "preconditions": "array",
+    "steps_or_relations": "array",
+    "outputs": "array",
+    "exceptions": "array",
+    "explicit_claims": "array",
+    "interpretations": "array",
+    "formal_analogy": "array",
+    "counter_readings": "array",
+    "epistemic_status": "SOURCE_ASSERTION|EXTRACTED|INTERPRETATION|HYPOTHESIS|UNAVAILABLE",
+    "attribution_status": "UNREVIEWED|PASSAGE_SUPPORTED|ATTRIBUTION_UNCERTAIN",
+    "source_to_ai_mapping_status": "NOT_STARTED|PROPOSED|REVIEWED|TESTED",
+    "tests": "array"
+  },
+  "next_actions": [
+    "Re-upload expired files cited by Johnson catalog",
+    "Provide repository names/URLs not visible in current GitHub connection",
+    "Extract Rashash and Ramchal methods from exact source passages",
+    "Compare project notes against primary text before formalizing",
+    "Map reviewed methods into Johnson / Neural Wiki typed records"
+  ]
+}
