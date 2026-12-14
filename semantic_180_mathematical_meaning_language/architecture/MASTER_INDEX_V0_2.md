@@ -38,7 +38,7 @@ Do not confuse these with the compilation's separate proposed **five mathematica
 ## Chapters XI–XIII to integrate
 - XI: per se/per accidens; essential/accidental; potential/actual; proximate/remote potentiality; contraries with/without intermediate; habit/privation; correlation.
 - XII: priority by time, nature, order, excellence and cause; simultaneity distinctions.
-- XIII: synonyms, homonyms and distinct terms; six homonymy modes (absolute, univocal, amphibolous, general/particular use, metaphorical, extended).
+- XIII: grammatical/linguistic forms; synonymous names, shared/equivocal names and distinct names; six shared-name modes (pure homonymy, agreement/univocal use, equivocal use, general/particular use, metaphorical/borrowed use, transferred use). Exact Hebrew labels vary by translation witness.
 
 ## New mathematical architecture
 Add separate modules for:
@@ -80,3 +80,14 @@ Five predicables (species, genus, difference, property, accident) are roles of p
 
 ## M1/M2/M3 method-interaction graph
 See [typed method-interaction graph](../diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
+
+
+## Source-to-index boundary: 14 chapters / 175 names versus 175×14
+
+The treatise's conclusion reports 14 chapters/sections and 175 names/terms in total. The chapter-by-chapter subtotals in the accessible inventory sum to 175. This is not a claim that all 175 terms occur in all 14 chapters. A 175×14 matrix (2,450 cells), or 4,900 directional views, is a project-generated crosswalk scaffold; populate only source-supported term–chapter relations and leave unsupported cells UNMAPPED/UNKNOWN. The original 175×14×2 workbook was not present in the uploaded set; the supplied pipeline explicitly identifies its workbook as a reconstructed scaffold with placeholder IDs.
+
+The source unit should be recorded as CHAPTER/SECTION. `Gate_01…Gate_14` may be used as a repository alias, but the alias is project terminology and does not establish that every chapter is a runtime gate.
+
+## Chapter X: no unsupported ontological ranking
+
+The five predicables and ten categories are distinct logical schemes, not a stated hierarchy in which the five are ontologically prior to the ten. The predicables classify predicate–subject roles; the categories classify highest genera; genus/species depth is a third axis. Chapter X names all ten categories and says each has subaltern/lowest species and individuals, but develops substance in detail rather than supplying nine exhaustive parallel taxonomies.
