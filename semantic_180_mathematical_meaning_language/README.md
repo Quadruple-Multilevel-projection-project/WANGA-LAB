@@ -1,0 +1,46 @@
+# Semantic 180 — Mathematical Meaning Language (M)
+
+**Status:** additive research module / architecture baseline v1.0.0  
+**Parent repository:** [WANGA-LAB](https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB)  
+**Branch:** `feature/s180-mathematical-meaning-language-v1`  
+**Purpose:** establish the M-domain workspace for source-grounded mathematical meaning, while preserving the existing Logic Wiki, Johnson Neural Wiki, PCE workbooks, and WANGA-LAB architecture as distinct linked sources.
+
+> This directory is a project module inside WANGA-LAB, not a newly created standalone GitHub repository. The connected GitHub integration does not expose repository creation. The four-repository plan remains intact: L (shared logical-mathematical layer), Q (quantum language), S (string language), M (mathematical meaning language). This directory stages M and links to L/WANGA-LAB; it does not claim the four repositories have been created.
+
+## Governing rule
+
+Source → boundary → extraction → typed relations → formalization → semantic interpretation → validation.  
+A graph, equation, diagram, model, or implementation is a representation; none may overwrite the source or silently add a relation.
+
+## Architecture
+
+- `architecture/MASTER_ARCHITECTURE.md` — layer definitions and contracts.
+- `REPO_INDEX.tsv` — modules and their edges.
+- `data/module_registry.json` — machine-readable module registry.
+- `data/lexicon_60_registry.json` — 60 lexical identities with provisional status.
+- `formalism/FORMALISM_REGISTER.md` — candidate mathematics, domains, assumptions and proof obligations.
+- `diagrams/` — Mermaid diagrams; navigation only, not proof.
+- `schemas/` — node, edge, claim and envelope contracts.
+- `governance/` — provenance, status, no-overwrite and proof-obligation policies.
+- `sources/PCE_WORKBOOK_INVENTORY.md` — inventory of the two uploaded PCE workbooks.
+- `tests/TEST_PLAN.md` — validation plan and currently unverified tests.
+
+## Connection to canonical WANGA-LAB materials
+
+- [Logic Wiki](../logic_wiki/README.md)
+- [Three Mathematical Languages index](../logic_wiki/SEMANTIC_180_THREE_MATHEMATICAL_LANGUAGES_INDEX_V0_1.md)
+- [Johnson Neural Wikipedia index](../johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md)
+- [Master Extraction & Graph Atlas](../johnson_axiom_wiki/SEMANTIC_180_MASTER_EXTRACTIONS_AND_GRAPHS_ATLAS.md)
+- [WANGA-LAB master architecture](../docs/SEMANTIC_180_WANGA_LAB_MASTER_ARCHITECTURE_V1.md)
+
+## Domain separation
+
+M owns source extraction and mathematical-meaning models derived from Ibn Ezra / Sefer Yetzirah / related corpus work. It does not own Q's quantum definitions or S's string-theory definitions. L supplies shared typed logic, relation contracts and validation crosswalks. Any cross-domain mapping must preserve the source-local object and carry an explicit mapping record.
+
+## Epistemic status
+
+All 60 lexicon records are currently registered as `PROVISIONAL_FROM_USER_SUPPLIED_V4`. This is not a claim that all 60 are source-verified axioms. Proposed equations and cross-domain correspondences remain hypotheses until their domains, maps, assumptions, proofs and counterexamples are recorded.
+
+## Current engineering boundary
+
+This branch contains an architecture and registry baseline. It does not yet implement the full PCE processor, 231-gate semantic engine, TANTA projection engine, four functors, or automated historical source verification.
