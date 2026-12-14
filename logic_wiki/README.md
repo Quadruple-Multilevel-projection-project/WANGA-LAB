@@ -32,3 +32,11 @@ A separate Johnson research encyclopedia is being developed alongside this Logic
 - [Candidate typed relations](../johnson_axiom_wiki/data/relations.json)
 
 This is a distinct research layer, not a replacement for the Logic Wiki. Its initial records are provisional; source claims about *Etz Chaim*, *Otzrot Chaim*, Rabbi Yaakov Tzemach, Rabbi Meir Poppers, and other editorial layers require edition-level verification. No source concepts are assigned numerical values or weights in V1.
+
+
+## Semantic 180 — Three Mathematical Languages
+
+- [Three Mathematical Languages & Logical-Mathematical Index v0.1](SEMANTIC_180_THREE_MATHEMATICAL_LANGUAGES_INDEX_V0_1.md) — navigation and lesson index for Q (quantum), S (strings), M (mathematical meaning) and L (shared logical-mathematical layer). Includes a proposed Book of Logic crosswalk, source register, four-repository topology and open verification gates.
+- Second Brain companion record: document **1142**, child of document **1138**. This record preserves the broader four-repository plan and lesson sequence.
+
+This is an additive research index. Q, S and M remain separate domains; the crosswalk is an analogy and design proposal, not proof of physical unification or historical identity.
