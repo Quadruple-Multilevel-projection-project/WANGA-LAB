@@ -65,3 +65,7 @@ The historical method families M1/M2/M3 are indexed separately from the compilat
 - [Five-repository topology diagram](diagrams/five_repository_topology.md)
 
 The proposed five-repository model is S180-MASTER plus L/Q/S/M. M contains the three historical methods M1/M2/M3. Q/S/M are the three mathematical-language domains; M1/M2/M3 are not those domains. Standalone repository creation remains pending; this branch stages the topology only.
+
+
+## M1/M2/M3 method-interaction graph
+See [typed method-interaction graph](../diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
