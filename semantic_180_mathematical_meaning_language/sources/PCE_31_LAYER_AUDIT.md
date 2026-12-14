@@ -5,7 +5,7 @@
 | Sheet | Extracted content | Status / limitation |
 |---|---|---|
 | 31_00_CONFIG_INDEX | 620 agents × 3 layers; six wheels; 48 constellations; 231 gate placements; 1028 star slots; 3D/4D coordinates; nested capsules; drift log; activation | Workbook navigation and declared statuses |
-| 31_01_Tripartite_Agents | 620 agent rows with Identity, Topology, Command status, wheel, sector, gate and config key | Rows say configured; P*0 field populated only in a small subset; verify every mapping |
+| 31_01_Tripartite_Agents | 620 agent rows with Identity, Topology, Command status, wheel, sector, gate and config key | Rows say configured; P*0 field populated for only 10 of 620 agents (610 blank); verify the sparse-link rule |
 | 31_02_Six_Wheels | East, South, West, North, Zenith, Nadir plus center axis P*0 | Source says mapped; historical/cosmological correspondence requires evidence |
 | 31_03_48_Ptolemy_Const | 21 northern + 12 zodiac + 15 southern constellations; ~1028 star entries; Argo Navis retained as one | Full coordinates explicitly require external CDS/Toomer table |
 | 31_04_231_Gates_Placement | 231 gate records linked to wheel, constellation group, engine, prune rule and agent | Pair enumeration anomaly documented separately; do not identify automatically with C(22,2) |
@@ -30,6 +30,13 @@
 Sheet 31_04 has 231 unique pair strings. The first character is only one of 11 letters א–כ, with 21 second-letter choices for each first character; the list includes both אב and בא. Therefore 231 rows = 11 × 21 in the observed table. This is not the usual one-time enumeration of unordered pairs from 22 letters, even though 22 choose 2 also equals 231. Do not equate the counts. Reconcile against the exact Sefer Yetzirah witness and its pair-order convention.
 
 Sheet 31_05 explicitly states that full 1028 coordinates require an external catalog and are pending. The sample in other sheets must remain marked SAMPLE, not production.
+
+## Exact cross-sheet count conflict
+
+- 31_01 has 620 unique agent IDs. Wheel counts are W1=104, W2=104, W3=103, W4=103, W5=103, W6=103.
+- 31_02 instead declares contiguous ranges W1–W5=103 each and W6=105 (001–103, 104–206, 207–309, 310–412, 413–515, 516–620).
+- These assignments disagree. The 31_01 pattern is round-robin; the 31_02 ranges are contiguous. The workbook does not explain which is canonical.
+- P0_Link contains P*0 for 10 agents; 610 are blank. Gate_Primary has 231 distinct values. Sector counts are 207 Northern, 207 Zodiac, 206 Southern.
 
 ## Required next checks
 1. Confirm all 620 agent IDs and each layer status without counting header rows.
