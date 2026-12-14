@@ -1,0 +1,12 @@
+{
+  "schema": "semantic180.index-snapshot.v1",
+  "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@baseline",
+  "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+  "source_index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+  "source_index_blob_sha": "84f128398486285d83320bd107902d550be7d688",
+  "captured_at": "2026-12-14",
+  "diagram_count": 8,
+  "section_count": 7,
+  "preservation": "append-only; restore by copying snapshot into a new branch/PR",
+  "semantic_validation": "not_performed"
+}
