@@ -32,6 +32,7 @@ A graph, equation, diagram, model, or implementation is a representation; none m
 - `verification/231_gate_enumeration_audit.md` — open combinatorial reconciliation for the 231 gate list.
 - `methods/method_3/chapter10_five_universals_ten_categories.md` — five predicables vs ten categories.
 - `methods/method_3/chapters11_13_distinctions.md` — further logical distinctions.
+- `methods/method_3/chapters01_14_term_inventory.md` — complete 14-chapter / 175-term inventory and Chapter XIV's four mathematical branches.
 - `tests/TEST_PLAN.md` — validation plan and currently unverified tests.
 
 ## Connection to canonical WANGA-LAB materials
