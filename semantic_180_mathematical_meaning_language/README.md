@@ -68,4 +68,4 @@ The proposed five-repository model is S180-MASTER plus L/Q/S/M. M contains the t
 
 
 ## M1/M2/M3 method-interaction graph
-See [typed method-interaction graph](../diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
+See [typed method-interaction graph](diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
