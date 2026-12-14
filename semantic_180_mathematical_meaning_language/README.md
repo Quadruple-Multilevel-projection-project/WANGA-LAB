@@ -59,13 +59,17 @@ This branch contains an architecture and registry baseline. It does not yet impl
 
 The historical method families M1/M2/M3 are indexed separately from the compilation's operation channels Calc/Geom/Sem and from its four resolution levels. The five mathematical primitives proposed in the compilation are also distinct from Rambam's five predicables.
 
-
 ## Five-repository topology
+
 - [Five-repository topology and index contracts](architecture/FIVE_REPOSITORY_TOPOLOGY_V0_1.md)
 - [Five-repository topology diagram](diagrams/five_repository_topology.md)
 
 The proposed five-repository model is S180-MASTER plus L/Q/S/M. M contains the three historical methods M1/M2/M3. Q/S/M are the three mathematical-language domains; M1/M2/M3 are not those domains. Standalone repository creation remains pending; this branch stages the topology only.
 
-
 ## M1/M2/M3 method-interaction graph
-See [typed method-interaction graph](diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
+
+See [typed method-interaction graph](diagrams/method_interaction_graph.md). The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
+
+## Multidimensional TANTA atlas
+
+See [multidimensional atlas specification](diagrams/multidimensional_atlas_spec.md). This is an additive coordinate-atlas layer, not a replacement for the graph indexes. Charts and transitions remain PROPOSAL; the 21×11 / 231 equivalence remains UNKNOWN, and the ten source images require exact asset-level read-back before source verification.
