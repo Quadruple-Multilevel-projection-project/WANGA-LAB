@@ -49,7 +49,7 @@
 
 ## מפת הניווט — כל דפי הוויקיפדיה
 
-**מפת האינדקס הכוללת:** [דיאגרמה מרכזית](diagrams/INDEX-MAP.md) · [מרשם כל הדיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מאגר הגיבויים והגרסאות](registries/BACKUP_REGISTRY.json)
+**מפת האינדקס הכוללת:** [דיאגרמה מרכזית](diagrams/INDEX-MAP.md) · [מרשם כל הדיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מאגר הגיבויים והגרסאות](registries/BACKUP_REGISTRY.json) · [מילון תגיות ומדיניות שחזור](registries/REGISTRY_TAXONOMY_AND_RESTORE_POLICY.md)
 
 
 ### 1. ארכיטקטורת Johnson והגרף הנוירוני
