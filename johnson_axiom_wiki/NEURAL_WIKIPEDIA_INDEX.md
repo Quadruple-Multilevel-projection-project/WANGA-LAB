@@ -58,7 +58,7 @@
 - [דף הוויקיפדיה הרב־ממדי — מקום, 360 נקודות, יושר ועולמות](NEURAL_WIKIPEDIA_PLACE_360_MULTIDIMENSIONAL.md)
 - [יחסי הפוסטולטים — מקום ומערכת אפיסטמית](NEURAL_WIKI_POSTULATE_RELATIONS_PLACE_EPISTEMIC.md)
 
-### 2. מקורות יסוד ושכבות לשוניות
+- [שפת המשמעות המתמטית — מטרות חילוץ, מלאי חומר קיים ומעמד האקסיומות](IBN_EZRA_SEMANTIC_MATHEMATICAL_LANGUAGE.md) — מטרות חילוץ פתוחות, סדר העבודה, מלאי הטיוטות הקיימות, מועמדי האקסיומות וגבולות האימות מול המקורות הראשוניים.\n\n### 2. מקורות יסוד ושכבות לשוניות
 - [עץ חיים — אדם קדמון](ETZ_HAIM_ADAM_KADMON.md)
 - [אוצרות חיים — ספריית מקור](OTZROT_HAIM_LIBRARY.md)
 - [שער ההקדמות — ספריית מקור](SHAAR_HAKDAMOT_LIBRARY.md)
