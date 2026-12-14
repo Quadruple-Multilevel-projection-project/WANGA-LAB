@@ -1,0 +1,44 @@
+{
+  "schema": "semantic180.index-snapshot.v1",
+  "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@39ee5e70d045",
+  "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+  "source_commit": "39ee5e70d045829129e526c0ccc5b8a9a7c2f13f",
+  "captured_at": "2026-12-14T12:58:50.946725+00:00",
+  "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+  "diagram_files": [
+    {
+      "path": "diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+      "sha256": "6d5c163d1a8f8f5400b514f3ed3d96758a11cf55338e92e0c55449b72837b5de"
+    },
+    {
+      "path": "diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+      "sha256": "6538fcbba6c1a6fefd703cb2c3705a9606b06fc6c5bdbecd9aa6ab92b9c85aa6"
+    },
+    {
+      "path": "diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+      "sha256": "a07450ff2b99c04d31e9dd3f52d3f2d485a5fa40b9b35407891fae9ad10eb11c"
+    },
+    {
+      "path": "diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+      "sha256": "7572e9200f6c86bf21ef4a1b0746552e954a99aaee5e5bb64dc53590cf9e8bcd"
+    },
+    {
+      "path": "diagrams/05-5-מימוש-העברה-והנדסה.md",
+      "sha256": "d9857ee1ca18a1e67bbc911b25e250ac92afd09d1a01620d73ddf4fa1eee586a"
+    },
+    {
+      "path": "diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+      "sha256": "ab74730256ea7ce027a79b58ae7d464a3c5653a78c6d4a880fdfecc9875ca1fd"
+    },
+    {
+      "path": "diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+      "sha256": "3d885d7de7305e44ac0e6fd7eb264fe33091e705078660bf5657c8cde50ae91b"
+    },
+    {
+      "path": "diagrams/INDEX-MAP.md",
+      "sha256": "9cd5b022c59226012aa47ca8017c391ef3d306abb6fccb1400869e5242189d87"
+    }
+  ],
+  "preservation": "append-only; restore by copying snapshot into a new branch/PR",
+  "semantic_validation": "not_performed"
+}
