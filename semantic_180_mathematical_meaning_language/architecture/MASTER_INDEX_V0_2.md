@@ -65,3 +65,7 @@ Audit warning: the 231 placement rows in 31_04 are 11 initial-letter groups (◊ê‚
 
 ## Epistemic statuses
 SOURCE, EXTRACTED, INTERPRETATION, PROPOSAL, HYPOTHESIS, VERIFIED, UNKNOWN. No graph, diagram, cross-domain mapping or model weight may overwrite a source definition.
+
+
+## Verified Maimonides source spine
+The accessible Efros translation states 14 chapters and 175 terms. Chapter XIV distinguishes rational faculty, inner speech and external speech; it calls logic an instrument to science and lists four foundational mathematical branches: arithmetic, geometry, astronomy and music. These form a fourth independent index axis, not a replacement for the project's three methods or Calc/Geom/Sem channels. The chapter subtotals are recorded in methods/method_3/chapters01_14_term_inventory.md.
