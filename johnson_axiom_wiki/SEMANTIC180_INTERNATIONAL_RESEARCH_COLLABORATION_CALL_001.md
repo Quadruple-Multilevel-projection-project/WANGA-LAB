@@ -198,3 +198,10 @@ The purpose of this call is to find the people and institutions capable of helpi
 ## Short invitation text
 
 **Semantic 180 is seeking international research collaborators.** We invite universities, laboratories, research centres and technology partners to join a multidisciplinary research effort on higher-order relational topology, combinatorial state models, adaptive neural structures and computational/physical holography. The first objective is a reproducible integrated prototype that transforms a traceable structured input through an adaptive computational network into a physically displayed and measured hologram. We welcome joint research, laboratory access, work-package leadership, researcher exchange, independent review and co-funded development. Existing research in neural holography, hypergraph learning, tensor networks, emergent graph geometry, topological data analysis and neuromorphic computing provides important component foundations; the integration proposed here remains to be investigated and validated. Expressions of interest should identify relevant expertise, facilities, proposed contribution and a contact investigator.
+
+
+---
+
+## Version and economic-consortium continuation
+
+This original technical research call is retained as the historical technical brief. The current integrated invitation is [S180-IRC-002 — International Applied Research & Economic Consortium Call](../research-collaboration-calls/CALL_001_SEMANTIC180_APPLIED_RESEARCH_AND_ECONOMIC_CONSORTIUM.md). It extends the programme from theoretical research planning into applied academic R&D and physical-prototype creation, adds an institutional-sustainability work package, places candidate university research groups into proposed consortium nodes, and separates paid research work from any future negotiated licensing, revenue participation, equity, royalties, or dividends. The original technical scope and its source distinctions remain intact.
