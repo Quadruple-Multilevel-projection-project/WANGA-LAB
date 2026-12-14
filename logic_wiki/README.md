@@ -40,3 +40,12 @@ This is a distinct research layer, not a replacement for the Logic Wiki. Its ini
 - Second Brain companion record: document **1142**, child of document **1138**. This record preserves the broader four-repository plan and lesson sequence.
 
 This is an additive research index. Q, S and M remain separate domains; the crosswalk is an analogy and design proposal, not proof of physical unification or historical identity.
+
+
+## Semantic 180 — Mathematical Meaning Language (M domain)
+
+- [M-domain architecture and repository index](../semantic_180_mathematical_meaning_language/README.md) — additive v1 baseline: 60-value registry, module map, mathematical formalism register, source/provenance contracts, PCE workbook inventory and Mermaid architecture maps.
+- [M-domain master architecture](../semantic_180_mathematical_meaning_language/architecture/MASTER_ARCHITECTURE.md)
+- [M-domain formalism register](../semantic_180_mathematical_meaning_language/formalism/FORMALISM_REGISTER.md)
+
+This is a staged subproject within WANGA-LAB, not a newly created standalone repository. It does not replace the Q/S/M/L four-repository plan or the existing Neural Wikipedia / Logic Wiki.
