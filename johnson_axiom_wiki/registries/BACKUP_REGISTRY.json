@@ -144,6 +144,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "main@734740986a6f",
+      "branch": "main",
+      "source_commit": "734740986a6ff05d0fb4316ad615c05866143eb5",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/734740986a6ff05d0fb4316ad615c05866143eb5",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/734740986a6ff05d0fb4316ad615c05866143eb5/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
