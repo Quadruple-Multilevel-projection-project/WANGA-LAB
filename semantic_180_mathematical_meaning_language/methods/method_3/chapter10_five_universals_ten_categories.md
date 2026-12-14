@@ -78,3 +78,22 @@ flowchart TD
 ## References
 English translation: https://janos.cs.technion.ac.il/MAIMONIDES-TREATISE-ON-LOGIC.pdf#page=18
 Hebrew text locator: https://or-breslev.co.il/library/כתבי-הרמבם/מלות-ההגיון/שער-י/
+
+
+## Source-critical clarification (v0.2)
+
+The uploaded HebrewBooks edition contains the Arabic text and three Hebrew translations. The labels used for the ten categories and for some linguistic/logical terms vary across the Hebrew witnesses. A source record must therefore retain the witness and exact wording; a normalized English/Hebrew label is a separate field.
+
+**Do not infer ontological priority:** Chapter X presents five predicables and ten highest categories as different logical schemes. It does not say that the five predicables are ontologically prior to, or a higher layer than, the ten categories. The five answer how a predicate relates to a subject/species; the ten answer under which highest genus/category an item is classified. Taxonomic depth (highest genus, intermediate genus/species, lowest species, individual) is a third axis.
+
+A single example can be examined on all three axes without collapsing them: an apple is a substance; redness is a quality; “red” may be predicated accidentally of this apple. Redness is not thereby a second substance inside the apple. This is a modern explanatory example, not a quotation from Chapter X.
+
+The treatise names all ten categories and states that each has intermediate and lowest species, individuals, differences and properties, but it develops the substance category in detail and does not provide nine parallel exhaustive trees. Any category-specific forest beyond the substance examples is a modern research construction and must remain `PROPOSAL` until independently sourced.
+
+The chapter's definition/description distinction must remain typed:
+- `DEFINITION`: genus + essential differentia.
+- `DESCRIPTION`: genus + property or accident(s).
+
+Do not collapse differentia, property and accident into a generic attribute relation. In particular, a property can be universal to all individuals of a species without constituting its essence; accidents may be permanent/inseparable or separable.
+
+**Source-count boundary:** Chapter X's 17-term list is one chapter subtotal within the treatise's stated total of 175 names across 14 chapters. It is not evidence for a 175×14 exhaustive mapping. The 2,450-cell cross-product and 4,900 directional scaffold are project-generated indexing capacity, not source-attested relations.
