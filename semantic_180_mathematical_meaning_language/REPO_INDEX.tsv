@@ -36,3 +36,4 @@ ID	Layer_Or_Method	GitHub_Path	Module_Name	Lexicon_Values	Source_Tags	Architectu
 03.05	Source_Audit	 sources/NEW_PDF_EXTRACTION_AUDIT.md	New_PDF_Extraction_Audit	All	PDF-COMPILATION	Separates extracted compilation material from independently verified source claims
 03.06	PCE_Integration_Audit	sources/PCE_31_LAYER_AUDIT.md	PCE_31_Layer_Audit	31_00-31_09	PCE-SRC	Full extraction of ten additional sheets with pending fields and source-status limits
 04.03	Verification_Tests	verification/231_gate_enumeration_audit.md	Gate_231_Enumeration_Audit	231	PCE-SRC;SY-IE-SRC	231-row 11×21 pair pattern audited; equivalence to classical unordered gates remains UNKNOWN
+03.07	Source_Audit	sources/NEW_PDF_CORE_MATHEMATICAL_DICTIONARY.md	New_PDF_Core_Mathematical_Dictionary	11 nodes; 12 edges	PDF-COMPILATION	Detailed extraction of candidate primitives/operators/formulas; status PROPOSAL/UNKNOWN
