@@ -76,3 +76,7 @@ See [FIVE_REPOSITORY_TOPOLOGY_V0_1.md](FIVE_REPOSITORY_TOPOLOGY_V0_1.md) and [di
 
 ## Chapter X hierarchy: preserve all separate axes
 Five predicables (species, genus, difference, property, accident) are roles of predication and definition. Ten categories (substance, quantity, quality, relation, time, place, posture, possession, action, passion) are highest genera. Taxonomic depth is highest genus → subaltern genus/species → lowest species → individual. This is distinct from Chapter VI syllogistic major/middle/minor terms, Chapter IX causal ordering, Chapter XIV's four mathematical branches, Calc/Geom/Sem channels and the M1/M2/M3 method axis.
+
+
+## M1/M2/M3 method-interaction graph
+See [typed method-interaction graph](../diagrams/method_interaction_graph.md) from this index location. The graph records candidate pairwise and multi-method integration families as PROPOSAL edges, with source-local meanings preserved and domain/codomain, invariants, losses, inverse status and evidence required before promotion.
