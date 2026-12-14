@@ -84,7 +84,7 @@ def main():
         "## מפות לפי תחום\n\n" +
         "\n".join(f"- [{s['section']}]({Path(s['path']).name}) — {s['items']} קישורים" for s in generated) + "\n",
         encoding="utf-8")
-    commit = os.getenv("GITHUB_SHA") or subprocess.check_output(["git","rev-parse","HEAD"], text=True).strip()
+    commit = subprocess.check_output(["git","rev-parse","HEAD"], text=True).strip()
     branch = os.getenv("GITHUB_REF_NAME") or subprocess.check_output(["git","branch","--show-current"], text=True).strip()
     now = datetime.now(timezone.utc).isoformat()
     index_sha = sha(raw)
