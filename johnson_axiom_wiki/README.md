@@ -246,3 +246,8 @@ The current RTL navigation page is [logic_wiki/neural-wikipedia.html](../logic_w
 ## Five axioms and dynamic cognition
 
 The working specification is [FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md](../semantic180/architecture/FIVE_AXIOMS_DYNAMIC_COGNITION_v0.1.md). It defines a versioned, dynamic representation approach. It remains a working architecture specification, not proof that automatic graph updates or runtime cognition are deployed.
+
+
+## Source-root and mandatory Ari-derived work pipeline
+
+All content derived from the writings of the Ari — including Johnson Language definitions, axioms, Wiki articles, graphs, diagrams, models, formulas, code and publications — must pass through the [Ari–Rashash historical transmission and derivation pipeline](ARIZAL_RASHASH_TRANSMISSION_AND_DERIVATION_PIPELINE_V1.md) before it is accepted or propagated as derived knowledge. The pipeline traces backward through antecedent sources named in Chaim Vital's *Etz Chaim* preface, follows the Ari/Chaim Vital corpus, continues through the Rashash, and remains open through later transmission to the present and future. This is both the self-overwrite prevention rule and the continuing research/production pipeline. Individual historical links require their own source evidence; automated enforcement remains to be tested.
