@@ -1,0 +1,67 @@
+# Semantic 180 — Unified Master Index v0.2
+
+**Purpose:** inclusive navigation across the earlier Logic Wiki / WANGA-LAB work and the staged M-domain project. Additive only; source corpora remain distinct.
+
+## Four repository domains and shared governance
+- **L — Logic:** typed terms, propositions, relations, definitions, proof obligations and validation.
+- **M — Mathematical meaning:** Ibn Ezra / Saadia / Sefer Yetzirah source corpus, arithmetic, ratios, permutations, invariants, astronomy and mathematical language.
+- **S — String/topological comparison:** source-local mathematical structures and explicitly bounded comparisons.
+- **Q — Quantum-information comparison:** source-local structures and explicitly bounded comparisons.
+- **PCE:** computational/projection substrate. It represents structures; it does not define source meaning.
+- **Governance:** provenance, versioning, epistemic status, no-overwrite, authorization and audit.
+
+## Two independent indexing axes
+Do not collapse these taxonomies:
+1. **Historical/source method families:** M1 Ibn Ezra/Saadia; M2 Abulafia/Arizal; M3 Rambam/logic.
+2. **Mathematical operation channels proposed in the new compilation:** arithmetic-algorithmic (Calc), geometric-projective (Geom), and form/letter/combinatorial-semantic (Sem).
+
+The operation channels are an analytical crosswalk, not a replacement for the three historical method families. The four resolution levels (raw forms → analytic parts → integrated whole → letter/meaning form) are a third axis, not another method list.
+
+## Method 1 — Ibn Ezra / Saadia
+Positional unit and wheel/zero; place value; decimal and sexagesimal arithmetic; fractions, roots, ratios, sequences, combinatorics, modular checks; cyclic astronomy, calendar and spherical geometry; Hebrew mathematical vocabulary and morphology interfaces. Keep each author, book, edition and Sefer Yetzirah witness separate.
+
+## Method 2 — Abulafia / Arizal
+Letter inventory and order; permutation, combination, substitution, reversal and milui; 231-gate source structures; letter/point/vector representations; TANTA and source-layer mapping; topology/projection proposals. Keep Abulafia, Arizal, commentaries, diagrams and modern computational models as distinct source families.
+
+## Method 3 — Rambam / Millot ha-Higgayon
+Terms and propositions; opposition and conversion; syllogism and inference; five universals; ten categories; genus/species hierarchy; definition/description; per se/per accidens; potential/actual; priority and correlation; homonymy/univocity.
+
+## Rambam Chapter X: two different fives/tens
+**Five predicables / universals:** species, genus, difference, property, accident. These are predication and definition roles.
+
+**Ten categories / highest genera:** substance, quantity, quality, relation, time, place, posture, possession, action, passion. These are the highest categories in the chapter's scheme. The text says each has subaltern species, lowest species, individuals, differences and properties.
+
+**Taxonomic depth:** highest genus → subaltern genus/species (a term can be genus relative to lower terms and species relative to a higher term) → lowest species → individual. Definition uses genus + essential difference; description may use genus + property or accident.
+
+Do not confuse these with the compilation's separate proposed **five mathematical primitives**: unit, wheel/positional zero, place value, permutation and invariant.
+
+## Chapters XI–XIII to integrate
+- XI: per se/per accidens; essential/accidental; potential/actual; proximate/remote potentiality; contraries with/without intermediate; habit/privation; correlation.
+- XII: priority by time, nature, order, excellence and cause; simultaneity distinctions.
+- XIII: synonyms, homonyms and distinct terms; six homonymy modes (absolute, univocal, amphibolous, general/particular use, metaphorical, extended).
+
+## New mathematical architecture
+Add separate modules for:
+- category-specific typed forests;
+- predicable-role matrix;
+- definition vs description constructors;
+- typed relation inheritance rules;
+- modal and temporal state relations;
+- opposition and intermediate-state algebra;
+- lexical sense disambiguation;
+- recursive method → operation family → submethod → procedure → data structure → validation contracts.
+
+## PCE 70-sheet extension
+The 70-sheet full-array workbook contains ten additional 31_* sheets: configuration index; tripartite agents; six wheels; 48 constellations; 231 gate placements; 1028 star-slot rules; 3D/4D tesseract coordinates; nested capsule spec; drift correction log; engineer activation. The 60-sheet consolidated workbook remains a separate version.
+
+Audit warning: the 231 placement rows in 31_04 are 11 initial-letter groups (א–כ) × 21 second-letter choices, and include reversals (אב and בא). This observed enumeration is not the usual one-time unordered-pair enumeration C(22,2). Preserve it as workbook data and keep the relationship to classical 231 gates UNKNOWN until reconciled. Sheet 31_05 says full 1028 stellar coordinates are pending; it contains rules only.
+
+## Project links
+- Prior plan: Secondbrain document 1142.
+- Previous staging checkpoint: Secondbrain document 1143.
+- Secondbrain inclusive index: document 1144.
+- Secondbrain detailed recursive index: document 1145.
+- GitHub PR #231: https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/pull/231
+
+## Epistemic statuses
+SOURCE, EXTRACTED, INTERPRETATION, PROPOSAL, HYPOTHESIS, VERIFIED, UNKNOWN. No graph, diagram, cross-domain mapping or model weight may overwrite a source definition.
