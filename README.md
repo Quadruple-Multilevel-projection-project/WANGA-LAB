@@ -446,3 +446,8 @@ The master index is a navigation view. Mermaid edges and GitDiagram relationship
 ## Semantic 180 — logic-book and Place-term update (2026-12-10)
 
 [Logic-book, three source-depths, and Place case — session update](docs/SEMANTIC_180_LOGIC_BOOK_AND_PLACE_TERM_UPDATE_2026-12-10.md) — records the role of *Milaot ha-Higayon*, the separate *Moreh Nevukhim* and Abulafian source-depths, the source-bounded Place test case, epistemic/retinal architecture boundaries, and unverified properties. Documentation only; no runtime or FEK change.
+
+
+## Semantic 180 — International Applied Research Consortium
+
+The dedicated call registry is [research-collaboration-calls/README.md](research-collaboration-calls/README.md). The current integrated invitation is [S180-IRC-002 — International Applied Research & Economic Consortium Call](research-collaboration-calls/CALL_001_SEMANTIC180_APPLIED_RESEARCH_AND_ECONOMIC_CONSORTIUM.md). It defines the transition to applied academic R&D and physical prototype creation, candidate university/institute consortium nodes, funded research work packages, contribution records, and separately negotiated future economic participation. Candidate institutions are not confirmed partners; dividend percentages and final legal rights remain UNKNOWN.
