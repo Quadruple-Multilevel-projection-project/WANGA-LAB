@@ -1,0 +1,149 @@
+{
+  "schema": "semantic180.backup-registry.v1",
+  "records": [
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@60af20827012",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "60af2082701212ed5eada48dacd85ef2e8ec0306",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/60af2082701212ed5eada48dacd85ef2e8ec0306",
+      "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/60af2082701212ed5eada48dacd85ef2e8ec0306/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@39ee5e70d045",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "39ee5e70d045829129e526c0ccc5b8a9a7c2f13f",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/39ee5e70d045829129e526c0ccc5b8a9a7c2f13f",
+      "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/39ee5e70d045829129e526c0ccc5b8a9a7c2f13f/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@f6ecee9850c2",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "f6ecee9850c232775cf10284a241396b2a77cff6",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/f6ecee9850c232775cf10284a241396b2a77cff6",
+      "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/f6ecee9850c232775cf10284a241396b2a77cff6/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@e39259484207",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "e39259484207d1f055587085f1f5e7f33fa4bcfc",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/e39259484207d1f055587085f1f5e7f33fa4bcfc",
+      "index_sha256": "30318e329b63c8e19719b94d487c32ef888846dc6a84b7347f230139afb9e81a",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/e39259484207d1f055587085f1f5e7f33fa4bcfc/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@ff21cef19e73",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "ff21cef19e73cc393cf037109ada3af5bfb657b7",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/ff21cef19e73cc393cf037109ada3af5bfb657b7",
+      "index_sha256": "30318e329b63c8e19719b94d487c32ef888846dc6a84b7347f230139afb9e81a",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/ff21cef19e73cc393cf037109ada3af5bfb657b7/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@92f0d6cbdbd9",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "92f0d6cbdbd9c381401f892a03dcaff61ca9b6ed",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/92f0d6cbdbd9c381401f892a03dcaff61ca9b6ed",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/92f0d6cbdbd9c381401f892a03dcaff61ca9b6ed/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "230/merge@b29bbdcc8e2c",
+      "branch": "230/merge",
+      "source_commit": "b29bbdcc8e2cd3226f1289319f8fe04c4e2e917d",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/b29bbdcc8e2cd3226f1289319f8fe04c4e2e917d",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/b29bbdcc8e2cd3226f1289319f8fe04c4e2e917d/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@05d3845719dc",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "05d3845719dcd9718ed96bec5cafe2f849d8c3b9",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/05d3845719dcd9718ed96bec5cafe2f849d8c3b9",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/05d3845719dcd9718ed96bec5cafe2f849d8c3b9/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@3c5ca00382ea",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "3c5ca00382ea1677529aadff13133915e62994d2",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/3c5ca00382ea1677529aadff13133915e62994d2",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/3c5ca00382ea1677529aadff13133915e62994d2/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    }
+  ]
+}

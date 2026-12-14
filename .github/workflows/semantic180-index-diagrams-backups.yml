@@ -1,0 +1,65 @@
+name: Semantic 180 Index Diagrams and Backup Registry
+
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md"
+      - "johnson_axiom_wiki/**/*.md"
+      - "johnson_axiom_wiki/**/*.json"
+      - "scripts/semantic180_index_maps.py"
+      - ".github/workflows/semantic180-index-diagrams-backups.yml"
+  create:
+    branches: ["**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: semantic180-index-maps-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate-and-archive:
+    if: github.event_name != 'create' || github.event.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout event branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'create' && github.event.ref || github.ref }}
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate section diagrams and append-only snapshots
+        env:
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REF_NAME: ${{ github.event_name == 'create' && github.event.ref || github.ref_name }}
+        run: python scripts/semantic180_index_maps.py
+      - name: Validate registries and Mermaid outputs
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for p in Path("johnson_axiom_wiki/registries").glob("*.json"):
+              json.loads(p.read_text(encoding="utf-8"))
+          maps = list(Path("johnson_axiom_wiki/diagrams").glob("*.md"))
+          assert maps, "No diagram maps generated"
+          assert Path("johnson_axiom_wiki/registries/DIAGRAM_REGISTRY.json").exists()
+          assert Path("johnson_axiom_wiki/registries/BACKUP_REGISTRY.json").exists()
+          print(f"Validated {len(maps)} diagram documents and both registries")
+          PY
+      - name: Commit generated maps and archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add johnson_axiom_wiki/diagrams johnson_axiom_wiki/registries johnson_axiom_wiki/backup_archive
+          if git diff --cached --quiet; then
+            echo "No generated changes"
+          else
+            git commit -m "chore(semantic180): refresh index maps and append snapshot"
+            git push
+          fi

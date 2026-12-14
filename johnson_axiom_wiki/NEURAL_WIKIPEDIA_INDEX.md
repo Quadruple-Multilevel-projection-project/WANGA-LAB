@@ -49,7 +49,13 @@
 
 ## מפת הניווט — כל דפי הוויקיפדיה
 
+**מפת האינדקס הכוללת:** [דיאגרמה מרכזית](diagrams/INDEX-MAP.md) · [מרשם כל הדיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מאגר הגיבויים והגרסאות](registries/BACKUP_REGISTRY.json) · [מילון תגיות ומדיניות שחזור](registries/REGISTRY_TAXONOMY_AND_RESTORE_POLICY.md)
+
+
 ### 1. ארכיטקטורת Johnson והגרף הנוירוני
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 
 - [מסמך־העל של WANGA-LAB — Semantic 180 / AoA / תשתית AGI](../docs/SEMANTIC_180_WANGA_LAB_MASTER_ARCHITECTURE_V1.md) — מסמך מאחד של הליבה הקוגניטיבית, אבחנת החכמה, הגרפים הפנומנליים, עומקי הארכיטקטורה, הרש״ש, המעטפות, RDMS, VTA, תיק החייטים, WANGA-X וגבולות המימוש.
 
@@ -68,6 +74,9 @@
 - [יחסי הפוסטולטים — מקום ומערכת אפיסטמית](NEURAL_WIKI_POSTULATE_RELATIONS_PLACE_EPISTEMIC.md)
 
 ### 2. מקורות יסוד ושכבות לשוניות
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 - [עץ חיים — אדם קדמון](ETZ_HAIM_ADAM_KADMON.md)
 - [אוצרות חיים — ספריית מקור](OTZROT_HAIM_LIBRARY.md)
 - [שער ההקדמות — ספריית מקור](SHAAR_HAKDAMOT_LIBRARY.md)
@@ -77,19 +86,31 @@
 - [רס״ג — שבעת מבחני הידיעה ההכרחית](SAADIA_GAON_SEVEN_TESTS_NECESSARY_KNOWLEDGE.md)
 
 ### 3. קוסמולוגיה, עולמות, נקודים ושבירה
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 - [מפת המקורות הקבליים — אדם קדמון, נקודים, מקום וניצוצות](KABBALISTIC_SOURCE_WIKI_ADAM_KADMON_NEKUDIM_PLACE_SPARKS.md)
 - [שבירת הכלים והניצוצות](SHEVIRAT_HAKELIM_SPARKS.md)
 
 ### 4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 - [אקסיומות היסוד של Johnson — אקסיומות עבודה, אקסיומות למידה ופרוטוקול ההוכחה](JOHNSON_AXIOM_FOUNDATION_AND_EVIDENCE_PROTOCOL.md)
 - [מקורות אפיסטמיים והוכחה](EPISTEMIC_SOURCES_AND_PROOF.md)
 - [רישום מקורות וגרסאות](SOURCE_REGISTER_AND_SNAPSHOTS.md)
 - [פרוטוקול מחזור ארכיטקטורה דינמי](DYNAMIC_ARCHITECTURE_CYCLE_PROTOCOL.md)
 
 ### 5. מימוש, העברה והנדסה
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/05-5-מימוש-העברה-והנדסה.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 - [מסמך העברה לצוות ההנדסה](REPAIR_HANDOFF_FOR_ENGINEERING_GROUP.md)
 
 ### 6. מאגר הנתונים של הוויקיפדיה
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 - [קטלוג 49 ערכי המחקר — articles.json](data/articles.json)
 - [מילון הקשרים וסוגי הקשתות — relations.json](data/relations.json)
 
@@ -97,6 +118,9 @@
 
 
 ### 7. שלמות קוגניטיבית, התכנסות ודגרדציה
+
+**מפת התחום:** [דיאגרמה נוכחית](diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md) · [מרשם דיאגרמות](registries/DIAGRAM_REGISTRY.json) · [מרשם גיבויים וגרסאות](registries/BACKUP_REGISTRY.json)
+
 - [Johnson Cognitive Integrity — Merging Property, דריסת מצב ודגרדציה לא־ליניארית](JOHNSON_COGNITIVE_INTEGRITY_NONLINEAR_DEGRADATION.md)
 - [מחקר מקיף — דגרדציה קוגניטיבית לא־ליניארית](NCD-002_NONLINEAR_COGNITIVE_DEGRADATION.md)
 - [מאגר המודול והמדדים — cognitive_integrity_module.json](data/cognitive_integrity_module.json)

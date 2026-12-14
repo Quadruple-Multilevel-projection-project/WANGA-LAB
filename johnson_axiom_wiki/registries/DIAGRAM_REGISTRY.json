@@ -1,0 +1,500 @@
+{
+  "schema": "semantic180.diagram-registry.v1",
+  "records": [
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@60af20827012",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "60af2082701212ed5eada48dacd85ef2e8ec0306",
+      "generated_at": "2026-12-14T12:58:35.156852+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 15,
+          "sha256": "6d5c163d1a8f8f5400b514f3ed3d96758a11cf55338e92e0c55449b72837b5de"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 7,
+          "sha256": "6538fcbba6c1a6fefd703cb2c3705a9606b06fc6c5bdbecd9aa6ab92b9c85aa6"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 2,
+          "sha256": "a07450ff2b99c04d31e9dd3f52d3f2d485a5fa40b9b35407891fae9ad10eb11c"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 4,
+          "sha256": "7572e9200f6c86bf21ef4a1b0746552e954a99aaee5e5bb64dc53590cf9e8bcd"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 1,
+          "sha256": "d9857ee1ca18a1e67bbc911b25e250ac92afd09d1a01620d73ddf4fa1eee586a"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 2,
+          "sha256": "ab74730256ea7ce027a79b58ae7d464a3c5653a78c6d4a880fdfecc9875ca1fd"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 9,
+          "sha256": "3d885d7de7305e44ac0e6fd7eb264fe33091e705078660bf5657c8cde50ae91b"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@39ee5e70d045",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "39ee5e70d045829129e526c0ccc5b8a9a7c2f13f",
+      "generated_at": "2026-12-14T12:58:50.946725+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 15,
+          "sha256": "6d5c163d1a8f8f5400b514f3ed3d96758a11cf55338e92e0c55449b72837b5de"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 7,
+          "sha256": "6538fcbba6c1a6fefd703cb2c3705a9606b06fc6c5bdbecd9aa6ab92b9c85aa6"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 2,
+          "sha256": "a07450ff2b99c04d31e9dd3f52d3f2d485a5fa40b9b35407891fae9ad10eb11c"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 4,
+          "sha256": "7572e9200f6c86bf21ef4a1b0746552e954a99aaee5e5bb64dc53590cf9e8bcd"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 1,
+          "sha256": "d9857ee1ca18a1e67bbc911b25e250ac92afd09d1a01620d73ddf4fa1eee586a"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 2,
+          "sha256": "ab74730256ea7ce027a79b58ae7d464a3c5653a78c6d4a880fdfecc9875ca1fd"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 9,
+          "sha256": "3d885d7de7305e44ac0e6fd7eb264fe33091e705078660bf5657c8cde50ae91b"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@f6ecee9850c2",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "f6ecee9850c232775cf10284a241396b2a77cff6",
+      "generated_at": "2026-12-14T13:00:01.777536+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "08c0fd5be71772779ebbdcbc6e33fa1cae907ffe641f221db451374f760c7de9",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 15,
+          "sha256": "6d5c163d1a8f8f5400b514f3ed3d96758a11cf55338e92e0c55449b72837b5de"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 7,
+          "sha256": "6538fcbba6c1a6fefd703cb2c3705a9606b06fc6c5bdbecd9aa6ab92b9c85aa6"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 2,
+          "sha256": "a07450ff2b99c04d31e9dd3f52d3f2d485a5fa40b9b35407891fae9ad10eb11c"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 4,
+          "sha256": "7572e9200f6c86bf21ef4a1b0746552e954a99aaee5e5bb64dc53590cf9e8bcd"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 1,
+          "sha256": "d9857ee1ca18a1e67bbc911b25e250ac92afd09d1a01620d73ddf4fa1eee586a"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 2,
+          "sha256": "ab74730256ea7ce027a79b58ae7d464a3c5653a78c6d4a880fdfecc9875ca1fd"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 9,
+          "sha256": "3d885d7de7305e44ac0e6fd7eb264fe33091e705078660bf5657c8cde50ae91b"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@e39259484207",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "e39259484207d1f055587085f1f5e7f33fa4bcfc",
+      "generated_at": "2026-12-14T13:00:21.707041+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "30318e329b63c8e19719b94d487c32ef888846dc6a84b7347f230139afb9e81a",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 18,
+          "sha256": "9eab0d75f87145d12fa9146161dfc4cb7b92b8ea39bb9a5f9d2f6c43af20fbc2"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 10,
+          "sha256": "a7ec187d7fd658fa1fc5396d9af9bf79c392ef8cce37908c609bd780a6f7ca7a"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 5,
+          "sha256": "c4ce09d417c94315f4f9bff30ee5be8cc0951bbe9e893121946a5c7ed921cda6"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 7,
+          "sha256": "833bbb4bb20e1e2cb59160343818788b13eb5a37b0a639248123f0ee6c27d689"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 4,
+          "sha256": "7953b792302b0609e9450d96f0f91819e3a2e86947dcac6e94aca9211a68598e"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 5,
+          "sha256": "9b45eccd7f29725f2aa988f08ca3f8754b8ee87e3ef66d057854bebf632f29f1"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 12,
+          "sha256": "dad9578bc573227d731a221bf607fba668f44c12db0a19bce778b238d87f5a08"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@ff21cef19e73",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "ff21cef19e73cc393cf037109ada3af5bfb657b7",
+      "generated_at": "2026-12-14T13:00:48.515322+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "30318e329b63c8e19719b94d487c32ef888846dc6a84b7347f230139afb9e81a",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 18,
+          "sha256": "9eab0d75f87145d12fa9146161dfc4cb7b92b8ea39bb9a5f9d2f6c43af20fbc2"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 10,
+          "sha256": "a7ec187d7fd658fa1fc5396d9af9bf79c392ef8cce37908c609bd780a6f7ca7a"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 5,
+          "sha256": "c4ce09d417c94315f4f9bff30ee5be8cc0951bbe9e893121946a5c7ed921cda6"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 7,
+          "sha256": "833bbb4bb20e1e2cb59160343818788b13eb5a37b0a639248123f0ee6c27d689"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 4,
+          "sha256": "7953b792302b0609e9450d96f0f91819e3a2e86947dcac6e94aca9211a68598e"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 5,
+          "sha256": "9b45eccd7f29725f2aa988f08ca3f8754b8ee87e3ef66d057854bebf632f29f1"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 12,
+          "sha256": "dad9578bc573227d731a221bf607fba668f44c12db0a19bce778b238d87f5a08"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@92f0d6cbdbd9",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "92f0d6cbdbd9c381401f892a03dcaff61ca9b6ed",
+      "generated_at": "2026-12-14T13:00:59.429919+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 18,
+          "sha256": "9eab0d75f87145d12fa9146161dfc4cb7b92b8ea39bb9a5f9d2f6c43af20fbc2"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 10,
+          "sha256": "a7ec187d7fd658fa1fc5396d9af9bf79c392ef8cce37908c609bd780a6f7ca7a"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 5,
+          "sha256": "c4ce09d417c94315f4f9bff30ee5be8cc0951bbe9e893121946a5c7ed921cda6"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 7,
+          "sha256": "833bbb4bb20e1e2cb59160343818788b13eb5a37b0a639248123f0ee6c27d689"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 4,
+          "sha256": "7953b792302b0609e9450d96f0f91819e3a2e86947dcac6e94aca9211a68598e"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 5,
+          "sha256": "9b45eccd7f29725f2aa988f08ca3f8754b8ee87e3ef66d057854bebf632f29f1"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 12,
+          "sha256": "dad9578bc573227d731a221bf607fba668f44c12db0a19bce778b238d87f5a08"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "230/merge@b29bbdcc8e2c",
+      "branch": "230/merge",
+      "source_commit": "b29bbdcc8e2cd3226f1289319f8fe04c4e2e917d",
+      "generated_at": "2026-12-14T13:01:04.079552+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 18,
+          "sha256": "9eab0d75f87145d12fa9146161dfc4cb7b92b8ea39bb9a5f9d2f6c43af20fbc2"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 10,
+          "sha256": "a7ec187d7fd658fa1fc5396d9af9bf79c392ef8cce37908c609bd780a6f7ca7a"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 5,
+          "sha256": "c4ce09d417c94315f4f9bff30ee5be8cc0951bbe9e893121946a5c7ed921cda6"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 7,
+          "sha256": "833bbb4bb20e1e2cb59160343818788b13eb5a37b0a639248123f0ee6c27d689"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 4,
+          "sha256": "7953b792302b0609e9450d96f0f91819e3a2e86947dcac6e94aca9211a68598e"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 5,
+          "sha256": "9b45eccd7f29725f2aa988f08ca3f8754b8ee87e3ef66d057854bebf632f29f1"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 12,
+          "sha256": "dad9578bc573227d731a221bf607fba668f44c12db0a19bce778b238d87f5a08"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@05d3845719dc",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "05d3845719dcd9718ed96bec5cafe2f849d8c3b9",
+      "generated_at": "2026-12-14T13:01:16.378531+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 18,
+          "sha256": "9eab0d75f87145d12fa9146161dfc4cb7b92b8ea39bb9a5f9d2f6c43af20fbc2"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 10,
+          "sha256": "a7ec187d7fd658fa1fc5396d9af9bf79c392ef8cce37908c609bd780a6f7ca7a"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 5,
+          "sha256": "c4ce09d417c94315f4f9bff30ee5be8cc0951bbe9e893121946a5c7ed921cda6"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 7,
+          "sha256": "833bbb4bb20e1e2cb59160343818788b13eb5a37b0a639248123f0ee6c27d689"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 4,
+          "sha256": "7953b792302b0609e9450d96f0f91819e3a2e86947dcac6e94aca9211a68598e"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 5,
+          "sha256": "9b45eccd7f29725f2aa988f08ca3f8754b8ee87e3ef66d057854bebf632f29f1"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 12,
+          "sha256": "dad9578bc573227d731a221bf607fba668f44c12db0a19bce778b238d87f5a08"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    },
+    {
+      "record_id": "feature/semantic180-diagram-and-backup-registry-v1@3c5ca00382ea",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "3c5ca00382ea1677529aadff13133915e62994d2",
+      "generated_at": "2026-12-14T13:02:03.696103+00:00",
+      "index_path": "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "overview_map": "johnson_axiom_wiki/diagrams/INDEX-MAP.md",
+      "section_maps": [
+        {
+          "section": "1. ארכיטקטורת Johnson והגרף הנוירוני",
+          "path": "johnson_axiom_wiki/diagrams/01-1-ארכיטקטורת-johnson-והגרף-הנוירוני.md",
+          "items": 15,
+          "sha256": "6d5c163d1a8f8f5400b514f3ed3d96758a11cf55338e92e0c55449b72837b5de"
+        },
+        {
+          "section": "2. מקורות יסוד ושכבות לשוניות",
+          "path": "johnson_axiom_wiki/diagrams/02-2-מקורות-יסוד-ושכבות-לשוניות.md",
+          "items": 7,
+          "sha256": "6538fcbba6c1a6fefd703cb2c3705a9606b06fc6c5bdbecd9aa6ab92b9c85aa6"
+        },
+        {
+          "section": "3. קוסמולוגיה, עולמות, נקודים ושבירה",
+          "path": "johnson_axiom_wiki/diagrams/03-3-קוסמולוגיה-עולמות-נקודים-ושבירה.md",
+          "items": 2,
+          "sha256": "a07450ff2b99c04d31e9dd3f52d3f2d485a5fa40b9b35407891fae9ad10eb11c"
+        },
+        {
+          "section": "4. אפיסטמולוגיה, ראיות ומתודולוגיית מחקר",
+          "path": "johnson_axiom_wiki/diagrams/04-4-אפיסטמולוגיה-ראיות-ומתודולוגיית-מחקר.md",
+          "items": 4,
+          "sha256": "7572e9200f6c86bf21ef4a1b0746552e954a99aaee5e5bb64dc53590cf9e8bcd"
+        },
+        {
+          "section": "5. מימוש, העברה והנדסה",
+          "path": "johnson_axiom_wiki/diagrams/05-5-מימוש-העברה-והנדסה.md",
+          "items": 1,
+          "sha256": "d9857ee1ca18a1e67bbc911b25e250ac92afd09d1a01620d73ddf4fa1eee586a"
+        },
+        {
+          "section": "6. מאגר הנתונים של הוויקיפדיה",
+          "path": "johnson_axiom_wiki/diagrams/06-6-מאגר-הנתונים-של-הוויקיפדיה.md",
+          "items": 2,
+          "sha256": "ab74730256ea7ce027a79b58ae7d464a3c5653a78c6d4a880fdfecc9875ca1fd"
+        },
+        {
+          "section": "7. שלמות קוגניטיבית, התכנסות ודגרדציה",
+          "path": "johnson_axiom_wiki/diagrams/07-7-שלמות-קוגניטיבית-התכנסות-ודגרדציה.md",
+          "items": 9,
+          "sha256": "3d885d7de7305e44ac0e6fd7eb264fe33091e705078660bf5657c8cde50ae91b"
+        }
+      ],
+      "map_scope": "navigation-only",
+      "semantic_validation": "not_performed"
+    }
+  ]
+}
