@@ -213,3 +213,10 @@
 - [Tribal Archery — Semantic 180 component register v0.1](https://github.com/tribal-archery/-logicl-neural-order/blob/master/components/SEMANTIC_180_COMPONENT_REGISTER_V0_1.md) — twenty architectural responsibility domains and their unresolved engineering boundaries.
 
 This is a publication mirror in an existing public repository. It does not imply that twenty separate repositories were created, that private repositories were made public, or that the architecture has been implemented or empirically validated.
+
+
+## International applied research consortium and calls
+
+- [International Applied Research & Economic Consortium Call — S180-IRC-002](../research-collaboration-calls/CALL_001_SEMANTIC180_APPLIED_RESEARCH_AND_ECONOMIC_CONSORTIUM.md) — integrated international invitation for applied academic research, physical prototype creation, university and research-institute consortium placement, funded work packages, institutional sustainability, and future economic participation under separately negotiated agreements.
+- [Research Collaboration Calls Registry](../research-collaboration-calls/README.md) — dedicated versioned directory for current and future institutional calls.
+- [Original technical research call — S180-IRC-001](SEMANTIC180_INTERNATIONAL_RESEARCH_COLLABORATION_CALL_001.md) — retained as the earlier technical brief and source history.
