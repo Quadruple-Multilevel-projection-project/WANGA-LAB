@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PROVISIONAL_FROM_USER_SUPPLIED_WIKI_S180_MASTER_v4.0",
+  "note": "Identity registry only. The supplied v4.0 master remains the source for full descriptions. Registration does not promote a term to a verified axiom.",
+  "gates": [
+    {
+      "name": "Gate_1_Foundations",
+      "range": "1-11",
+      "entries": [
+        "Unit",
+        "Wheel",
+        "Positional Value",
+        "Scale",
+        "Permutation",
+        "Invariant",
+        "Midpoint Bisection",
+        "Motion/Vocalization",
+        "Asymmetry of Relation and Content",
+        "Libra/Modular Control",
+        "Semantic Noise"
+      ]
+    },
+    {
+      "name": "Gate_2_Time_and_Cycles",
+      "range": "12-19",
+      "entries": [
+        "Cyclic Space",
+        "Aspect/Angular Relation",
+        "Positional Dignity",
+        "Pivot Node",
+        "Dynamic Conjunction",
+        "Cycle Synchronization/Ibbur",
+        "State Snapshot",
+        "Law of Total Correspondence"
+      ]
+    },
+    {
+      "name": "Gate_3_Morphology",
+      "range": "20-27",
+      "entries": [
+        "Semantic Root",
+        "Pattern/Binyan",
+        "Link Operator/Service Letter",
+        "Structured Latent Letter",
+        "Assimilation and Dagesh",
+        "Morphological Flexibility",
+        "Prosodic Balance",
+        "Construct Syntax"
+      ]
+    },
+    {
+      "name": "Gate_4_Consciousness",
+      "range": "28-33",
+      "entries": [
+        "Decoding Observer",
+        "Extraction of Invariant",
+        "Middle Measure",
+        "Choice Point",
+        "Higher Transformation",
+        "Interpretive Measure/Peshat"
+      ]
+    },
+    {
+      "name": "Gate_5_Linguistic_Logic_TANTA",
+      "range": "34-40",
+      "entries": [
+        "Three Orthogonal Planes",
+        "Maimonides Gates 13-14",
+        "Upper/Lower Hierarchy",
+        "Six Definition Configurations",
+        "Stereographic Projection Bet-to-Aleph",
+        "Three-Alphabet Matrix 333",
+        "Tagin Vectors 403 and Phase Jump"
+      ]
+    },
+    {
+      "name": "Gate_6_Hyper_Pyramid",
+      "range": "41-46",
+      "entries": [
+        "Categorical Hyper-Pyramid",
+        "Logic Functor F1",
+        "Logic Functor F2",
+        "Logic Functor F3",
+        "Logic Functor F4",
+        "Interdimensional Projection"
+      ]
+    },
+    {
+      "name": "Gate_7_Recursion_MetaMath",
+      "range": "47-60",
+      "entries": [
+        "AIPREFIELD",
+        "Collapse and Appearance Event",
+        "Qualitative Node Placement",
+        "Topological Knot and Stabilized Root",
+        "42-to-231-to-33/66-to-P0 Hierarchy",
+        "Ninth Attractor H=pi/9",
+        "Structured Resonance CODES/PAS",
+        "Time as Collapse Projection",
+        "Intelligible/Third Method",
+        "Complete Truth vs Absolute Truth",
+        "Non-Dual Convergence",
+        "Logic of Mathematics",
+        "Combinatorial Equivalence Class",
+        "Seal Within a Seal/32 Paths"
+      ]
+    }
+  ]
+}

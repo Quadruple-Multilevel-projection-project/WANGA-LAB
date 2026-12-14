@@ -1,0 +1,40 @@
+ID	Layer_Or_Method	GitHub_Path	Module_Name	Lexicon_Values	Source_Tags	Architectural_Role_And_Edges
+00.01	Unified_Macro_Method	architecture/00_aiprefield_and_singularity.md	AIPREFIELD_And_Singularity	47,51	180S-MOD;ARI-SRC;SY-IE-SRC	Pre-measurement intake; proposed 42→231→33/66→P*_0 chain; derivation not yet verified
+00.02	Unified_Macro_Method	architecture/00_three_orthogonal_planes.md	Three_Orthogonal_Planes	34	180S-MOD;MAIM-SRC	Separates ontological, analytical and logical planes
+00.03	Unified_Macro_Method	architecture/00_six_definition_configs.md	Six_Definition_Configurations	37	180S-MOD;MAIM-SRC	Six configurations and PASS/LOCK/ABSTAIN; exact source crosswalk open
+00.04	Unified_Macro_Method	architecture/00_hyper_pyramid_functors.md	Hyper_Pyramid_Functors_F1_F4	41-46	180S-MOD;GR-SRC	Candidate categorical organization and four typed transition maps; laws not yet specified
+00.05	Unified_Macro_Method	architecture/00_intelligible_non_dual.md	Intelligible_Non_Dual_Synthesis	55-60	180S-MOD;MAIM-SRC;ABUL-SRC	Source-bounded synthesis; non-dual equation retained as project formulation
+00.06	Unified_Macro_Method	data/lexicon_60_registry.json	Axiomatic_Lexicon_60_Entries	1-60	ALL-TAGS	60-entry registry; provisional status preserved
+01.1A	Method_1_IE_RSG	methods/method_1/positional_unit_wheel.md	Positional_Unit_And_Wheel	1-4	SY-IE-SRC;IN-AR-SRC;GR-SRC;ABUL-SRC	Unit, zero/place holder, place value and base-ten recursion
+01.1B	Method_1_IE_RSG	methods/method_1/modular_libra_invariants.md	Modular_Libra_And_Invariants	5-11	SY-IE-SRC;IN-AR-SRC;GR-SRC;180S-MOD	Permutations, invariants, midpoint, motion, content/link distinction and modular checks
+01.1C	Method_1_IE_RSG	methods/method_1/cyclic_time_aspects.md	Cyclic_Time_And_Aspects	12-19	SY-IE-SRC;GR-SRC;IN-AR-SRC;ABUL-SRC;180S-MOD	Cyclic geometry, angular relations, pivots, conjunction, calendar synchronization and state snapshot
+01.1D	Method_1_IE_RSG	methods/method_1/morphology_roots_engine.md	Morphology_And_Roots_Engine	20-27	SY-IE-SRC	Root, pattern, service letters, latent letters, assimilation, weak roots, prosody and construct relations
+01.2A	Method_2_Abulafia_Arizal	methods/method_2/matrix_231_permutations.md	Matrix_231_And_Milui	5,59	ABUL-SRC;SY-IE-SRC;180S-MOD	231 source gates retained; PCE 31_04 contains 11×21 directed-looking records including reversals; classical enumeration crosswalk UNKNOWN
+01.2B	Method_2_Abulafia_Arizal	methods/method_2/vector_agent_3d.md	Vector_Agent_And_Stereo_Proj	8,38	ABUL-SRC;ARI-SRC;180S-MOD	Agent/vocalization and projection proposal; standard stereographic codomain issue flagged
+01.2C	Method_2_Abulafia_Arizal	methods/method_2/tanta_4_layers_projection.md	TANTA_4_Layers_Projection	39,40,48,49	ARI-SRC;ABUL-SRC;180S-MOD	TANTA source hierarchy and modern four-layer projection; mapping is not source identity
+01.2D	Method_2_Abulafia_Arizal	methods/method_2/crystal_lattice_230_231.md	Crystal_Lattice_230_231	45,50	180S-MOD;ARI-SRC;SY-IE-SRC	Candidate mapping between 230 crystallographic groups and 231 letter pairs; isomorphism not established
+01.2E	Method_2_Abulafia_Arizal	methods/method_2/sod_5_maaseh_bereshit.md	Sod_5_Maaseh_Bereshit	Sod_5 122-124	ABUL-SRC;MAIM-SRC	Ten names / ten days structure; exact passage-level verification required
+01.3A	Method_3_Rambam_Logic	methods/method_3/millot_hahigayon_14_gates.md	Millot_Hahigayon_14_Gates	35,36	MAIM-SRC;180S-MOD	Terms, equivocation, speech modes and genus/species hierarchy; edition/term coverage audit open
+01.3B	Method_3_Rambam_Logic	methods/method_3/continuum_vs_discrete.md	Continuum_Vs_Discrete_Bridge	52-54	MAIM-SRC;180S-MOD	Continuum/discrete comparison, time projection, feedback and resonance proposals
+01.3C	Method_3_Rambam_Logic	methods/method_3/epistemic_boundary_guard.md	Epistemic_Boundary_Guard	28-33	MAIM-SRC;SY-IE-SRC;GR-SRC;ABUL-SRC	Observer, abstraction, midpoint, choice, transformation and plain reading
+01.3D	Method_3_Rambam_Logic	methods/method_3/action_guard_e0.md	Action_Guard_E0_Validator	11,34,37	MAIM-SRC;180S-MOD	Fail-closed contradiction/noise guard and PASS/LOCK/ABSTAIN
+02.01	Autonomous_Vector_A	vectors/vector_a_quantum_phase.md	Vector_A_Quantum_Phase	1-60 projected	180S-MOD;GR-SRC	Quantum-domain comparison only; no quantum identity asserted
+02.02	Autonomous_Vector_B	vectors/vector_b_strings_topology.md	Vector_B_Strings_Topology	1-60 projected	180S-MOD;ARI-SRC	String/topology comparison only; no physical equivalence asserted
+02.03	Autonomous_Vector_C	vectors/vector_c_meaning_language.md	Vector_C_Meaning_Language	1-60 projected	SY-IE-SRC;MAIM-SRC;ABUL-SRC	M-domain source-language and meaning projection
+03.01	Cross_Mapping_Audit	cross_mapping/functor_mapping_33_to_60.csv	Functor_Mapping_33_To_60	1-60	ALL-TAGS	Crosswalk across gates, vectors, configs and candidate functors
+03.02	Cross_Mapping_Audit	cross_mapping/provenance_tags_protocol.md	Provenance_Tags_Protocol	1-60	ALL-TAGS	Seven source classes and epistemic boundaries
+03.03	Cross_Mapping_Audit	cross_mapping/astronomical_systems_audit.md	Astronomical_Systems_3_7_12	12-19,37	SY-IE-SRC;GR-SRC	3/7/12 and 27/28/36/48 crosswalk; historical and mathematical checks open
+03.04	Cross_Mapping_Audit	cross_mapping/otzar_eden_ganuz_matrices.md	Otzar_Eden_Ganuz_Matrices	59,60	ABUL-SRC;180S-MOD	Nested finite matrices and 32 paths; source-locator audit required
+04.01	Verification_Tests	verification/test_bet_to_aleph_pipeline.md	Pipeline_Bet_To_Aleph_Test	1-60	ALL-TAGS	Integration test specification; Delta=0 and LOCK are targets, not current results
+04.02	Verification_Tests	verification/forensic_drift_auditor.md	Forensic_Drift_Auditor	40,52	ARI-SRC;180S-MOD	Rishimu/feedback-based drift audit proposal; replay evidence required
+00.07	Unified_Master_Index	architecture/MASTER_INDEX_V0_2.md	Unified_Master_Index_v0_2	All	ALL-TAGS	Inclusive navigation across M/L/Q/S/PCE; preserves source corpora and method/channel axes
+00.08	Unified_Master_Index	architecture/RECURSIVE_METHOD_INTEGRATION_INDEX_V0_2.md	Recursive_Three_Method_Integration_Index	All	ALL-TAGS	Detailed recursive method/submethod taxonomy and cross-method integration contracts
+01.3E	Method_3_Rambam_Logic	methods/method_3/chapter10_five_universals_ten_categories.md	Five_Universals_Ten_Categories	MAIM-CH10	MAIM-SRC	Five predicables distinct from ten categories; category hierarchies and definition/description
+01.3F	Method_3_Rambam_Logic	methods/method_3/chapters11_13_distinctions.md	Chapters_11_13_Distinctions	MAIM-CH11-13	MAIM-SRC	Per se/per accidens, potential/actual, opposition, priority, correlation and homonymy
+01.3G	Method_3_Rambam_Logic	formalism/recursive_taxonomy_and_predication.md	Recursive_Taxonomy_And_Predication	MAIM-CH10	MAIM-SRC;180S-MOD	Typed forests per category and separate predicable-role layer
+02.04	Operation_Channel_Axis	formalism/three_math_channels_and_core_primitives.md	Calc_Geom_Sem_Channels	MATH-PRIMITIVES-5	180S-MOD	Three operation channels are orthogonal to historical M1/M2/M3; five primitives remain proposed
+03.05	Source_Audit	 sources/NEW_PDF_EXTRACTION_AUDIT.md	New_PDF_Extraction_Audit	All	PDF-COMPILATION	Separates extracted compilation material from independently verified source claims
+03.06	PCE_Integration_Audit	sources/PCE_31_LAYER_AUDIT.md	PCE_31_Layer_Audit	31_00-31_09	PCE-SRC	Full extraction of ten additional sheets with pending fields and source-status limits
+04.03	Verification_Tests	verification/231_gate_enumeration_audit.md	Gate_231_Enumeration_Audit	231	PCE-SRC;SY-IE-SRC	231-row 11×21 pair pattern audited; equivalence to classical unordered gates remains UNKNOWN
+03.07	Source_Audit	sources/NEW_PDF_CORE_MATHEMATICAL_DICTIONARY.md	New_PDF_Core_Mathematical_Dictionary	11 nodes; 12 edges	PDF-COMPILATION	Detailed extraction of candidate primitives/operators/formulas; status PROPOSAL/UNKNOWN
+01.3H	Method_3_Rambam_Logic	methods/method_3/chapters01_14_term_inventory.md	Chapters_01_14_175_Term_Inventory	175 terms	MAIM-SRC	Fourteen chapters and 175 terms verified in Efros translation; Chapter XIV four mathematical branches

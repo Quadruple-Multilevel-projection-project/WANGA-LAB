@@ -244,3 +244,12 @@ This is a publication mirror in an existing public repository. It does not imply
 - [International Applied Research & Economic Consortium Call — S180-IRC-002](../research-collaboration-calls/CALL_001_SEMANTIC180_APPLIED_RESEARCH_AND_ECONOMIC_CONSORTIUM.md) — integrated international invitation for applied academic research, physical prototype creation, university and research-institute consortium placement, funded work packages, institutional sustainability, and future economic participation under separately negotiated agreements.
 - [Research Collaboration Calls Registry](../research-collaboration-calls/README.md) — dedicated versioned directory for current and future institutional calls.
 - [Original technical research call — S180-IRC-001](SEMANTIC180_INTERNATIONAL_RESEARCH_COLLABORATION_CALL_001.md) — retained as the earlier technical brief and source history.
+
+
+## Semantic 180 — Mathematical Meaning Language (M domain)
+
+- [M-domain architecture and repository index](../semantic_180_mathematical_meaning_language/README.md) — additive v1 baseline: 60-value registry, module map, mathematical formalism register, source/provenance contracts, PCE workbook inventory and Mermaid architecture maps.
+- [M-domain master architecture](../semantic_180_mathematical_meaning_language/architecture/MASTER_ARCHITECTURE.md)
+- [M-domain formalism register](../semantic_180_mathematical_meaning_language/formalism/FORMALISM_REGISTER.md)
+
+This is a staged subproject within WANGA-LAB, not a newly created standalone repository. It does not replace the Q/S/M/L four-repository plan or the existing Neural Wikipedia / Logic Wiki.
