@@ -24,3 +24,7 @@ Uploaded file: “שפת מתמטיקה של הלוגיקה ושל משמעות 
 ## Primary logical cross-check
 Maimonides, Treatise on Logic, ed. Israel Efros, Chapter X, pp. 51–54: https://janos.cs.technion.ac.il/MAIMONIDES-TREATISE-ON-LOGIC.pdf#page=18
 Hebrew locator: https://or-breslev.co.il/library/כתבי-הרמבם/מלות-ההגיון/שער-י/
+
+
+## Independent verification added
+The Efros translation independently confirms that the Treatise on Logic has 14 chapters and 175 terms. Chapter XIV identifies three senses of logos (rational faculty, inner speech, external speech), says logic is an instrument to science, and lists arithmetic, geometry, astronomy and music as the four foundational mathematical branches. The 14 chapter term counts are tabulated in methods/method_3/chapters01_14_term_inventory.md. The 14-chapter/175-term count is VERIFIED against this translation; mapping it to 14 software gates or 175 PCE receptors remains PROPOSAL.
