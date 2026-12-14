@@ -2,7 +2,7 @@
 **ID:** S180-3MATH-LOGIC-INDEX-001  
 **Version:** 0.1.0  
 **Status:** Research index / teaching plan. Proposed mappings are not proofs.  
-**Second Brain record:** [Document 1142 — Mathematical Language Master Index & Four-Repository Plan](https://secondbrain.example/document/1142)  
+**Second Brain record:** Second Brain document 1142 — “Mathematical Language Master Index & Four-Repository Plan” (document ID reference; no share URL available in this session)  
 **Parent research records:** Second Brain 1138 (three mathematical languages), 1124 (mathematical meaning language), 1065 (project master), 1140 (Q/S/M domain map).
 
 > This page is an additive navigation layer. It does not replace the existing Logic Wiki, Johnson Axiom Neural Wiki, or the WANGA-LAB master index. It keeps Q, S and M distinct and uses L as a comparison/validation layer.
