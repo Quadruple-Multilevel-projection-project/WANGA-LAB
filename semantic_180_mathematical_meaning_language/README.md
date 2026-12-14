@@ -58,3 +58,10 @@ This branch contains an architecture and registry baseline. It does not yet impl
 ## New architecture distinction
 
 The historical method families M1/M2/M3 are indexed separately from the compilation's operation channels Calc/Geom/Sem and from its four resolution levels. The five mathematical primitives proposed in the compilation are also distinct from Rambam's five predicables.
+
+
+## Five-repository topology
+- [Five-repository topology and index contracts](architecture/FIVE_REPOSITORY_TOPOLOGY_V0_1.md)
+- [Five-repository topology diagram](diagrams/five_repository_topology.md)
+
+The proposed five-repository model is S180-MASTER plus L/Q/S/M. M contains the three historical methods M1/M2/M3. Q/S/M are the three mathematical-language domains; M1/M2/M3 are not those domains. Standalone repository creation remains pending; this branch stages the topology only.
