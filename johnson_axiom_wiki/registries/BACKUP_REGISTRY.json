@@ -176,6 +176,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "feature/s180-mathematical-meaning-language-v1@132d24384607",
+      "branch": "feature/s180-mathematical-meaning-language-v1",
+      "source_commit": "132d24384607a093d1c6f2b8659cb11b9a61ccc2",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/132d24384607a093d1c6f2b8659cb11b9a61ccc2",
+      "index_sha256": "e7b7423c9fd945a24224dc148d9e709e1baefda4d1110a099e3e8027eee13061",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/132d24384607a093d1c6f2b8659cb11b9a61ccc2/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
