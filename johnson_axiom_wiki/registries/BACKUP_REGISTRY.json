@@ -112,6 +112,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "feature/semantic180-diagram-and-backup-registry-v1@05d3845719dc",
+      "branch": "feature/semantic180-diagram-and-backup-registry-v1",
+      "source_commit": "05d3845719dcd9718ed96bec5cafe2f849d8c3b9",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/05d3845719dcd9718ed96bec5cafe2f849d8c3b9",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/05d3845719dcd9718ed96bec5cafe2f849d8c3b9/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
