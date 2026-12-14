@@ -37,3 +37,14 @@ The workbook's own master index states that the uploaded Sefaria PDF was a login
 - Record source row IDs and sheet coordinates for each imported claim.
 - Identify placeholders and seeded rows.
 - Hash both original workbooks and store them as immutable source artifacts.
+
+
+## Cell-level extraction of the 31_* layer
+
+The ten additional sheets have now been inspected at cell-content level and summarized in [PCE_31_LAYER_AUDIT.md](PCE_31_LAYER_AUDIT.md). The extraction records 620 agent rows, six wheel assignments, 48 constellation groups, 231 gate-placement rows, 1028 star-slot rules, 3D/4D coordinate proposals, nested capsule levels N=0..3, a drift correction log and a ten-step activation checklist. It does not claim runtime activation.
+
+### Open data constraints
+
+- Sheet 31_05 says full stellar coordinates are pending and must come from the cited external catalog; sample coordinates are not production.
+- Sheet 31_04 has 231 unique pair strings but only 11 first-letter groups × 21 second-letter choices, including reversed pairs. This is not established as the classical unordered 231-pair set; see [231 gate enumeration audit](../verification/231_gate_enumeration_audit.md).
+- The 3D/4D and nested capsule sheets are proposals/specifications and require dimensional, geometric and uniqueness validation.
