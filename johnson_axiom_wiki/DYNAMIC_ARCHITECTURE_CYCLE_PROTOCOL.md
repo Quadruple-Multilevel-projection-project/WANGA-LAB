@@ -163,3 +163,14 @@ Keep the research catalog separate from FEK, runtime permissions, secrets, ident
 ## 10. Current baseline — Cycle 002
 
 The existing handoff records 47 article records, 33 architecture/hardware taxonomy entries and 24 relation edges for Cycle 002. These are values of that recorded snapshot, not live counts. The taxonomy includes a starting set of Transformer, MoE, state-space/recurrent, linear-attention, RAG, graph-memory, agentic/multi-agent, symbolic planning, test-time compute, verifier, JEPA/world-model, neuro-symbolic, continual-learning, liquid-network and hardware families. The taxonomy itself marks candidates as requiring primary-source and implementation review. Do not relabel this baseline as exhaustive or fully verified.
+
+
+## 11. Mandatory Ari-derived source/transmission gate
+
+Every article, axiom, claim, extraction, graph edge, diagram, model, formula, code artifact or publication derived from the writings of the Ari must pass through the [Ari–Rashash historical transmission and derivation pipeline](ARIZAL_RASHASH_TRANSMISSION_AND_DERIVATION_PIPELINE_V1.md) before acceptance or propagation as derived knowledge.
+
+This is not only a retrospective self-overwrite check. It is the continuing research pipeline: trace backward through antecedent sources and witnesses; preserve the Ari/Chaim Vital textual and editorial layers; continue through the Rashash and *Nahar Shalom*; trace later works, editions, commentaries, diagrams and transmission practices to the present; and use the same gates for future Johnson Language and Wiki derivations.
+
+Required gate order: source/witness identification → literal source preservation → transmission/editorial-layer mapping → distinction and relation extraction → comparison across relevant historical stations → self-overwrite/drift check → derivation → equivalence check → versioned preservation → explicit approval state. Missing evidence remains UNKNOWN. A direct teacher/student relation is never inferred merely from chronological proximity or thematic similarity.
+
+**Enforcement boundary:** this protocol records a mandatory project requirement. It is not evidence that automated blocking is already implemented. Runtime enforcement is complete only after repeatable tests demonstrate that an Ari-derived artifact cannot be accepted, propagated or published without passing the gate.
