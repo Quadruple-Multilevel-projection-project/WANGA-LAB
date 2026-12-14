@@ -1,5 +1,5 @@
 # 01.2A — Matrix 231 and milui
-**Lexicon:** 5, 59 · **Status:** combinatorial baseline verified mathematically; source mapping open.
+**Lexicon:** 5, 59 · **Status:** C(22,2)=231 verified as a mathematical count; source mapping and PCE workbook enumeration remain open.
 
 For a 22-element set, unordered pairs of distinct elements are (\binom{22}{2}=231). Ordered pairs are (22^2=484); diagonal pairs number 22. These are different spaces. A 22×22 matrix may encode directed relations, while a 231-edge set encodes unordered non-diagonal pairs. State which one is used at each layer.
 
