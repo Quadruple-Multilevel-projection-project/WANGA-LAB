@@ -15,6 +15,8 @@ A graph, equation, diagram, model, or implementation is a representation; none m
 ## Architecture
 
 - `architecture/MASTER_ARCHITECTURE.md` — layer definitions and contracts.
+- `architecture/MASTER_INDEX_V0_2.md` — inclusive cross-project index.
+- `architecture/RECURSIVE_METHOD_INTEGRATION_INDEX_V0_2.md` — recursive three-method and submethod index.
 - `REPO_INDEX.tsv` — modules and their edges.
 - `data/module_registry.json` — machine-readable module registry.
 - `data/lexicon_60_registry.json` — 60 lexical identities with provisional status.
@@ -23,6 +25,11 @@ A graph, equation, diagram, model, or implementation is a representation; none m
 - `schemas/` — node, edge, claim and envelope contracts.
 - `governance/` — provenance, status, no-overwrite and proof-obligation policies.
 - `sources/PCE_WORKBOOK_INVENTORY.md` — inventory of the two uploaded PCE workbooks.
+- `sources/NEW_PDF_EXTRACTION_AUDIT.md` — provenance audit of the new mathematical-logic PDF.
+- `sources/PCE_31_LAYER_AUDIT.md` — extraction of the ten additional 31_* sheets.
+- `verification/231_gate_enumeration_audit.md` — open combinatorial reconciliation for the 231 gate list.
+- `methods/method_3/chapter10_five_universals_ten_categories.md` — five predicables vs ten categories.
+- `methods/method_3/chapters11_13_distinctions.md` — further logical distinctions.
 - `tests/TEST_PLAN.md` — validation plan and currently unverified tests.
 
 ## Connection to canonical WANGA-LAB materials
@@ -44,3 +51,7 @@ All 60 lexicon records are currently registered as `PROVISIONAL_FROM_USER_SUPPLI
 ## Current engineering boundary
 
 This branch contains an architecture and registry baseline. It does not yet implement the full PCE processor, 231-gate semantic engine, TANTA projection engine, four functors, or automated historical source verification.
+
+## New architecture distinction
+
+The historical method families M1/M2/M3 are indexed separately from the compilation's operation channels Calc/Geom/Sem and from its four resolution levels. The five mathematical primitives proposed in the compilation are also distinct from Rambam's five predicables.
