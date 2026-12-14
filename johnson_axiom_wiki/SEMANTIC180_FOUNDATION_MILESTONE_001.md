@@ -141,3 +141,14 @@ No specific funder or university is mandatory. The objective is to assemble the 
 הצוות הנדרש כולל הובלה מדעית והנדסית, מומחיות במתמטיקה וטופולוגיה, מבנים מסדר גבוה, מידע קוונטי ורשתות טנזוריות, למידה נוירונית דינמית, אופטיקה והולוגרפיה, הנדסת תוכנה ואינטגרציה, ומעבדת מדידה אופטית. החוקרים והקבוצות המפורטים במסמך הם גופים רלוונטיים לבחינת שיתוף פעולה בתחומי רכיביהם; הם אינם שותפים מאושרים בשלב זה.
 
 **תוצר אבן הפינה:** אבטיפוס אינטגרטיבי, ניתן לשחזור, שמפיק הולוגרמה מחושבת מתוך קלט המערכת, מציג אותה באמצעי אופטי ומודד את התוצאה בפועל.
+
+
+## Applied research, institutional sustainability, and economic continuity
+
+Milestone 001 is now framed as an applied academic research and development programme whose first delivery gate remains the integrated physical holographic prototype. Research institutes, university groups, laboratories, and industrial collaborators are to be treated as prospective consortium nodes with defined work packages, budgets, deliverables, acceptance criteria, and written collaboration terms.
+
+The programme's proposed economic principle is that participating institutions and researchers are not unpaid or disposable inputs. Approved research work should have a funding/payment route independent of eventual product success. Separately, accepted contributions may form the basis for negotiated future licensing income, royalties, revenue participation, equity, success payments, research-continuity allocations, or dividends, where legally and contractually appropriate. These instruments must remain distinct.
+
+The earlier Economic Consortium architecture records the proposed tiers Associate; Contributor; Architect / Workstream Lead; Founding Partner / Core Steward; a contribution ledger; SCU as internal recognition only; and a federated structure comprising Consortium Council, Core IP & Stewardship, Operating Company, Research Foundation, Investment Vehicles, and Treasury/Payments/Audit. SCU does not itself create equity, debt, security, or dividend entitlement. Dividend percentages, legal rights, jurisdiction, IP allocation, founding signatories, and the final economic formula remain UNKNOWN pending explicit approval and signed agreements.
+
+See the current [International Applied Research & Economic Consortium Call](../research-collaboration-calls/CALL_001_SEMANTIC180_APPLIED_RESEARCH_AND_ECONOMIC_CONSORTIUM.md). No downstream implementation programme supersedes the physical-prototype acceptance gate.
