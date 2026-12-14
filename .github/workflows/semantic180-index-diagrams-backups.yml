@@ -9,12 +9,6 @@ on:
       - "johnson_axiom_wiki/**/*.json"
       - "scripts/semantic180_index_maps.py"
       - ".github/workflows/semantic180-index-diagrams-backups.yml"
-  pull_request:
-    types: [opened, synchronize, reopened]
-    paths:
-      - "johnson_axiom_wiki/NEURAL_WIKIPEDIA_INDEX.md"
-      - "johnson_axiom_wiki/**/*.md"
-      - "johnson_axiom_wiki/**/*.json"
   create:
     branches: ["**"]
   workflow_dispatch:
@@ -34,7 +28,7 @@ jobs:
       - name: Checkout event branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event_name == 'create' && github.event.ref || github.head_ref || github.ref }}
+          ref: ${{ github.event_name == 'create' && github.event.ref || github.ref }}
           fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -43,7 +37,7 @@ jobs:
       - name: Generate section diagrams and append-only snapshots
         env:
           GITHUB_SHA: ${{ github.sha }}
-          GITHUB_REF_NAME: ${{ github.event_name == 'create' && github.event.ref || github.head_ref || github.ref_name }}
+          GITHUB_REF_NAME: ${{ github.event_name == 'create' && github.event.ref || github.ref_name }}
         run: python scripts/semantic180_index_maps.py
       - name: Validate registries and Mermaid outputs
         run: |
