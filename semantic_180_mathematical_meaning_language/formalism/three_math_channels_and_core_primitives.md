@@ -40,3 +40,7 @@ The node and edge lists are extracted from the supplied AI-compiled PDF. They ar
 
 ## Additional open proposals
 The compilation mentions a 36D ambient representation, a 26D subspace/Grassmannian, a 10D “ghost complement”, 21²=441 and 21³=9261, six faces as three opposite pairs plus a center, and a projection/penalty mechanism. The OCR/extraction does not preserve all formulas clearly. Keep these as UNKNOWN/PROPOSAL until the original source, equations and dimensional consistency are recovered.
+
+
+## Four classical mathematical branches in Chapter XIV
+The Efros translation of Maimonides' Treatise on Logic lists four foundational branches of mathematics: arithmetic, geometry, astronomy and music. Keep this as a fourth classification axis, distinct from (a) historical method families M1/M2/M3, (b) the compilation's proposed operation channels Calc/Geom/Sem, and (c) its four resolution levels. Logic is described there as an instrument to the sciences, not one of the sciences. Source: https://janos.cs.technion.ac.il/MAIMONIDES-TREATISE-ON-LOGIC.pdf#page=18
