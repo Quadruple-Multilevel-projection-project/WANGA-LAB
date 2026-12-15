@@ -1,0 +1,318 @@
+{
+  "canonical_host": {
+    "policy": "Until S180-MASTER is separately approved and created, use WANGA-LAB as the working host for the umbrella index and its generated staging configurations.",
+    "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+    "role": "Current canonical research, source, architecture, code, test and evidence host.",
+    "status": "EXISTING"
+  },
+  "config_id": "S180-INDEX-CONFIG-M",
+  "config_schema_version": "s180.index-architecture/v0.1",
+  "configuration_authoring": {
+    "method": "WANGA Skill Forge — agent-configurator",
+    "required_deliverables": [
+      "agent manifest",
+      "role and routing matrix",
+      "data contracts",
+      "logic and inference boundaries",
+      "permission matrix",
+      "evaluation and acceptance tests",
+      "observability schema",
+      "failure and abstention policy",
+      "rollback and change-control plan"
+    ],
+    "status": "SPECIFICATION_APPLIED"
+  },
+  "creation_or_deployment_performed": false,
+  "domain_space_ids": [
+    "M"
+  ],
+  "expansion_rings": [
+    {
+      "id": "SOURCE",
+      "ring": "R0",
+      "role": "Primary sources, source editions, hashes, page/line locators and completeness."
+    },
+    {
+      "id": "MASTER_INDEX",
+      "ring": "R1",
+      "role": "S180-MASTER topology, version map, canonical references and shared contracts."
+    },
+    {
+      "id": "DOMAIN_INDEXES",
+      "ring": "R2",
+      "role": "L/Q/S/M local indexes; each retains its own source language and definitions."
+    },
+    {
+      "id": "DOMAIN_RECORDS",
+      "ring": "R3",
+      "role": "Terms, formal objects, claims, relations and open questions with stable IDs."
+    },
+    {
+      "id": "CROSSWALK",
+      "ring": "R4",
+      "role": "Typed, scoped, provenance-bearing relations between domains; analogies remain analogies."
+    },
+    {
+      "id": "CONFIGURATION",
+      "ring": "R5",
+      "role": "Model worker, toolchain, permissions, routing, event and repository configuration."
+    },
+    {
+      "id": "VERIFICATION",
+      "ring": "R6",
+      "role": "Schema tests, source-boundary checks, counterexamples, differential tests and audit receipts."
+    }
+  ],
+  "four_horsemen_workflow": {
+    "command_names": [],
+    "execution_state": "WORKFLOW_ANALOGUE_ONLY",
+    "policy": "Treat these as workflow stages from the index summary. Do not claim commands, binaries, installed packages, provider endpoints or runtime integrations until the original PDF and actual environment are inspected.",
+    "source_pdf_state": "NOT_DIRECTLY_AVAILABLE",
+    "source_summary_path": "logic_wiki/SEMANTIC_180_THREE_MATHEMATICAL_LANGUAGES_INDEX_V0_1.md",
+    "stages": [
+      {
+        "documented_role": [
+          "problem framing",
+          "specification",
+          "architecture review",
+          "browser QA"
+        ],
+        "id": "GSTACK",
+        "stage": "FRAME_AND_SPECIFY"
+      },
+      {
+        "documented_role": [
+          "task routing",
+          "investigation",
+          "build",
+          "clean",
+          "verify",
+          "engineering principles"
+        ],
+        "id": "PSTACK",
+        "stage": "ROUTE_AND_ENGINEER"
+      },
+      {
+        "documented_role": [
+          "specification grilling",
+          "ticket decomposition",
+          "implementation",
+          "retrospectives"
+        ],
+        "id": "MSTACK",
+        "stage": "DECOMPOSE_AND_IMPLEMENT"
+      },
+      {
+        "documented_role": [
+          "behavior guidance",
+          "experiments",
+          "measurement loops"
+        ],
+        "id": "ASTACK",
+        "stage": "GUIDE_AND_MEASURE"
+      }
+    ]
+  },
+  "generated_state": "STAGING_CONFIG_ONLY",
+  "generation": {
+    "does_not": [
+      "create GitHub repositories",
+      "install Four Horsemen toolchains",
+      "connect Recall instances",
+      "create credentials",
+      "publish or deploy"
+    ],
+    "generator": "tools/s180_index/generate_configs.py",
+    "input": "configs/s180/repository_topology_v0_1.json",
+    "output_directory": "generated/s180-index-configs/",
+    "output_files": [
+      "S180-MASTER.json",
+      "L.json",
+      "Q.json",
+      "S.json",
+      "M.json"
+    ],
+    "output_state": "STAGING_CONFIG_ONLY"
+  },
+  "governance": {
+    "architecture_coordinator": "KRAKEN_180",
+    "automatic_main_merge": false,
+    "automatic_publication": false,
+    "automatic_repository_creation": false,
+    "default_worker_source_access": "READ_ONLY",
+    "human_approval_required_for": [
+      "repository_creation",
+      "permission_changes",
+      "main_merge",
+      "deployment",
+      "external_provider_connection"
+    ],
+    "operational_governance": "XT_800",
+    "secret_storage": "APPROVED_SECRET_MANAGER_ONLY",
+    "semantic_authority": "SEMANTIC_180",
+    "worker_writes": "FEATURE_BRANCH_AND_PULL_REQUEST_ONLY"
+  },
+  "master_index": {
+    "github_repository_slug": null,
+    "host_repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+    "id": "S180-MASTER",
+    "proposed_repository_identifier": "S180-MASTER",
+    "purpose": "Global inclusive index, five-space topology, source registry, release/version map, shared contracts and cross-repository links.",
+    "status": "PROPOSED_REPOSITORY_NOT_CREATED",
+    "type": "umbrella_index"
+  },
+  "plugin_creator_packaging": {
+    "automatic_publish": false,
+    "prerequisites": [
+      "approved endpoint contract",
+      "least-privilege credentials",
+      "event transport",
+      "end-to-end ACK test",
+      "human approval"
+    ],
+    "role": "Optional packaging/integration layer after an authenticated transport and server contract exist.",
+    "status": "NOT_CREATED",
+    "tool": "Plugin Creator"
+  },
+  "shared_contracts": {
+    "cross_domain_mapping_required": [
+      "source_refs",
+      "from_domain",
+      "to_domain",
+      "relation_type",
+      "mapping_rule",
+      "scope",
+      "structure_preserved",
+      "counterexample_test",
+      "review_state"
+    ],
+    "evidence_status": [
+      "VERIFIED",
+      "PARTIAL",
+      "MISSING",
+      "UNKNOWN"
+    ],
+    "operational_status": [
+      "PASS",
+      "ABSTAIN",
+      "LOCK",
+      "FAIL"
+    ],
+    "required_provenance_fields": [
+      "source_id",
+      "source_version_or_hash",
+      "locator",
+      "extraction_method",
+      "capture_time",
+      "completeness"
+    ],
+    "source_authority_policy": "Local domain sources define local terms; the hub stores contracts and cross-links but does not replace source meaning.",
+    "truth_status": [
+      "SEMANTICS",
+      "INTERPRETATION",
+      "FALSEHOOD"
+    ],
+    "unknown_policy": "Preserve UNKNOWN; never fill by model inference."
+  },
+  "sibling_spaces": [
+    "L",
+    "Q",
+    "S"
+  ],
+  "source_register": [
+    {
+      "boundary": "Do not infer missing guide pages, exact CLI commands, installation steps or versions.",
+      "locator": null,
+      "source_id": "SRC-FOUR-HORSEMEN-PDF",
+      "state": "REFERENCED_BY_INDEX_NOT_AVAILABLE_FOR_DIRECT_REOPEN",
+      "title": "מדריך מאגרי ה-AI (The Four Horsemen).pdf",
+      "type": "PDF_WORKFLOW_GUIDE"
+    },
+    {
+      "boundary": "Contains the project summary of Gstack/Pstack/Mstack/Astack and L/Q/S/M. This summary is not the full PDF.",
+      "path": "logic_wiki/SEMANTIC_180_THREE_MATHEMATICAL_LANGUAGES_INDEX_V0_1.md",
+      "source_id": "SRC-THREE-MATH-INDEX",
+      "state": "READ_AND_FETCHED",
+      "type": "GITHUB_INDEX"
+    },
+    {
+      "boundary": "Four domain spaces and common local-file contract extracted from available snippets.",
+      "record_id": 1142,
+      "source_id": "SRC-SECOND-BRAIN-1142",
+      "state": "SEARCH_SNIPPETS_READ; FULL_BODY_NOT_RETURNED_BY_CONNECTOR",
+      "title": "Semantic 180 — Mathematical Language Master Index & Four-Repository Plan v0.1",
+      "type": "SECOND_BRAIN_DOCUMENT"
+    },
+    {
+      "boundary": "Five-space extension S180-MASTER + L/Q/S/M is a proposal until owner, permissions, repository identity and creation are approved.",
+      "record_id": 1147,
+      "source_id": "SRC-SECOND-BRAIN-1147",
+      "state": "SEARCH_SNIPPETS_READ; FULL_BODY_NOT_RETURNED_BY_CONNECTOR",
+      "title": "Semantic 180 — Five-Repository Topology & Chapter X Recursive Classification v0.1",
+      "type": "SECOND_BRAIN_DOCUMENT"
+    },
+    {
+      "boundary": "Governance, semantic authority, identity, execution, tools, human governance and source-boundary constraints.",
+      "card_id": "686dc2c9-a650-4e0b-b18e-b433e5800d61",
+      "source_id": "SRC-RECALL-RESPONSIBILITIES",
+      "state": "READ_ONLY_CARD_FETCHED",
+      "title": "2. שש מישורי האחריות",
+      "type": "RECALL_CARD"
+    },
+    {
+      "boundary": "Operational orchestration and separation of governance, semantic authority and execution.",
+      "card_id": "d8c9000d-be66-4127-a7b6-4e47022c2048",
+      "source_id": "SRC-RECALL-MAGMA-X",
+      "state": "READ_ONLY_CARD_FETCHED",
+      "title": "Magma X: המוח השלישי (The Operational Mind)",
+      "type": "RECALL_CARD"
+    },
+    {
+      "boundary": "Design baseline, not deployment evidence.",
+      "path": "docs/architecture/S180_ARCHITECTURE_REGISTER_V0_1.md",
+      "source_id": "SRC-PR235-INDEX",
+      "state": "EXISTING_IN_OPEN_DRAFT_PR",
+      "type": "GITHUB_DRAFT"
+    }
+  ],
+  "space": {
+    "cross_links": [
+      "S180-MASTER",
+      "L",
+      "Q",
+      "S"
+    ],
+    "github_repository_slug": "semantic-180-mathematical-meaning-language",
+    "id": "M",
+    "key": "MATHEMATICAL_MEANING",
+    "kind": "domain",
+    "local_files": [
+      "README.md",
+      "SOURCE_REGISTER.md",
+      "GLOSSARY.md",
+      "FORMAL_OBJECTS.md",
+      "RELATIONS.md",
+      "OPEN_QUESTIONS.md",
+      "TESTS/"
+    ],
+    "purpose": "Semantic 180 source extraction, mathematical meaning, number/geometry/letter relations, nodes, edges, invariants and historical-textual provenance.",
+    "status": "PROPOSED_REPOSITORY_NOT_CREATED"
+  },
+  "worker_roles": [
+    {
+      "id": "MODEL_2",
+      "role": "websites, interfaces, diagrams and demonstrations",
+      "write_scope": "candidate UI/diagram artifacts on approved feature branch"
+    },
+    {
+      "id": "MODEL_3",
+      "role": "source extraction, logical terms, medusot, ontology and drift analysis",
+      "write_scope": "source-linked extraction candidates and drift reports on approved feature branch"
+    },
+    {
+      "id": "MODEL_4",
+      "role": "schemas, engineering, research, tests and benchmarks",
+      "write_scope": "schemas, code and tests on approved feature branch"
+    }
+  ]
+}
