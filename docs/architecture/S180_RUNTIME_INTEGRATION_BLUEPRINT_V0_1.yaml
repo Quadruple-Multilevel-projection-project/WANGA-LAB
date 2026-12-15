@@ -1,0 +1,227 @@
+schema_version: "s180.runtime-integration/v0.1"
+system:
+  id: "S180-RUNTIME-001"
+  status: "DESIGN_ONLY_NOT_DEPLOYED"
+  objective: "Coordinate existing Model 2/3/4 workers over one source-bounded canonical knowledge graph and three role-filtered visualization projections."
+  authority:
+    semantic_authority: "Semantic 180"
+    operational_governance: "XT 800"
+    architecture_coordination: "KRAKEN 180"
+    human_approval: "REQUIRED_FOR_MERGE_DEPLOY_OR_EXTERNAL_ACTIONS"
+
+hubs:
+  canonical_version_record:
+    provider: "GitHub"
+    repository: "Quadruple-Multilevel-projection-project/WANGA-LAB"
+    branch_policy: "feature_branch_then_pull_request"
+    role: "versioned files, schemas, source registry, tests, benchmark reports"
+    runtime_transport: false
+  operational_coordinator:
+    agent: "XT 800"
+    role: "task routing, permissions, audit, execution gating"
+  architecture_coordinator:
+    agent: "KRAKEN 180"
+    role: "architecture integration and priorities"
+  semantic_boundary:
+    authority: "Semantic 180"
+    role: "FEK/REL, source boundaries, claim classification"
+  human:
+    role: "final approval for consequential actions, merge and deployment"
+
+existing_brainbase:
+  orchestration_id: "6e561dba-a22e-4934-b9a2-4bb4996fbf57"
+  orchestration_name: "XT 800 — Global Neuro-Governance Network"
+  inspected_members: 7
+  inspected_directed_edges: 8
+  inspected_schedules: 0
+  preserve_existing_membership_and_edges: true
+  existing_worker_roles:
+    MODEL_2: "websites, interfaces, diagrams and demonstrations"
+    MODEL_3: "source extraction, logical terms, medusot, ontology and drift analysis"
+    MODEL_4: "schemas, engineering, research, tests and benchmarks"
+  direct_peer_transport: "NOT_VERIFIED"
+  actual_parallel_execution: "NOT_TESTED"
+  agent_mcp_servers:
+    MODEL_2: []
+    MODEL_3: []
+    MODEL_4: []
+  github_access_from_agents: "NOT_CONFIGURED_OR_VERIFIED"
+
+runtime_pipeline:
+  - step: 1
+    actor: "KRAKEN_180"
+    action: "create_architecture_task_envelope"
+  - step: 2
+    actor: "XT_800"
+    action: "validate_scope_permissions_budget_and_approval_gate"
+  - step: 3
+    actor: "XT_800"
+    action: "dispatch_bounded_tasks_to_MODEL_2_MODEL_3_MODEL_4"
+    concurrency: "PARALLEL_DESIRED_BUT_MUST_BE_TESTED"
+  - step: 4
+    actor: "MODEL_2_MODEL_3_MODEL_4"
+    action: "produce_append_only_source_linked_reports"
+  - step: 5
+    actor: "XT_800"
+    action: "collect_reports_and_conflicts"
+  - step: 6
+    actor: "SEMANTIC_180"
+    action: "review_source_boundary_claim_status_and_relations"
+  - step: 7
+    actor: "HUMAN"
+    action: "approve_sensitive_actions_and_merge"
+  - step: 8
+    actor: "GITHUB_ADAPTER"
+    action: "write_feature_branch_or_pull_request_then_read_back"
+    status: "ADAPTER_NOT_CONFIGURED_FOR_BRAINBASE_WORKERS"
+
+task_envelope:
+  required_fields:
+    - task_id
+    - task_version
+    - objective
+    - source_refs
+    - exact_source_spans
+    - boundary
+    - requested_operations
+    - allowed_operations
+    - prohibited_operations
+    - permissions
+    - input_digest
+  worker_result:
+    required_fields:
+      - task_id
+      - worker_id
+      - source_refs
+      - exact_source_spans
+      - output_refs
+      - claim_status
+      - evidence_status
+      - operational_status
+      - conflicts
+      - unknowns
+      - test_receipts
+      - output_digest
+  typed_status_fields:
+    claim_status: ["SEMANTICS", "INTERPRETATION", "FALSEHOOD"]
+    evidence_status: ["VERIFIED", "PARTIAL", "MISSING", "UNKNOWN"]
+    operational_status: ["PASS", "ABSTAIN", "LOCK", "FAIL"]
+    numeric_trit: [-1, 0, 1]
+    rule: "Never overload these fields or infer one from another."
+
+shared_knowledge_graph:
+  status: "PROPOSED_NOT_DEPLOYED"
+  canonical_graph_id: "S180-CANONICAL-GRAPH"
+  node_schema:
+    required: ["node_id", "node_type", "canonical_label", "source_refs", "source_spans", "version", "evidence_status"]
+  edge_schema:
+    required: ["edge_id", "from_node", "relation_type", "to_node", "direction", "scope", "purpose", "source_refs", "evidence_status"]
+  provenance_schema:
+    required: ["source_id", "uri_or_filename", "version_or_hash", "locator", "capture_time", "parser_version", "completeness"]
+  write_policy:
+    append_only_by_default: true
+    no_overwrite_without_review: true
+    unknown_values_preserved: true
+    relation_without_source: "PROPOSAL_ONLY"
+    hash_semantics: "byte_integrity_only_not_truth"
+
+three_second_brain_views:
+  status: "SPECIFIED_NOT_IMPLEMENTED"
+  shared_source: "S180-CANONICAL-GRAPH"
+  independent_truth_stores: false
+  projections:
+    - id: "VIEW_MODEL_2"
+      owner: "MODEL_2"
+      purpose: "2D/3D diagrams and user-facing demonstrations"
+      coordinates: "only from verified source mapping"
+    - id: "VIEW_MODEL_3"
+      owner: "MODEL_3"
+      purpose: "source/term/relation/ontology inspection"
+      coordinates: "only from verified source mapping"
+    - id: "VIEW_MODEL_4"
+      owner: "MODEL_4"
+      purpose: "engineering topology, test coverage and runtime observability"
+      coordinates: "only from verified source mapping"
+  renderer: "NOT_IMPLEMENTED"
+  per_agent_persistent_memory: "NOT_VERIFIED"
+  rule: "Views may filter and project canonical graph data; they may not mint independent semantic facts."
+
+runtime_transport:
+  status: "NOT_CONFIGURED"
+  required_capabilities:
+    - authenticated_worker_adapters
+    - queue_or_event_bus
+    - idempotency_keys
+    - retry_limits_and_dead_letter_queue
+    - correlation_ids
+    - audit_events
+    - bounded_payloads
+    - readback_confirmation
+  vendor_selection: "OPEN"
+  note: "GitHub is the versioned source record; it is not the live message bus."
+
+git_sync:
+  adapter_status: "NOT_CONFIGURED_IN_BRAINBASE_AGENTS"
+  workflow:
+    - "worker fetches exact approved commit"
+    - "worker returns a report with source refs and input digest"
+    - "XT 800 checks permission and task scope"
+    - "changes go to a feature branch"
+    - "tests and source audit run"
+    - "human reviews and approves PR"
+    - "receiver fetches and reads back merged commit"
+  destructive_reset: false
+  automatic_main_merge: false
+  automatic_broadcast: false
+
+geometry:
+  coordinate_dimension: 3
+  numeric_base_independent: true
+  cube_corners:
+    count: 8
+    domain: "{-1,+1}^3"
+  balanced_ternary_lattice:
+    count: 27
+    domain: "{-1,0,+1}^3"
+    origin: "central lattice point, not a cube corner"
+  mapping_to_node_index: "UNKNOWN_PENDING_SOURCE"
+  aleph_glyph_geometry: "UNKNOWN_PENDING_SOURCE_COORDINATES_AND_OPERATOR"
+  point_set_360:
+    status: "SOURCE_REQUIRED"
+    coordinates: "UNKNOWN"
+  script_set_150:
+    status: "SOURCE_REQUIRED"
+    glyph_recognition_transliteration_translation: "SEPARATE_TASKS"
+
+performance:
+  status: "NO_MEASURED_RESULTS"
+  benchmark_required:
+    - serial_vs_parallel_wall_time
+    - queue_wait_time
+    - provider_latency_p50_p95
+    - throughput
+    - retries_and_failures
+    - token_or_compute_cost
+    - memory_and_cpu_gpu
+    - semantic_fidelity_and_source_coverage
+  speedup_claim: "PROHIBITED_UNTIL_REPRODUCIBLE_BASELINE"
+
+acceptance_tests:
+  - "All node IDs are unique and source-linked."
+  - "NODE_001..NODE_070 definitions are not populated until exact index is re-ingested."
+  - "8 cube corners and 27 ternary lattice points are tested separately."
+  - "No 7-gates-plus-root to cube-corner mapping without source evidence."
+  - "No 150-script translation claim based on glyph geometry alone."
+  - "No 360-point coordinates inferred from names or diagrams."
+  - "All worker results are append-only and traceable to task_id."
+  - "Runtime parallelism is proven by an execution test, not inferred from graph shape."
+  - "Git readback is confirmed before sync is marked complete."
+  - "No provider is marked connected without an authenticated end-to-end test."
+
+missing_sources:
+  - "NEURAL_NODE_INDEX_001_070.md"
+  - "WIKI_S180_MASTER_v4.5.md"
+  - "Four Horsemen AI repositories guide"
+  - "150-script source and 25-row mapping"
+  - "360 abstract points/degrees source"
+  - "original diagrams and five-anchor coordinate source"
