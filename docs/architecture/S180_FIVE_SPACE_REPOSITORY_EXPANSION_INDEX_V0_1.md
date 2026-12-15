@@ -122,7 +122,7 @@ The priority workbook is recorded as four sheets, including 15 shortlisted GitHu
 
 The companion config registry is `configs/s180/repository_topology_v0_1.json`.
 
-The deterministic generator is `tools/s180_index/generate_configs.py`. It emits five staging configs:
+The deterministic generator is `tools/s180_index/generate_configs.py`. Its configuration logic follows the WANGA Skill Forge **Agent Configurator** contract: manifest, routing, data contracts, permissions, evaluation, observability, failure behavior and rollback. Plugin Creator is recorded as a future packaging layer, not as a deployed runtime. It emits five staging configs:
 
 - `generated/s180-index-configs/S180-MASTER.json`
 - `generated/s180-index-configs/L.json`
@@ -130,7 +130,7 @@ The deterministic generator is `tools/s180_index/generate_configs.py`. It emits 
 - `generated/s180-index-configs/S.json`
 - `generated/s180-index-configs/M.json`
 
-The generator validates stable space IDs, repository slugs, common file contracts, toolchain labels and status boundaries. It writes configuration files only. It never creates repositories, installs tools, grants permissions, creates credentials, merges branches or deploys services.
+The generator validates stable space IDs, repository slugs, common file contracts, toolchain labels and status boundaries. It writes configuration files only. Each generated config includes the Skill Forge authoring method and the Plugin Creator packaging state/prerequisites. It never creates repositories, installs tools, grants permissions, creates credentials, merges branches or deploys services.
 
 Run:
 
