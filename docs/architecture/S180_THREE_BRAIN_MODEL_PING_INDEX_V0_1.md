@@ -238,7 +238,11 @@ Only after all required end-to-end tests pass may the corresponding component st
 
 No step is complete merely because it appears in this index.
 
-## 12. Source references
+## 12. Shared index topology
+
+The three-model views use the same master repository/index architecture. See [S180 Five-Space Repository & Index Expansion](S180_FIVE_SPACE_REPOSITORY_EXPANSION_INDEX_V0_1.md) and the generated staging configs in `generated/s180-index-configs/`. Model 2/3/4 remain worker roles; L/Q/S/M are domain index spaces, not model identities.
+
+## 13. Source references
 
 - [PR #235 — Semantic 180 hybrid processor baseline](https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/pull/235)
 - [Hybrid Architecture Register](S180_ARCHITECTURE_REGISTER_V0_1.md)
