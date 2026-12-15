@@ -4,7 +4,7 @@
   "status": "CANDIDATE_OVERLAY_SOURCE_COLLATION_PENDING",
   "source_baseline": "WIKI_S180_COMPLETE_v4.5.zip",
   "merge_policy": "ADDITIVE_ONLY_NO_SILENT_CORE_REWRITE",
-  "epistemic_note": "Terms, source descriptions, gates, and edges below reproduce the user-supplied proposed index. Inclusion here does not independently verify textual attribution or establish a source-derived relation.",
+  "epistemic_note": "Terms, source descriptions, gates, and edges reproduce the user-supplied proposed index. Inclusion here does not independently verify textual attribution or establish a source-derived relation.",
   "terminal_targets": [
     {
       "id": "ROOT_SYNC",
@@ -17,80 +17,117 @@
       "node_id": "NODE_061",
       "term": "צמצום האור האמצעי / החלל הפנוי",
       "source_tag": "[ARI-SRC]",
-      "source": "עץ חיים, שער א', ענף ה'",
+      "source": "עץ חיים, שער א׳, ענף ה׳",
       "gate": "06",
       "edges_in": [],
-      "edges_out": ["NODE_062", "NODE_064"],
+      "edges_out": [
+        "NODE_062",
+        "NODE_064"
+      ],
       "source_status": "LOCUS_REQUIRES_DIRECT_COLLATION"
     },
     {
       "node_id": "NODE_062",
-      "term": "קו יושר וגולגלתא (א"ק)",
+      "term": "קו יושר וגולגלתא (א״ק)",
       "source_tag": "[ARI-SRC]",
-      "source": "שער ההקדמות, הקדמות א'-ו'",
+      "source": "שער ההקדמות, הקדמות א׳–ו׳",
       "gate": "06",
-      "edges_in": ["NODE_061"],
-      "edges_out": ["NODE_063", "NODE_064"],
+      "edges_in": [
+        "NODE_061"
+      ],
+      "edges_out": [
+        "NODE_063",
+        "NODE_064"
+      ],
       "source_status": "LOCUS_REQUIRES_DIRECT_COLLATION"
     },
     {
       "node_id": "NODE_063",
       "term": "עקודים (כלי אחד לעשרה אורות)",
       "source_tag": "[ARI-SRC]",
-      "source": "שער ההקדמות, דרושי א"ק, עקודים ונקודים",
+      "source": "שער ההקדמות, דרושי א״ק, עקודים ונקודים",
       "gate": "06",
-      "edges_in": ["NODE_062"],
-      "edges_out": ["NODE_064", "NODE_065"],
+      "edges_in": [
+        "NODE_062"
+      ],
+      "edges_out": [
+        "NODE_064",
+        "NODE_065"
+      ],
       "source_status": "LOCUS_REQUIRES_DIRECT_COLLATION"
     },
     {
       "node_id": "NODE_064",
       "term": "הכאה והסתלקות (אור מקיף ואור פנימי)",
       "source_tag": "[ARI-SRC]",
-      "source": "עץ חיים, שער א', ענף ה'; שער ההקדמות",
+      "source": "עץ חיים, שער א׳, ענף ה׳; שער ההקדמות",
       "gate": "06",
-      "edges_in": ["NODE_061", "NODE_062", "NODE_063"],
-      "edges_out": ["NODE_065"],
+      "edges_in": [
+        "NODE_061",
+        "NODE_062",
+        "NODE_063"
+      ],
+      "edges_out": [
+        "NODE_065"
+      ],
       "source_status": "LOCUS_REQUIRES_DIRECT_COLLATION"
     },
     {
       "node_id": "NODE_065",
       "term": "נקודים (כלים נפרדים)",
       "source_tag": "[ARI-SRC]",
-      "source": "שער ההקדמות, דרושי א"ק, עקודים ונקודים",
+      "source": "שער ההקדמות, דרושי א״ק, עקודים ונקודים",
       "gate": "07",
-      "edges_in": ["NODE_063", "NODE_064"],
-      "edges_out": ["NODE_066"],
+      "edges_in": [
+        "NODE_063",
+        "NODE_064"
+      ],
+      "edges_out": [
+        "NODE_066"
+      ],
       "source_status": "LOCUS_REQUIRES_DIRECT_COLLATION"
     },
     {
       "node_id": "NODE_066",
       "term": "שבירת הכלים",
       "source_tag": "[ARI-SRC]",
-      "source": "עץ חיים, שער א', ענף ה'; שער ההקדמות",
+      "source": "עץ חיים, שער א׳, ענף ה׳; שער ההקדמות",
       "gate": "07",
-      "edges_in": ["NODE_065"],
-      "edges_out": ["NODE_069"],
+      "edges_in": [
+        "NODE_065"
+      ],
+      "edges_out": [
+        "NODE_069"
+      ],
       "source_status": "LOCUS_REQUIRES_DIRECT_COLLATION"
     },
     {
       "node_id": "NODE_067",
-      "term": "השתלשלות העולמות והפרצופים (א"ק ואבי"ע)",
+      "term": "השתלשלות העולמות והפרצופים (א״ק ואבי״ע)",
       "source_tag": "[RASHASH-SRC-CANDIDATE]",
-      "source": "הקדמת רחובות הנהר לרש"ש, דפים ב'-י"ג",
+      "source": "הקדמת רחובות הנהר לרש״ש, דפים ב׳–י״ג",
       "gate": "07",
-      "edges_in": ["NODE_062"],
-      "edges_out": ["NODE_068", "NODE_070"],
+      "edges_in": [
+        "NODE_062"
+      ],
+      "edges_out": [
+        "NODE_068",
+        "NODE_070"
+      ],
       "source_status": "EXACT_TEXT_LOCUS_AND_TAG_REVIEW_PENDING"
     },
     {
       "node_id": "NODE_068",
       "term": "התלבשות פרטית וכללית",
       "source_tag": "[RASHASH-SRC-CANDIDATE]",
-      "source": "הקדמת רחובות הנהר לרש"ש, דפים ב'-י"ג",
+      "source": "הקדמת רחובות הנהר לרש״ש, דפים ב׳–י״ג",
       "gate": "07",
-      "edges_in": ["NODE_067"],
-      "edges_out": ["NODE_070"],
+      "edges_in": [
+        "NODE_067"
+      ],
+      "edges_out": [
+        "NODE_070"
+      ],
       "source_status": "EXACT_TEXT_LOCUS_AND_TAG_REVIEW_PENDING"
     },
     {
@@ -99,21 +136,31 @@
       "source_tag": "[TORAT-CHACHAM-SRC-CANDIDATE]",
       "source": "תורת חכם (רבי חיים די לה רוזה)",
       "gate": "07",
-      "edges_in": ["NODE_066"],
-      "edges_out": ["NODE_070"],
+      "edges_in": [
+        "NODE_066"
+      ],
+      "edges_out": [
+        "NODE_070"
+      ],
       "source_status": "EXACT_TEXT_LOCUS_AND_TAG_REVIEW_PENDING"
     },
     {
       "node_id": "NODE_070",
       "term": "יחודים והמשכת המוחין",
       "source_tag": "[RASHASH-SRC-CANDIDATE; TORAT-CHACHAM-SRC-CANDIDATE]",
-      "source": "הקדמת רחובות הנהר (ב'-י"ג); תורת חכם",
+      "source": "הקדמת רחובות הנהר (ב׳–י״ג); תורת חכם",
       "gate": "07",
-      "edges_in": ["NODE_067", "NODE_068", "NODE_069"],
-      "edges_out": ["ROOT_SYNC"],
+      "edges_in": [
+        "NODE_067",
+        "NODE_068",
+        "NODE_069"
+      ],
+      "edges_out": [
+        "ROOT_SYNC"
+      ],
       "source_status": "EXACT_TEXT_LOCUS_AND_TAG_REVIEW_PENDING"
     }
   ],
-  "edge_count": 19,
+  "edge_count": 14,
   "edge_semantics": "USER_SUPPLIED_PROPOSED_TOPOLOGY_NOT_YET_SOURCE_VERIFIED"
 }
