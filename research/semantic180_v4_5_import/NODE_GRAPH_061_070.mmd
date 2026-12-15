@@ -1,0 +1,29 @@
+%% Candidate topology from edges_out only. Do not infer source validity from graph layout.
+%% Known declaration mismatch: NODE_067.edges_in lists NODE_062, but NODE_062.edges_out does not list NODE_067.
+flowchart LR
+  NODE_061["NODE_061 · צמצום / החלל הפנוי"]
+  NODE_062["NODE_062 · קו יושר וגולגלתא"]
+  NODE_063["NODE_063 · עקודים"]
+  NODE_064["NODE_064 · הכאה והסתלקות"]
+  NODE_065["NODE_065 · נקודים"]
+  NODE_066["NODE_066 · שבירת הכלים"]
+  NODE_067["NODE_067 · השתלשלות העולמות"]
+  NODE_068["NODE_068 · התלבשות פרטית וכללית"]
+  NODE_069["NODE_069 · בירור הניצוצין"]
+  NODE_070["NODE_070 · יחודים והמשכת המוחין"]
+  ROOT_SYNC(["ROOT_SYNC · external terminal"])
+
+  NODE_061 --> NODE_062
+  NODE_061 --> NODE_064
+  NODE_062 --> NODE_063
+  NODE_062 --> NODE_064
+  NODE_063 --> NODE_064
+  NODE_063 --> NODE_065
+  NODE_064 --> NODE_065
+  NODE_065 --> NODE_066
+  NODE_066 --> NODE_069
+  NODE_067 --> NODE_068
+  NODE_067 --> NODE_070
+  NODE_068 --> NODE_070
+  NODE_069 --> NODE_070
+  NODE_070 --> ROOT_SYNC
