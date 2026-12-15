@@ -68,3 +68,15 @@ These are recorded as **claims contained in the source card**, not as verified s
 - Event: `SOURCE_FETCHED_AND_LINK_CANDIDATE_RECORDED`
 - Result: Recall card inspected; no native related-card edges found; candidate relation recorded in GitHub.
 - Not performed: Recall mutation, Supabase mutation, Airtable mutation, Modal setup/deployment, second-model invocation.
+
+
+## Brain B share-link test — 2026-12-15
+
+- User-provided share URL: https://chatgpt.com/s/t_6b20968b65148191856c4024c489f978
+- URL format: ChatGPT shared-conversation URL.
+- Test attempted: open the exact URL using the available web retrieval interface.
+- Result: `INACCESSIBLE_TO_THIS_SESSION`; the retrieval interface returned an internal access error. This does **not** prove that the link is broken for a signed-in human browser.
+- Content inspection: `NOT_COMPLETED`; no conversation content was exposed by the test.
+- Model identity/session verification: `UNKNOWN`; the URL alone does not establish which model produced the conversation or enable this runtime to invoke it.
+- Link status: `URL_SUPPLIED_UNVERIFIED`.
+- Recommended user-side check: open the URL in a browser where ChatGPT is signed in, confirm the shared conversation loads, and copy the conversation's relevant instructions/output into this thread or provide an authorized API/deployed-agent endpoint for actual machine-to-machine exchange.
