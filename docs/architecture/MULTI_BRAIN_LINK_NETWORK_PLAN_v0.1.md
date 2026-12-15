@@ -12,7 +12,7 @@ Build a federated network of multiple personal/model-specific knowledge bases co
 - It preserves NODE_061–NODE_070 and user-supplied edges; source references have not yet been independently verified.
 - Recall search surfaced “2. שש מישורי האחריות” and “Magma X: המוח השלישי (The Operational Mind)”. The former requires typed, scoped, provenance-bearing relations and says UNKNOWN must remain explicit.
 - Recall connector currently supports search/read; no write to Recall is claimed.
-- Airtable search for a knowledge/brain base found no match. Discover available bases before writing.
+- Airtable inventory found one available base: Johnson Abstract Points — Registry (permission: create). It contains tables “נקודות ג׳ונסון” and “מקורות”; neither is yet confirmed as the target for multi-brain links. Do not repurpose them without approval.
 - The known Supabase project was reported INACTIVE. Do not assume schema access or deploy until active and inspected.
 - Plugin Autopilot is a workflow/design layer, not a source of truth. Verify available actions before automation.
 
@@ -57,7 +57,7 @@ A URL is a locator, not proof that the target is accurate, current, accessible, 
 
 ## 7. Proposed platform roles
 - GitHub: versioned schemas, source artifacts, migrations, tests, change history.
-- Airtable: human-review queues and editable operational registry after the correct base/schema is identified.
+- Airtable: available base Johnson Abstract Points — Registry can be inspected as a possible home, but current tables are domain-specific; prefer adding dedicated tables only after user approval.
 - Recall / Second Brain: retrieval and cross-reference; confirm a write/import path separately.
 - Supabase: structured registry, relation graph, access control, audit events after project status/schema are verified.
 - Other model brains: receive a bounded link envelope and return proposed links with provenance; outputs remain MODEL_OUTPUT / UNREVIEWED until reviewed.
@@ -121,7 +121,7 @@ A URL is a locator, not proof that the target is accurate, current, accessible, 
 - Link envelopes can be exported/imported without all brains using the same provider.
 
 ## 11. Immediate blockers
-1. Select the existing Airtable base; current name search found no matching base.
+1. Confirm whether to use Johnson Abstract Points — Registry for this project or keep it separate. Its existing tables are “נקודות ג׳ונסון” and “מקורות”.
 2. Supply the first model/workspace URLs to register.
 3. Confirm whether Airtable tables may be created/modified after schema inspection.
 4. Confirm the Supabase project choice; the known project was INACTIVE.
