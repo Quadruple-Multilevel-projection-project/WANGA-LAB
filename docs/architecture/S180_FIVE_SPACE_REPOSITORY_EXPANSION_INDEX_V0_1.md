@@ -151,4 +151,4 @@ python -m unittest tests.test_s180_index_generator
 - Automatic index generation on GitHub events — not deployed; the generator is invoked explicitly until CI/event wiring is implemented.
 
 ---
-**Current state:** architecture and deterministic staging-config generator are being added to the existing WANGA-LAB PR branch. No new repository, provider connection, toolchain installation or deployment is claimed.
+**Current state:** architecture, JSON registry, Python generator, test suite and five generated staging configs are committed to the existing WANGA-LAB PR branch and read back from GitHub. No new repository, provider connection, toolchain installation or deployment is claimed.
