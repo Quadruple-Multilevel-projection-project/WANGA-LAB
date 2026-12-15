@@ -48,6 +48,9 @@ def make_registry():
             "FORMAL_OBJECTS.md", "RELATIONS.md", "OPEN_QUESTIONS.md", "TESTS/"
         ],
         "workers": [],
+        "configuration_authoring": {"method": "WANGA Skill Forge — agent-configurator"},
+        "plugin_creator_packaging": {"tool": "Plugin Creator", "status": "NOT_CREATED"},
+        "generation": {"output_state": "STAGING_CONFIG_ONLY"},
         "governance": {
             "automatic_repository_creation": False,
             "automatic_main_merge": False,
@@ -86,6 +89,12 @@ class IndexGeneratorTests(unittest.TestCase):
         registry["spaces"][0]["github_repository_slug"] = "made-up"
         with self.assertRaises(RegistryError):
             validate_registry(registry)
+
+    def test_configs_include_skill_forge_and_plugin_creator_boundaries(self):
+        configs = generate_configs(make_registry())
+        for config in configs.values():
+            self.assertEqual(config["configuration_authoring"]["method"], "WANGA Skill Forge — agent-configurator")
+            self.assertEqual(config["plugin_creator_packaging"]["status"], "NOT_CREATED")
 
     def test_tool_commands_must_remain_unset(self):
         registry = make_registry()
