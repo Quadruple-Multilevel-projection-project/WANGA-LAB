@@ -434,5 +434,33 @@
       "create credentials",
       "publish or deploy"
     ]
+  },
+  "configuration_authoring": {
+    "method": "WANGA Skill Forge — agent-configurator",
+    "status": "SPECIFICATION_APPLIED",
+    "required_deliverables": [
+      "agent manifest",
+      "role and routing matrix",
+      "data contracts",
+      "logic and inference boundaries",
+      "permission matrix",
+      "evaluation and acceptance tests",
+      "observability schema",
+      "failure and abstention policy",
+      "rollback and change-control plan"
+    ]
+  },
+  "plugin_creator_packaging": {
+    "tool": "Plugin Creator",
+    "status": "NOT_CREATED",
+    "role": "Optional packaging/integration layer after an authenticated transport and server contract exist.",
+    "prerequisites": [
+      "approved endpoint contract",
+      "least-privilege credentials",
+      "event transport",
+      "end-to-end ACK test",
+      "human approval"
+    ],
+    "automatic_publish": false
   }
 }
