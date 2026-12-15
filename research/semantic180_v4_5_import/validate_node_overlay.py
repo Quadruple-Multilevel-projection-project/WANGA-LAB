@@ -28,18 +28,20 @@ def validate(path: Path) -> tuple[list[str], list[str]]:
             f"unexpected={sorted(id_set - expected)}"
         )
 
-    all_targets = id_set | {
-        item.get("id") for item in data.get("terminal_targets", [])
-    }
+    terminal_ids = {item.get("id") for item in data.get("terminal_targets", [])}
+    all_targets = id_set | terminal_ids
     declared_out: set[tuple[str, str]] = set()
     declared_in: set[tuple[str, str]] = set()
+    all_outgoing_count = 0
 
     for node in nodes:
         source = node.get("node_id", "UNKNOWN")
         for target in node.get("edges_out", []):
             if target not in all_targets:
                 errors.append(f"{source}: unknown outgoing target {target}")
-            declared_out.add((source, target))
+            all_outgoing_count += 1
+            if target not in terminal_ids:
+                declared_out.add((source, target))
         for predecessor in node.get("edges_in", []):
             if predecessor not in id_set:
                 errors.append(f"{source}: unknown incoming predecessor {predecessor}")
@@ -48,10 +50,10 @@ def validate(path: Path) -> tuple[list[str], list[str]]:
         if node.get("gate") not in {"06", "07"}:
             errors.append(f"{source}: gate must be '06' or '07'.")
 
-    if data.get("edge_count") != len(declared_out):
+    if data.get("edge_count") != all_outgoing_count:
         errors.append(
             f"edge_count={data.get('edge_count')} but edges_out declares "
-            f"{len(declared_out)} directed edges."
+            f"{all_outgoing_count} directed edges."
         )
 
     outgoing_only = declared_out - declared_in
