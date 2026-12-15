@@ -160,6 +160,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "feature/epistemic-bridge-bat-ayin-bat-kol-clean-v0-1@fc490027c332",
+      "branch": "feature/epistemic-bridge-bat-ayin-bat-kol-clean-v0-1",
+      "source_commit": "fc490027c3329ed0b06122d0e051f694a6355dda",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/fc490027c3329ed0b06122d0e051f694a6355dda",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/fc490027c3329ed0b06122d0e051f694a6355dda/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
