@@ -160,6 +160,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "feat/s180-rashash-node-crosswalk-v1@3d15fdae7d06",
+      "branch": "feat/s180-rashash-node-crosswalk-v1",
+      "source_commit": "3d15fdae7d06409f59433c2738edf65c858c37d1",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/3d15fdae7d06409f59433c2738edf65c858c37d1",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/3d15fdae7d06409f59433c2738edf65c858c37d1/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
