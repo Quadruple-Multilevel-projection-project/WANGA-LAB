@@ -1,0 +1,6 @@
+pr,head_branch,base_branch,status,scope,critical_boundary
+219,feat/johnson-neural-runtime-network-v0-1,feat/johnson-neural-wikipedia-360-unified-v0-1,OPEN_DRAFT,"14 Weight Blocks; 175 trigger refs; 14 Medusa Cells","config says all 14 NOT_IMPLEMENTED_OR_VALIDATED; narrative says 01-06 tested; unresolved"
+220,feat/semantic180-360-point-neural-network-v0-1,feat/johnson-neural-wikipedia-360-unified-v0-1,OPEN_DRAFT,"360 one-degree addresses; separate central axis; 720 edges; 360 empty private graphs","continuous field remains distinct from finite base-ring view; no semantic labels"
+221,feat/semantic180-logic-175x14-neural-network-v0-1,feat/semantic180-360-point-neural-network-v0-1,OPEN_DRAFT,"27-article Logic Wiki bridge; 360 references; UPOS sparse hypergraph","article-to-point mappings unresolved; editorial links are candidates not entailment"
+231,feature/s180-mathematical-meaning-language-v1,main,OPEN_DRAFT,"M-domain architecture; node/edge schemas; three planes; projection and 231 audits","three planes are ontology/analysis/logic; 231 equivalence unknown"
+235,feature/s180-hybrid-processor-clean-20261215,main,OPEN_DRAFT,"hybrid processor config, audit, runtime blueprint and staging registers","additive integration PR; not merged or deployed"
