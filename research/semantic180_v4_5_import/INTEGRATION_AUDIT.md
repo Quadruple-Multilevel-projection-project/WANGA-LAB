@@ -39,6 +39,8 @@ The archive graph has 140 edges and a canonical linear navigation chain in the f
 
 These are different graph layers. The proposed topology is stored separately in `ARI_SRC_NODES_061_070.overlay.json`; the archive's 140-edge graph is not modified by this commit.
 
+**Specific edge discrepancy found in the supplied node list:** `NODE_067.edges_in` lists `NODE_062`, but `NODE_062.edges_out` lists only `NODE_063` and `NODE_064`. The Mermaid view is generated from `edges_out` and therefore does not draw `NODE_062 → NODE_067`. The validator intentionally fails closed on this mismatch; no edge has been added or removed to make the lists agree.
+
 ## Source verification requirements
 
 1. Recover exact source loci for every proposed textual term.
