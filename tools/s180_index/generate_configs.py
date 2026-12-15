@@ -117,6 +117,9 @@ def generate_configs(registry: dict[str, Any]) -> dict[str, dict[str, Any]]:
             "governance": registry["governance"],
             "source_register": registry["source_register"],
             "expansion_rings": registry["expansion_rings"],
+            "configuration_authoring": registry["configuration_authoring"],
+            "plugin_creator_packaging": registry["plugin_creator_packaging"],
+            "generation": registry["generation"],
             "creation_or_deployment_performed": False,
         }
 
