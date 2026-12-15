@@ -51,6 +51,7 @@ The 70-node index, WIKI master, Four Horsemen guide, 360-point source, 150-scrip
 - `data/s180/ternary_lattice_27.csv`: explicit mathematical lattice points.
 - `data/s180/system_components_v0_1.csv`: observed and proposed components, evidence status.
 - `data/s180/parameter_audit_v0_1.csv`: corrected parameter claims and status.
+- [Three Second-Brain / Three-Model Ping Index](S180_THREE_BRAIN_MODEL_PING_INDEX_V0_1.md): shared-graph views, Model 2/3/4 routing and the proposed PING/ACK/UPDATE_NOTICE contract (runtime not yet configured).
 
 ## Current status
 Design and register created. No Brainbase graph mutation, agent MCP installation, 3D renderer deployment, Living Brain write, or GitHub merge has occurred.
