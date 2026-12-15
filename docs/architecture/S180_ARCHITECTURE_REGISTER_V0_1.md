@@ -53,5 +53,11 @@ The 70-node index, WIKI master, Four Horsemen guide, 360-point source, 150-scrip
 - `data/s180/parameter_audit_v0_1.csv`: corrected parameter claims and status.
 - [Three Second-Brain / Three-Model Ping Index](S180_THREE_BRAIN_MODEL_PING_INDEX_V0_1.md): shared-graph views, Model 2/3/4 routing and the proposed PING/ACK/UPDATE_NOTICE contract (runtime not yet configured).
 
+## Five-space index expansion
+
+- [Five-Space Repository & Index Expansion Architecture](S180_FIVE_SPACE_REPOSITORY_EXPANSION_INDEX_V0_1.md): S180-MASTER + L/Q/S/M topology, Four Horsemen workflow summary, expansion rings and config generator.
+
+The five-space topology and generated staging configs are specified in this companion index. The four domain repositories and the S180-MASTER repository remain proposed and are not created.
+
 ## Current status
 Design and register created. No Brainbase graph mutation, agent MCP installation, 3D renderer deployment, Living Brain write, or GitHub merge has occurred.
