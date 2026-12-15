@@ -1,0 +1,193 @@
+schema_version: semantic180.epistemic-bridge/0.1.0
+system_id: S180-EPISTEMIC-BRIDGE-001
+status: SPECIFIED_NOT_DEPLOYED
+
+source_basis:
+  recall:
+    - id: 686dc2c9-a650-4e0b-b18e-b433e5800d61
+      title: "2. שש מישורי האחריות"
+    - id: d8c9000d-be66-4127-a7b6-4e47022c2048
+      title: "Magma X: המוח השלישי"
+  secondbrain_documents: [1007, 1008, 1009, 1013, 1034]
+  github_sources:
+    - neural_wikipedia/pages/01-semantic180-source-and-record-boundaries-v1.md
+    - neural_wikipedia/pages/02-retina-r0-r8-pipeline-v1.md
+    - neural_wikipedia/pages/03-receptors-gates-and-johnson-graph-v1.md
+    - neural_wikipedia/pages/04-bat-ayin-bat-kol-contract-v1.md
+    - neural_wikipedia/pages/05-authority-execution-audit-v1.md
+    - johnson_neural_system/config/system_manifest.json
+
+statuses:
+  semantic_truth: [SEMANTICS, INTERPRETATION, FALSEHOOD, UNKNOWN]
+  evidence: [SOURCE_STATEMENT, INTERPRETATION, HYPOTHESIS, SUPPORTED, CONTRADICTED, UNKNOWN]
+  operational: [PASS, ABSTAIN, LOCK, FAIL]
+  separation: "truth_status, evidence_status and operational_state are distinct fields"
+  unknown_policy: "UNKNOWN_REMAINS_UNKNOWN"
+
+retina:
+  id: ONE_EYE_R0_R8
+  stages:
+    R0: "Preserve input, source, time, modality and integrity."
+    R1: "Segment into bounded units without completing or inventing meaning."
+    R2: "Address only approved 175-receptor candidates."
+    R3: "Type subject, predicate, object, definition, condition, claim, inference and logical role."
+    R4: "Record scope, domain, exclusions, time and validity."
+    R5: "Assign explicit, directed and documented REL relations."
+    R6: "Build field views under boundary rules."
+    R7: "Preserve conflicts and UNKNOWN."
+    R8: "Review terminology, assumptions and drift."
+  preserve_source_units: true
+  downstream_add_only: true
+  receptor_175: "BLOCKING_SOURCE_DEPENDENCY"
+  gate_14_equals_medusot_14: "UNRESOLVED"
+
+eyes:
+  architecture_conflict: "ARCH-OPEN-ONE-EYE-TWO-EYE"
+  canonical_relationship: "UNRESOLVED"
+  proposed_mapping:
+    status: PROPOSED_NOT_CANONICAL
+    method: "Parallel analytical views over the same immutable source units; shared R0-R8 source pipeline is retained."
+    duplicate_intake: false
+  right:
+    id: EYE_RIGHT_RASAG
+    role: EPISTEMIC_SOURCE_REVIEW
+    checks: [source_and_locator, testimony_or_report, basis_of_knowing, conclusion_scope]
+    project_synthesis_roots:
+      - SENSORY_PERCEPTION
+      - INTELLECTUAL_KNOWING
+      - NECESSITY
+      - FAITHFUL_REPORT
+    roots_status: "PROJECT_SYNTHESIS_NOT_PRIMARY_SOURCE_VERIFIED"
+  left:
+    id: EYE_LEFT_MILAOT_HAHIGAYON
+    role: LOGICAL_LINGUISTIC_FORM_REVIEW
+    checks:
+      - exact_original_term_and_locator
+      - term_form_and_contextual_use
+      - definition_and_distinction
+      - proposition_structure
+      - name_relations_and_inference
+      - ambiguity_equivocation_analogy_borrowed_name_boundaries
+
+bat_ayin:
+  kind: FOCUSING_AND_INTEGRATION_LENS
+  role:
+    - focus_the_field_already_organized_by_retina
+    - integrate_both_eye_views_without_erasing_independent_records
+    - emit_two_distinct_channels
+  aperture:
+    modes: [BROAD, MEDIUM, FINE]
+    numeric_value: null
+    numeric_range: "REQUIRES_SOURCE_RECONCILIATION"
+    effect: "Changes focus depth/processing width, not term identity or meaning."
+  outputs: [OR_AV, OR_SAG, UNRESOLVED_ITEMS, CONFLICT_SET, FOCUS_TRACE]
+  channel_separation: true
+  or_av:
+    meaning: "Visible channel / information processed for execution."
+    authority: NONE
+    boundary: "Not a complete source of truth and not an authorization."
+  or_sag:
+    meaning: "Internal channel."
+    detailed_semantics: UNKNOWN_PENDING_SOURCE
+    authority: NONE
+    boundary: "Do not invent exact semantics or merge with Or Av."
+  nano_cores:
+    downstream: [NANO_CORE_1, NANO_CORE_2]
+    contracts: PENDING_SOURCE
+    decision_authority: false
+
+bat_kol:
+  role: OPERATIONAL_CONTINUATION_AUTHORITY
+  engine_self_authorizes: false
+  checks:
+    - source_traceability
+    - reciprocal_eye_tests
+    - channel_separation
+    - scope_and_permissions
+    - conflicts_and_unknowns
+    - hard_veto_rules
+    - human_approval_requirements
+  outcomes:
+    PASS: "Continue within declared scope after all required checks."
+    ABSTAIN: "Evidence, definition, context or authorization is insufficient."
+    LOCK: "A defined categorical boundary violation or hard veto is present."
+    FAIL: "A required technical, integration or validation operation failed."
+  lock_release: HUMAN_GOVERNANCE_REVIEW
+  sensitive_external_actions_require_human_approval: true
+
+reciprocal_tests:
+  status: "ARCHITECTURE_TEST_SPECIFIED_RUNTIME_NOT_VERIFIED"
+  eye_to_voice:
+    rule: "Every item Bat Kol states must point to an observation or source."
+    missing_trace: "REJECT_OR_TAG_HYPOTHESIS"
+  voice_to_eye:
+    rule: "Every finding Bat Ayin identifies must be checked against source, context and exact wording."
+    unsupported_finding: "ABSTAIN_OR_QUARANTINE"
+  mutual_invariants:
+    - "Bat Ayin checks that Bat Kol does not attribute to input what was not captured."
+    - "Bat Kol checks that Bat Ayin does not invent or complete an unsupported finding."
+    - "No source statement without a locator when one is required."
+    - "Disagreement remains visible; consensus is not proof."
+
+mathematical_interfaces:
+  R: "S -> E_R; right-eye epistemic/source record"
+  L: "S -> E_L; left-eye logical/linguistic record"
+  B_A: "(E_R, E_L, Aperture, task_scope) -> (Or_Av, Or_Sag, U, focus_trace)"
+  D_BK: "(E_R, E_L, Or_Av, Or_Sag, U, permissions, policy) -> {PASS, ABSTAIN, LOCK, FAIL}"
+  status: "Typed interface signatures; not historical equations or deployed code."
+  numeric_weights: "NOT_CREATED"
+  scalar_truth_score: false
+
+efficiency_profile:
+  status: "PROPOSED_NOT_BENCHMARKED"
+  shared_immutable_intake: true
+  parallel_read_only_eye_views: true
+  join_only_at_bat_ayin: true
+  incremental_reprocess_changed_source_units: true
+  idempotent_task_ids: true
+  append_only_audit: true
+  avoid_full_catalog_scans_when_delta_is_sufficient: true
+  avoid_unapproved_175_by_14_cross_product: true
+  cache_key:
+    - source_id
+    - source_version_or_commit
+    - exact_locator
+    - source_unit_digest
+    - retina_pipeline_version
+    - eye_contract_version
+    - aperture_mode
+    - FEK_version
+  invalidate_cache_on:
+    - source_or_locator_change
+    - pipeline_or_FEK_version_change
+    - aperture_or_scope_change
+  concurrency:
+    eyes: PARALLEL_READ_ONLY
+    bat_ayin: JOIN_AFTER_BOTH_EYES
+    bat_kol: GATE_AFTER_RECIPROCAL_CHECKS
+    execution: AFTER_PASS_AND_REQUIRED_HUMAN_APPROVAL
+  benchmark_metrics:
+    - end_to_end_latency_p50_p95
+    - eye_latency
+    - bat_ayin_latency
+    - bat_kol_latency
+    - cache_hit_rate
+    - changed_unit_reprocess_ratio
+    - duplicate_intake_ratio
+    - source_trace_coverage
+    - abstain_lock_fail_rates
+    - human_review_rate
+  speedup_claim: NONE_UNTIL_REPRODUCIBLE_BENCHMARK
+
+implementation_status:
+  R0_R8: SPECIFIED_RUNTIME_NOT_FULLY_VERIFIED
+  right_eye: "ARCHITECTURE_DOCUMENTED_SOURCE_MAPPING_PARTIAL"
+  left_eye: ARCHITECTURE_DOCUMENTED
+  one_eye_two_eye_relation: UNRESOLVED
+  bat_ayin: CONTRACT_REFERENCED_RUNTIME_NOT_VERIFIED
+  or_av_or_sag: "SEPARATE_OUTPUTS_SPECIFIED_INTERNAL_SEMANTICS_INCOMPLETE"
+  nano_core_1_2: DOWNSTREAM_CONTRACT_PENDING
+  bat_kol: DECISION_CONTRACT_SPECIFIED_ENFORCEMENT_NOT_VERIFIED
+  reciprocal_symmetry: LOGICAL_TEST_SPECIFIED_RUNTIME_NOT_VERIFIED
+  parallel_execution: PROPOSED_NOT_MEASURED
+  cache_and_incremental_processing: PROPOSED_NOT_IMPLEMENTED
