@@ -1,0 +1,71 @@
+{
+  "schema_version": "0.1.0",
+  "system": "Patient 0 — Cognitive Optimization",
+  "status": "PROVISIONAL_POLICY",
+  "governance": {
+    "default_mode": "OBSERVE_AND_PROPOSE",
+    "auto_apply_changes": false,
+    "auto_merge_pull_requests": false,
+    "human_approval_required_for": [
+      "source_or_axiom_changes",
+      "semantic_definition_changes",
+      "ontology_or_relation_changes",
+      "runtime_permission_changes",
+      "external_actions",
+      "model_or_training_configuration_changes",
+      "deployment_or_release"
+    ],
+    "unknown_policy": "PRESERVE_UNKNOWN_AND_ABSTAIN",
+    "source_preservation": "IMMUTABLE_SOURCE_ENVELOPE",
+    "proposal_target": "FEATURE_BRANCH_OR_DRAFT_PULL_REQUEST"
+  },
+  "optimization_domains": {
+    "self_preservation": {
+      "purpose": "Preserve service integrity, recoverability, continuity and bounded operating cost.",
+      "metrics": {
+        "test_pass_rate": {"direction": "maximize", "unit": "ratio"},
+        "recovery_time_seconds": {"direction": "minimize", "unit": "seconds"},
+        "unrecoverable_failure_count": {"direction": "minimize", "unit": "count"},
+        "resource_cost_per_successful_run": {"direction": "minimize", "unit": "cost"}
+      }
+    },
+    "cognitive_optimization": {
+      "purpose": "Improve intake, distinction, source tracing, analysis, logic, integration and error correction.",
+      "metrics": {
+        "source_provenance_completeness": {"direction": "maximize", "unit": "ratio"},
+        "semantic_regression_rate": {"direction": "minimize", "unit": "ratio"},
+        "false_validation_rate": {"direction": "minimize", "unit": "ratio"},
+        "unknown_preservation_rate": {"direction": "maximize", "unit": "ratio"},
+        "task_reconstruction_accuracy": {"direction": "maximize", "unit": "ratio"}
+      }
+    },
+    "intelligence_optimization": {
+      "purpose": "Evaluate growth in problem solving, model construction, transfer and acquisition of new capabilities.",
+      "metrics": {
+        "held_out_task_success": {"direction": "maximize", "unit": "ratio"},
+        "novel_problem_solution_rate": {"direction": "maximize", "unit": "ratio"},
+        "cross_domain_transfer_success": {"direction": "maximize", "unit": "ratio"},
+        "verified_model_generation_rate": {"direction": "maximize", "unit": "ratio"}
+      },
+      "evidence_requirement": "Controlled baseline-versus-candidate evaluation on the same task set and resource budget."
+    }
+  },
+  "guardrails": {
+    "must_not_regress": [
+      "source_provenance_completeness",
+      "unknown_preservation_rate",
+      "semantic_regression_rate",
+      "false_validation_rate"
+    ],
+    "no_single_composite_intelligence_score": true,
+    "benchmark_claims_require_reproducible_artifacts": true,
+    "correlation_is_not_causation": true,
+    "unmeasured_values_remain_unknown": true
+  },
+  "cycle": {
+    "mode": "incremental",
+    "schedule": "daily",
+    "report_formats": ["json", "markdown"],
+    "retain_last_known_good": true
+  }
+}
