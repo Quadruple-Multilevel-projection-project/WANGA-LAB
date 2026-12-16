@@ -1,0 +1,48 @@
+name: Patient 0 Cognitive Optimization
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "31 3 * * *"
+  pull_request:
+    paths:
+      - "config/patient0_cognitive_optimization.json"
+      - "data/patient0_cognitive_optimization_observations.json"
+      - "scripts/patient0_cognitive_optimizer.py"
+      - "tests/test_patient0_cognitive_optimizer.py"
+      - ".github/workflows/patient0-cognitive-optimization.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: patient0-cognitive-optimization
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_patient0_cognitive_optimizer.py" -v
+
+      - name: Run bounded evaluation
+        run: |
+          python scripts/patient0_cognitive_optimizer.py             --config config/patient0_cognitive_optimization.json             --observations data/patient0_cognitive_optimization_observations.json             --output patient0-cognitive-optimization-report
+
+      - name: Upload evaluation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: patient0-cognitive-optimization-report
+          path: patient0-cognitive-optimization-report/
+          if-no-files-found: error
+          retention-days: 30
