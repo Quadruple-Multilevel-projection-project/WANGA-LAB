@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/schemas/operation-horizon-pattern-v1.schema.json",
+  "title": "Operation Horizon Pattern Record",
+  "type": "object",
+  "required": [
+    "pattern_id",
+    "family_id",
+    "label",
+    "pattern_kind",
+    "epistemic_status",
+    "source_refs",
+    "version"
+  ],
+  "properties": {
+    "pattern_id": {
+      "type": "string",
+      "pattern": "^OH-PAT-[A-Z0-9-]+$"
+    },
+    "family_id": {
+      "type": "string",
+      "pattern": "^OH-H[1-8]$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "original_source_wording": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pattern_kind": {
+      "enum": [
+        "OBSERVED",
+        "MECHANISM_HYPOTHESIS",
+        "METRIC",
+        "METHOD",
+        "ARCHITECTURE",
+        "GOVERNANCE"
+      ]
+    },
+    "epistemic_status": {
+      "enum": [
+        "RAW",
+        "CANDIDATE",
+        "REVIEWED",
+        "VERIFIED",
+        "HYPOTHESIS",
+        "PROPOSAL",
+        "UNKNOWN",
+        "CONFLICTED",
+        "NOT_YET_VERIFIED"
+      ]
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "document": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_status": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "occurrences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "occurrence_id": {
+            "type": "string"
+          },
+          "artifact_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "artifact_created_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "published_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "captured_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "first_seen_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "timestamp_precision": {
+            "enum": [
+              "exact",
+              "date-only",
+              "estimated",
+              "unknown"
+            ]
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relation_type",
+          "target_id"
+        ],
+        "properties": {
+          "relation_type": {
+            "enum": [
+              "SAME_SOURCE",
+              "STRUCTURAL_SIMILARITY",
+              "PARTIAL_RESEMBLANCE",
+              "TEMPORAL_PRECEDENCE",
+              "TRANSMISSION_EVIDENCE",
+              "CAUSAL_HYPOTHESIS",
+              "CAUSAL_EVIDENCE",
+              "CONTRADICTS",
+              "DEPENDS_ON",
+              "MEASURES",
+              "DERIVED_FROM",
+              "UNRESOLVED"
+            ]
+          },
+          "target_id": {
+            "type": "string"
+          },
+          "evidence_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "boundary_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "measurement": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "architecture_implications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "NOT_RUN",
+              "PASS",
+              "FAIL",
+              "UNKNOWN",
+              "HUMAN_REVIEW"
+            ]
+          },
+          "result_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "version": {
+      "type": "string"
+    },
+    "change_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "change_id",
+          "reason"
+        ],
+        "properties": {
+          "change_id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "timestamp": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
