@@ -101,3 +101,15 @@ Semantic 180 / AoA is the initial architecture for constructing the infrastructu
 - [תשתית־העל הראשונית לבניית AGI — AoA, Cognitive Kernel, RDMS, VTA, גרפים פנומנליים והוויקיפדיה הנוירונית](../../docs/SEMANTIC_180_AGI_ARCHITECTURE_MASTER_OVERVIEW_V1_HE.md)
 
 This master overview connects the architecture specifications without replacing them. It preserves the distinction between the AGI objective, source-derived architectural postulates, specified components, prototypes, and verified implementation.
+
+
+## Operation Horizon — source-grounded pattern catalogue
+
+Operation Horizon is connected as a domain research workstream, not as a competing AoA layer. Its initial hierarchy preserves the distinction between FD-NAE's four research fields, the three-engine meta-blueprint, Track A's research object, and Track B's planned infrastructure.
+
+- [Operation Horizon catalogue index](../../research/operation-horizon/README.md)
+- [Hierarchical Pattern Catalogue v0.1 — Hebrew](../../research/operation-horizon/PATTERN_CATALOG_V0_1_HE.md)
+- [Pattern Record JSON Schema v1](../../schemas/operation-horizon-pattern-v1.schema.json)
+- [Operation Horizon integration map](../../diagrams/operation-horizon-pattern-catalog-v0-1.mmd)
+
+**Status:** initial source-grounded classification / human review required. Pattern Intelligence Layer is a proposed domain subsystem. It does not replace the Cognitive Kernel, RDMS, VTA or WANGA-X, and no operational integration is claimed.
