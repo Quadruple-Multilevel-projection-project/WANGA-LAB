@@ -1,0 +1,1324 @@
+{
+  "date": "2026-12-21",
+  "run_status": "PASS",
+  "research_scope": "repository-visible catalog and explicitly supplied conversation exports",
+  "access_boundary": "No automatic access to unavailable private ChatGPT history. Add an explicit export through the private intake utility, review/redact, then commit only approved derivatives.",
+  "catalog_hash": "e6c0c39766c024033296da7da6cf67405e6c3f9ade4d8b600e5a1e3be006dcbd",
+  "agent_count": 12,
+  "agents": [
+    {
+      "agent": "conversation-collector",
+      "status": "COMPLETED_WITH_NO_EXPORTS",
+      "record_count": 0,
+      "errors": [],
+      "boundary": "Only repository-visible exports are scanned; private chat history is not fetched automatically."
+    },
+    {
+      "agent": "source-registrar",
+      "status": "PASS",
+      "source_records": 46,
+      "source_classes": 35,
+      "dangling_source_refs": [],
+      "duplicate_source_ids": 0
+    },
+    {
+      "agent": "logic-extractor",
+      "status": "REGISTERED_SOURCE_SPANS_ONLY",
+      "conversation_exports": 0,
+      "semantic_status": "NOT_YET_VERIFIED"
+    },
+    {
+      "agent": "logic-normalizer",
+      "status": "COMPLETED",
+      "article_nodes": 86,
+      "declared_editorial_edges": 362,
+      "dangling_relations": [],
+      "semantic_status": "EDITORIAL_STRUCTURAL_MAP_ONLY"
+    },
+    {
+      "agent": "fractal-pattern-miner",
+      "status": "CANDIDATE_MAP_BUILT",
+      "taxonomy_levels": 4,
+      "catalog_hash": "e6c0c39766c024033296da7da6cf67405e6c3f9ade4d8b600e5a1e3be006dcbd",
+      "candidate_substructures": 1715,
+      "semantic_status": "STRUCTURAL_CANDIDATES"
+    },
+    {
+      "agent": "fractal-composer",
+      "status": "COMPLETED",
+      "candidate_compositions": 1715,
+      "active_contract_count": 2,
+      "status_contract": "CANDIDATE_COMPOSITION_NOT_SEMANTICALLY_VERIFIED"
+    },
+    {
+      "agent": "mirror-reviewer",
+      "status": "REVIEW_REQUIRED",
+      "reciprocal_edge_candidates": [
+        {
+          "pair": [
+            "360-degree-representation",
+            "semantic-superposition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "360-degree-representation",
+            "total-and-particular-place"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "abstract-point-cloud",
+            "johnson-abstract-point"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "abstract-point-cloud",
+            "semantic-relation-assignment"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "abstract-point-cloud",
+            "semantic-superposition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "abstract-point-vector",
+            "fixed-point-center"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "abstract-point-vector",
+            "projection-collapse"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "act-of-intellection",
+            "four-causes-analysis"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "act-of-intellection",
+            "intellect-intelligent-intelligible"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "act-of-intellection",
+            "intelligible-space"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "act-of-intellection",
+            "observation-combination-patterns"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "agi",
+            "agi-capability-evaluation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "agi-capability-evaluation",
+            "agi"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "ark-swarm-logic-trader",
+            "autonomous-research-agent"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "ark-swarm-logic-trader",
+            "logical-diamond"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "ark-swarm-logic-trader",
+            "logical-fractal"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "autonomous-research-agent",
+            "ark-swarm-logic-trader"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "autonomous-research-agent",
+            "conversation-evidence-unit"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "autonomous-research-agent",
+            "longitudinal-research-cycle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "axiom-genuine-cognition-versus-cognitive-imitation",
+            "external-diagram-versus-represented-principle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "axiom-genuine-cognition-versus-cognitive-imitation",
+            "eye-derived-circularity-and-cognitive-orientation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "axiom-genuine-cognition-versus-cognitive-imitation",
+            "principle-of-representational-completeness"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "cancellation-collapse",
+            "cognitive-execution-graph"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "cancellation-collapse",
+            "prospectron-expansion"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "cancellation-collapse",
+            "respectron-filtering"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "cognitive-execution-graph",
+            "cancellation-collapse"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "cognitive-execution-graph",
+            "prospectron-expansion"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "cognitive-execution-graph",
+            "respectron-filtering"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "contradiction-preservation",
+            "epistemic-status"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "contradiction-preservation",
+            "hard-veto"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "contradiction-preservation",
+            "unresolved-alternatives"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "conversation-evidence-unit",
+            "autonomous-research-agent"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "conversation-evidence-unit",
+            "longitudinal-research-cycle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "deduction",
+            "evidence-provenance"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "deduction",
+            "logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "epistemic-status",
+            "contradiction-preservation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "epistemic-status",
+            "unknown-preservation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "evidence-provenance",
+            "deduction"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "evidence-provenance",
+            "logic-wiki"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "evidence-provenance",
+            "source-first-contract"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "external-diagram-versus-represented-principle",
+            "axiom-genuine-cognition-versus-cognitive-imitation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "external-diagram-versus-represented-principle",
+            "eye-derived-circularity-and-cognitive-orientation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "external-diagram-versus-represented-principle",
+            "principle-of-representational-completeness"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "external-diagram-versus-represented-principle",
+            "vitruvian-man-as-multidimensional-representation-open-question"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "eye-derived-circularity-and-cognitive-orientation",
+            "axiom-genuine-cognition-versus-cognitive-imitation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "eye-derived-circularity-and-cognitive-orientation",
+            "external-diagram-versus-represented-principle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "eye-derived-circularity-and-cognitive-orientation",
+            "principle-of-representational-completeness"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "eye-derived-circularity-and-cognitive-orientation",
+            "vitruvian-man-as-multidimensional-representation-open-question"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "first-order-logic",
+            "formal-language"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "first-order-logic",
+            "logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "first-order-logic",
+            "second-order-logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-center",
+            "abstract-point-vector"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-center",
+            "fixed-point-convergence"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-center",
+            "potential-space-omega"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-center",
+            "projection-collapse"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-convergence",
+            "fixed-point-center"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-convergence",
+            "invariant-extraction"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fixed-point-convergence",
+            "resonance-score"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "formal-language",
+            "first-order-logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "formal-language",
+            "lnl"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "four-causes-analysis",
+            "act-of-intellection"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "four-causes-analysis",
+            "intellect-intelligent-intelligible"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "four-causes-analysis",
+            "intelligible-space"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fractal-composition",
+            "logical-diamond"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fractal-composition",
+            "logical-fractal"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fractal-composition",
+            "logical-primitive"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "fractal-composition",
+            "logical-relation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "hard-veto",
+            "contradiction-preservation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "hard-veto",
+            "pre-action-gate"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "human-authorized-signature",
+            "pre-action-gate"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "identity-stability",
+            "semantic-drift"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intellect-intelligent-intelligible",
+            "act-of-intellection"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intellect-intelligent-intelligible",
+            "four-causes-analysis"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intellect-intelligent-intelligible",
+            "intelligible-space"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intelligible-space",
+            "act-of-intellection"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intelligible-space",
+            "four-causes-analysis"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intelligible-space",
+            "intellect-intelligent-intelligible"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "intelligible-space",
+            "observation-combination-patterns"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "invariant-extraction",
+            "fixed-point-convergence"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "invariant-extraction",
+            "projection-collapse"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "invariant-extraction",
+            "resonance-score"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "johnson-abstract-point",
+            "abstract-point-cloud"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "johnson-abstract-point",
+            "johnson-mapping-processor"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "johnson-abstract-point",
+            "semantic-relation-assignment"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "johnson-mapping-processor",
+            "johnson-abstract-point"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "lnl",
+            "formal-language"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "lnl",
+            "source-first-contract"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logic",
+            "deduction"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logic",
+            "first-order-logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logic-wiki",
+            "evidence-provenance"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-diamond",
+            "ark-swarm-logic-trader"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-diamond",
+            "fractal-composition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-diamond",
+            "logical-fractal"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-fractal",
+            "ark-swarm-logic-trader"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-fractal",
+            "fractal-composition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-fractal",
+            "logical-diamond"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-fractal",
+            "logical-primitive"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-fractal",
+            "source-first-contract"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-particle",
+            "multi-scale-fractal-map"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-primitive",
+            "fractal-composition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-primitive",
+            "logical-fractal"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-primitive",
+            "logical-relation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-relation",
+            "fractal-composition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "logical-relation",
+            "logical-primitive"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "longitudinal-research-cycle",
+            "autonomous-research-agent"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "longitudinal-research-cycle",
+            "conversation-evidence-unit"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "meta-logic",
+            "second-order-logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "multi-scale-fractal-map",
+            "logical-particle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "multi-scale-fractal-map",
+            "recursive-composition"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "observation-combination-patterns",
+            "act-of-intellection"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "observation-combination-patterns",
+            "intelligible-space"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "potential-space-omega",
+            "fixed-point-center"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "pre-action-gate",
+            "hard-veto"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "pre-action-gate",
+            "human-authorized-signature"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "principle-of-representational-completeness",
+            "axiom-genuine-cognition-versus-cognitive-imitation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "principle-of-representational-completeness",
+            "external-diagram-versus-represented-principle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "principle-of-representational-completeness",
+            "eye-derived-circularity-and-cognitive-orientation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "principle-of-representational-completeness",
+            "vitruvian-man-as-multidimensional-representation-open-question"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "projection-collapse",
+            "abstract-point-vector"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "projection-collapse",
+            "fixed-point-center"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "projection-collapse",
+            "invariant-extraction"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "prospectron-expansion",
+            "cancellation-collapse"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "prospectron-expansion",
+            "cognitive-execution-graph"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "prospectron-expansion",
+            "respectron-filtering"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "recursive-composition",
+            "multi-scale-fractal-map"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "resonance-score",
+            "fixed-point-convergence"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "resonance-score",
+            "invariant-extraction"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "respectron-filtering",
+            "cancellation-collapse"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "respectron-filtering",
+            "cognitive-execution-graph"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "respectron-filtering",
+            "prospectron-expansion"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "second-order-logic",
+            "first-order-logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "second-order-logic",
+            "meta-logic"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "semantic-drift",
+            "identity-stability"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "semantic-relation-assignment",
+            "abstract-point-cloud"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "semantic-relation-assignment",
+            "johnson-abstract-point"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "semantic-superposition",
+            "360-degree-representation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "semantic-superposition",
+            "abstract-point-cloud"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "source-first-contract",
+            "evidence-provenance"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "source-first-contract",
+            "lnl"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "source-first-contract",
+            "logical-fractal"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "source-first-provenance",
+            "typed-relations"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "total-and-particular-place",
+            "360-degree-representation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "typed-relations",
+            "source-first-provenance"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "unknown-preservation",
+            "epistemic-status"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "unresolved-alternatives",
+            "contradiction-preservation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "vitruvian-man-as-multidimensional-representation-open-question",
+            "external-diagram-versus-represented-principle"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "vitruvian-man-as-multidimensional-representation-open-question",
+            "eye-derived-circularity-and-cognitive-orientation"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        },
+        {
+          "pair": [
+            "vitruvian-man-as-multidimensional-representation-open-question",
+            "principle-of-representational-completeness"
+          ],
+          "status": "RECIPROCAL_EDGE_REVIEW_CANDIDATE"
+        }
+      ],
+      "independent_review_count": 0,
+      "note": "Reciprocal links are review candidates, not proof of logical equivalence."
+    },
+    {
+      "agent": "benchmark-evaluator",
+      "status": "BLOCKED_NO_GROUNDED_BENCHMARKS",
+      "semantic_test_cases": 0,
+      "benchmark_suites": 0,
+      "note": "Unit tests validate software contracts; they do not count as semantic ground-truth cases."
+    },
+    {
+      "agent": "readiness-gatekeeper",
+      "status": "NOT_READY_INTERNAL_CANDIDATE_ONLY",
+      "metrics": {
+        "source_records": 46,
+        "source_classes": 35,
+        "logic_units_with_provenance": 86,
+        "composition_rules_with_contracts": 2,
+        "counterexample_cases": 0,
+        "semantic_test_cases": 0,
+        "benchmark_suites": 0,
+        "independent_review_cycles": 0,
+        "unresolved_dangling_source_refs": 0,
+        "unresolved_dangling_relation_refs": 0,
+        "unresolved_duplicate_stable_ids": 0,
+        "critical_core_contradictions": null,
+        "contradiction_inventory_available": false,
+        "deterministic_build": true,
+        "holdout_split_available": false,
+        "mirror_review_available": false
+      },
+      "deficits": [
+        {
+          "gate": "composition_rules_with_contracts",
+          "actual": 2,
+          "required": 20,
+          "missing": 18
+        },
+        {
+          "gate": "counterexample_cases",
+          "actual": 0,
+          "required": 30,
+          "missing": 30
+        },
+        {
+          "gate": "semantic_test_cases",
+          "actual": 0,
+          "required": 100,
+          "missing": 100
+        },
+        {
+          "gate": "benchmark_suites",
+          "actual": 0,
+          "required": 3,
+          "missing": 3
+        },
+        {
+          "gate": "independent_review_cycles",
+          "actual": 0,
+          "required": 2,
+          "missing": 2
+        },
+        {
+          "gate": "critical_core_contradictions",
+          "actual": "NOT_MEASURED_NO_INVENTORY",
+          "required": 0
+        },
+        {
+          "gate": "holdout_split",
+          "actual": false,
+          "required": true
+        },
+        {
+          "gate": "independent_mirror_review",
+          "actual": false,
+          "required": true
+        }
+      ],
+      "threshold_policy": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED"
+    },
+    {
+      "agent": "wiki-curator",
+      "status": "READY_FOR_REVIEW",
+      "articles": 86,
+      "sources": 46,
+      "taxonomy_status": "EDITORIAL_RELATIONS_NOT_ENTAILMENT"
+    },
+    {
+      "agent": "wix-sync-auditor",
+      "status": "PARTIAL_READ_BACK_REQUIRES_FURTHER_CHECK",
+      "last_sync_date": "2026-12-11",
+      "synced_articles": 28,
+      "live_write_performed_by_this_cycle": false,
+      "note": "GitHub runner has no Wix credentials; connected Wix sync must be performed separately and read back."
+    },
+    {
+      "agent": "report-publisher",
+      "status": "REPORT_GENERATED",
+      "wix_write_performed": false,
+      "note": "This run records status and artifacts; it does not perform a Wix deployment."
+    }
+  ],
+  "source_coverage": {
+    "source_records": 46,
+    "source_classes": 35,
+    "classes": [
+      "AUTHOR_RESEARCH_ESSAY_DRAFT",
+      "EXTERNAL_EXPERIMENTAL_PROJECT",
+      "EXTERNAL_KNOWLEDGE_GRAPH_PROJECT",
+      "EXTERNAL_LANGUAGE_MODEL_EXPERIMENT",
+      "EXTERNAL_MULTI_AGENT_PROJECT",
+      "EXTERNAL_NORMATIVE_SPEC_PROJECT",
+      "EXTERNAL_OPEN_SOURCE_REPOSITORY",
+      "EXTERNAL_PROJECT_INDEX",
+      "EXTERNAL_RESEARCH_PROPOSAL",
+      "EXTERNAL_SOFTWARE_REGISTRY",
+      "IMPLEMENTATION_SOURCE",
+      "INSTITUTIONAL_CATALOGUE",
+      "LOCAL_ARCHIVE",
+      "OPEN_SOURCE_KNOWLEDGE_GRAPH_PROJECT",
+      "OPEN_SOURCE_RAG_PROJECT",
+      "OPEN_TEXTBOOK",
+      "PEER_REVIEWED_ARTICLE",
+      "PEER_REVIEWED_RESEARCH_ARTICLE",
+      "PROJECT_ARCHITECTURE_NOTE",
+      "PROJECT_ARTIFACT",
+      "PROJECT_CODE",
+      "PROJECT_CONTRACT",
+      "PROJECT_IMPLEMENTATION",
+      "PROJECT_PROPOSAL",
+      "PROJECT_REPOSITORY",
+      "PROJECT_RESEARCH",
+      "PROJECT_RESEARCH_PLAN",
+      "PROJECT_RESEARCH_SPEC",
+      "REFERENCE_ARTICLE",
+      "SCHOLARLY_ARTICLE",
+      "USER_CONVERSATION_AND_PROJECT_BRIEF",
+      "USER_PROVIDED_RESEARCH_HYPOTHESIS",
+      "USER_PROVIDED_TRUNCATED_SOURCE",
+      "USER_SUPPLIED_DIRECT_SOURCE_TRANSCRIPTION",
+      "USER_UPLOADED_PROJECT_DOCUMENT"
+    ],
+    "article_count": 86,
+    "article_units_with_resolved_sources": 86
+  },
+  "conversation_records_ingested": [],
+  "model_candidate": {
+    "hash": "2dfe5fc9d80aa5094f475f53c8c506a268e80b8761e59069db943d975332cf85",
+    "status": "CANDIDATE_NOT_RELEASED",
+    "deterministic_rebuild": true,
+    "candidate_composition_count": 1715
+  },
+  "first_model_gate": "NOT_READY_INTERNAL_CANDIDATE_ONLY",
+  "readiness_metrics": {
+    "source_records": 46,
+    "source_classes": 35,
+    "logic_units_with_provenance": 86,
+    "composition_rules_with_contracts": 2,
+    "counterexample_cases": 0,
+    "semantic_test_cases": 0,
+    "benchmark_suites": 0,
+    "independent_review_cycles": 0,
+    "unresolved_dangling_source_refs": 0,
+    "unresolved_dangling_relation_refs": 0,
+    "unresolved_duplicate_stable_ids": 0,
+    "critical_core_contradictions": null,
+    "contradiction_inventory_available": false,
+    "deterministic_build": true,
+    "holdout_split_available": false,
+    "mirror_review_available": false
+  },
+  "readiness_deficits": [
+    {
+      "gate": "composition_rules_with_contracts",
+      "actual": 2,
+      "required": 20,
+      "missing": 18
+    },
+    {
+      "gate": "counterexample_cases",
+      "actual": 0,
+      "required": 30,
+      "missing": 30
+    },
+    {
+      "gate": "semantic_test_cases",
+      "actual": 0,
+      "required": 100,
+      "missing": 100
+    },
+    {
+      "gate": "benchmark_suites",
+      "actual": 0,
+      "required": 3,
+      "missing": 3
+    },
+    {
+      "gate": "independent_review_cycles",
+      "actual": 0,
+      "required": 2,
+      "missing": 2
+    },
+    {
+      "gate": "critical_core_contradictions",
+      "actual": "NOT_MEASURED_NO_INVENTORY",
+      "required": 0
+    },
+    {
+      "gate": "holdout_split",
+      "actual": false,
+      "required": true
+    },
+    {
+      "gate": "independent_mirror_review",
+      "actual": false,
+      "required": true
+    }
+  ],
+  "wix_sync": {
+    "manifest_status": "PUBLISHED_READ_BACK_PARTIAL",
+    "last_sync_date": "2026-12-11",
+    "current_cycle_write_performed": false,
+    "note": "Wix is updated only through the connected authorized tool followed by read-back."
+  },
+  "open_gaps": [
+    "Scheduled jobs cannot fetch private ChatGPT history; they scan only explicit repository-visible export records.",
+    "Semantic benchmark cases, named benchmark suites, a holdout manifest and independent review logs are not yet registered.",
+    "A core-contradiction inventory is required before zero unresolved critical contradictions can be claimed.",
+    "The L0-L3 fractal taxonomy is a research contract; recursive composition semantics remain partly specified and not empirically validated."
+  ]
+}
