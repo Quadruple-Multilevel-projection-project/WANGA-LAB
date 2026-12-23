@@ -160,6 +160,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "research/milaot-gate9-causality-model-2026-12-24@d05fe09ed115",
+      "branch": "research/milaot-gate9-causality-model-2026-12-24",
+      "source_commit": "d05fe09ed115019fcb5cac20859ddea1783680bf",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/d05fe09ed115019fcb5cac20859ddea1783680bf",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/d05fe09ed115019fcb5cac20859ddea1783680bf/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
