@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "S180 Claim",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "statement",
+    "status",
+    "scope",
+    "source_ids",
+    "version"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "DIRECT_EXTRACTION",
+        "INTERPRETATION",
+        "HYPOTHESIS",
+        "PROPOSAL",
+        "ANALOGY_ONLY",
+        "NOT_IMPLEMENTED",
+        "TESTED",
+        "VERIFIED",
+        "UNKNOWN"
+      ]
+    },
+    "scope": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_locator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
