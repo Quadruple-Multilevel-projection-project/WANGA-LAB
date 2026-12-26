@@ -1,0 +1,529 @@
+{
+  "wiki_version": "1.0.0",
+  "status": "SEED_DRAFT",
+  "description": "Provisional seed for WANGA Neural Wikipedia. These are typed technical records, not claims that runtime integration is implemented.",
+  "sources": [
+    {
+      "source_id": "SRC-WANGA-VITRUVIUS-LEGACY",
+      "title": "Legacy Vitruvius research and orchestrator documents",
+      "source_type": "repository_artifact",
+      "uri_or_path": "docs/RESEARCH/VITRUVIUS_DEEP_RESEARCH.md; docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_ARCHITECTURE.md; docs/ARCHITECTURE/VITRUVIUS_ORCHESTRATOR_LINK_MAP.md",
+      "source_status": "AVAILABLE_LEGACY_CANDIDATE",
+      "notes": "Design input only; audit primary-source claims before reuse."
+    },
+    {
+      "source_id": "SRC-LOGIC-WIKI-ARTICLES",
+      "title": "Existing Logic Wiki articles registry",
+      "source_type": "repository_artifact",
+      "uri_or_path": "logic_wiki/data/articles.json",
+      "source_status": "AVAILABLE_LEGACY_CANDIDATE",
+      "notes": "Catalog links are not entailment by default."
+    },
+    {
+      "source_id": "SRC-JOHNSON-CATALOG",
+      "title": "Johnson Abstract Points Catalog V2 Source Extraction",
+      "source_type": "repository_artifact",
+      "uri_or_path": "research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md",
+      "source_status": "AVAILABLE_LEGACY_CANDIDATE",
+      "notes": "Inspect entries before claiming a formal construct is source-derived."
+    },
+    {
+      "source_id": "SRC-SEMANTIC180",
+      "title": "Semantic180 AGI Wix Site Package V1",
+      "source_type": "repository_artifact",
+      "uri_or_path": "site/SEMANTIC180_AGI_WIX_SITE_PACKAGE_V1.md",
+      "source_status": "AVAILABLE_LEGACY_CANDIDATE",
+      "notes": "Project artifact; deployed behavior needs independent verification."
+    },
+    {
+      "source_id": "SRC-JOHNSON-EXTRACTION-DETAILS",
+      "title": "Johnson Abstract Points Catalog — Source Extraction Extension v2",
+      "source_type": "repository_artifact",
+      "uri_or_path": "research/JOHNSON_ABSTRACT_POINTS_CATALOG_V2_SOURCE_EXTRACTION.md",
+      "version_or_commit": "5c992b1ec4c25ff33c367b647ef232ae5bf688ce",
+      "source_status": "AVAILABLE_SOURCE_EXTRACT",
+      "notes": "The catalog explicitly marks several definitions as proposals and unresolved; preserve those limits."
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "NW-ARCH-0001",
+      "title": "Neural Wikipedia",
+      "node_type": "concept",
+      "definition": "A source-linked, typed, versioned knowledge system representing concepts, claims, formal rules, architecture, and tests as inspectable records and relations.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [],
+      "review_status": "DRAFT",
+      "open_questions": [
+        "Which storage backend is canonical?",
+        "What API will the first implementation expose?"
+      ]
+    },
+    {
+      "node_id": "NW-ARCH-0002",
+      "title": "Vitruvius Architectural Lens",
+      "node_type": "architecture_pattern",
+      "definition": "A design-review lens for decomposing a system into parts, arranging them, examining dependencies and interfaces, and assessing composition and fitness for purpose.",
+      "epistemic_status": "INTERPRETATION",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-LEGACY"
+      ],
+      "review_status": "NEEDS_PRIMARY_TEXT_AUDIT",
+      "open_questions": [
+        "Which design questions are supported by passages in the selected edition of De architectura?"
+      ]
+    },
+    {
+      "node_id": "NW-ARCH-0003",
+      "title": "Typed Knowledge Unit",
+      "node_type": "concept",
+      "definition": "An atomic article with stable identity, declared type, epistemic status, and explicit provenance.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [],
+      "review_status": "DRAFT"
+    },
+    {
+      "node_id": "NW-ARCH-0004",
+      "title": "Provenance Record",
+      "node_type": "concept",
+      "definition": "Metadata identifying the origin, version, locator, and review status of evidence used by a knowledge record.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [
+        "SRC-SEMANTIC180"
+      ],
+      "review_status": "DRAFT"
+    },
+    {
+      "node_id": "NW-ARCH-0005",
+      "title": "Typed Relation",
+      "node_type": "concept",
+      "definition": "A directed, allow-listed connection between two records with semantics distinct from other relation types.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [],
+      "review_status": "DRAFT"
+    },
+    {
+      "node_id": "NW-ARCH-0006",
+      "title": "Semantic Association Is Not Entailment",
+      "node_type": "decision",
+      "definition": "A related-to, taxonomy, or navigation edge does not by itself establish that one proposition logically follows from another.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [
+        "SRC-LOGIC-WIKI-ARTICLES"
+      ],
+      "review_status": "DRAFT"
+    },
+    {
+      "node_id": "NW-ARCH-0007",
+      "title": "Johnson Thinking Language Candidate Layer",
+      "node_type": "concept",
+      "definition": "A proposed layer for formal symbols, operators, types, and transformations; each construct must trace to the Johnson catalog or be labeled a new proposal.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-CATALOG"
+      ],
+      "review_status": "NEEDS_CATALOG_EXTRACTION"
+    },
+    {
+      "node_id": "NW-ARCH-0008",
+      "title": "Semantic180 Epistemic Layer",
+      "node_type": "concept",
+      "definition": "A proposed layer for provenance and distinctions between observation, source assertion, interpretation, hypothesis, implementation, test, and verification.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-SEMANTIC180"
+      ],
+      "review_status": "NEEDS_SCHEMA_MAPPING"
+    },
+    {
+      "node_id": "NW-ARCH-0009",
+      "title": "Graph Integrity Validation",
+      "node_type": "process",
+      "definition": "Checks uniqueness of IDs, edge endpoint resolution, source references, allowed relation types, and status/provenance requirements.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [],
+      "review_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "node_id": "NW-ARCH-0010",
+      "title": "Legacy Graph Is Not Canonical Truth",
+      "node_type": "decision",
+      "definition": "The previous Vitruvius graph is an archived candidate artifact and must be reviewed before any nodes or edges are reused in the new wiki.",
+      "epistemic_status": "SPECIFICATION",
+      "source_ids": [
+        "SRC-WANGA-VITRUVIUS-LEGACY"
+      ],
+      "review_status": "DRAFT"
+    },
+    {
+      "node_id": "NW-JOHN-0001",
+      "title": "Potential Space Omega",
+      "node_type": "concept",
+      "definition": "The project catalog proposes Ω={F,O,R,M,I}: Fields, Operators, Relations, Metrics, and Indices, as a possibility space before projection and invariant extraction.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "OPEN_FORMALIZATION"
+    },
+    {
+      "node_id": "NW-JOHN-0002",
+      "title": "Reference Center C",
+      "node_type": "concept",
+      "definition": "A proposed reference center used to compare or reduce representations. The catalog leaves selection, scope, and alternative centers unresolved.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "OPEN_FORMALIZATION"
+    },
+    {
+      "node_id": "NW-JOHN-0003",
+      "title": "Abstract Point Vector Pi",
+      "node_type": "formal_symbol",
+      "definition": "A proposed common vector representation for components translated into a shared representation language. Dimension, metric, normalization, and semantic preservation are unspecified.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "OPEN_FORMALIZATION"
+    },
+    {
+      "node_id": "NW-JOHN-0004",
+      "title": "Projection and Structural Collapse",
+      "node_type": "operator",
+      "definition": "A proposed reduction operation that aims to preserve selected structural relations while reducing a representation. Allowed information loss and merge criteria need specification.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "NEEDS_TESTABLE_DEFINITION"
+    },
+    {
+      "node_id": "NW-JOHN-0005",
+      "title": "Invariant Extraction",
+      "node_type": "process",
+      "definition": "A proposed stage that identifies properties claimed to remain valid under successive reductions. Each invariant should become an executable predicate with positive cases, failure cases, and counterexamples.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "NEEDS_EXECUTABLE_PREDICATES"
+    },
+    {
+      "node_id": "NW-JOHN-0006",
+      "title": "Structural Resonance",
+      "node_type": "formal_symbol",
+      "definition": "The catalog proposes R=f(C,I) and example values such as R=1 or R<1, but supplies no normalized function. Values are conceptual placeholders, not measurements.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "NOT_A_VALIDATED_METRIC"
+    },
+    {
+      "node_id": "NW-JOHN-0007",
+      "title": "Fixed-Point Convergence",
+      "node_type": "process",
+      "definition": "A proposed recursive reduction process seeking a fixed point. Termination, cycles, order dependence, and convergence criteria remain to be specified and tested.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "NEEDS_TERMINATION_TESTS"
+    },
+    {
+      "node_id": "NW-JOHN-0008",
+      "title": "Cognitive Execution Graph",
+      "node_type": "concept",
+      "definition": "A proposed directed multigraph whose nodes may carry identifiers, operations, inputs, outputs, state, and backend, with dependency, memory-flow, and control-flow edges.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "SCHEMA_OR_SIMULATION_NOT_RUNTIME_PROOF"
+    },
+    {
+      "node_id": "NW-JOHN-0009",
+      "title": "Prospectron",
+      "node_type": "operator",
+      "definition": "A proposed expansion operator that generates candidate branches or states from graph nodes. Catalog examples using randomness do not establish physical or quantum behavior.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "PROPOSED_OPERATOR"
+    },
+    {
+      "node_id": "NW-JOHN-0010",
+      "title": "Respectron",
+      "node_type": "operator",
+      "definition": "A proposed constraint-filtering operator for candidate states. Example thresholds are placeholders until a metric and evaluation protocol are defined.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "PROPOSED_OPERATOR"
+    },
+    {
+      "node_id": "NW-JOHN-0011",
+      "title": "Cancellation Operator",
+      "node_type": "operator",
+      "definition": "A proposed selection or reduction operator over filtered candidate states. Stochastic selection in example code is not evidence of physical quantum collapse.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "PROPOSED_OPERATOR"
+    },
+    {
+      "node_id": "NW-JOHN-0012",
+      "title": "Multi-layer Cognitive Pipeline",
+      "node_type": "architecture_pattern",
+      "definition": "The catalog describes a proposed pipeline including signal detection, semantic compression, symbolic addressing, ontology, routing, pattern discovery, arbitration, hallucination control, verification, and runtime governance. Implementation status must be tracked per layer.",
+      "epistemic_status": "HYPOTHESIS",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "NEEDS_COMPONENT_INVENTORY"
+    },
+    {
+      "node_id": "NW-JOHN-0013",
+      "title": "Preserve UNKNOWN",
+      "node_type": "decision",
+      "definition": "Unknown or unresolved status should remain explicit instead of being silently converted into a positive claim. The epistemic status of a record must remain distinct from its operational implementation status.",
+      "epistemic_status": "INTERPRETATION",
+      "source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "review_status": "DESIGN_RULE_PROPOSAL"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "NW-EDGE-0001",
+      "from_node": "NW-ARCH-0001",
+      "relation_type": "part_of",
+      "to_node": "NW-ARCH-0003",
+      "epistemic_status": "SPECIFICATION",
+      "validity_status": "DRAFT",
+      "review_note": "A typed knowledge unit is a constituent record type of the wiki."
+    },
+    {
+      "edge_id": "NW-EDGE-0002",
+      "from_node": "NW-ARCH-0001",
+      "relation_type": "constrained_by",
+      "to_node": "NW-ARCH-0004",
+      "epistemic_status": "SPECIFICATION",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0003",
+      "from_node": "NW-ARCH-0001",
+      "relation_type": "uses",
+      "to_node": "NW-ARCH-0005",
+      "epistemic_status": "SPECIFICATION",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0004",
+      "from_node": "NW-ARCH-0002",
+      "relation_type": "related_to",
+      "to_node": "NW-ARCH-0001",
+      "epistemic_status": "INTERPRETATION",
+      "validity_status": "DRAFT",
+      "review_note": "Architecture lens inspires design description; not a source claim about modern AI."
+    },
+    {
+      "edge_id": "NW-EDGE-0005",
+      "from_node": "NW-ARCH-0006",
+      "relation_type": "constrained_by",
+      "to_node": "NW-ARCH-0005",
+      "epistemic_status": "SPECIFICATION",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0006",
+      "from_node": "NW-ARCH-0007",
+      "relation_type": "uses",
+      "to_node": "NW-ARCH-0003",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0007",
+      "from_node": "NW-ARCH-0008",
+      "relation_type": "constrains",
+      "to_node": "NW-ARCH-0004",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0008",
+      "from_node": "NW-ARCH-0009",
+      "relation_type": "tests",
+      "to_node": "NW-ARCH-0001",
+      "epistemic_status": "SPECIFICATION",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0009",
+      "from_node": "NW-ARCH-0010",
+      "relation_type": "constrains",
+      "to_node": "NW-ARCH-0002",
+      "epistemic_status": "SPECIFICATION",
+      "validity_status": "DRAFT"
+    },
+    {
+      "edge_id": "NW-EDGE-0010",
+      "from_node": "NW-ARCH-0007",
+      "relation_type": "related_to",
+      "to_node": "NW-JOHN-0001",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Candidate catalog vocabulary; mapping needs review.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0011",
+      "from_node": "NW-JOHN-0001",
+      "relation_type": "uses",
+      "to_node": "NW-JOHN-0002",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "The catalog describes the center as a reference for the possibility space.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0012",
+      "from_node": "NW-JOHN-0003",
+      "relation_type": "transforms",
+      "to_node": "NW-JOHN-0004",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "A representation may be subject to proposed projection; transformation contract not defined.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0013",
+      "from_node": "NW-JOHN-0004",
+      "relation_type": "transforms",
+      "to_node": "NW-JOHN-0005",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Proposed reduction feeds an invariant-identification stage.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0014",
+      "from_node": "NW-JOHN-0005",
+      "relation_type": "uses",
+      "to_node": "NW-JOHN-0006",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "The catalog proposes resonance based on center and invariants; formula remains unspecified.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0015",
+      "from_node": "NW-JOHN-0004",
+      "relation_type": "depends_on",
+      "to_node": "NW-JOHN-0007",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Fixed-point termination criteria are needed if reduction is recursive.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0016",
+      "from_node": "NW-JOHN-0008",
+      "relation_type": "uses",
+      "to_node": "NW-JOHN-0009",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Proposed execution-graph expansion operator.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0017",
+      "from_node": "NW-JOHN-0008",
+      "relation_type": "uses",
+      "to_node": "NW-JOHN-0010",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Proposed candidate filtering operator.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0018",
+      "from_node": "NW-JOHN-0008",
+      "relation_type": "uses",
+      "to_node": "NW-JOHN-0011",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Proposed candidate selection operator.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0019",
+      "from_node": "NW-JOHN-0008",
+      "relation_type": "related_to",
+      "to_node": "NW-JOHN-0012",
+      "epistemic_status": "HYPOTHESIS",
+      "validity_status": "DRAFT",
+      "review_note": "Execution graph and pipeline are proposed project concepts; exact mapping remains to be defined.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    },
+    {
+      "edge_id": "NW-EDGE-0020",
+      "from_node": "NW-JOHN-0013",
+      "relation_type": "constrains",
+      "to_node": "NW-ARCH-0004",
+      "epistemic_status": "INTERPRETATION",
+      "validity_status": "DRAFT",
+      "review_note": "Keep epistemic uncertainty explicit in provenance records.",
+      "evidence_source_ids": [
+        "SRC-JOHNSON-EXTRACTION-DETAILS"
+      ],
+      "evidence_locator": "Sections describing the named catalog entries"
+    }
+  ],
+  "next_actions": [
+    "Validate JSON and referential integrity in CI.",
+    "Extract Johnson entries into source-linked atomic records.",
+    "Compare Logic Wiki article and relation schemas before mapping.",
+    "Audit Vitruvius claims against a named primary-text edition and locators.",
+    "Define APIs for ingestion, query, graph traversal, and provenance lookup.",
+    "Add tests before marking components TESTED or VERIFIED."
+  ]
+}
