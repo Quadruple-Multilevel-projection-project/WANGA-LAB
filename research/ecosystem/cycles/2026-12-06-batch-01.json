@@ -1,0 +1,112 @@
+{
+  "report_date": "2026-12-06",
+  "batch_id": "2026-12-06-01",
+  "SOURCES_SCANNED": {
+    "unique_repositories_visible": 67,
+    "readmes": 10,
+    "repositories": [
+      "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+      "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "Quadruple-Multilevel-projection-project/MNM",
+      "Quadruple-Multilevel-projection-project/Qualia",
+      "AmbassadorOv/agent-orchestrator",
+      "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "AmbassadorOv/deterministic-source-guard"
+    ],
+    "blob_shas": {
+      "Quadruple-Multilevel-projection-project/WANGA-LAB": "c4f362741c5deaada386dc47220fd60bfe23ad87",
+      "Quadruple-Multilevel-projection-project/ai-agent-terraform": "1530209671f6f76eb1808cf17d9584437e1e867b",
+      "Quadruple-Multilevel-projection-project/AI231.meta.io": "21f3693e1b2eb5967e8e365bc20faf3d2217bff6",
+      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT": "0d8d8445027549ac2ce08a40a7cce2379a1ef0c0",
+      "Quadruple-Multilevel-projection-project/-logicl-neural-order": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+      "Quadruple-Multilevel-projection-project/MNM": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+      "Quadruple-Multilevel-projection-project/Qualia": "740c8ff6d88049f5eedf97d21772e12e2ef6fa96",
+      "AmbassadorOv/agent-orchestrator": "3630865a27acb6f93b188972c69563910f4fb55d",
+      "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS": "f41d34bb0019e03f269a723f424f38856bfa6c44",
+      "AmbassadorOv/deterministic-source-guard": "fdc405343bd00ad61f74c636b50314569999dfb9"
+    }
+  },
+  "ACCESS_GAPS": [
+    "2026-12-06: no ChatGPT export/transcript artifact was exposed in this run.",
+    "2026-12-06: only the ten named README files were scanned; remaining visible repositories require later batches.",
+    "2026-12-06: update timestamps were not returned in affiliation-list responses; omitted rather than inferred."
+  ],
+  "NEW_SOURCES": 10,
+  "DUPLICATE_SOURCES": 1,
+  "CLAIMS_ADDED": 0,
+  "LOGIC_UNITS": 0,
+  "COMPOSITION_COUNT": "not recomputed in this batch",
+  "CONTRADICTIONS": "No contradiction adjudication performed; one identical-README overlap candidate recorded.",
+  "BENCHMARKS": {
+    "semantic_ground_truth_cases": 0,
+    "semantic_suites": 0,
+    "independent_reviews": 0
+  },
+  "CI": {
+    "pr176": {
+      "runs": [
+        47276976699,
+        47276976649,
+        47276976704,
+        47276976700
+      ],
+      "jobs": "all returned jobs completed/success"
+    },
+    "limbo_pr122": {
+      "current_pr_head": "0877000b96c555963295a7e849f3ca7aedd9fcedb",
+      "historical_failed_runs": [
+        {
+          "id": 40167547736,
+          "workflow": "WANGA-LAB Limbo Cartography Core",
+          "head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+          "conclusion": "failure"
+        },
+        {
+          "id": 40167547828,
+          "workflow": "Repository Integrity",
+          "head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+          "conclusion": "failure"
+        },
+        {
+          "id": 40167547744,
+          "workflow": "CodeQL Advanced",
+          "head": "f70e09e61b9850f446a1f54450e732287b3f248e",
+          "conclusion": "failure"
+        }
+      ],
+      "current_head_ci": "NO_RUN_RETURNED_FOR_CURRENT_HEAD",
+      "job_logs": "UNAVAILABLE_EMPTY_JOB_LIST",
+      "interpretation": "Historical failures do not establish current-head failure; current-head CI remains unverified."
+    }
+  },
+  "MODEL_HASH": "NOT_BUILT_THIS_CYCLE",
+  "READINESS_GATE": {
+    "status": "NOT_READY_INTERNAL_CANDIDATE_ONLY",
+    "configuration": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED",
+    "current_counts": "not recomputed for all source and benchmark artifacts"
+  },
+  "BUILT": [
+    "Updated cumulative repository inventory snapshot and source-linked project findings on a review branch."
+  ],
+  "TESTED": [
+    "Independently fetched four PR #176 workflow job lists; all listed jobs concluded success."
+  ],
+  "VERIFIED": [
+    "Ten README blob SHAs fetched; inventory lists 67 unique full_names from current affiliation queries."
+  ],
+  "BLOCKED": [
+    "No conversation export; no full repository scan; Limbo CI/replay unresolved; Wix publication not authorized by a reviewed catalog change; first model not rebuilt.",
+    "PR #122: historical CI failures found on older head f70e09e61b9850f446a1f54450e; current branch head is 0877000b96c555963295a7e849f3ca7aedd9fcedb and has no returned fresh PR run. Job detail endpoints returned no jobs."
+  ],
+  "NEXT": [
+    "Reconcile stale PR #122 description and obtain fresh CI on its current branch head before replay.",
+    "Scan next ten repositories.",
+    "Reconcile PR #122 head/ref and run state, then execute bounded replay only after CI is available.",
+    "Run the typed-fractal builder in a code execution environment and archive output/hash.",
+    "Recompute readiness counts from current repository data.",
+    "Publish Wix only after reviewed, source-backed content changes and successful read-back."
+  ]
+}
