@@ -1,0 +1,37 @@
+name: S180 index configuration validation
+
+on:
+  pull_request:
+    paths:
+      - "configs/s180/**"
+      - "generated/s180-index-configs/**"
+      - "tools/s180_index/**"
+      - "tests/test_s180_index_generator.py"
+      - ".github/workflows/s180-index-config-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-index-configs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate canonical registry
+        run: python tools/s180_index/generate_configs.py --check
+
+      - name: Run configuration generator tests
+        run: python -m unittest tests.test_s180_index_generator -v
+
+      - name: Regenerate staging configurations
+        run: python tools/s180_index/generate_configs.py
+
+      - name: Ensure committed configs match generated configs
+        run: git diff --exit-code -- generated/s180-index-configs
