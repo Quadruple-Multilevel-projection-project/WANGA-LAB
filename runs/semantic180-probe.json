@@ -1,0 +1,134 @@
+{
+  "request_id": "probe-001",
+  "mode": "STRUCTURAL_ONLY",
+  "term_id": "TERM-001",
+  "source_ref": "milaot-hahigayon/terms/001.md",
+  "route": [
+    "MEDUSA_001",
+    "MEDUSA_002"
+  ],
+  "proposed_center": "MEDUSA_002",
+  "state_proposal": {
+    "proposal_id": "probe-001:state-proposal:v1",
+    "version": 1,
+    "context_id": "demo-context-001",
+    "route": [
+      "MEDUSA_001",
+      "MEDUSA_002"
+    ],
+    "center_before": null,
+    "center_candidate": "MEDUSA_002",
+    "weight_state": {
+      "routing_priority": 0.6,
+      "interpretation": "EXPERIMENTAL_ROUTING_PARAMETER_ONLY"
+    },
+    "semantic_weighting_claim": false,
+    "status": "PROPOSED_NOT_PROMOTED",
+    "rollback_available": true
+  },
+  "semantic_interpretation": "NOT_PERFORMED",
+  "source_text_returned": false,
+  "events": [
+    {
+      "seq": 1,
+      "server_id": "INGRESS_SERVER",
+      "kind": "request_accepted",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "request_id": "probe-001",
+      "mode": "STRUCTURAL_ONLY",
+      "semantic_claims": false,
+      "term_id": "TERM-001"
+    },
+    {
+      "seq": 2,
+      "server_id": "TERM_LOOKUP_SERVER",
+      "kind": "source_record_loaded",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "term_id": "TERM-001",
+      "source_ref": "milaot-hahigayon/terms/001.md",
+      "source_status": "INDEXED",
+      "content_sha256": "dfd0fca2281af35216896952a735686b984d2354f106ed9a4c1272dc36ac6041"
+    },
+    {
+      "seq": 3,
+      "server_id": "EVIDENCE_SERVER",
+      "kind": "provenance_attached",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "source_ref": "milaot-hahigayon/terms/001.md",
+      "text_verification": "NOT_REVALIDATED_IN_THIS_BUILD",
+      "semantic_interpretation": "NOT_PERFORMED"
+    },
+    {
+      "seq": 4,
+      "server_id": "ROUTER_SERVER",
+      "kind": "structural_handoff",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "medusa_id": "MEDUSA_001",
+      "medusa_status": "PROPOSED",
+      "semantic_status": "UNRESOLVED",
+      "payload_digest": "66e52cf045e2cb7e55683304a29d592da868318a5e49684d4291f88b5737ecd1"
+    },
+    {
+      "seq": 5,
+      "server_id": "ROUTER_SERVER",
+      "kind": "structural_handoff",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "medusa_id": "MEDUSA_002",
+      "medusa_status": "PROPOSED",
+      "semantic_status": "UNRESOLVED",
+      "payload_digest": "66e52cf045e2cb7e55683304a29d592da868318a5e49684d4291f88b5737ecd1"
+    },
+    {
+      "seq": 6,
+      "server_id": "CENTER_SELECTOR_SERVER",
+      "kind": "center_proposal_created",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "context_id": "demo-context-001",
+      "candidate_medusa_ids": [
+        "MEDUSA_001",
+        "MEDUSA_002"
+      ],
+      "proposed_center": "MEDUSA_002",
+      "selection_basis": "EXPLICIT_CALLER_HINT_NOT_LEARNED"
+    },
+    {
+      "seq": 7,
+      "server_id": "STATE_LEDGER_SERVER",
+      "kind": "candidate_state_persisted",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "proposal": {
+        "proposal_id": "probe-001:state-proposal:v1",
+        "version": 1,
+        "context_id": "demo-context-001",
+        "route": [
+          "MEDUSA_001",
+          "MEDUSA_002"
+        ],
+        "center_before": null,
+        "center_candidate": "MEDUSA_002",
+        "weight_state": {
+          "routing_priority": 0.6,
+          "interpretation": "EXPERIMENTAL_ROUTING_PARAMETER_ONLY"
+        },
+        "semantic_weighting_claim": false,
+        "status": "PROPOSED_NOT_PROMOTED",
+        "rollback_available": true
+      },
+      "rollback_snapshot": {
+        "version": 0,
+        "center": null,
+        "weight_state": null
+      }
+    },
+    {
+      "seq": 8,
+      "server_id": "EGRESS_SERVER",
+      "kind": "response_emitted",
+      "status": "STRUCTURAL_PROBE_ONLY",
+      "request_id": "probe-001",
+      "snapshot_hash": "98848d5b64267a1c1b7fe4eac61b872aea8fa01ee11db79d10c2e412a4d05594",
+      "outcome": "STRUCTURAL_PROBE_COMPLETE"
+    }
+  ],
+  "snapshot_hash": "98848d5b64267a1c1b7fe4eac61b872aea8fa01ee11db79d10c2e412a4d05594"
+}
