@@ -1,0 +1,32 @@
+name: Semantic 180 Agent Config Validation
+
+on:
+  pull_request:
+    paths:
+      - "semantic180-agent-platform/**"
+      - ".github/workflows/semantic180-agent-config.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: semantic180-agent-config-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate static configuration (no provider calls)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validators
+        run: python -m pip install --disable-pip-version-check PyYAML jsonschema
+      - name: Validate configuration
+        run: python semantic180-agent-platform/scripts/validate_config.py
