@@ -1,0 +1,17 @@
+flowchart TD
+  A["Stage 4 · Causal transmission"] --> B["Technology Engine"]
+  A --> C["Economy Engine"]
+  A --> D["Market Engine"]
+  E["Geopolitical / historical context"] --> B
+  E --> C
+  E --> D
+  B --> F["Candidate mechanisms"]
+  C --> F
+  D --> F
+  F --> G["Confounders / delays / feedback"]
+  G --> H["Competing causal explanations"]
+  H --> I{"Evidence supports causality?"}
+  I -->|Yes, defined method| J["CAUSAL EVIDENCE"]
+  I -->|Not yet| K["CAUSAL HYPOTHESIS / UNKNOWN"]
+  J --> L["Update event graph"]
+  K --> L
