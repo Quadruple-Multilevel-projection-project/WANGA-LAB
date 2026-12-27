@@ -1,0 +1,35 @@
+{
+  "registry_id": "OH-LANGUAGE-RADAR-LINKS-001",
+  "version": "0.1.0",
+  "status": "PROPOSED_RESEARCH_EXTENSION",
+  "scope": "Operation Horizon only",
+  "epistemic_rule": "FACT | EVIDENCE | HYPOTHESIS | UNKNOWN",
+  "objects": [
+    {"name":"Ada / SPARK","type":"language_and_verification_ecosystem","parameter":["origin_trigger","verification_security"],"url":"https://www.adacore.com/about-spark","status":"official_project_page"},
+    {"name":"Fortran","type":"programming_language","parameter":["origin_trigger","market_capital"],"url":"https://gcc.gnu.org/fortran/","status":"official_compiler_project"},
+    {"name":"Erlang / OTP","type":"programming_language_and_runtime","parameter":["origin_trigger","strategic_dependency","market_capital"],"url":"https://github.com/erlang/otp","status":"official_repository"},
+    {"name":"Rust","type":"programming_language","parameter":["origin_trigger","verification_security"],"url":"https://github.com/rust-lang/rust","status":"official_repository"},
+    {"name":"Rattle / AnTT","type":"experimental_language_and_proof_toolchain","parameter":["verification_security","future_trajectory"],"url":"https://github.com/anthropics/rattle","status":"official_repository"},
+    {"name":"Verus","type":"rust_verification_tool","parameter":["verification_security"],"url":"https://github.com/verus-lang/verus","status":"official_repository"},
+    {"name":"Lean 4","type":"proof_assistant_and_language","parameter":["verification_security","future_trajectory"],"url":"https://github.com/leanprover/lean4","status":"official_repository"},
+    {"name":"Agda","type":"dependently_typed_programming_language_and_proof_assistant","parameter":["verification_security"],"url":"https://github.com/agda/agda","status":"official_repository"},
+    {"name":"Rocq / Coq","type":"proof_assistant","parameter":["verification_security"],"url":"https://github.com/rocq-prover/rocq","status":"official_repository"},
+    {"name":"Mojo","type":"programming_language_and_compiler_ecosystem","parameter":["sovereignty","strategic_dependency","market_capital"],"url":"https://github.com/modular/modular","status":"official_repository"},
+    {"name":"CUDA","type":"gpu_programming_platform","parameter":["sovereignty","strategic_dependency","market_capital"],"url":"https://github.com/NVIDIA/cuda-samples","status":"official_repository"},
+    {"name":"RISC-V","type":"instruction_set_architecture","parameter":["sovereignty","strategic_dependency"],"url":"https://github.com/riscv/riscv-isa-manual","status":"official_repository"},
+    {"name":"SystemVerilog tooling","type":"hardware_description_language_tooling","parameter":["sovereignty","strategic_dependency","verification_security"],"url":"https://github.com/chipsalliance/Surelog","status":"official_project_repository"},
+    {"name":"Solidity","type":"programming_language","parameter":["sovereignty","market_capital"],"url":"https://github.com/argotorg/solidity","status":"official_repository"},
+    {"name":"C","type":"benchmark_programming_language","parameter":["strategic_dependency"],"url":"https://github.com/torvalds/linux","status":"benchmark_codebase"},
+    {"name":"C++","type":"benchmark_programming_language","parameter":["strategic_dependency"],"url":"https://github.com/llvm/llvm-project","status":"benchmark_toolchain"},
+    {"name":"Python","type":"benchmark_programming_language","parameter":["market_capital"],"url":"https://github.com/python/cpython","status":"official_repository"},
+    {"name":"Java","type":"benchmark_programming_language","parameter":["market_capital"],"url":"https://github.com/openjdk/jdk","status":"official_repository"},
+    {"name":"Go","type":"benchmark_programming_language","parameter":["market_capital"],"url":"https://github.com/golang/go","status":"official_repository"}
+  ],
+  "internal_sources": [
+    {"name":"Operation Horizon pattern catalogue","url":"https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/operation-horizon/PATTERN_CATALOG_V0_1_HE.md"},
+    {"name":"Operation Horizon schema","url":"https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/schemas/operation-horizon-pattern-v1.schema.json"},
+    {"name":"Operation Horizon base diagram","url":"https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/diagrams/operation-horizon-pattern-catalog-v0-1.mmd"},
+    {"name":"Existing CloudMindMaps map","url":"https://cloudmindmaps.app/m/c4TmV9EKzWrMcWXz"}
+  ],
+  "coverage_note": "Wix was searched for a site named Operation Horizon; none matched. Slack yielded three project PDFs and one message link. This is a verified located set, not exhaustive historical-link extraction."
+}
