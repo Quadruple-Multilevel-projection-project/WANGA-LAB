@@ -1,0 +1,15 @@
+flowchart TD
+  A["Stage 1 · Source discovery"] --> B["GitHub: canonical repo and files"]
+  A --> C["Secondbrain: Operation Horizon source records"]
+  A --> D["Slack: project files and messages"]
+  A --> E["Wix: exact project-site lookup"]
+  B --> F["Source Registry"]
+  C --> F
+  D --> F
+  E --> F
+  F --> G["Capture URL, owner, date, version, locator"]
+  G --> H{"Source identity verified?"}
+  H -->|Yes| I["FACT / EVIDENCE candidate"]
+  H -->|No| J["UNKNOWN / unresolved pointer"]
+  I --> K["Preserve provenance and history"]
+  J --> K
