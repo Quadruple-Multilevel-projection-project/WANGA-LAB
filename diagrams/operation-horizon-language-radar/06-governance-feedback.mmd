@@ -1,0 +1,15 @@
+flowchart TD
+  A["Stage 6 · Validation and governance"] --> B["Source and version audit"]
+  B --> C["Independent replication"]
+  C --> D["Counterexamples / falsification"]
+  D --> E["Human review"]
+  E --> F{"Decision"}
+  F -->|PASS| G["Publish versioned record"]
+  F -->|HOLD| H["Keep candidate open"]
+  F -->|FAIL| I["Reject or revise"]
+  F -->|UNKNOWN| J["Preserve uncertainty"]
+  G --> K["Feedback to all stages"]
+  H --> K
+  I --> K
+  J --> K
+  K --> A
