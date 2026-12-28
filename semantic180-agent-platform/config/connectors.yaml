@@ -1,0 +1,36 @@
+version: "0.1.0"
+status: "DRAFT_NOT_SYNCHRONIZED"
+connectors:
+  github:
+    session_connection: "verified"
+    runtime_connection: "not_configured"
+    capabilities: ["repository_read", "feature_branch_write", "file_write", "draft_pull_request"]
+    restrictions: ["no_protected_branch_merge", "no_release", "no_production_deploy"]
+  second_brain:
+    session_connection: "verified"
+    capabilities: ["search", "read", "create_document", "append_document"]
+    runtime_connection: "not_configured"
+    sync_mode: "explicit_handoff_and_readback"
+    source_of_truth: "workspace_records_with_provenance"
+  recall:
+    session_connection: "verified_read_only"
+    capabilities: ["search", "fetch", "related_cards"]
+    write_capability: "unavailable_in_current_session"
+    runtime_connection: "not_configured"
+    sync_mode: "manual_or_supported_api_only"
+  gmail:
+    session_connection: "verified"
+    capabilities: ["search_threads", "read_threads", "create_draft", "send_after_human_approval"]
+    runtime_connection: "not_configured"
+    default_mode: "draft_only"
+    allowed_recipients: []
+  agentmail:
+    session_connection: "connector_available"
+    inbox_inventory: "empty_at_last_check"
+    capabilities_after_provisioning: ["agent_inbox", "internal_routing", "message_search"]
+    runtime_connection: "not_configured"
+    default_mode: "internal_only"
+  model_providers:
+    session_connection: "not_configured"
+    required_fields: ["provider_id", "endpoint", "model_id", "secret_reference", "allowed_scopes"]
+    runtime_connection: "not_configured"

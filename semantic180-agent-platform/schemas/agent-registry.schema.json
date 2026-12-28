@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/semantic180/agent-registry.schema.json",
+  "title": "Semantic 180 Agent Registry",
+  "type": "object",
+  "required": [
+    "version",
+    "status",
+    "authority",
+    "defaults",
+    "agents"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "const": "DRAFT_INACTIVE"
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "final_decision_maker",
+        "semantic_authority",
+        "governance_orchestrator",
+        "identity_registry"
+      ]
+    },
+    "defaults": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "autonomy",
+        "memory_scope",
+        "external_actions",
+        "unknown_policy",
+        "require_task_envelope"
+      ],
+      "properties": {
+        "enabled": {
+          "const": false
+        },
+        "external_actions": {
+          "const": "deny"
+        },
+        "unknown_policy": {
+          "const": "preserve_unknown"
+        },
+        "require_task_envelope": {
+          "const": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "agents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "persona_id",
+          "name",
+          "role",
+          "purpose",
+          "may",
+          "may_not"
+        ],
+        "properties": {
+          "persona_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "may": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "may_not": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

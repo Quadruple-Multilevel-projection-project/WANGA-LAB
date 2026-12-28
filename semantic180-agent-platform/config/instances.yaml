@@ -1,0 +1,53 @@
+version: "0.1.0"
+status: "DRAFT_INACTIVE"
+instances:
+  - instance_id: "box-control-plane"
+    display_name: "Control Plane"
+    hosts: ["magma-x-coordinator"]
+    purpose: "Governance, task envelopes, policy checks, approvals and audit."
+    memory_scope: "control-plane-only"
+    external_network: false
+  - instance_id: "box-semantic-core"
+    display_name: "Semantic Core"
+    hosts: ["semantic-180-authority", "source-custodian"]
+    purpose: "Source custody, FEK/REL checks, epistemic status and continuity."
+    memory_scope: "semantic-core"
+    external_network: false
+  - instance_id: "box-research"
+    display_name: "Research & Analysis"
+    hosts: ["research-analyst"]
+    purpose: "Isolated research tasks with explicit source envelopes."
+    memory_scope: "task-scoped"
+    external_network: "allowlist_only"
+  - instance_id: "box-engineering"
+    display_name: "Engineering & CI"
+    hosts: ["systems-architect", "software-engineer"]
+    purpose: "Code generation, tests and draft pull requests."
+    memory_scope: "repository-and-task-scoped"
+    external_network: "github_only"
+  - instance_id: "box-verification"
+    display_name: "Independent Verification"
+    hosts: ["verification-security"]
+    purpose: "Independent review and release gates."
+    memory_scope: "read-only-review"
+    external_network: "github_read_only"
+  - instance_id: "box-memory"
+    display_name: "Memory & Continuity"
+    hosts: ["memory-custodian"]
+    purpose: "Second Brain and Recall retrieval, provenance, handoff and read-back."
+    memory_scope: "authorized-workspace-scoped"
+    external_network: false
+  - instance_id: "box-communications"
+    display_name: "Communications Hub"
+    hosts: ["communications-dispatcher"]
+    purpose: "Agent mailbox routing, Gmail drafts and notification queue."
+    memory_scope: "minimum-message-context"
+    external_network: false
+    outbound_email: false
+  - instance_id: "box-model-adapters"
+    display_name: "Model Provider Adapters"
+    hosts: ["all_roles_via_adapter_gateway"]
+    purpose: "Connect approved model engines without changing persona identity."
+    memory_scope: "instance"
+    external_network: "provider_allowlist_only"
+    credentials: "secret_manager_only"

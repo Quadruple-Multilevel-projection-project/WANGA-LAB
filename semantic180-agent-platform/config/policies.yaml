@@ -1,0 +1,69 @@
+version: "0.1.0"
+status: "DRAFT_INACTIVE"
+task_envelope_required:
+  fields:
+    - task_id
+    - source_refs
+    - requested_outcome
+    - owner_persona_id
+    - instance_id
+    - memory_scope
+    - allowed_tools
+    - denied_actions
+    - data_classification
+    - approval_state
+    - expiry
+    - idempotency_key
+epistemic_states:
+  allowed:
+    - PRIMARY_SOURCE
+    - QUOTE
+    - EXTRACTION
+    - UNDERSTANDING
+    - DISTINCTION
+    - INTERPRETATION
+    - HYPOTHESIS
+    - PROPOSAL
+    - APPROVED_DECISION
+    - UNKNOWN
+  rule: "Never promote a lower-authority state to fact without source and approval."
+execution_gates:
+  R0: "Register source, identity, timestamp and custody."
+  R1: "Prepare and classify; no semantic mutation."
+  R2: "Check structure, relations, direction, boundaries and provenance."
+  R3: "Epistemic review; require explicit PASS, FAIL, LOCK or CLASSIFICATION_UNKNOWN."
+  on_unknown: "ABSTAIN_AND_ESCALATE"
+  hard_veto: ["source_missing", "scope_mismatch", "identity_mismatch", "permission_missing", "provenance_break", "semantic_drift"]
+human_approval_required:
+  - outbound_email
+  - new_external_recipient
+  - forwarding_private_or_sensitive_content
+  - oauth_or_iam_permission_change
+  - secret_creation_or_rotation
+  - provider_account_creation
+  - repository_creation
+  - protected_branch_merge
+  - release_or_publication
+  - production_deployment
+  - financial_or_legal_commitment
+  - irreversible_external_write
+email:
+  default_action: "CREATE_DRAFT"
+  automatic_send: false
+  recipient_allowlist: []
+  require_preview_and_explicit_approval: true
+  include_private_memory: false
+memory:
+  default_scope: "instance"
+  cross_instance_sharing: "explicit_task_grant_only"
+  preserve_original_sources: true
+  writes_require_readback: true
+  never_claim_sync_without_verification: true
+secrets:
+  storage: "external_secret_manager"
+  forbidden_locations: ["git", "prompts", "issues", "logs", "email_body", "second_brain_public_documents"]
+  allowed_reference_format: "secret-manager-reference-only"
+audit:
+  append_only: true
+  record_fields: ["timestamp", "task_id", "persona_id", "instance_id", "action", "source_refs", "scope", "decision", "result", "error"]
+  delivery_status_unknown_if_no_receipt: true
