@@ -1,0 +1,49 @@
+flowchart TB
+  HUMAN[Human Architect / Bat Ayin Review]
+  subgraph SRC[Source graphs and repositories]
+    INST[Institute Muse graph<br/>core-brain<br/>65 nodes / 68 edges]
+    SHARED[Shared Muse graph<br/>42 nodes / 86 gates<br/>31 ABSTAIN]
+    MEIRA[Meira simulation<br/>meira-brain-sim]
+    MODEL2[Distinct second-model<br/>manual JSON handoff]
+    BRAINSTORM[BrainStorm<br/>5 clusters / 68 topics]
+    DRIVE[Drive + FILES_INDEX.xlsx<br/>31 catalogue rows]
+  end
+  subgraph SEM[Semantic and evidence control]
+    FIRE[FIRE-SEAL quarantine]
+    RITTAL[RITTAL evidence / falsification gates]
+    WANGA[WANGA semantic truth contract]
+    S180[Semantic 180 Cognitive Core]
+  end
+  subgraph ORCH[Orchestration]
+    PASSIG[PASSIG / Reflexive 18-method router]
+    NB[Neural Brain Orchestrator<br/>scaffold only]
+  end
+  subgraph STORES[Memory / code]
+    SB[Secondbrain]
+    NOTION[Notion]
+    GH[GitHub WANGA-LAB]
+    OBS[Obsidian Project 14.9]
+  end
+  subgraph EXEC[Approved execution boundary]
+    GW[Single sandbox gateway<br/>not verified]
+    KRAKEN[KRAKEN compute fabric<br/>not hardware-verified]
+  end
+  HUMAN --> SEM
+  INST -->|read-only capture| FIRE
+  SHARED -->|read-only capture| FIRE
+  MEIRA -.->|graph-level relation| SHARED
+  SHARED -.->|proposed center| INST
+  MODEL2 -->|manual JSON| HUMAN
+  BRAINSTORM --> SB
+  DRIVE --> FIRE
+  SB --> WANGA
+  NOTION --> WANGA
+  GH --> WANGA
+  FIRE --> RITTAL --> WANGA --> S180
+  S180 --> PASSIG --> NB
+  PASSIG --> GW
+  GW --> KRAKEN
+  PASSIG --> SB
+  PASSIG --> NOTION
+  PASSIG --> GH
+  HUMAN -->|approve exact hash| GW
