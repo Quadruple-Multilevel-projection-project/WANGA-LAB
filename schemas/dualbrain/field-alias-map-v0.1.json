@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DualBrain 18-field alias map",
+  "version": "0.1.0",
+  "status": "PARTIAL_MAPPING_TYPES_UNCONFIRMED",
+  "fields": [
+    {
+      "source_label": "id",
+      "canonical_key": "id",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "name",
+      "canonical_key": "name",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "layer",
+      "canonical_key": "layer",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "topic12",
+      "canonical_key": "topic",
+      "status": "topic_vocabulary_unknown"
+    },
+    {
+      "source_label": "source",
+      "canonical_key": "source",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "status",
+      "canonical_key": "status",
+      "status": "preserve_original_enum"
+    },
+    {
+      "source_label": "access",
+      "canonical_key": "access",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "address",
+      "canonical_key": "address_path",
+      "status": "alias_mapped_type_unknown"
+    },
+    {
+      "source_label": "role",
+      "canonical_key": "role_in_brain",
+      "status": "alias_mapped_type_unknown"
+    },
+    {
+      "source_label": "input",
+      "canonical_key": "input",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "output",
+      "canonical_key": "output",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "gate",
+      "canonical_key": "gate",
+      "status": "keep_separate_from_epistemic_status"
+    },
+    {
+      "source_label": "weight",
+      "canonical_key": "pre_differentiation_weight",
+      "status": "type_and_range_unknown"
+    },
+    {
+      "source_label": "metadata",
+      "canonical_key": "metadata",
+      "status": "append_only"
+    },
+    {
+      "source_label": "drift",
+      "canonical_key": "drift",
+      "status": "type_unknown"
+    },
+    {
+      "source_label": "place",
+      "canonical_key": "place_generation",
+      "status": "alias_mapped_type_unknown"
+    },
+    {
+      "source_label": "cell",
+      "canonical_key": "cell_part",
+      "status": "alias_mapped_type_unknown"
+    },
+    {
+      "source_label": "next",
+      "canonical_key": "next_step",
+      "status": "alias_mapped_type_unknown"
+    }
+  ],
+  "blocking_unknowns": [
+    "Authoritative 12-topic vocabulary not supplied",
+    "pre_differentiation_weight type, units, range and nullability not supplied",
+    "Authoritative field-level types and enumerations not independently exported"
+  ],
+  "validation_policy": {
+    "missing_key": "LOCK",
+    "unknown_type_or_vocabulary": "ABSTAIN",
+    "invalid_type_after_authoritative_schema": "FAIL",
+    "18_keys_and_types_valid": "PASS_FOR_SCHEMA_CHECK_ONLY",
+    "remote_sync": "NOT_PROVEN_BY_SCHEMA_PASS"
+  }
+}
