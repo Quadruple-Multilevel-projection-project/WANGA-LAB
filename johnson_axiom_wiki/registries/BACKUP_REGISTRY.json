@@ -160,6 +160,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "integration/dualbrain-map-clean-v0.2-20261229@964e2d97a923",
+      "branch": "integration/dualbrain-map-clean-v0.2-20261229",
+      "source_commit": "964e2d97a92346d1e5a2ce6d7987effe94e733be",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/964e2d97a92346d1e5a2ce6d7987effe94e733be",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/964e2d97a92346d1e5a2ce6d7987effe94e733be/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
