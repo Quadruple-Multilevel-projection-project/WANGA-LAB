@@ -1,50 +1,48 @@
 {
   "schema_version": "wanga-ecosystem-repository-inventory/1.0",
-  "snapshot_date": "2026-11-15",
+  "snapshot_date": "2026-12-06",
   "discovery_source": "Connected GitHub repository-list and repository-content APIs",
   "affiliation_counts": {
-    "owner": 38,
+    "owner": 42,
     "collaborator": 13,
     "organization_member": 25
   },
-  "unique_accessible_repository_count": 63,
+  "unique_accessible_repository_count": 67,
   "visibility_counts": {
     "public": 58,
     "nonpublic_or_private": 5
   },
   "private_names_redacted": true,
   "scan_batch": {
-    "batch_id": "2026-11-15-batch-02",
-    "batch_limit": 10,
+    "batch_id": "2026-12-06-01",
+    "date": "2026-12-06",
     "scanned_count": 10,
     "scanned_repositories": [
-      "AmbassadorOv/Nanomathematics",
-      "AmbassadorOv/multi-agent-orchestator",
-      "AmbassadorOv/ROBOTICS_TRIPARTITA_Logos",
-      "Quadruple-Multilevel-projection-project/skills",
-      "tribal-archery/-logicl-neural-order",
-      "tribal-archery/MAM-parsed",
-      "tribal-archery/Qdprojects",
-      "AmbassadorOv/python-genai",
-      "AmbassadorOv/openai_tiktoken",
-      "AmbassadorOv/platform-samples"
+      "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+      "Quadruple-Multilevel-projection-project/AI231.meta.io",
+      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+      "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+      "Quadruple-Multilevel-projection-project/MNM",
+      "Quadruple-Multilevel-projection-project/Qualia",
+      "AmbassadorOv/agent-orchestrator",
+      "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+      "AmbassadorOv/deterministic-source-guard"
     ],
-    "status": "COMPLETED_BOUNDED_BATCH",
-    "next_batch": [
-      "AmbassadorOv/-artificial-y",
-      "AmbassadorOv/AG-triple-X-",
-      "AmbassadorOv/AmbassadorOv",
-      "AmbassadorOv/awesome-chatgpt-prompts",
-      "AmbassadorOv/branches-",
-      "AmbassadorOv/chatgpt-scientific-publications-extension",
-      "AmbassadorOv/cookbook",
-      "AmbassadorOv/desktop",
-      "AmbassadorOv/docs",
-      "AmbassadorOv/eslint"
-    ],
-    "remaining_public_count": 38,
-    "cursor": "priority-order-after-batch-02",
-    "previous_batch_id": "2026-11-14-batch-01"
+    "readme_blob_shas": {
+      "Quadruple-Multilevel-projection-project/WANGA-LAB": "c4f362741c5deaada386dc47220fd60bfe23ad87",
+      "Quadruple-Multilevel-projection-project/ai-agent-terraform": "1530209671f6f76eb1808cf17d9584437e1e867b",
+      "Quadruple-Multilevel-projection-project/AI231.meta.io": "21f3693e1b2eb5967e8e365bc20faf3d2217bff6",
+      "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT": "0d8d8445027549ac2ce08a40a7cce2379a1ef0c0",
+      "Quadruple-Multilevel-projection-project/-logicl-neural-order": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+      "Quadruple-Multilevel-projection-project/MNM": "e0fa7f84c36601e9895a7306f5b18dbaf7d09107",
+      "Quadruple-Multilevel-projection-project/Qualia": "740c8ff6d88049f5eedf97d21772e12e2ef6fa96",
+      "AmbassadorOv/agent-orchestrator": "3630865a27acb6f93b188972c69563910f4fb55d",
+      "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS": "f41d34bb0019e03f269a723f424f38856bfa6c44",
+      "AmbassadorOv/deterministic-source-guard": "fdc405343bd00ad61f74c636b50314569999dfb9"
+    },
+    "status": "COMPLETED_BOUNDED_README_BATCH",
+    "next_action": "Continue with next ten unscanned visible repositories; do not assume prior cursor remains complete after inventory growth."
   },
   "repositories": [
     {
@@ -739,6 +737,1043 @@
         "AmbassadorOv/platform-samples"
       ],
       "completed_date": "2026-11-15"
+    }
+  ],
+  "latest_snapshot": {
+    "unique_accessible_repository_count": 67,
+    "affiliation_counts": {
+      "owner": 42,
+      "collaborator": 13,
+      "organization_member": 25
+    },
+    "repositories": [
+      {
+        "full_name": "AmbassadorOv/-artificial-y",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/AG-triple-X-",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/agent-orchestrator",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/AmbassadorOv",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/ARTIFICAL-LOGICAL-ORDERS",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/awesome-chatgpt-prompts",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/branches-",
+        "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/chatgpt-scientific-publications-extension",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/cookbook",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/desktop",
+        "default_branch": "development",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/deterministic-source-guard",
+        "default_branch": "main",
+        "visibility": "private",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/docs",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/eslint",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/extensions",
+        "default_branch": "next",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/fluffy-parakeet",
+        "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/generative-ai-docs",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/googleapis",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/https-AmbassadorOv.io",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/mediapipe",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/mermaid",
+        "default_branch": "develop",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/mujoco",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/multi-agent-orchestator",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/Nanomathematics",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/O-Ms",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/openai_tiktoken",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/platform-samples",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/probabilistic-decision-gap",
+        "default_branch": "master",
+        "visibility": "private",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/Project-AI231-Miorna",
+        "default_branch": "main",
+        "visibility": "private",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/python-genai",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/Qualia",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/ROBOTICS_TRIPARTITA_Logos",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/SEMANTIC_AXIOM.md",
+        "default_branch": "master",
+        "visibility": "private",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/stunning-octo-garbanzo-d6cfaf53",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/test-notebook-links",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/TTTT-0.0.0.0.1",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/TTTTproject-un.govt",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/unetbootin",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/vqbshtfsprojects.org",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/vscode-azure-blockchain-ethereum",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/vscode-docs",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/WANGA-LAB.-01",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "AmbassadorOv/World-Party-Federation-Branches-managers",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "owner"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/-",
+        "default_branch": "feat-yellow-quantic-simulation",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/-from-Corsican-",
+        "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/-logicl-neural-order",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/ai-agent-terraform",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/AI231.meta.io",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/ARK-KERNEL-OVERSIGHT",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/branches-",
+        "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/globalSpeed",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/glowing-octo-waddle",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/GOOGLE_API_KEY",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/MNM",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/Qualia",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/skills",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/stunning-octo-garbanzo",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/think-thank-you-of-cyber-Department",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "collaborator",
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/-logicl-neural-order",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/AI231.meta.io",
+        "default_branch": "WPinstitutions/-WPG{<<branches>{<🪾>}(<ORG>)>>}]]]",
+        "visibility": "private",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/copilot-cli",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/MAM-parse",
+        "default_branch": "main",
+        "visibility": "private",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/MAM-parsed",
+        "default_branch": "main",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/mermaid",
+        "default_branch": "develop",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/Qdprojects",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/unetbootin",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      },
+      {
+        "full_name": "tribal-archery/vscode-azure-blockchain-ethereum",
+        "default_branch": "master",
+        "visibility": "public",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "affiliations": [
+          "organization_member"
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "snapshot_date": "2026-12-06",
+      "unique_accessible_repository_count": 67,
+      "previous_recorded_count": 63,
+      "delta_vs_previous_snapshot": 4,
+      "note": "Live affiliation query results; overlapping affiliation memberships deduplicated by full_name."
     }
   ]
 }
