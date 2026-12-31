@@ -1,0 +1,21 @@
+{
+  "schema": "semantic180.backup-registry.v1",
+  "records": [
+    {
+      "snapshot_id": "docs/milot-hahigayon-v1-2-review-20270101@e97fc2283073",
+      "branch": "docs/milot-hahigayon-v1-2-review-20270101",
+      "source_commit": "e97fc2283073d38005ad74bc554095c2d83c1501",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/e97fc2283073d38005ad74bc554095c2d83c1501",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/e97fc2283073d38005ad74bc554095c2d83c1501/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
+    }
+  ]
+}
