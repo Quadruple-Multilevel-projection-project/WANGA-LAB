@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "S180 Typed Edge",
+  "type": "object",
+  "required": [
+    "id",
+    "source",
+    "target",
+    "relation_type",
+    "direction",
+    "status",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string"
+    },
+    "relation_type": {
+      "enum": [
+        "QUANTITATIVE",
+        "GEOMETRIC",
+        "STRUCTURAL",
+        "LINGUISTIC",
+        "LOGICAL",
+        "TEMPORAL",
+        "PROVENANCE",
+        "PROJECTION",
+        "ANALOGY",
+        "CONTRADICTION",
+        "UNKNOWN"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "DIRECTED",
+        "UNDIRECTED",
+        "NARY"
+      ]
+    },
+    "status": {
+      "enum": [
+        "SOURCE_EXPLICIT",
+        "FORMALLY_DERIVED",
+        "INTERPRETIVE",
+        "HYPOTHETICAL",
+        "ANALOGICAL",
+        "CONTRADICTED",
+        "UNKNOWN"
+      ]
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope": {
+      "type": "string"
+    },
+    "preserves": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "does_not_preserve": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

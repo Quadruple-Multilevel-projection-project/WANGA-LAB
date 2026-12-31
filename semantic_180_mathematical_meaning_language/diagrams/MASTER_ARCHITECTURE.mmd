@@ -1,0 +1,23 @@
+flowchart TD
+  SRC["Source corpus / edition / passage"] --> ENV["Source envelope"]
+  ENV --> EXT["Extraction + source spans"]
+  EXT --> LING["L: linguistic & logical typing"]
+  LING --> PLANES["Three planes: ontology / analysis / logic"]
+  PLANES --> CONFIG["Six definition configurations"]
+  CONFIG --> M1["Method 1: Ibn Ezra / Saadia / Sefer Yetzirah"]
+  CONFIG --> M2["Method 2: Abulafia / Ari"]
+  CONFIG --> M3["Method 3: Rambam / logic"]
+  M1 --> AUDIT["Provenance + proof-obligation audit"]
+  M2 --> AUDIT
+  M3 --> AUDIT
+  AUDIT --> DEC{"PASS / LOCK / ABSTAIN"}
+  DEC -->|PASS with evidence| M["M: mathematical meaning structures"]
+  DEC -->|LOCK| QTN["Quarantine / preserve unresolved"]
+  DEC -->|ABSTAIN| UNK["UNKNOWN / request source or proof"]
+  M --> MAP["Typed cross-domain maps"]
+  MAP --> Q["Q: quantum language"]
+  MAP --> S["S: string language"]
+  MAP --> L["L: shared logical-mathematical layer"]
+  M --> WIKI["WANGA-LAB / Neural Wikipedia indexes"]
+  QTN --> WIKI
+  UNK --> WIKI

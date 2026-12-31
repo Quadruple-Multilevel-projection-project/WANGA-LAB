@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "S180 Node",
+  "type": "object",
+  "required": [
+    "id",
+    "label",
+    "node_type",
+    "domain",
+    "status",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "node_type": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "SOURCE_VERIFIED",
+        "DIRECT_EXTRACTION",
+        "INTERPRETATION",
+        "HYPOTHESIS",
+        "PROPOSAL",
+        "ANALOGY_ONLY",
+        "UNKNOWN"
+      ]
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_spans": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "version": {
+      "type": "string"
+    },
+    "parent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

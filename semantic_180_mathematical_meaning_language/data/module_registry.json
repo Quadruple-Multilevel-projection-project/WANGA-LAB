@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Semantic 180 Mathematical Meaning Language",
+  "status": "PROVISIONAL_ARCHITECTURE",
+  "source_tags": [
+    "GR-SRC",
+    "IN-AR-SRC",
+    "SY-IE-SRC",
+    "MAIM-SRC",
+    "ABUL-SRC",
+    "ARI-SRC",
+    "180S-MOD"
+  ],
+  "modules": [
+    {
+      "id": "00.01",
+      "name": "AIPREFIELD_And_Singularity",
+      "method": "Unified_Macro_Method",
+      "lexicon_values": [
+        47,
+        51
+      ],
+      "path": "architecture/00_aiprefield_and_singularity.md",
+      "status": "PROPOSAL"
+    },
+    {
+      "id": "00.02",
+      "name": "Three_Orthogonal_Planes",
+      "method": "Unified_Macro_Method",
+      "lexicon_values": [
+        34
+      ],
+      "path": "architecture/00_three_orthogonal_planes.md",
+      "status": "ARCHITECTURAL_RULE"
+    },
+    {
+      "id": "00.03",
+      "name": "Six_Definition_Configurations",
+      "method": "Unified_Macro_Method",
+      "lexicon_values": [
+        37
+      ],
+      "path": "architecture/00_six_definition_configs.md",
+      "status": "SOURCE_CROSSWALK_OPEN"
+    },
+    {
+      "id": "00.04",
+      "name": "Hyper_Pyramid_Functors_F1_F4",
+      "method": "Unified_Macro_Method",
+      "lexicon_values": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "path": "architecture/00_hyper_pyramid_functors.md",
+      "status": "FORMALIZATION_OPEN"
+    },
+    {
+      "id": "00.05",
+      "name": "Intelligible_Non_Dual_Synthesis",
+      "method": "Unified_Macro_Method",
+      "lexicon_values": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "path": "architecture/00_intelligible_non_dual.md",
+      "status": "SOURCE_REVIEW_OPEN"
+    },
+    {
+      "id": "00.06",
+      "name": "Axiomatic_Lexicon_60_Entries",
+      "method": "Unified_Macro_Method",
+      "lexicon_values": "1-60",
+      "path": "data/lexicon_60_registry.json",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "01.1A",
+      "name": "Positional_Unit_And_Wheel",
+      "method": "Method_1_IE_RSG",
+      "lexicon_values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "path": "methods/method_1/positional_unit_wheel.md",
+      "status": "SOURCE_AUDIT_OPEN"
+    },
+    {
+      "id": "01.1B",
+      "name": "Modular_Libra_And_Invariants",
+      "method": "Method_1_IE_RSG",
+      "lexicon_values": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "path": "methods/method_1/modular_libra_invariants.md",
+      "status": "FORMALISM_PARTIAL"
+    },
+    {
+      "id": "01.1C",
+      "name": "Cyclic_Time_And_Aspects",
+      "method": "Method_1_IE_RSG",
+      "lexicon_values": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "path": "methods/method_1/cyclic_time_aspects.md",
+      "status": "SOURCE_AUDIT_OPEN"
+    },
+    {
+      "id": "01.1D",
+      "name": "Morphology_And_Roots_Engine",
+      "method": "Method_1_IE_RSG",
+      "lexicon_values": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "path": "methods/method_1/morphology_roots_engine.md",
+      "status": "SOURCE_AUDIT_OPEN"
+    },
+    {
+      "id": "01.2A",
+      "name": "Matrix_231_And_Milui",
+      "method": "Method_2_Abulafia_Arizal",
+      "lexicon_values": [
+        5,
+        59
+      ],
+      "path": "methods/method_2/matrix_231_permutations.md",
+      "status": "COMBINATORIAL_BASELINE"
+    },
+    {
+      "id": "01.2B",
+      "name": "Vector_Agent_And_Stereo_Proj",
+      "method": "Method_2_Abulafia_Arizal",
+      "lexicon_values": [
+        8,
+        38
+      ],
+      "path": "methods/method_2/vector_agent_3d.md",
+      "status": "PROJECTION_OPEN"
+    },
+    {
+      "id": "01.2C",
+      "name": "TANTA_4_Layers_Projection",
+      "method": "Method_2_Abulafia_Arizal",
+      "lexicon_values": [
+        39,
+        40,
+        48,
+        49
+      ],
+      "path": "methods/method_2/tanta_4_layers_projection.md",
+      "status": "SOURCE_PROJECTION_OPEN"
+    },
+    {
+      "id": "01.2D",
+      "name": "Crystal_Lattice_230_231",
+      "method": "Method_2_Abulafia_Arizal",
+      "lexicon_values": [
+        45,
+        50
+      ],
+      "path": "methods/method_2/crystal_lattice_230_231.md",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "id": "01.2E",
+      "name": "Sod_5_Maaseh_Bereshit",
+      "method": "Method_2_Abulafia_Arizal",
+      "lexicon_values": "Sod_5 122-124",
+      "path": "methods/method_2/sod_5_maaseh_bereshit.md",
+      "status": "LOCATOR_REVIEW_OPEN"
+    },
+    {
+      "id": "01.3A",
+      "name": "Millot_Hahigayon_14_Gates",
+      "method": "Method_3_Rambam_Logic",
+      "lexicon_values": [
+        35,
+        36
+      ],
+      "path": "methods/method_3/millot_hahigayon_14_gates.md",
+      "status": "EDITION_AUDIT_OPEN"
+    },
+    {
+      "id": "01.3B",
+      "name": "Continuum_Vs_Discrete_Bridge",
+      "method": "Method_3_Rambam_Logic",
+      "lexicon_values": [
+        52,
+        53,
+        54
+      ],
+      "path": "methods/method_3/continuum_vs_discrete.md",
+      "status": "PROPOSAL"
+    },
+    {
+      "id": "01.3C",
+      "name": "Epistemic_Boundary_Guard",
+      "method": "Method_3_Rambam_Logic",
+      "lexicon_values": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "path": "methods/method_3/epistemic_boundary_guard.md",
+      "status": "SPECIFICATION_OPEN"
+    },
+    {
+      "id": "01.3D",
+      "name": "Action_Guard_E0_Validator",
+      "method": "Method_3_Rambam_Logic",
+      "lexicon_values": [
+        11,
+        34,
+        37
+      ],
+      "path": "methods/method_3/action_guard_e0.md",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "02.01",
+      "name": "Vector_A_Quantum_Phase",
+      "method": "Autonomous_Vector_A",
+      "lexicon_values": "1-60 projected",
+      "path": "vectors/vector_a_quantum_phase.md",
+      "status": "ANALOGY_ONLY"
+    },
+    {
+      "id": "02.02",
+      "name": "Vector_B_Strings_Topology",
+      "method": "Autonomous_Vector_B",
+      "lexicon_values": "1-60 projected",
+      "path": "vectors/vector_b_strings_topology.md",
+      "status": "ANALOGY_ONLY"
+    },
+    {
+      "id": "02.03",
+      "name": "Vector_C_Meaning_Language",
+      "method": "Autonomous_Vector_C",
+      "lexicon_values": "1-60 projected",
+      "path": "vectors/vector_c_meaning_language.md",
+      "status": "SOURCE_DOMAIN"
+    },
+    {
+      "id": "03.01",
+      "name": "Functor_Mapping_33_To_60",
+      "method": "Cross_Mapping_Audit",
+      "lexicon_values": "1-60",
+      "path": "cross_mapping/functor_mapping_33_to_60.csv",
+      "status": "NOT_POPULATED"
+    },
+    {
+      "id": "03.02",
+      "name": "Provenance_Tags_Protocol",
+      "method": "Cross_Mapping_Audit",
+      "lexicon_values": "1-60",
+      "path": "governance/PROVENANCE_AND_STATUS.md",
+      "status": "SPECIFICATION"
+    },
+    {
+      "id": "03.03",
+      "name": "Astronomical_Systems_3_7_12",
+      "method": "Cross_Mapping_Audit",
+      "lexicon_values": "12-19,37",
+      "path": "cross_mapping/astronomical_systems_audit.md",
+      "status": "SOURCE_AUDIT_OPEN"
+    },
+    {
+      "id": "03.04",
+      "name": "Otzar_Eden_Ganuz_Matrices",
+      "method": "Cross_Mapping_Audit",
+      "lexicon_values": [
+        59,
+        60
+      ],
+      "path": "cross_mapping/otzar_eden_ganuz_matrices.md",
+      "status": "LOCATOR_REVIEW_OPEN"
+    },
+    {
+      "id": "04.01",
+      "name": "Pipeline_Bet_To_Aleph_Test",
+      "method": "Verification_Tests",
+      "lexicon_values": "1-60",
+      "path": "verification/test_bet_to_aleph_pipeline.md",
+      "status": "TEST_SPEC_ONLY"
+    },
+    {
+      "id": "04.02",
+      "name": "Forensic_Drift_Auditor",
+      "method": "Verification_Tests",
+      "lexicon_values": [
+        40,
+        52
+      ],
+      "path": "verification/forensic_drift_auditor.md",
+      "status": "PROPOSAL"
+    }
+  ],
+  "pipeline": [
+    "source_envelope",
+    "extraction",
+    "linguistic_logic",
+    "orthogonal_planes",
+    "six_configs",
+    "method_1",
+    "method_2",
+    "method_3",
+    "provenance_audit",
+    "PASS_LOCK_ABSTAIN",
+    "M_projection",
+    "typed_cross_domain_maps"
+  ]
+}
