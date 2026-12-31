@@ -1,0 +1,220 @@
+schema_version: "s180.hybrid-processor/v0.1"
+system:
+  id: "S180-HYBRID-001"
+  name: "Semantic 180 Hybrid Binary/Ternary Processor"
+  status: "DESIGN_BASELINE_NOT_DEPLOYED"
+  authority:
+    semantic_source_authority: "Semantic 180"
+    runtime_governance: "XT 800"
+    architecture_coordination: "KRAKEN 180"
+    final_approval: "HUMAN"
+  canonical_repository:
+    name: "Quadruple-Multilevel-projection-project/WANGA-LAB"
+    default_branch: "main"
+    change_policy: "feature_branch_then_pull_request"
+    sync_semantics: "A commit or reviewed pull request is a recorded synchronization event; it does not cause models to communicate or fetch automatically."
+  source_precedence:
+    - "Exact source material and recorded version/span"
+    - "Explicit project contracts and schemas linked to that source"
+    - "Executable implementation and named test evidence"
+    - "Reviewed interpretations and hypotheses"
+    - "Diagrams, summaries, and navigation links"
+
+epistemic_contract:
+  claim_statuses: ["SEMANTICS", "INTERPRETATION", "FALSEHOOD"]
+  unknown_policy: "UNKNOWN_REMAINS_UNRESOLVED; it is not a fourth truth status and is not a negative claim."
+  operational_states: ["PASS", "ABSTAIN", "LOCK", "FAIL"]
+  separation_rule: "Epistemic claim status, evidence lifecycle status, runtime decision, and numeric trit are separate typed fields."
+  no_consensus_promotion: true
+  hashes_prove: "byte identity/integrity only; never semantic truth"
+
+compute_representations:
+  binary:
+    values: [0, 1]
+    purpose: "Bit-packed Boolean masks, presence flags, and set operations where the source data is already Boolean."
+    allowed_ops: ["BITWISE_AND", "BITWISE_OR", "BITWISE_XOR", "POPCOUNT"]
+    restrictions:
+      - "Binary encoding is not synonymous with two-dimensional geometry."
+      - "Do not convert semantic content to bits without a declared, tested encoder."
+      - "No universal 4x-8x speed or energy claim without a reproducible benchmark."
+  balanced_ternary:
+    values: [-1, 0, 1]
+    purpose: "Signed discrete signal/weight representation and explicitly defined ternary operations."
+    theoretical_information_bits_per_trit: 1.584962500721156
+    recommended_simple_storage_encoding_bits_per_trit: 2
+    quantizer:
+      formula: "q(x)=+1 if x>theta; 0 if -theta<=x<=theta; -1 if x< -theta"
+      theta: null
+      theta_status: "UNSET_REQUIRES_DOMAIN_CALIBRATION"
+    zero_skip:
+      enabled: true
+      condition: "exact_zero_or_explicit_zero_mask_only"
+    restrictions:
+      - "A trit is not a truth label or permission state."
+      - "Do not claim 1.585 physical bits per trit; this is an information-theoretic lower bound."
+      - "No energy, latency, or sparsity benefit is asserted until measured on a named implementation."
+  geometry:
+    dimension_is_independent_of_numeric_base: true
+    two_dimensional_data_does_not_require_binary_encoding: true
+    three_dimensional_data_does_not_require_ternary_encoding: true
+
+geometry_contract:
+  coordinate_frame:
+    origin_label: "O"
+    coordinates: [0, 0, 0]
+    status: "VISUALIZATION_CONVENTION_ONLY"
+    rule: "The Git repository or Git root is not a spatial point; O is a coordinate convention for a visualization only."
+  cube:
+    corner_count: 8
+    corner_coordinates: "Cartesian product of {-1,+1} across X,Y,Z"
+    ternary_lattice_point_count: 27
+    ternary_lattice_coordinates: "Cartesian product of {-1,0,+1} across X,Y,Z"
+    relation_rule: "The 8 cube corners are the extreme points of the 27-point ternary lattice; the origin is the central lattice point and is not a ninth cube corner."
+    prohibited_equivalence: "Do not equate 8 cube corners with 7 gates plus ROOT_SYNC unless a source explicitly defines that mapping."
+  projection:
+    input_coordinates: "REQUIRED_FROM_SOURCE_OR_APPROVED_MAPPING"
+    operator: "STEREOGRAPHIC_PLANE_TO_SPHERE_OPTIONAL"
+    formula:
+      X: "2*R^2*x/(x^2+y^2+R^2)"
+      Y: "2*R^2*y/(x^2+y^2+R^2)"
+      Z: "R*(x^2+y^2-R^2)/(x^2+y^2+R^2)"
+    output_domain: "points on a sphere of radius R"
+    status: "MATHEMATICAL_OPERATOR_ONLY_NOT_A_GLYPH_GENERATOR"
+    constraints:
+      - "Five anchor points do not determine a unique Aleph geometry without source-defined coordinates and a mapping rule."
+      - "A stereographic projection does not establish that a 2D glyph is the shadow of a universal 3D object."
+      - "No node coordinates may be inferred from names, diagrams, or aesthetic fit."
+
+topology_and_indices:
+  neural_node_index:
+    expected_range: "NODE_001..NODE_070"
+    status: "SOURCE_FILE_REQUIRED_FOR_REVALIDATION"
+  gates_231:
+    count_formula: "C(22,2)=231"
+    namespace: "LETTER_PAIR_GATES"
+    status: "KEEP_SEPARATE_FROM_NODE_001_070_UNLESS_EXPLICIT_MAPPING_SOURCE_EXISTS"
+  receptors_175_and_medusot_14:
+    status: "SOURCE_EXTRACTION_REQUIRED"
+    mapping_175_by_14: "NOT_AUTOMATICALLY_ASSUMED"
+  point_set_360:
+    status: "AWAITING_SOURCE_FILE"
+    coordinates_or_semantics: "UNKNOWN"
+  scripts_150:
+    status: "AWAITING_SOURCE_FILE"
+    row_grid_25: "UNVERIFIED"
+    mapping_rule: "UNKNOWN"
+    translation_rule: "GEOMETRIC_PROJECTION_ALONE_IS_NOT_TRANSLATION"
+
+processors:
+  mode: "THREE_PEER_WORKERS_WITH_DISTINCT_SCOPES"
+  agents:
+    - id: "MODEL_2"
+      brainbase_agent_id: "2aa72773-219d-48b7-b6a6-d0d5fe636c36"
+      current_title: "XT 800 — Model 2: Websites & Demonstration"
+      role: "VISUALIZATION_AND_DEMONSTRATION"
+      output: "2D/3D visualization proposals, user-facing demonstration, source-labelled diagrams"
+      semantic_authority: false
+      projection_id: "PROJECTION_MODEL_2"
+    - id: "MODEL_3"
+      brainbase_agent_id: "4d9eedce-2d6e-4b77-8044-7e6c8c152221"
+      current_title: "XT 800 — Model 3: Logic & Neural Medusot"
+      role: "SOURCE_AND_SEMANTIC_EXTRACTION"
+      output: "Source-bounded terms, definitions, relations, exclusions, conflicts, and unknowns"
+      semantic_authority: "WORKS_WITHIN_SEMANTIC_180; does_not_self_approve"
+      projection_id: "PROJECTION_MODEL_3"
+    - id: "MODEL_4"
+      brainbase_agent_id: "9cbba5ae-0c73-4af1-9fdc-209f9b0d3fa7"
+      current_title: "XT 800 — Model 4: Production & Research"
+      role: "MATHEMATICAL_FORMALIZATION_AND_ENGINEERING"
+      output: "Typed schemas, math primitives, adapters, tests, benchmarks, reproducible reports"
+      semantic_authority: false
+      projection_id: "PROJECTION_MODEL_4"
+  coordinator:
+    agent_id: "ae45e440-0fb3-4908-9e5b-1a56f1400061"
+    title: "KRAKEN 180 — Master Multi-Persona"
+    role: "ARCHITECTURE_COORDINATION"
+  runtime_governor:
+    agent_id: "ba435d9e-a605-481e-a524-d7d4e8021036"
+    title: "XT 800"
+    role: "PERMISSIONS_AUDIT_AND_OPERATIONAL_GOVERNANCE"
+  peer_axis_mapping:
+    status: "NOT_ASSIGNED"
+    rule: "Do not assign X/Y/Z axes to Model 2/3/4 merely because three workers exist."
+
+second_brain_and_views:
+  canonical_knowledge:
+    git: "versioned source contracts, schemas, reports, tests, and provenance"
+    recall: "read-only retrieval source"
+    living_brain: "connected vault; content search/read-back currently requires verification"
+  per_model_views:
+    count: 3
+    source_graph: "one shared canonical, provenance-bearing graph"
+    view_ids: ["PROJECTION_MODEL_2", "PROJECTION_MODEL_3", "PROJECTION_MODEL_4"]
+    view_scope: "role-filtered projection; no independent semantic facts"
+    three_dimensional_renderer: "NOT_IMPLEMENTED"
+    persistent_agent_specific_brain_stores: "NOT_VERIFIED"
+  rule: "A projection is a view of graph data, not a separate source of truth and not evidence of cognition."
+
+coordination:
+  existing_brainbase_orchestration:
+    id: "6e561dba-a22e-4934-b9a2-4bb4996fbf57"
+    name: "XT 800 — Global Neuro-Governance Network"
+    status: "EXISTING_GRAPH_INSPECTED"
+    members_include: ["KRAKEN_180", "XT_800", "MODEL_2", "MODEL_3", "MODEL_4", "SEMANTIC_180_INTEGRATED_PERSONA", "EPISTEMIC_BRIDGE"]
+    schedule_status: "NO_SCHEDULES_RETURNED"
+  handoff:
+    pattern: "KRAKEN_COORDINATES -> XT_800_GOVERNS -> MODEL_2_MODEL_3_MODEL_4_WORK_IN_BOUNDED_SCOPES -> REPORTS_RETURN -> SEMANTIC_180_SOURCE_BOUNDARY_REVIEW -> HUMAN_APPROVAL_WHERE_REQUIRED"
+    parallel_execution: "SUPPORTED_BY_DESIGN; actual concurrent runs require an execution test"
+    direct_model_to_model_transport: "NOT_VERIFIED"
+    git_agent_access: "NOT_CONFIGURED_IN_BRAINBASE_AGENT_MCP_SERVER_LIST"
+    sync_event: "explicit_commit_or_pull_request_plus_receiving_model_readback"
+    reports: "append_only_unique_task_ids"
+    conflicts: "preserve_both_sides_until_authorized_adjudication"
+
+safety:
+  git:
+    write_target: "feature_branch_only"
+    merge_to_main: "human_review_and_approval"
+    destructive_reset: false
+    rollback: "new_revert_commit_or_restore_verified_commit_after_approval"
+  execution:
+    automatic_external_actions: false
+    credentials_in_repository: false
+    source_missing_behavior: "ABSTAIN_AND_PRESERVE_UNKNOWN"
+  audit:
+    required_fields: ["task_id", "agent_id", "source_refs", "source_versions", "exact_locators", "input_digest", "output_digest", "review_state", "conflicts", "unknowns", "test_receipts"]
+
+discovery:
+  existing_repository_foundations:
+    - "docs/PLUGIN_CABINET_ARCHITECTURE.md"
+    - "docs/MULTI_MODEL_HANDOFF_PROTOCOL.md"
+    - "docs/CONSTITUTIONAL_FRACTAL_GOVERNANCE_V1.md"
+    - "docs/architecture/XLSX_BUILDER_FULL_EXTRACTION_AUDIT_v0.1.md"
+    - "logic_engine_v1/"
+    - "formal_reasoning/"
+    - "wanga_runtime/"
+    - "ark_swarm/"
+  external_toolchains:
+    gstack_pstack_mstack_astack:
+      status: "SOURCE_GUIDE_NOT_AVAILABLE_FOR_REVIEW"
+      install_or_enable: false
+      commands: []
+      note: "Do not treat names or slash commands in a secondary summary as installed capabilities."
+  1_billion_brain_cells:
+    role: "OPTIONAL_PRACTICE_GAMES_ONLY"
+    semantic_verification_or_storage: false
+  deeplyclear:
+    status: "ACCOUNT_LINK_NOT_RESOLVED_IN_THIS_SESSION"
+  mind_map_ai:
+    status: "CONNECTED_EXISTING_MAPS_INSPECTED"
+
+acceptance:
+  - "All source references resolve to exact versions and locators."
+  - "Unknown values remain explicit and never become guessed coordinates."
+  - "Binary encoding is benchmarked independently from geometry."
+  - "Ternary math is tested independently from semantic decisions."
+  - "Cube corner count (8) and ternary lattice count (27) are tested."
+  - "Projection tests assert sphere geometry only, not letter identity."
+  - "Every model report is append-only and source-linked."
+  - "No provider integration is marked connected without a successful end-to-end handoff test."
+  - "No 150-script translation claim is accepted from glyph geometry alone."
