@@ -1,0 +1,8 @@
+{"evidence_status":"UNRESOLVED","input":"מקום","kind":"run_started","seq":1}
+{"kind":"node_activated","node":"core","payload":{"token":"מקום"},"seq":2,"status":"DEMO_SYNTHETIC"}
+{"edge":"core_to_relation","kind":"route_selected","seq":3,"status":"DEMO_SYNTHETIC","weight":0.5}
+{"kind":"node_activated","node":"relation","payload":{"relations":[]},"reason":"No source-verified relation loaded","semantic_status":"UNRESOLVED","seq":4}
+{"after":0.6,"before":0.5,"edge":"core_to_relation","kind":"demo_weight_updated","seq":5,"status":"DEMO_SYNTHETIC"}
+{"edge":"relation_to_boundary","kind":"route_selected","seq":6,"status":"DEMO_SYNTHETIC","weight":0.5}
+{"kind":"node_activated","node":"boundary","payload":{"decision":"ABSTAIN"},"reason":"Source boundary and contextual relation not established","semantic_status":"UNRESOLVED","seq":7}
+{"kind":"run_completed","outcome":"ABSTAIN","seq":8,"status":"DEMO_SYNTHETIC","weights":{"core_to_relation":0.6,"relation_to_boundary":0.5}}
