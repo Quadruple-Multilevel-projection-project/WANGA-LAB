@@ -14,7 +14,7 @@ Existing retrieval index and orchestrator contracts were inspected on branch doc
 - GitHub INDEX.md defines all 14 ranges.
 - GitHub ORCHESTRATOR.md explicitly distinguishes INDEXED, SOURCE-CHECKED, RELATION-CHECKED and VERIFIED.
 - The target branch already existed; it was reused rather than duplicated.
-- No open PR was found for the target branch at the time of review.
+- An existing PR #250 was discovered after the initial check; it already contained unrelated changes. This clean review branch was created directly from main to isolate the three Milot v1.2 artifacts. PR #250 was left untouched.
 
 ## Not confirmed
 - Full text read-back from Secondbrain documents was unavailable through the connector response in this run; metadata listing was available.
