@@ -176,6 +176,22 @@
         "append-only",
         "semantic180"
       ]
+    },
+    {
+      "snapshot_id": "docs/milot-hahigayon-v1-2-review-20270101@76ae9b766469",
+      "branch": "docs/milot-hahigayon-v1-2-review-20270101",
+      "source_commit": "76ae9b7664691da22b3444ed93e9c84b979239ed",
+      "snapshot_path": "johnson_axiom_wiki/backup_archive/snapshots/76ae9b7664691da22b3444ed93e9c84b979239ed",
+      "index_sha256": "821996b6be30126d328ea362cfa2c091bead378164dbe8a4a540a1c4178b189c",
+      "manifest_path": "johnson_axiom_wiki/backup_archive/snapshots/76ae9b7664691da22b3444ed93e9c84b979239ed/SNAPSHOT_MANIFEST.json",
+      "restore_mode": "new-branch-or-PR; never overwrite current source",
+      "tags": [
+        "index",
+        "diagrams",
+        "branch-snapshot",
+        "append-only",
+        "semantic180"
+      ]
     }
   ]
 }
