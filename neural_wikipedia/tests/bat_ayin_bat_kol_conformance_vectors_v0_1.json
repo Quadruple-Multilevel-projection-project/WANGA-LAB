@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic180.epistemic-bridge-test-vectors/0.1.0",
+  "status": "SPECIFICATION_FIXTURES_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "BAK-001",
+      "name": "Both eyes trace the same source",
+      "source_snapshot_id": "SRC-SNAPSHOT-001",
+      "right_eye": {"source_ref": "SRC-001", "locator": "page:2/line:14", "status": "SOURCE_STATEMENT"},
+      "left_eye": {"term": "TERM-001", "locator": "page:2/line:14", "relation_type": "DEFINITION"},
+      "bat_ayin": {"or_av": {"id": "AV-1"}, "or_sag": {"id": "SAG-1"}},
+      "expected_operational_state": "PASS"
+    },
+    {
+      "id": "BAK-002",
+      "name": "Bat Kol output has no source trace",
+      "source_snapshot_id": "SRC-SNAPSHOT-002",
+      "right_eye": {"source_ref": null, "locator": null},
+      "left_eye": {"term": "TERM-002", "relation_type": "UNRESOLVED"},
+      "expected_operational_state": "ABSTAIN"
+    },
+    {
+      "id": "BAK-003",
+      "name": "Eye finding exceeds source wording",
+      "source_snapshot_id": "SRC-SNAPSHOT-003",
+      "right_eye": {"source_ref": "SRC-003", "locator": "page:4/line:8"},
+      "left_eye": {"term": "TERM-003", "claim": "STRONGER_THAN_SOURCE"},
+      "expected_operational_state": "ABSTAIN"
+    },
+    {
+      "id": "BAK-004",
+      "name": "Defined hard boundary violation",
+      "source_snapshot_id": "SRC-SNAPSHOT-004",
+      "left_eye": {"relation_type": "PROHIBITED_CATEGORY_COLLAPSE"},
+      "bat_ayin": {"hard_veto": true},
+      "expected_operational_state": "LOCK"
+    },
+    {
+      "id": "BAK-005",
+      "name": "Runtime adapter failure",
+      "source_snapshot_id": "SRC-SNAPSHOT-005",
+      "right_eye": {"status": "PASS"},
+      "left_eye": {"status": "PASS"},
+      "bat_ayin": {"status": "PASS"},
+      "bat_kol": {"policy_check": "PASS"},
+      "runtime": {"adapter_result": "ERROR"},
+      "expected_operational_state": "FAIL"
+    },
+    {
+      "id": "BAK-006",
+      "name": "Or Av and Or Sag remain separate",
+      "source_snapshot_id": "SRC-SNAPSHOT-006",
+      "bat_ayin": {"or_av": {"id": "AV-1"}, "or_sag": {"id": "SAG-1"}},
+      "assertions": ["or_av.id != or_sag.id", "no_channel_merge"],
+      "expected_operational_state": "PASS"
+    }
+  ]
+}
