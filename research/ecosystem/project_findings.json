@@ -1,6 +1,6 @@
 {
   "schema_version": "wanga-ecosystem-project-findings/1.0",
-  "snapshot_date": "2026-11-15",
+  "snapshot_date": "2026-12-04",
   "epistemic_rule": "A source proves only what is written in that source; structural links and candidate compositions are not semantic entailments.",
   "findings": [
     {
@@ -465,6 +465,40 @@
       "permission_scope": "PUBLIC_READ; repository permission ADMIN",
       "next_action": "No integration action.",
       "scan_date": "2026-11-15"
+    },
+    {
+      "id": "F-LIMBO-PR122-PATCH-2026-12-04",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "ref": "PR #122 changed-file patch",
+      "file_path": "limbo-cartography-core/cartography/iterative_crash_map.json",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/pull/122",
+      "summary": "PR patch contains an append-only crash map with 10 registered incidents, 2 history events, 14 nodes and 19 edges. The latest registered crash is CRASH-GHA-39312967972 (pytest 14 passed/1 failed, temporary inbox outside repo root); a subsequent retest event RETEST-GHA-39313112365 is recorded PASS. TUNE-9c166900cc4ad5dd remains CANDIDATE_REPLAY_REQUIRED / NOT_RUN. The map reports one recurrent unresolved cluster of seven incidents.",
+      "epistemic_status": "DIRECT_PR_PATCH_EVIDENCE_NOT_BRANCH_READBACK",
+      "overlap_candidates": [
+        "limbo-cartography-core/engine/seismic_detector.py",
+        "limbo-cartography-core/engine/iterative_map_builder.py",
+        "limbo-cartography-core/tests/test_cartography.py"
+      ],
+      "contradictions": [
+        "Main-branch fetches of Limbo files returned 404; PR patch provides the map content but does not establish current branch deployment or current PR state."
+      ],
+      "permission_scope": "PUBLIC_READ; WANGA-LAB write permission not exercised",
+      "next_action": "Resolve PR head branch; fetch README, map, latest_execution and workflow from that ref; execute bounded tests/replay and append outcomes without deleting history."
+    },
+    {
+      "id": "F-GITHUB-INVENTORY-2026-12-04",
+      "repository": "Quadruple-Multilevel-projection-project/WANGA-LAB",
+      "ref": "Live GitHub affiliation endpoints",
+      "file_path": "research/ecosystem/repository_inventory.json",
+      "source_uri": "https://github.com/Quadruple-Multilevel-projection-project/WANGA-LAB/blob/main/research/ecosystem/repository_inventory.json",
+      "summary": "Live snapshot: 42 owner, 13 collaborator, 25 organization-member affiliation records; 67 unique accessible repositories; 61 public and 6 private. Batch 03 records 10 priority repositories as metadata-scanned only.",
+      "epistemic_status": "DIRECT_TOOL_RESPONSE_METADATA",
+      "overlap_candidates": [],
+      "contradictions": [
+        "Prior inventory snapshot on 2026-11-15 recorded 63 unique repositories, 58 public and 5 private; live snapshot differs and supersedes counts, not historical records."
+      ],
+      "permission_scope": "Authenticated GitHub account inventory",
+      "next_action": "Fetch README/docs for batch 03 and continue with the recorded cursor."
     }
   ],
   "system_boundaries": {

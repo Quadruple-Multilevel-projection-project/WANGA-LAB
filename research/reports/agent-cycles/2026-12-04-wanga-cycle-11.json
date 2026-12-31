@@ -1,0 +1,75 @@
+{
+  "report_id": "WANGA-CYCLE-2026-12-04",
+  "generated_at": "2026-12-04",
+  "SOURCES_SCANNED": [
+    {
+      "source": "GitHub affiliation API",
+      "scope": "owner/collaborator/organization_member",
+      "count": 67,
+      "status": "LIVE_METADATA"
+    },
+    {
+      "source": "WANGA-LAB logic_wiki/data/readiness_gate.json",
+      "sha": "3e782e63ab7ac50e6e7152e938a6d8af169800e4",
+      "status": "READ"
+    },
+    {
+      "source": "WANGA-LAB logic_wiki/data/wix_sync_manifest.json",
+      "sha": "7b5c83502b82673e1ec79f7a4ae094324c1d6e26",
+      "status": "READ"
+    },
+    {
+      "source": "WANGA-LAB PR #122 changed-file patch",
+      "path": "limbo-cartography-core/cartography/iterative_crash_map.json",
+      "status": "READ_PATCH"
+    }
+  ],
+  "ACCESS_GAPS": [
+    "No ChatGPT conversation export or complete private chat archive exposed in this run.",
+    "Limbo main-branch file paths returned 404; only PR patch is available.",
+    "Wix site not modified; manifest last_sync_date is 2026-11-14 and status PUBLISHED_READ_BACK_PARTIAL."
+  ],
+  "NEW_SOURCES": [
+    "Live GitHub inventory snapshot 2026-12-04"
+  ],
+  "DUPLICATE_SOURCES": [],
+  "CLAIMS_ADDED": 2,
+  "LOGIC_UNITS": 0,
+  "COMPOSITION_COUNT": 2,
+  "CONTRADICTIONS": [
+    "PR patch states map has a PASS retest for the inbox-path incident; tuning candidate remains NOT_RUN. These are separate events and not contradictory."
+  ],
+  "BENCHMARKS": {
+    "software": "NOT_RUN",
+    "semantic_ground_truth": "0 cases reported in last readiness manifest; no new cases added"
+  },
+  "CI": {
+    "PR122": "Current PR metadata/state unavailable through exposed read action; changed-file patch retrieved.",
+    "historical_runs": [
+      40167547736,
+      40167547828,
+      40167547744
+    ],
+    "jobs": "empty arrays returned; no job logs"
+  },
+  "MODEL_HASH": null,
+  "READINESS_GATE": {
+    "gate_sha": "3e782e63ab7ac50e6e7152e938a6d8af169800e4",
+    "status": "CONFIGURED_NOT_EMPIRICALLY_VALIDATED",
+    "decision": "NOT_READY_INTERNAL_CANDIDATE_ONLY"
+  },
+  "BUILT": "No new build executed.",
+  "TESTED": "No new tests executed.",
+  "VERIFIED": "GitHub affiliation inventory metadata and fetched file/patch responses only.",
+  "BLOCKED": [
+    "No conversation export",
+    "Limbo ref resolution and test runner",
+    "No Wix publish/read-back"
+  ],
+  "NEXT": [
+    "Resolve PR #122 head ref and read Limbo artifacts",
+    "Run existing builder/tests on an available runner",
+    "Fetch README/docs for batch 03",
+    "Recompute readiness from generated CI artifact"
+  ]
+}
