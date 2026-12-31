@@ -1,0 +1,27 @@
+name: Semantic 180 Self-Cognition Envelopes
+
+on:
+  push:
+    branches:
+      - feature/semantic180-self-cognition-envelopes-v0-1
+  pull_request:
+    paths:
+      - "semantic180/**"
+      - "tests/test_self_cognition.py"
+      - "tests/test_reflection_provider.py"
+      - ".github/workflows/semantic180-self-cognition.yml"
+
+jobs:
+  self-cognition-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test recursive cognition envelopes
+        run: python -m unittest discover -s tests -p "test_self_cognition.py" -v
+      - name: Test reflection provider adapter
+        run: python -m unittest discover -s tests -p "test_reflection_provider.py" -v
+      - name: Test crash detection and recovery envelopes
+        run: python -m unittest discover -s tests -p "test_crash_recovery.py" -v
